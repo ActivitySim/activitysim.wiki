@@ -1,4 +1,4 @@
-# Testing Infrastructure
+# Testing Framework
 
 A presentation on the testing infrastructure was created during a GoToMeeting presentation on June 20, and is available [here.](https://www.dropbox.com/s/xwexner9gbf4pbj/AMPO%206-20-14%2C%2011.14%20AM.mov)
 
