@@ -1,4 +1,4 @@
-In deveopling this software platform, we strive to adhere to a best practices approach to scientific computing, as summarized in [this article.](http://www.plosbiology.org/article/info%3Adoi%2F10.1371%2Fjournal.pbio.1001745)
+In developing this software platform, we strive to adhere to a best practices approach to scientific computing, as summarized in [this article.](http://www.plosbiology.org/article/info%3Adoi%2F10.1371%2Fjournal.pbio.1001745)
 
 # Testing Framework
 
