@@ -1,6 +1,6 @@
 # Roadmap for Implementation
 
-This page contains high-level tasks or Milestones, referred to as 'epics', for the implementation of ActivitySim.  It is intended to be collaboratively created and edited by the partners in this project.
+This page contains high-level tasks or Milestones (referred to as 'epics' in some project tracking systems), for the implementation of ActivitySim.  It is intended to be collaboratively created and edited by the partners in this project.
 
 We will use GitHub issues and tasks to reference to these Milestones, and Git pull requests will also link to these.  This approach enables ongoing tracking of the project from its high-level objectives, to the specific tasks that need to be completed to achieve them, to the commits that resolve them.
 
