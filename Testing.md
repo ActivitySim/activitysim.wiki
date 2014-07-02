@@ -5,7 +5,7 @@ A presentation on the testing infrastructure was created during a GoToMeeting pr
 The testing environment has been implemented and demonstrated using the UrbanSim repository on GitHub.  We are proposing to use the same implementation for the travel model. For reference, the links below provide the implemented testing and unit test coverage infrastructure:
 
 * [py.test](http://pytest.org/latest/)
-* [Example](https://github.com/synthicity/urbansim/blob/43b095c9fe1aca4573fa8c109a7c4d78a5474daa/urbansim/models/tests/test_hedonic.py)
+* [UrbanSim example using this testing approach](https://github.com/synthicity/urbansim/blob/43b095c9fe1aca4573fa8c109a7c4d78a5474daa/urbansim/models/tests/test_hedonic.py)
 * [Run by Travis-CI on every push to GitHub](https://travis-ci.org/synthicity/urbansim)
 * [Test coverage tracked at coveralls.io](https://coveralls.io/r/synthicity/urbansim)
-* [Example documentation](http://docs.astropy.org/en/stable/development/testguide.html)
+* [Example project using similar testing framework](http://docs.astropy.org/en/stable/development/testguide.html)
