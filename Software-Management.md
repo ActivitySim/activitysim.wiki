@@ -11,6 +11,9 @@ The testing environment has been implemented and demonstrated using the UrbanSim
 * [Example project using similar testing framework](http://docs.astropy.org/en/stable/development/testguide.html)
 
 ## The Git Repo
+
+[Where the code lives](https://github.com/synthicity/activitysim)
+
 Working with Git and GitHub
 * [GitHub’s Help](https://help.github.com/)
 * [GitHub Guides](https://guides.github.com/)
