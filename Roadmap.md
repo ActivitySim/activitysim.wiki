@@ -4,8 +4,8 @@ This page contains high-level tasks or Milestones (referred to as 'epics' in som
 
 We will use GitHub issues and tasks to reference to these Milestones, and Git pull requests will also link to these.  This approach enables ongoing tracking of the project from its high-level objectives, to the specific tasks that need to be completed to achieve them, to the commits that resolve them.
 
-## Milestones (epics)
-Below are the Milestones (epics) for the implementation phase of this project, which will subsequently be fleshed out to include a list of issues/tasks to complete each one:
+## Milestones
+Below are the Milestones for the implementation phase of this project, which will subsequently be fleshed out to include a list of issues/tasks to complete each one:
 
 1. Extend UrbanSim data types to include skims, trips, tours
 1. Extend UrbanSim model types to include 3-level Nested Logit
