@@ -4,18 +4,18 @@ The overall architecture for the platform is influenced heavily by the design of
 
 For task 1b of the contract with AMPORF, we four items were requested:
 
-1.     Overview of the necessary framework changes needed to address any foreseen use cases that cannot be adequately addressed with the existing UrbanSim framework and architecture.
+* Overview of the necessary framework changes needed to address any foreseen use cases that cannot be adequately addressed with the existing UrbanSim framework and architecture.
 
 _The main changes needed to support the implementation of activitysim are the addition of 3-level nested logit models (UrbanSim currently has 2-level NL models implemented), and new data structures required for the travel models._
 
-2.     Explicit description of the methods (and location of those methods) Synthicity plans to use to streamline the existing ABM frameworks to improve stability and performance.
+* Explicit description of the methods (and location of those methods) Synthicity plans to use to streamline the existing ABM frameworks to improve stability and performance.
 
 _Vectorization of for loops is a core methodology we plan to use, and this will be woven into the models throughout.  In addition, the use of our accessibility engine using contraction heirarchies (in C, with a Python interface), will add substantial speedups to the computation of routes and accessibilities on networks, as well as more general localized accessibility and 'walkscore' types of calculations used to create variables._
 
-3.     Description of the types of methods in the existing travel models that would need to be reformulated to meet the goals of this contract.
+* Description of the types of methods in the existing travel models that would need to be reformulated to meet the goals of this contract.
 
 _None anticipated at this point._
 
-4.     Epics that lay out the general components of model development that will be needed to meet the goals of this contract. This may seem to overlap with the deliverables of Task 1d, but the Partners feel as though the Epics will provide a general framework to develop user stories of which define the project backlog.
+* Epics that lay out the general components of model development that will be needed to meet the goals of this contract. This may seem to overlap with the deliverables of Task 1d, but the Partners feel as though the Epics will provide a general framework to develop user stories of which define the project backlog.
 
 _These are in the [Roadmap](https://github.com/synthicity/activitysim/wiki/Roadmap) page on this project wiki._
