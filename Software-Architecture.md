@@ -2,7 +2,7 @@
 
 The overall architecture for the platform is influenced heavily by the design of the activity-based travel models used by the partners who are collaborating to sponsor this project and who will be its initial users and collaborators.  Synthicity is designing and implementing the architecture of the new platform, and all of the activity for this development effort is collaborative and visible on this GitHub project.
 
-For task 1b of the contract with AMPORF, we four items were requested:
+For task 1b of the contract with AMPORF, four items were requested:
 
 * Overview of the necessary framework changes needed to address any foreseen use cases that cannot be adequately addressed with the existing UrbanSim framework and architecture.
 
