@@ -16,7 +16,7 @@ _Vectorization of for loops is a core methodology we plan to use, and this will 
 
 * Description of the types of methods in the existing travel models that would need to be reformulated to meet the goals of this contract.
 
-_None anticipated at this point._
+_None anticipated at this point.  We do expect that the most complex aspect of the ABM system is the modeling of joint tours.  We recommend, following Billy's comments on taking this approach with the ABM implementation at PSRC, to implement the remainder of the model system first, ensure it is working well in that configuration, and then assess this component._
 
 * Epics that lay out the general components of model development that will be needed to meet the goals of this contract. This may seem to overlap with the deliverables of Task 1d, but the Partners feel as though the Epics will provide a general framework to develop user stories of which define the project backlog.
 
