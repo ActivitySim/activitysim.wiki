@@ -4,7 +4,7 @@ The overall architecture for the platform is influenced heavily by the design of
 
 The architecture will follow the UrbanSim architecture. The architecture for the ABM platform will share considerable core functionality with UrbanSim, such as Multinomial Logit Models, Nested Logit Models, Regression Models, and other models such as Cross-Classification, as needed.
 
-For task 1b of the contract with AMPORF, in addition to the architecture documented [here](https://github.com/synthicity/urbansim/wiki), four deliverable items were requested:
+For task 1b of the contract with AMPORF, in addition to the [software architecture of UrbanSim documented here](http://synthicity.github.io/urbansim/), four deliverable items were requested:
 
 * Overview of the necessary framework changes needed to address any foreseen use cases that cannot be adequately addressed with the existing UrbanSim framework and architecture.
 
