@@ -29,7 +29,19 @@ Below are the Milestones for the implementation phase of this project, which wil
 
 ## Proposed Phasing and Budget
 
-**Phase 1** - a first version of all the relevant tasks listed above, including all data structures and models for a simple trip version (no tours), then a simple tour (no intermediate stops, no joint tours) using MTC / SF data.  Model system runs end to end on SF and MTC data.  Simple model specifications.  Model results summaries: web maps/charts/tables.
+**Phase 1** - a first version of all the relevant tasks listed above, including all data structures and models for a simple model (see sequence below) using MTC Travel Model One data.  Model system runs end to end on MTC data.  Simple model specifications, which may include fixed distributions.  Model results summaries: web maps/charts/tables.
+
+Simple model sequence:
+1. Automobile ownership
+1. Usual work and school location (no shadow pricing, no mode choice logsums)
+1. Coordinated daily activity pattern 
+1. Mandatory tour generation
+1. Non-mandatory tour generation (no joint tours)
+1. Non-mandatory tour location choice (no mode choice logsums)
+1. Mandatory tour scheduling
+1. Non-mandatory tour scheduling
+1. Tour mode choice
+1. Trip mode choice
 
 Schedule: 6 months for basic version and initial release.  Conda / PIP installer
 Cost: $150K
