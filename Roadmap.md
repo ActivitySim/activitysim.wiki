@@ -31,7 +31,7 @@ Below are the Milestones for the implementation phase of this project, which wil
 
 **Phase 1** - a first version of all the relevant tasks listed above, including all data structures and models for a simple model (see sequence below) using MTC Travel Model One data.  Model system runs end to end on MTC data.  Simple model specifications, which may include fixed distributions.  Model results summaries: web maps/charts/tables.
 
-1. Simple model sequence:
+Simple model sequence:
 1. Automobile ownership
 1. Usual work and school location (no shadow pricing, no mode choice logsums)
 1. Coordinated daily activity pattern 
