@@ -29,7 +29,7 @@ Below are the Milestones for the implementation phase of this project, which wil
 
 ## Proposed Implementation Phasing and Budget
 
-**Phase 1** - a first pass over all the relevant tasks, including all data structures and models for a simple trip version (no tours), then a simple tour (no intermediate stops, no joint tours) using MTC / SF data.  Model system runs end to end on SF and MTC data.  Simple model specifications.  Model results summaries: web maps/charts/tables.
+**Phase 1** - a first version of all the relevant tasks listed above, including all data structures and models for a simple trip version (no tours), then a simple tour (no intermediate stops, no joint tours) using MTC / SF data.  Model system runs end to end on SF and MTC data.  Simple model specifications.  Model results summaries: web maps/charts/tables.
 
 Schedule: 6 months for basic version and initial release.  Conda / PIP installer
 Cost: $150K
