@@ -26,3 +26,30 @@ Below are the Milestones for the implementation phase of this project, which wil
 1. Test model system using full configuration on data from one MPO
 1. Write Documentation for model system API
 1. Write User Documentation
+
+## Proposed Implementation Phasing and Budget
+
+Phase 1 - a first pass over all the relevant tasks, including all data structures and models for a simple trip version (no tours), then a simple tour (no intermediate stops, no joint tours) using MTC / SF data.  Model system runs end to end on SF and MTC data.  Simple model specifications.  Model results summaries: web maps/charts/tables.
+
+Schedule: 6 months for basic version and initial release.  Conda / PIP installer
+Cost: $150K
+
+### Phase 2: add complex tours, then joint tours. Extend model validation and reporting.
+
+Schedule: 6 months, with updated installers
+Cost: $150K
+
+### Phase 3: Finish out model specifications for reference model (MTC), implement full calibration procedures.  
+
+Schedule: 6 months
+Cost: $150K
+
+### Phase 4: Refinement: performance tuning, increased testing, more complete documentation; adding features/specifications as needed; training materials; and deployment among all agency partners, including integration with various traffic assignment platforms
+
+Schedule: 6 months
+Cost: $150K
+
+### Phase 5: Ongoing maintenance (repeating): continual testing of all partner's models, updating of code and supporting libraries as needed, increased testing, improved documentation and tutorials, new features as prioritized
+
+Schedule: 6 months
+Cost: $25K per partner (scaling with new partners)
