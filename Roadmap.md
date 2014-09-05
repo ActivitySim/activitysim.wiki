@@ -9,7 +9,7 @@ Below are the Milestones for the implementation phase of this project, which wil
 
 1. Extend UrbanSim data types to include skims, trips, tours, transit paths
 1. Extend UrbanSim model types to include N-level Nested Logit
-1. Extend UrbanSim model types to include within-household interactions
+1. Extend UrbanSim model types to include intra-household interactions
 1. Register every data structure to be used in ActivitySim
 1. Register every model to be implemented in ActivitySim
 1. Create an instance of every data structure (name, structure, elements)
