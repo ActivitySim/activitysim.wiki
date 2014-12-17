@@ -10,3 +10,12 @@
 * A [pull request](https://github.com/synthicity/activitysim/pull/9) to wrap a 2D matrix with a Skim object 
 
 ### Specific Models
+
+* We now have auto ownership and workplace location choice basically working on MTC data - the second uses the OMX and Skim objects.  There are a few design decisions that can be made at this point.  Here is how a *proposal* for how the models could work.
+  * An [example](https://github.com/synthicity/activitysim/tree/adding-defaults/example) implementation directory (these are client specific)
+  * The configuration is still a [csv file](https://github.com/synthicity/activitysim/blob/adding-defaults/example/configs/auto_ownership_coeffs.csv) with the same basic form as the current UPCs.
+  * Note that this is different from the current YAML approach in UrbanSim and is discussed in this [issue](https://github.com/synthicity/activitysim/issues/5)  
+  * In short models are **specified** in the csv file, and configured in Python code like [this](https://github.com/synthicity/activitysim/blob/adding-defaults/example/models.py#L18).  Transformations that are more complicated that those used by Patsy can be specified in the CSV file - we use `DataFrame.eval` or straight Python `eval` when there is an `@` as the first character.  Allows more flexibility in the csv than is provided in current yaml files.
+  * Additionally, there are simulation settings [here](https://github.com/synthicity/activitysim/blob/adding-defaults/example/configs/settings.yaml)
+  * An example of using a skim object is [here](https://github.com/synthicity/activitysim/blob/workplace-location/example/models.py#L66) where OMX is read [here](https://github.com/synthicity/activitysim/blob/workplace-location/example/models.py#L22), the specific matrix [here](https://github.com/synthicity/activitysim/blob/workplace-location/example/models.py#L27), these are injected and configured [here](https://github.com/synthicity/activitysim/blob/workplace-location/example/models.py#L75)
+  * A dictionary of skims is passed to "simple simulate" - 
