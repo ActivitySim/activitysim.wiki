@@ -15,7 +15,7 @@
   * An [example](https://github.com/synthicity/activitysim/tree/adding-defaults/example) implementation directory (these are client specific)
   * The configuration is still a [csv file](https://github.com/synthicity/activitysim/blob/adding-defaults/example/configs/auto_ownership_coeffs.csv) with the same basic form as the current UPCs.
   * Note that this is different from the current YAML approach in UrbanSim and is discussed in this [issue](https://github.com/synthicity/activitysim/issues/5)  
-  * In short models are **specified** in the csv file, and configured in Python code like [this](https://github.com/synthicity/activitysim/blob/adding-defaults/example/models.py#L18).  Transformations that are more complicated than those used by Patsy can be specified in the CSV file - we use `DataFrame.eval` or straight Python `eval` when there is an `@` as the first character.  Allows more flexibility in the csv than is provided in current yaml files.
+  * In short models are **specified** in the csv file, and configured in Python code like [this](https://github.com/synthicity/activitysim/blob/adding-defaults/example/models.py#L18).  Transformations that are more complicated than those allowed by Patsy can be specified in the CSV file - we use `DataFrame.eval` or straight Python `eval` when there is an `@` as the first character.  Allows more flexibility in the csv than is provided in current yaml files.
   * Additionally, there are simulation settings [here](https://github.com/synthicity/activitysim/blob/adding-defaults/example/configs/settings.yaml)
   * An example of using a skim object is [here](https://github.com/synthicity/activitysim/blob/workplace-location/example/models.py#L66) where OMX is read [here](https://github.com/synthicity/activitysim/blob/workplace-location/example/models.py#L22), the specific matrix [here](https://github.com/synthicity/activitysim/blob/workplace-location/example/models.py#L27), these are injected and configured [here](https://github.com/synthicity/activitysim/blob/workplace-location/example/models.py#L75)
   * A dictionary of skims is passed to "simple simulate" - and a specified column (e.g. `TAZ`) should occur in the choosers and is used as the origin id and the alternatives and is used as destination id
@@ -24,10 +24,10 @@
   * YAML vs CSV
   * and related: how much in configuration vs in code - how comfortable are folks with Python at this level?
   * also related: dependencies in UrbanSim right now are basically the sim framework and low-level mnl routines.  3rd library or is everyone ok with that?
-  * main concern at this point is performance - we're not slow per se, but now fast and a lot of memory is used.  Did I hear that folks actually parallelize households on different processors?
+  * main concern at this point is performance - we're not slow per se, but not fast and a lot of memory is used.  Did I hear that folks actually parallelize households on different processors?
 
 * Next 2 weeks (actually first 2 weeks of Jan)
-  * If we're comfortable with this proposal, we can comment, document, and test the activitysim the code
+  * If we're comfortable with this proposal, we can comment, document, and test the activitysim code
   * Size variables in workplace location choice
   * Next model is Coordinated daily activity pattern unless we want to head to something complicated
 
