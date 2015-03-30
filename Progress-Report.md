@@ -12,4 +12,4 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 | Mandatory Scheduling  |   |   |
 | Non-mandatory Scheduling  |   |   |
 | Tour Mode Choice  |   |   |
-| Trip Mode Choice  |   |   |
+| Trip Mode Choice  | 0% | 0% | Very similar to tour mode choice so should have a good start here
