@@ -9,8 +9,8 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 | Mandatory TourGen  | 90% | 99% | Perhaps unit test the "interpretation" of alternatives
 | Non-mandatory TourGen  | 70% | 99% | Perhaps unit test the "interpretation" of alternatives, "residual window" is unimplemented, no joint tours variables, "has presence of" variables are not fully implemented, has 8 person types with same spec (~250 rows) so presumably is OK on model side
 | Non-mandatory Location  |   |   |
-| Work Scheduling  | 70% | 99% | Windowing variables aren't implemented.  Vectorization of tour scheduling needs to be unit tested. |
-| Non-mandatory Scheduling  | 70%  | 99% | Pretty much the same as the above.
+| Work Scheduling  | 70% | 90% | Windowing variables aren't implemented.  Vectorization of tour scheduling needs to be unit tested. Haven't finished modeling. |
+| Non-mandatory Scheduling  | 70%  | 75% | Pretty much the same as the above. Even more modeling left. |
 | Other Scheduling  | 0% | 0% | Not implemented for school, joint, at work segments. |
 | Tour Mode Choice  |   |   |
 | Trip Mode Choice  | 0% | 0% | Very similar to tour mode choice so should have a good start here
