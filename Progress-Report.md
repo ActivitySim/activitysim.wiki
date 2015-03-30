@@ -1,0 +1,14 @@
+This page will keep a (somewhat) up-to-date list of the status of completion for each model we're working on.  There will be a separate percentage completion for the code and for the variables, as some of the models have hundreds or even thousands of variables.
+
+| Model Name  | CodePct | ModelPct | Notes |
+|---|---|---|---|
+| Auto Ownership  |   |   |
+| Work Location  |   |   |
+| CDAP  |   |   |
+| Mandatory TourGen  |   |   |
+| Non-mandatory TourGen  |   |   |
+| Non-mandatory Location  |   |   |
+| Mandatory Scheduling  |   |   |
+| Non-mandatory Scheduling  |   |   |
+| Tour Mode Choice  |   |   |
+| Trip Mode Choice  |   |   |
