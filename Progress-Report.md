@@ -4,8 +4,8 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 |---|---|---|---|
 | Auto Ownership  | 100%  | 90% | Missing "Auto Time Savings" variable
 | Work Location  | 80% | 80% | Prototype for size terms but needs to move to core, need to add logsums here
-| School Location  | 0% | 0% | Start work location, so easy enough to copy to school location
-| CDAP  |   |   |
+| School Location  | 0% | 0% | Very similar to work location, so easy enough to copy to school location
+| CDAP  | 80% | 0% | Matt is working on the code and should be done soon, spec not started
 | Mandatory TourGen  |   |   |
 | Non-mandatory TourGen  |   |   |
 | Non-mandatory Location  |   |   |
