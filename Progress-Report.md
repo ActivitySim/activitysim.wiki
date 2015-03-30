@@ -2,8 +2,9 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 
 | Model Name  | CodePct | ModelPct | Notes |
 |---|---|---|---|
-| Auto Ownership  |   |   |
-| Work Location  |   |   |
+| Auto Ownership  | 100%  | 90% | Missing "Auto Time Savings" variable
+| Work Location  | 80% | 80% | Prototype for size terms but needs to move to core, need to add logsums here
+| School Location  | 0% | 0% | Start work location, so easy enough to copy to school location
 | CDAP  |   |   |
 | Mandatory TourGen  |   |   |
 | Non-mandatory TourGen  |   |   |
