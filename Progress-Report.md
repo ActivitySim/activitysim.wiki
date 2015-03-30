@@ -1,4 +1,6 @@
-This page will keep a (somewhat) up-to-date list of the status of completion for each model we're working on.  There will be a separate percentage completion for the code and for the variables, as some of the models have hundreds or even thousands of variables.  If something is a sufficiently complicated variable to calculate, I am considering that to be "code."
+This page will keep a (somewhat) up-to-date list of the status of completion for each model we're working on.  There will be a separate percentage completion for the code and for the variables, as some of the models have hundreds or even thousands of variables. 
+
+ **If something is a sufficiently complicated variable to calculate, I am considering that to be "code."**
 
 | Model Name  | CodePct | ModelPct | Notes |
 |---|---|---|---|
@@ -12,7 +14,7 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 | Work Scheduling  | 70% | 90% | Windowing variables aren't implemented.  Vectorization of tour scheduling needs to be unit tested. Haven't finished modeling. |
 | Non-mandatory Scheduling  | 70%  | 75% | Pretty much the same as the above, but more modeling left. |
 | Other Scheduling  | 0% | 0% | Not implemented for school, joint, at work segments. |
-| Tour Mode Choice  |   |   |
+| Tour Mode Choice  | 70%? | 10% | Need to unit test evaluation of constants / coefficients. Only running for one segment.  No nested logit (in list below). There are 400 rows of variables and about 10 segments.  So far we've done about 15 rows for 1 segment.  Most of core code is there, but unclear how many variables might need custom code.  |
 | Trip Mode Choice  | 0% | 0% | Very similar to tour mode choice so should have a good start here
 
 
@@ -21,3 +23,4 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 * Maybe move simulation framework to own repo
 * Implement simulated nested logit
 * Unit test 3D skims
+* Once models are considered close to complete, we should add some sort of end-to-end tests for the expected results (compare to CTRAMP results or...)
