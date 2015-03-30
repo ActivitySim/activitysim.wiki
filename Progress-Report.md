@@ -7,7 +7,7 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 | School Location  | 0% | 0% | Very similar to work location, so easy enough to copy to school location
 | CDAP  | 80% | 0% | Matt is working on the code and should be done soon, spec not started
 | Mandatory TourGen  | 90% | 99% | Perhaps unit test the "interpretation" of alternatives
-| Non-mandatory TourGen  | 70% | 99% | Perhaps unit test the "interpretation" of alternatives, "residual window" is unimplemented, no join tours variables, "has presence of" variables are not fully implemented, has 8 person types with same spec (~250 rows) so presumably is OK
+| Non-mandatory TourGen  | 70% | 99% | Perhaps unit test the "interpretation" of alternatives, "residual window" is unimplemented, no joint tours variables, "has presence of" variables are not fully implemented, has 8 person types with same spec (~250 rows) so presumably is OK on model side
 | Non-mandatory Location  |   |   |
 | Mandatory Scheduling  |   |   |
 | Non-mandatory Scheduling  |   |   |
