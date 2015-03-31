@@ -5,7 +5,7 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 | Model Name  | CodePct | ModelPct | Notes |
 |---|---|---|---|
 | Auto Ownership  | 90%  | 99% | Missing "Auto Time Savings" variable
-| Work Location  | 99% | 99% | ??I'm log transforming size terms as without that I utilities > FLOAT_MAX??
+| Work Location  | 99% | 99% | ??I'm log transforming size terms as without that I get utilities > FLOAT_MAX??
 | School Location  | 0% | 0% | Very similar to work location, so easy enough to copy to school location
 | CDAP  | 80% | 0% | Matt is working on the code and should be done soon, spec not started
 | Mandatory TourGen  | 90% | 99% | Perhaps unit test the "interpretation" of alternatives
