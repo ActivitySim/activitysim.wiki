@@ -3,7 +3,7 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
  **If something is a sufficiently complicated variable to calculate, I am considering that to be "code."**
 
 | Iteration | Model Name  | CodePct | ModelPct | Notes |
-|---|---|---|---|
+|---|---|---|---|---|
 | 1 | Work Location  | 99% | 99% | ??I'm log transforming size terms as without that I get utilities > FLOAT_MAX??
 | 1 | School Location  | 0% | 0% | Very similar to work location, so easy enough to copy to school location
 | 1 | Auto Ownership  | 90%  | 99% | Missing "Auto Time Savings" variable
