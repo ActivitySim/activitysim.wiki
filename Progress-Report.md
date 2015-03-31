@@ -4,8 +4,8 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 
 | Iteration | Model Name  | CodePct | ModelPct | Notes |
 |---|---|---|---|---|
-| 1 | Work location  | 99% | 99% | ??I'm log transforming size terms as without that I get utilities > FLOAT_MAX??
-| 1 | School location  | 0% | 0% | Very similar to work location, so easy enough to copy to school location
+| 1 | Work location  | 99% | 99% | |
+| 1 | School location  | 99% | 99% | |
 | 1 | Auto ownership  | 90%  | 99% | Missing "Auto Time Savings" variable
 | 1 | CDAP  | 80% | 0% | Matt is working on the code and should be done soon, spec not started
 | 1 | Mandatory tour gen  | 90% | 99% | Perhaps unit test the "interpretation" of alternatives
