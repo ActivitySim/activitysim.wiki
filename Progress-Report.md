@@ -35,3 +35,9 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 * Unit test 3D skims
 * Once models are considered close to complete, we should add some sort of end-to-end tests for the expected results (compare to CTRAMP results or...)
 * Logsums need to be added to a few models, including workplace location and destination choice
+
+
+###List of difficulties with vectorization we've uncovered so far (often household coordination, but not always)
+* CDAP (pretty much the whole model)
+* "has presence of" variables
+* scheduling (tours are dependent on the tours that come before them for the same person?)
