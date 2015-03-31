@@ -15,16 +15,19 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 | | Joint tour party composition | 0% | 0% | |
 | | Joint tour person participation | 0% | 0% | |
 | | Joint tour scheduling | 0% | 0% | |
+|  | Joint tour Destination  | 0% |  0% |  |
 | 1| Non-mandatory TourGen  | 70% | 99% | Perhaps unit test the "interpretation" of alternatives, "residual window" is unimplemented, no joint tours variables, "has presence of" variables are not fully implemented, has 8 person types with same spec (~250 rows) so presumably is OK on model side
 | 1 | Non-mandatory Scheduling  | 70%  | 75% | Pretty much the same as the above, but more modeling left. |
+| 1 | Non-mandatory Destination  | 90% |  99% | This now has size terms and does not sample (and doesn't use sampling model, and doesn't have or need sampling correction).  Only issue left is that tours come in as "escort" and need to be converted to "escort kids and escort no kids." |
 | | At-work subtour generation | 0% | 0% | |
 | | At-work subtour scheduling | 0% | 0% | |
+|  | At-work subtour destination  | 0% |  0% |  |
 | | Free parking eligibility | 0% | 0% | |
 | 1| Tour Mode Choice  | 70%? | 10% | Need to unit test evaluation of constants / coefficients. Only running for one segment.  No nested logit (in list below). There are 400 rows of variables and about 10 segments.  So far we've done about 15 rows for 1 segment.  Most of core code is there, but unclear how many variables might need custom code.  |
 | | Stop frequency | 0% | 0% | |
 | | Stop purpose | 0% | 0% | |
-| 1 | Non-mandatory Destination  | 90% |  99% | This now has size terms and does not sample (and doesn't use sampling model, and doesn't have or need sampling correction).  Only issue left is that tours come in as "escort" and need to be converted to "escort kids and escort no kids." |
 | | Stop scheduling | 0% | 0% | |
+|  | Stop Destination  | 0% |  0% |  |
 | 1? | Trip Mode Choice  | 0% | 0% | Very similar to tour mode choice so should have a good start here
 
 
