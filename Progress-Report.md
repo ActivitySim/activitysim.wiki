@@ -10,7 +10,7 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 | CDAP  | 80% | 0% | Matt is working on the code and should be done soon, spec not started
 | Mandatory TourGen  | 90% | 99% | Perhaps unit test the "interpretation" of alternatives
 | Non-mandatory TourGen  | 70% | 99% | Perhaps unit test the "interpretation" of alternatives, "residual window" is unimplemented, no joint tours variables, "has presence of" variables are not fully implemented, has 8 person types with same spec (~250 rows) so presumably is OK on model side
-| Non-mandatory Destination  | 60% |  99% | No size variables, also missing logsums, uses ["sampling" model](https://github.com/synthicity/activitysim/issues/23), does not correct for sampling bias, and does not deal with escort tours correctly. |
+| Non-mandatory Destination  | 90% |  99% | This now has size terms and does not sample (and doesn't use sampling model, and doesn't have or need sampling correction).  Only issue left is that tours come in as "escort" and need to be converted to "escort kids and escort no kids." |
 | Work Scheduling  | 70% | 90% | Windowing variables aren't implemented.  Vectorization of tour scheduling needs to be unit tested. Haven't finished modeling. |
 | Non-mandatory Scheduling  | 70%  | 75% | Pretty much the same as the above, but more modeling left. |
 | Other Scheduling  | 0% | 0% | Not implemented for school, joint, at work segments. |
