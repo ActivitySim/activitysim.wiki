@@ -10,7 +10,7 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 | 1 | CDAP  | 80% | 0% | Matt is working on the code and should be done soon, spec not started
 | 1 | Mandatory tour gen  | 90% | 99% | Perhaps unit test the "interpretation" of alternatives
 | 1| Work scheduling  | 70% | 90% | Windowing variables aren't implemented.  Vectorization of tour scheduling needs to be unit tested. Haven't finished modeling. |
-| 1| Other scheduling  | 0% | 0% | Not implemented for school, joint, at work segments. |
+| 1| Other scheduling  | 0% | 0% | Not implemented for school segment. |
 | | Joint tour generation | 0% | 0% | |
 | | Joint tour party composition | 0% | 0% | |
 | | Joint tour person participation | 0% | 0% | |
