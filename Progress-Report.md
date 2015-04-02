@@ -28,7 +28,7 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 | | Stop purpose | 0% | 0% | |
 | | Stop scheduling | 0% | 0% | |
 |  | Stop destination  | 0% |  0% |  |
-| 1? | Trip mode Choice  | 0% | 0% | Very similar to tour mode choice so should have a good start here
+| | Trip mode Choice  | 0% | 0% | Very similar to tour mode choice so should have a good start here
 
 
 ###Other unfinished core tasks include:
