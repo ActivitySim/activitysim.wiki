@@ -16,7 +16,7 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 | | Joint tour person participation | 0% | 0% | |
 | | Joint tour scheduling | 0% | 0% | |
 |  | Joint tour destination  | 0% |  0% |  |
-| 1| Non-mandatory tour gen  | 70% | 99% | Perhaps unit test the "interpretation" of alternatives, "residual window" is unimplemented, no joint tours variables, "has presence of" variables are not fully implemented, has 8 person types with same spec (~250 rows) so presumably is OK on model side
+| 1| Non-mandatory tour gen  | 80% | 99% | Perhaps unit test the "interpretation" of alternatives, "residual window" is unimplemented, no joint tours variables, has 8 person types with same spec (~250 rows) so presumably is OK on model side
 | 1 | Non-mandatory scheduling  | 70%  | 75% | Pretty much the same as the above, but more modeling left. |
 | 1 | Non-mandatory destination  | 90% |  99% | This now has size terms and does not sample (and doesn't use sampling model, and doesn't have or need sampling correction).  Only issue left is that tours come in as "escort" and need to be converted to "escort kids and escort no kids." |
 | | At-work subtour generation | 0% | 0% | |
