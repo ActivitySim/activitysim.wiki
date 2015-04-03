@@ -32,8 +32,6 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 
 
 ###Other unfinished core tasks include:
-* Skims should probably accept origins and destinations as float Series with nans and return nans where either of the origin and destination is nan?
-* New interaction method (revise version from UrbanSim)
 * Maybe move simulation framework to own repo
 * Implement simulated nested logit
 * Unit test 3D skims
