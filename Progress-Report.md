@@ -6,7 +6,7 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 |---|---|---|---|---|
 | 1 | Work location  | 99% | 99% | |
 | 1 | School location  | 99% | 99% | |
-| 1 | Auto ownership  | 90%  | 99% | Missing "Auto Time Savings" variable |
+| 1 | Auto ownership  | 99%  | 90% | Missing "Auto Time Savings" variable |
 | 1 | CDAP  | 99% | 90% | Missing no regular work and school location and work at home variables |
 | 1 | Mandatory tour gen  | 90% | 99% | Perhaps unit test the "interpretation" of alternatives
 | 1| Work scheduling  | 70% | 90% | Windowing variables aren't implemented.  Vectorization of tour scheduling needs to be unit tested. Haven't finished modeling. |
