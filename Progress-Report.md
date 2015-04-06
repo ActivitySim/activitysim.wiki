@@ -33,6 +33,7 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 
 ###Other unfinished core tasks include:
 * Maybe move simulation framework to own repo
+* Need to show which variable causes an error when there's a variable evaluation error
 * Implement simulated nested logit
 * Unit test 3D skims
 * Once models are considered close to complete, we should add some sort of end-to-end tests for the expected results (compare to CTRAMP results or...)
