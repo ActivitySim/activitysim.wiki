@@ -43,4 +43,4 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 ###List of difficulties with vectorization we've uncovered so far (often household coordination, but not always)
 * CDAP (pretty much the whole model)
 * "has presence of" variables
-* scheduling (tours are dependent on the tours that come before them for the same person?)
+* scheduling (tours are dependent on the tours that come before them for the same person)
