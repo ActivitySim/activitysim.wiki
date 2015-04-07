@@ -10,7 +10,7 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 | 1 | CDAP  | 99% | 90% | Missing no regular work and school location and work at home variables |
 | 1 | Mandatory tour gen  | 99% | 99% | 
 | 1| Work scheduling  | 99% | 90% | Windowing variables aren't implemented |
-| 1| Other scheduling  | 0% | 0% | Not implemented for school segment. |
+| 1| Other scheduling  | 99% | 90% | Same variables missing as work scheduling |
 | | Joint tour generation | 0% | 0% | |
 | | Joint tour party composition | 0% | 0% | |
 | | Joint tour person participation | 0% | 0% | |
