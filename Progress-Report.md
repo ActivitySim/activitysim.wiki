@@ -32,7 +32,7 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 
 
 ###Other unfinished core tasks include:
-* Maybe move simulation framework to own repo
+* Move simulation framework to own repo
 * Implement simulated nested logit
 * Unit test 3D skims
 * Should return nans instead of -1's from work and school LCM, which breaks things downstream (but results are wrong now)
