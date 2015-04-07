@@ -5,7 +5,7 @@ The Partner Agencies funding the ActivitySim project are governed by a memorandu
 
 [Original Agreement](https://mtcdrive.box.com/activitysim)
 
-Amendment #1 (in progress)
+[Amendment #1](https://mtcdrive.box.com/activitysim)
 
 ## Agreement with Synthicity
 AMPORF recieved funds from the Partner Agencies and then procured consultant services.  Synthicity was selected via competitive bidding.
