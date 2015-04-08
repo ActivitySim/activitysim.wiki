@@ -17,7 +17,7 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 | | Joint tour scheduling | 0% | 0% | |
 |  | Joint tour destination  | 0% |  0% |  |
 | 1| Non-mandatory tour gen  | 80% | 99% | Perhaps unit test the "interpretation" of alternatives, "residual window" is unimplemented, no joint tours variables |
-| 1 | Non-mandatory scheduling  | 70%  | 75% | Pretty much the same as for mandatory, but more modeling left |
+| 1 | Non-mandatory scheduling  | 99%  | 90% | Same as for mandatory but start/end times need to be included for all previous trips rather than single previous trip |
 | 1 | Non-mandatory destination  | 99% |  90% | tours need to be converted to "escort kids" and "escort no kids" |
 | | At-work subtour generation | 0% | 0% | |
 | | At-work subtour scheduling | 0% | 0% | |
