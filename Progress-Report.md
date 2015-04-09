@@ -35,7 +35,6 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 * Move simulation framework to own repo
 * Implement simulated nested logit
 * Unit test 3D skims
-* Should return nans instead of -1's from work and school LCM, which breaks things downstream (but results are wrong now)
 * Once models are considered close to complete, we should add some sort of end-to-end tests for the expected results (compare to CTRAMP results or...)
 * Logsums need to be added to a few models, including workplace location and destination choice, mandatory scheduling, ?
 
