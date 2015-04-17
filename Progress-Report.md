@@ -23,16 +23,27 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 | | At-work subtour scheduling | 0% | 0% | |
 |  | At-work subtour destination  | 0% |  0% |  |
 | | Free parking eligibility | 0% | 0% | |
-| 1| Tour mode choice  | 70%? | 10% | Need to unit test evaluation of constants / coefficients. Only running for one segment.  No nested logit (in list below). There are 400 rows of variables and about 10 segments.  So far we've done about 15 rows for 1 segment.  Most of core code is there, but unclear how many variables might need custom code.  |
+| 1| Tour mode choice  | 80% | 80% | See specific to do list below  |
 | | Stop frequency | 0% | 0% | |
 | | Stop purpose | 0% | 0% | |
 | | Stop scheduling | 0% | 0% | |
 |  | Stop destination  | 0% |  0% |  |
-| | Trip mode Choice  | 0% | 0% |  |
+|1| Trip mode Choice  | 0% | 0% |  |
+
+
+### Mode Choice To Do List
+[x] Reformat specs from previous somewhat ad-hoc format to straight csv
+[x] Implement `.format` strings for standard variable expressions - e.g. all the drive time ratios look the same so just use a format string and sub in the appropriate skim names
+[x] Adjust all the expressions in the csv file and add placeholders to the code
+[ ] When multiple alternatives occur in the alternative column, copy rows for each alternative (this is for alternative specific constants at the end of the file which are not used yet for this reason)
+[ ] Walk and Bike alternatives are commented out
+[ ] Need to unit test the small utilities that are used in mode choice expressions right now
+[ ] fill in the placeholder variables in the code - e.g. alternative availability, etc
+[ ] fill in the placeholders for skim names
+[ ] In the end there were more skims than my computer could load into memory .  I see your point that this is perhaps the biggest issue in activitysim.  We'll need to put some thought into this.
 
 
 ###Other unfinished core tasks include:
-* Move simulation framework to own repo
 * Implement simulated nested logit
 * Once models are considered close to complete, we should add some sort of end-to-end tests for the expected results (compare to CTRAMP results or...)
 * Logsums need to be added to a few models, including workplace location and destination choice, mandatory scheduling, ?
