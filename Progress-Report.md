@@ -33,6 +33,7 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 
 ### Mode Choice To Do List
 * [x] Reformat specs from previous somewhat ad-hoc format to straight csv
+* [x] Add separate csv file for coefficients by purpose
 * [x] Implement `.format` strings for standard variable expressions - e.g. all the drive time ratios look the same so just use a format string and sub in the appropriate skim names
 * [x] Adjust all the expressions in the csv file and add placeholders to the code
 * [ ] When multiple alternatives occur in the alternative column, copy rows for each alternative (this is for alternative specific constants at the end of the file which are not used yet for this reason)
