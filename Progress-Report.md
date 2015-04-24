@@ -38,7 +38,7 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 * [x] Adjust all the expressions in the csv file and add placeholders to the code
 * [x] When multiple alternatives occur in the alternative column, copy rows for each alternative (this is for alternative specific constants at the end of the file which are not used yet for this reason)
 * [ ] Walk and Bike alternatives are commented out
-* [ ] Need to unit test the small utilities that are used in mode choice expressions right now
+* [x] Need to unit test the small utilities that are used in mode choice expressions right now
 * [ ] fill in the placeholder variables in the code - e.g. alternative availability, etc
 * [ ] fill in the placeholders for skim names (i.e. read all the right skims in)
 * [ ] There's still more copy and paste in the spec than seems necessary.  Could perhaps do more in terms of building the specs as variables in Python and copying for each alternative?
