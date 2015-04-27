@@ -41,7 +41,6 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 * [x] Need to unit test the small utilities that are used in mode choice expressions right now
 * [ ] fill in the placeholder variables in the code - e.g. alternative availability, etc
 * [ ] fill in the placeholders for skim names (i.e. read all the right skims in)
-* [ ] There's still more copy and paste in the spec than seems necessary.  Could perhaps do more in terms of building the specs as variables in Python and copying for each alternative?
 * [ ] In the end there were more skims than my computer could load into memory .  I see your point that this is perhaps the biggest issue in activitysim.  We'll need to put some thought into this.
 * [ ] Line up the mode choice models with the right tour purposes - i.e. pull it all together
 
