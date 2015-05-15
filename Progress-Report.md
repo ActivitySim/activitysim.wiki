@@ -28,7 +28,7 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 | | Stop purpose | 0% | 0% | |
 | | Stop scheduling | 0% | 0% | |
 |  | Stop destination  | 0% |  0% |  |
-|1| Trip mode Choice  | 0% | 0% |  |
+|1| Trip mode Choice  | 80% | 80% | See specific to do list below |
 
 
 ### Mode Choice To Do List
@@ -42,7 +42,7 @@ This page will keep a (somewhat) up-to-date list of the status of completion for
 * [ ] fill in the placeholder variables in the code - e.g. alternative availability, etc
 * [ ] fill in the placeholders for skim names (i.e. read all the right skims in)
 * [ ] In the end there were more skims than my computer could load into memory .  I see your point that this is perhaps the biggest issue in activitysim.  We'll need to put some thought into this.
-* [ ] Line up the mode choice models with the right tour purposes - i.e. pull it all together
+* [ ] Line up the mode choice models with the right tour purposes, especially for trip mode choice where we don't even have trips isolated yet
 
 
 ###Other unfinished core tasks include:
