@@ -1,5 +1,7 @@
 #ActivitySim  
-ActivitySim a common transportation modeling platform for use in regional and local transportation planning. This  consolidated platform will reduce the overall costs of maintenance and development of innovative new model components associated with isolated model implementations. Users benefit from enhancements championed by other partners and a broader user base than traditional model platforms. Users further benefit from bug fixes, model enhancements, and performance improvements identified and completed by their fellow colleagues.
+ActivitySim is an open platform for activity-based travel modeling. It emerged from a consortium of Metropolitan Planning Organizations (MPOs) and other transportation planning agencies that wanted to build a shared, open, platform that could be easily adapted to their individual needs, but would share a robust, efficient, and well-maintained common core.
+
+ActivitySim is being built on the same methodology and software stack that [UrbanSim](https://github.com/UDST/Urbansim) is based on, and will initially have dependencies on UrbanSim, but these may eventually be eliminated by refactoring UrbanSim and creating a common core that both UrbanSim and ActivitySim depend on.
 
 
 ## Work Completed
