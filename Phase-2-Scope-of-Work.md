@@ -104,7 +104,7 @@ The goal of this task is to build a nested logit choice model engine similar to 
 
 ***
 
-###Task 8: Inclusion of Mode Choice Logsums in Utility Functions (toc)(#table-of-contents)
+###Task 8: Inclusion of Mode Choice Logsums in Utility Functions
 The goal of this task is to develop the functionality to calculate discrete choice model logsums and to then make them accessible to upstream model calculations.  The most common application of this is calculating mode choice model logsums (i.e. multimodal accessibility) for each potential destination in a destination choice model.  Since ActivitySim is solving each sub-model for all choosers at once, it also needs to solve logsums for all tours/trips/etc. at once, and then store the results in the data store for later use as pandas expressions.  We will begin this task by implementing the MTC travel model one tour mode choice model and logsum calculation engine.  We will likely simplify the mode choice model by including only a handful of utility expressions in order to focus on the functionality and its correctness, rather than on the actual model design.  The simplified implementation will include at least one variable from each type of data object in order to ensure all the required data connections/interfaces are implemented.  To test usage of the logsums, we will revise the existing ActivitySim tour destination choice model.  The new procedures will be described in the online documentation as well.  
   
 **Deliverable(s):** *(Due 44 weeks from NTP)*
