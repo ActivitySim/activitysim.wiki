@@ -19,7 +19,7 @@ AMPORF recieved funds from the Partner Agencies and then procured consultant ser
 [Synthicity Contract Amendment #1](https://mtcdrive.box.com/activitysim)
 
 ## Agreement with RSG
-In the Fall of 2015, AMPORF and the Partner Agencies procured consultant services for a second time.  RSG was selected via competitive bidding.
+In the Fall of 2015, AMPORF and the Partner Agencies procured consultant services for a second time. [RSG](http://www.rsginc.com/) was selected via competitive bidding.
 
 [Second Request for Proposals](https://mtcdrive.box.com/activitysim)
 
