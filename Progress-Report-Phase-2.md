@@ -6,33 +6,32 @@ This page maintains the percent complete for each sub-model we're working on.  T
 | Mode choice logsums | 0 | 0 | 0 | 0 | currently using constant 0; need to read all skim time periods|
 | Destination sampling | 0 | 0 | 0 | 0 | |
 | Location shadow pricing  | 0 | 0 | 0 | 0 | |
-| Work location   | 0.8 | 0.8 | 0.5 | 0.5 | Missing logsums, destination sampling and sampling correction factors, roundtrip_auto_time_to_work output, shadow pricing|
-|  School location   | 0.8 | 0.8 | 0.5 | 0.5 | Missing logsums, destination sampling and sampling correction factors, distance_to_school output, roundtrip_auto_time_to_school output, shadow pricing|
-|  Auto ownership   | 0.9 | 0.9 | 0.5 | 0.5 |  Missing auto time savings complex variable; nested logit and logsums for some implementations|
+| Work location   | 0.8 | 0.8 | 0.25 | 0.25 | Missing logsums, destination sampling and sampling correction factors, roundtrip_auto_time_to_work output, shadow pricing|
+|  School location   | 0.8 | 0.8 | 0.25 | 0.25 | Missing logsums, destination sampling and sampling correction factors, distance_to_school output, roundtrip_auto_time_to_school output, shadow pricing|
+|  Auto ownership   | 0.9 | 0.9 | 0.25 | 0.25 |  Missing auto time savings complex variable; nested logit and logsums for some implementations|
 |  Free parking eligibility  | 0 | 0 | 0 | 0 |  |
-|  CDAP   | 0.99 | 0.9 | 0.5 | 0.5 |  Missing usual work and school location and work at home variables |
-|  Mandatory tour gen   | 0.99 | 0.95 | 0.5 | 0.5 |  Ensure required virtual fields such as  roundtrip_auto_time_to_work are calculated (correctly)|
-|  Work scheduling   | 0.9 | 0.9 | 0.5 | 0.5 | Missing windowing variables, mode choice logsums, all time periods|
-|  School scheduling   | 0.9 | 0.9 | 0.5 | 0.5 | Missing windowing variables, mode choice logsums, all time periods|
+|  CDAP   | 0.99 | 0.9 | 0.25 | 0.25 |  Missing usual work and school location and work at home variables |
+|  Mandatory tour gen   | 0.99 | 0.95 | 0.25 | 0.25 |  Ensure required virtual fields such as  roundtrip_auto_time_to_work are calculated (correctly)|
+|  Work scheduling   | 0.9 | 0.9 | 0.25 | 0.25 | Missing windowing variables, mode choice logsums, all time periods|
+|  School scheduling   | 0.9 | 0.9 | 0.25 | 0.25 | Missing windowing variables, mode choice logsums, all time periods|
 |  Joint tour generation  | 0 | 0 | 0 | 0 |  |
 |  Joint tour party composition  | 0 | 0 | 0 | 0 |  |
 |  Joint tour person participation  | 0 | 0 | 0 | 0 |  |
 |  Joint tour scheduling  | 0 | 0 | 0 | 0 |  |
 |  Joint tour destination   | 0 | 0 | 0 | 0 |   |
-|  Non-mandatory tour gen   | 0.8 | 0.8 | 0.5 | 0.5 | Missing residual window variables, joint tours variables, tour extension probabilities|
-|  Non-mandatory destination   | 0.8 | 0.8 | 0.5 | 0.5 |  Missing logsums, destination sampling and sampling correction factors; all purposes, all skims; tours need to be converted to "escort kids" and "escort no kids"|
-|  Non-mandatory scheduling   | 0.8 | 0.8 | 0.5 | 0.5 | Missing windowing variables, mode choice logsums, start/end times need to be included for all previous trips rather than single previous trip |
+|  Non-mandatory tour gen   | 0.8 | 0.8 | 0.25 | 0.25 | Missing residual window variables, joint tours variables, tour extension probabilities|
+|  Non-mandatory destination   | 0.8 | 0.8 | 0.25 | 0.25 |  Missing logsums, destination sampling and sampling correction factors; all purposes, all skims; tours need to be converted to "escort kids" and "escort no kids"|
+|  Non-mandatory scheduling   | 0.8 | 0.8 | 0.25 | 0.25 | Missing windowing variables, mode choice logsums, start/end times need to be included for all previous trips rather than single previous trip |
 |  At-work subtour generation  | 0 | 0 | 0 | 0 |  |
 |  At-work subtour scheduling  | 0 | 0 | 0 | 0 |  |
 |  At-work subtour destination   | 0 | 0 | 0 | 0 |   |
-|  Tour mode choice   | 0.8 | 0.8 | 0.5 | 0.5 | Missing walk and bike alternatives, all purposes, correct Os and Ds, some virtual fields, all time periods, nested logit|
+|  Tour mode choice   | 0.8 | 0.8 | 0.25 | 0.25 | Missing walk and bike alternatives, all purposes, correct Os and Ds, some virtual fields, all time periods, nested logit|
 |  Stop frequency  | 0 | 0 | 0 | 0 |  |
 |  Stop purpose  | 0 | 0 | 0 | 0 |  |
 |  Stop scheduling  | 0 | 0 | 0 | 0 |  |
 |  Stop destination   | 0 | 0 | 0 | 0 |   |
 |  Trip mode Choice   | 0.75 | 0.75 | 0.25 | 0.25 | Missing walk and bike alternatives, all purposes, correct Os and Ds, some virtual fields, all time periods, nested logit; Use actual trips instead of tours as a surrogate|
 | Tracing calculations | 0 | 0 | 0 | 0 | |
-
 
 ### Vectorization Difficulties To-Date
 * Household coordination (often, but not always)
