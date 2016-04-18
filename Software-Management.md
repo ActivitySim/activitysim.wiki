@@ -32,3 +32,7 @@ Python Documentation
 * [Follow the NumPy style](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt)
 * [Can be compiled to HTML/PDF using Sphinx](http://sphinx-doc.org/)
 * [e.g. for UrbanSim](https://github.com/synthicity/urbansim/blob/43b095c9fe1aca4573fa8c109a7c4d78a5474daa/urbansim/models/hedonic.py#L9)
+
+## Getting Started
+
+More information on getting started with ActivitySim's testing and development tools is available on our [website](http://udst.github.io/activitysim/development.html).
