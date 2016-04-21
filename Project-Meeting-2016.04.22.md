@@ -5,7 +5,7 @@
 ## [Large scale performance test](https://github.com/UDST/activitysim/issues/61)
 * Code revisions in branch [large-scale-test](https://github.com/UDST/activitysim/tree/large-scale-test) now running the current model with all skims, purposes, and without bugs
 * Created SF county only 190 zone example test inputs and [checked-in scripts](https://github.com/UDST/activitysim/pull/77).  This example makes testing easier and more comprehensive.
-* Updated tests to use 20 zone SF county example instead of previous distance only skim for escort purpose
+* Updated tests to use 25 zone SF county example instead of previous distance only skim for escort purpose
 * Still working on understanding performance problems for Skims3D; it appears it is re-reading and re-building 3D arrays a number of times and this is slow.
 
 ## Project management
