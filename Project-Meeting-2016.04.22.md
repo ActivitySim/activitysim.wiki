@@ -7,7 +7,7 @@
 * Created SF county only example test inputs and [checked-in scripts](https://github.com/UDST/activitysim/pull/77).  This example makes testing easier and more comprehensive.
 * Updated tests to use 25 zone SF county example instead of previous distance only skim + escort purpose only
 * Still working on understanding/fixing performance problems for Skims3D; it appears it is re-reading and re-building 3D arrays a number of times and this is slow; also we forced garbage collection, which really helped.
-* Now we have a cached version and a re-reading and re-building version that actually works with the full set of skims, purposes, and modes.  Jeff (@toliwaga) to update [issue]((https://github.com/UDST/activitysim/issues/61)
+* Now we have a cached version and a re-reading and re-building version that actually works with the full set of skims, purposes, and modes.  Jeff (@toliwaga) to update [issue](https://github.com/UDST/activitysim/issues/61)
 
 ## Project management
 * Updated MTC's [box account](https://mtcdrive.app.box.com/v/activitysim) with multiple sets of example data and all OMX skims so a user can run the example as described in the tutorial.  We now have four examples/tests:
