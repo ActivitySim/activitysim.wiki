@@ -11,7 +11,7 @@
 * Bill has last invoice from RSG and will share with the partners
 * Task 2 major deliverables are complete but will leave task open until after SANDAG's review of the Getting Started materials
 * Jeff added feature requests for [logging](https://github.com/UDST/activitysim/issues/87) and [restarting](https://github.com/UDST/activitysim/issues/88)
-* Team agreed to go ahead and implement logging since it will be helpful for working through the various issues we've encountered; this is the start of the [task 9](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-9-tracing-choice-results-of-households-and-persons) tracing
+* Team agreed to go ahead and implement logging since it will be helpful for working through the various issues we've encountered; this is the start of [Task 9](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-9-tracing-choice-results-of-households-and-persons) tracing
 * Continue to work through issues that arise and keep track of architecture design issues for a group discussion later this year
 
 ## Next Steps
