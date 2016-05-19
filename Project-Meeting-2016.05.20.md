@@ -10,4 +10,5 @@
      - We haven't started working on [logging](https://github.com/UDST/activitysim/issues/87), but we should, especially since we now need [tracing](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-9-tracing-choice-results-of-households-and-persons) to identify the bad data/expressions noted above.
 
 Next Steps
- - Continue to track down and fix issues for a full model run; implement better logging
+ - Continue to track down and fix issues for a full model run
+ - Implement logging
