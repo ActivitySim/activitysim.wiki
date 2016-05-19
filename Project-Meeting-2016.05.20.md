@@ -3,7 +3,7 @@
      - Jeff (@toliwaga) implemented HH level chunking for the CDAP model
      - CDAP chunking is working, but CDAP model fails on full population; Jeff to investigate
  - NAs
-     - Some choice models are resulting in all alternatives being not available (see [#81](https://github.com/UDST/activitysim/issues/81))
+     - Some choice models are resulting in all alternatives not available (see [#81](https://github.com/UDST/activitysim/issues/81))
      - Jeff temporarily fixed this by allowing the model to choose an alternative, even though all alternatives are NA
      - We need to log and exit the simulation when this actually occurs so we can track down the data/expression errors
  - Logging/tracing
