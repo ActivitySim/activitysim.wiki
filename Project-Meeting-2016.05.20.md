@@ -13,4 +13,7 @@
 
 Next Steps
  - Continue to track down and fix issues for a full model run
- - Implement logging and tracing of an individual HH
+ - Implement logging and tracing of an individual household
+
+Project Admin
+ - Fixing the issues in [#81](https://github.com/UDST/activitysim/issues/81) is not really in the scope, but the project team agrees that our plan for moving forward is what we should be doing
