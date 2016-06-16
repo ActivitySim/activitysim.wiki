@@ -1,5 +1,5 @@
 ## Logging and Tracing
-  - Logging and tracing are now implemented
+  - Logging and tracing are now implemented and we will review an example during the meeting
   - For the trace HH, every data table - chooser, expressions/utilities, probabilities, choices, etc. - is written out to CSV file
   - The order of trace output files is written to a master trace file
   - Tests will be implemented by Friday
