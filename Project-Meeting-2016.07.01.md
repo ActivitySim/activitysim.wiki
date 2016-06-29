@@ -5,5 +5,5 @@
   - Should have a new release by Friday
 
 ## Project Admin
- - As discussed last time, should we return to debugging/fixing the existing code for a full model?
+ - As discussed [last time](Project-Meeting-2016.06.15#project-admin), should we return to debugging/fixing the existing code for a full model?
  - We hope to discuss this with the project team since we're basically on-hold
