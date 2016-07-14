@@ -10,6 +10,7 @@ RSG is pleased to submit this revised scope of work and cost estimate for the ye
 [Task 7: Nested Logit Choice Model Engine](#task-7-nested-logit-choice-model-engine)  
 [Task 8: Inclusion of Mode Choice Logsums in Utility Functions](#task-8-inclusion-of-mode-choice-logsums-in-utility-functions)  
 [Task 9: Tracing Choice Results of Households and Persons](#task-9-tracing-choice-results-of-households-and-persons)  
+[Task 10: Additional Revisions to Phase 1 Implementation](#task-10-additional-revisions-to-phase-1-implementation)
 
 ****
 
@@ -68,8 +69,8 @@ The goal of this task to translate the existing MTC travel model one accessibili
 
 ***
 
-###Task 5: Informed Sampling Procedure
-The goal of this task is to revise the location choice sampling procedures so they intelligently sample destinations instead of simply randomly selecting a sample.  The procedure will specify the sampling expressions in Python classes + pandas expression files, similar to other sub-models, and write the results into the local data store for use in downstream models.  Transit subzones are not required but desired.  Similar to the skim matrix handling procedures, we may need to reduce complexity in order to deliver a working feature within the task budget.  The sampling components will be described in the online documentation as well.  
+###Task 5: Informed Sampling Procedure 
+(DEFUNDED FOR NOW) The goal of this task is to revise the location choice sampling procedures so they intelligently sample destinations instead of simply randomly selecting a sample.  The procedure will specify the sampling expressions in Python classes + pandas expression files, similar to other sub-models, and write the results into the local data store for use in downstream models.  Transit subzones are not required but desired.  Similar to the skim matrix handling procedures, we may need to reduce complexity in order to deliver a working feature within the task budget.  The sampling components will be described in the online documentation as well.  
   
 **Deliverable(s):** *(Due 26 weeks from NTP)*
 - Sampling Procedure
@@ -80,8 +81,8 @@ The goal of this task is to revise the location choice sampling procedures so th
 
 ***
 
-###Task 6: Fix Random Number Sequences
-The goal of this task is to add the ability to fix random number sequences during the model run into order to replicate results.  MTC travel model one used a separate random number generator object for each household and then generated random numbers in sequence from the start of the run.  The model also had some additional functionality to keep track of numbers drawn before and after each sub-model in order to reset as needed, but the functions were often not called when required.  For ActivitySim, we may implement an improved version with one random number generator object and each household by person by sub-model having different random seed offsets.  The random number offsets will be pandas attributes and will be stored in the local data store so they will be available for downstream models.  The random number sequencing procedures and attributes will be described in the online documentation as well.  
+###Task 6: Fix Random Number Sequences 
+(DEFUNDED FOR NOW) The goal of this task is to add the ability to fix random number sequences during the model run into order to replicate results.  MTC travel model one used a separate random number generator object for each household and then generated random numbers in sequence from the start of the run.  The model also had some additional functionality to keep track of numbers drawn before and after each sub-model in order to reset as needed, but the functions were often not called when required.  For ActivitySim, we may implement an improved version with one random number generator object and each household by person by sub-model having different random seed offsets.  The random number offsets will be pandas attributes and will be stored in the local data store so they will be available for downstream models.  The random number sequencing procedures and attributes will be described in the online documentation as well.  
   
 **Deliverable(s):** *(Due 30 weeks from NTP)* 
 - Improved Random Number Seeding
@@ -123,5 +124,8 @@ The goal of this task is to add an intelligent tracing interface to all calculat
 - Tracing Procedures
 - Updated Specifications and Documentation
 - Tests and Test Results
+
+###Task 10: Additional Revisions to Phase 1 Implementation 
+(ADDED) Language to be added
 
 [top](#table-of-contents)  
