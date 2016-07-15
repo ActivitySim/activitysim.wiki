@@ -1,7 +1,7 @@
 #Accessibilities
  - Updated the example OMX files on the box account since walk transit (all modes) skims were required
  - New accessibilities sub-model now working with an expression file that supports pandas table like calculations
- - Each OD pair is a row now and the skim lookup are skim for OD and skim_t for DO
+ - Each OD pair is a row and the skim lookups are columns and use `skim` for OD and `skim_t` for DO
  - Is included in the example, but doesn't overwrite the old accessibilities since all results will change
  - Jeff posted in the [Issue](https://github.com/UDST/activitysim/issues/100) some questions and I'll post answers from the team
  - Branch merged into master
