@@ -6,7 +6,7 @@
  - Jeff posted in the [Issue](https://github.com/UDST/activitysim/issues/100) some questions and I'll post answers from the team
  - Branch merged into master
  - Still need to update documentation
- - Need to fix accessibilities.csv so it has all commas for comment roles
+ - Need to fix accessibilities.csv so it has all the commas for all columns for the comment rows as well
  - Logsums will be handled in a similar way as skims - as an object with a vectorized query interface
  - Need to use more descriptive names for skims in expressions, such as skim_od (origin to destination), skim_do, skim_os (origin to stop), etc.
 
