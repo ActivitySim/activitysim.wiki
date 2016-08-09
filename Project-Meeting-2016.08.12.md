@@ -1,4 +1,4 @@
-#[Task 4](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-4-accessibility-calculation-procedure) Accessibilities
+#[Task 4 Accessibilities]](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-4-accessibility-calculation-procedure)
   - accessibilities implemented, tested, and documented
 
 #[Task 7 Nested Logit](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-7-nested-logit-choice-model-engine)
