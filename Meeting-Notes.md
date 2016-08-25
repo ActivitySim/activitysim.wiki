@@ -1,4 +1,5 @@
 ###Meeting Notes
+- [[August 25, 2016|Project Meeting 2016.08.25]]
 - [[August 12, 2016|Project Meeting 2016.08.12]]
 - [[July 15, 2016|Project Meeting 2016.07.15]]
 - [[July 1, 2016|Project Meeting 2016.07.01]]
