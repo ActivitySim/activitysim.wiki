@@ -8,7 +8,7 @@
   - No other already implemented models need to be switched from MNL to NL
   - Added [Issue #110](https://github.com/UDST/activitysim/issues/110) for tracking comments related to NL 
 
-#[Task 1 Project Admin](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-1-project-management)
+#[Task 10 Full Model Run](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-1-project-management)
   - Still waiting on paper NTP from Bill for [Task 10](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-10-additional-revisions-to-phase-1-implementation)
   - Kicked off full model run with latest code but model crashed in CDAP model
   - Will investigate once Jeff returns from Europe this weekend
