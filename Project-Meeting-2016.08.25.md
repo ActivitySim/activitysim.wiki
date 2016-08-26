@@ -2,7 +2,7 @@
   - completed tracing of temporary variables
 
 #[Task 7 Nested Logit](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-7-nested-logit-choice-model-engine)
-  - completed nested logit model, including tracing
+  - completed nested logit model, including tracing and tests
   - renamed mnl.py to nl.py
   - completed review and updated documentation
   - No other already implemented models need to be switched from MNL to NL
