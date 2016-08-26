@@ -4,7 +4,7 @@
 #[Task 7 Nested Logit](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-7-nested-logit-choice-model-engine)
   - completed nested logit model, including tracing
   - renamed mnl.py to nl.py
-  - Ben completed review and updated documentation; will commit changes once documentation checks pass
+  - completed review and updated documentation
   - No other already implemented models need to be switched from MNL to NL
   - Added [Issue #110](https://github.com/UDST/activitysim/issues/110) for tracking comments related to NL 
 
