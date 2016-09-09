@@ -7,7 +7,7 @@
   - Task complete
 
 #[Task 10 Full Model Run](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-10-additional-revisions-to-phase-1-implementation)
-  - Still waiting on contract amendment from Bill; Bill planning to send it to RSG next week
+  - Bill planning to send contract amendment to RSG next week
   - [Improved error handling and reporting](https://github.com/UDST/activitysim/pull/113) when logit utilities are inf or probabilities don't sum to 1.  We now print out the ids the (first 50) offending rows to enable tracing/debugging.
   - Ran for full model run with this additional feature and CDAP is failing for HHs with 17+ members since it is trying to build pandas data frames with 3^17 column (~129m)
   - CDAP is implemented incorrectly - it is supposed to only consider the interactions between up to 5 HH members and then apply some additional utility terms after that
