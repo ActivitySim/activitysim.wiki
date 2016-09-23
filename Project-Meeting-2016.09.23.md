@@ -6,3 +6,7 @@
   - Reviewing existing Java CT-RAMP implementation
   - Working on a revised plan for implementation
   - We will discuss some new designs for CDAP config files
+    - Should we keep the expression files simple and have the code do all the magic?
+    - Should we explicitly list out all the alternatives and interaction terms?
+    - Should we add some magic to the expression files and then generate the explicit version as a side effect of running the model?
+ 
