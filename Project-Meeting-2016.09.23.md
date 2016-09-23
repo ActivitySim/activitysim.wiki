@@ -5,7 +5,7 @@
   - [Task 8](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-8-inclusion-of-mode-choice-logsums-in-utility-functions) is the only remaining task beyond the current task - task 10 below
 
 #[Task 10 Full Model Run](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-10-additional-revisions-to-phase-1-implementation)
-  - Reviewed existing Java CT-RAMP implementation and working on a revised plan for implementation
+  - We reviewed the existing Java CT-RAMP implementation and drafted a revised plan for implementation
   - We've just about implemented the identification and ordering of the considered 5 persons in 5+ person HHs 
   - We discussed the revised design using the draft CDAP config files that RSG prepared
     - The model will first create a person level table and solve M/N/H utilities for each person
