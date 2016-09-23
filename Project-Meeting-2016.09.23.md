@@ -4,5 +4,5 @@
 
 #[Task 10 Full Model Run](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-10-additional-revisions-to-phase-1-implementation)
   - Reviewing existing Java CT-RAMP implementation
-  - Will develop a revision plan and then implement
-  - Will have more progress to report on Friday
+  - Working on a revised plan for implementation
+  - We will discuss some new designs for CDAP config files
