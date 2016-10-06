@@ -6,4 +6,6 @@
   - CDAP has been completely re-implemented as described in [#116](https://github.com/UDST/activitysim/issues/116)
   - Tests and source code documentation updated as well
   - Have run for a large set of HHs and is running quite fast
-  - Next steps are to update the website documentation and run it on the full example
+  - Next steps
+    - Update the website documentation 
+    - Run it on the full example
