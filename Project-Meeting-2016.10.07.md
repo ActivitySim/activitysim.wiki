@@ -19,7 +19,4 @@
   - Tests and source code documentation are complete as well
   - 370k HHs runs in 5 minutes without threading!  This is very promising and is a major milestone for this project.
   - Results compared to the [existing MTC TM1 calibration](http://mtcgis.mtc.ca.gov/foswiki/pub/Main/Documents/2012_05_18_RELEASE_DRAFT_Calibration_and_Validation.pdf) by person type and M,N,H look pretty good.  Only preschool persons are significantly different.
-  - Next steps
-    - Update the website documentation 
-    - Run it on the full example
-    - I'll review in detail
+  - I need to review in more detail, update the website documentation, and try running it on the full example
