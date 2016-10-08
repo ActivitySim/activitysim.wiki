@@ -9,7 +9,7 @@
     - Hope to start again in January
     - Clint will work on the draft scope of work in the meantime
   - Clint may be able to fund some ActivitySim related work under his on-call and will coordinate with the team
-  - For remaining work, we will continue to fix the current implementation ([Task 10 Full Model Run](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-10-additional-revisions-to-phase-1-implementation))   
+  - For remaining work, we will continue to fix the current implementation - [Task 10](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-10-additional-revisions-to-phase-1-implementation)   
     - This means [Task 8](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-8-inclusion-of-mode-choice-logsums-in-utility-functions) mode choice logsums will need to be moved to next year's contract
     - Bill to check on the contract to see if an email NTP is ok for moving Task 8 to next year and using the budget for Task 10
   - We're going to meet up at TRB again this year
