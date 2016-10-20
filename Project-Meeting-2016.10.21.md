@@ -2,6 +2,7 @@
   - OSG's budget has been re-allocated to RSG for [Task 10 Full Model Run](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-10-additional-revisions-to-phase-1-implementation)
   - What's the status of SANDAG funding some additional work later this year?
   - Bill to see if an email NTP is ok for moving Task 8 to next year and using the budget for Task 10
+  - Will check the budget at the end of the month since we're almost out of funds 
 
 #[Task 10 Full Model Run](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-10-additional-revisions-to-phase-1-implementation)
   - Sped up cdap_rank calculation by replacing slow groupby.rank function with lower-level version.
