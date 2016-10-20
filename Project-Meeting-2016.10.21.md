@@ -1,0 +1,14 @@
+#[Task 1 Project Management](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-1-project-management)
+  - OSG's budget has been re-allocated to RSG for [Task 10 Full Model Run](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-10-additional-revisions-to-phase-1-implementation)
+  - What's the status of SANDAG funding some additional work later this year?
+  - Bill to see if an email NTP is ok for moving Task 8 to next year and using the budget for Task 10
+
+#[Task 10 Full Model Run](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-10-additional-revisions-to-phase-1-implementation)
+  - Sped up cdap_rank calculation by replacing slow groupby.rank function with lower-level version.
+  - Rewrote interaction_simulate for improved performance.
+  - Recoded _check_for_variability for improved performance.
+  - non_mandatory_tour_frequency runtime reduced from 6 hours 43 mins to 1 hour 49 mins due to revised interaction_simulate 
+  - Full model run completed successfully in 9 hours and 25 minutes on modelling server with chunk size of 100K. (2,732,722 households, 7,053,334 persons); this was single threaded
+  - Next steps:
+    - [remove NA alternatives before calculating probabilities](https://github.com/UDST/activitysim/issues/93)
+    - Update documentation for revised approach to CDAP model
