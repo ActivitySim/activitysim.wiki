@@ -10,6 +10,7 @@
   - Recoded _check_for_variability for improved performance. _check_for_variability reminds the user that some variables in expressions are all the same right now since they are not implemented (such as mode choice logsums).
   - non_mandatory_tour_frequency runtime reduced from 6 hours 43 mins to 1 hour 49 mins due to revised interaction_simulate 
   - Full model run completed successfully in 9 hours and 25 minutes on modelling server with chunk size of 100K. (2,732,722 households, 7,053,334 persons); this was single threaded
+  - Eventually we'll need to explore how best to thread and/or distribute these models 
   - Next steps:
     - [remove NA alternatives before calculating probabilities](https://github.com/UDST/activitysim/issues/93)
     - Update documentation for revised approach to CDAP model
