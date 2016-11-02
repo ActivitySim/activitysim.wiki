@@ -1,4 +1,5 @@
 #[Task 1 Project Management](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-1-project-management)
+  - How about a TRB meetup Sunday night?  Dinner or after dinner?
   - Ben to update [Phase 2 Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-2)
   - UrbanLabs review plan
 
