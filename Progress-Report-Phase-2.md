@@ -2,15 +2,15 @@ This page maintains the percent complete for each sub-model we're working on.  T
 
 |  Model Name   |  Code % |  Model % | Docs % | Tests % |  Notes |
 | --- | --- | --- | --- | --- | ---|
-| Accessibilities | 10% | 0 | 0 | 0 | currently reading accessibilities as an input file|
-| Mode choice logsums | 0 | 0 | 0 | 0 | currently using constant 0; need to read all skim time periods|
+| Accessibilities | 100% | 100% | 50% | 100% | replacement for MTC's accessibilities Cube script |
+| Mode choice logsums | 0 | 0 | 0 | 0 | currently using constant of 0 in all models |
 | Destination sampling | 0 | 0 | 0 | 0 | |
 | Location shadow pricing  | 0 | 0 | 0 | 0 | |
-| Work location   | 80% | 80% | 25% | 25% | Missing logsums, destination sampling and sampling correction factors, roundtrip_auto_time_to_work output, shadow pricing|
-|  School location   | 80% | 80% | 25% | 25% | Missing logsums, destination sampling and sampling correction factors, distance_to_school output, roundtrip_auto_time_to_school output, shadow pricing|
-|  Auto ownership   | 90% | 90% | 25% | 25% |  Missing auto time savings complex variable; nested logit and logsums for some implementations|
+| Work location   | 80% | 80% | 25% | 25% | Missing logsums, destination sampling and sampling correction factors, roundtrip_auto_time_to_work output, shadow pricing |
+|  School location   | 80% | 80% | 25% | 25% | Missing logsums, destination sampling and sampling correction factors, distance_to_school output, roundtrip_auto_time_to_school output, shadow pricing |
+|  Auto ownership   | 90% | 90% | 25% | 25% |  Missing auto time savings complex variable |
 |  Free parking eligibility  | 0 | 0 | 0 | 0 |  |
-|  CDAP   | 99% | 90% | 25% | 25% |  Missing usual work and school location and work at home variables |
+|  CDAP   | 95% | 95% | 25% | 95% |  Missing usual work and school location and work at home variables ; re-written to be vectorized |
 |  Mandatory tour gen   | 99% | 95% | 25% | 25% |  Ensure required virtual fields such as  roundtrip_auto_time_to_work are calculated (correctly)|
 |  Work scheduling   | 90% | 90% | 25% | 25% | Missing windowing variables, mode choice logsums, all time periods|
 |  School scheduling   | 90% | 90% | 25% | 25% | Missing windowing variables, mode choice logsums, all time periods|
@@ -25,16 +25,15 @@ This page maintains the percent complete for each sub-model we're working on.  T
 |  At-work subtour generation  | 0 | 0 | 0 | 0 |  |
 |  At-work subtour scheduling  | 0 | 0 | 0 | 0 |  |
 |  At-work subtour destination   | 0 | 0 | 0 | 0 |   |
-|  Tour mode choice   | 80% | 80% | 25% | 25% | Missing walk and bike alternatives, all purposes, correct Os and Ds, some virtual fields, all time periods, nested logit|
+|  Tour mode choice   | 80% | 80% | 25% | 25% | Missing walk and bike alternatives, all purposes, correct Os and Ds, some virtual fields, all time periods |
 |  Stop frequency  | 0 | 0 | 0 | 0 |  |
 |  Stop purpose  | 0 | 0 | 0 | 0 |  |
 |  Stop scheduling  | 0 | 0 | 0 | 0 |  |
 |  Stop destination   | 0 | 0 | 0 | 0 |   |
-|  Trip mode Choice   | 75% | 75% | 25% | 25% | Missing walk and bike alternatives, all purposes, correct Os and Ds, some virtual fields, all time periods, nested logit; Use actual trips instead of tours as a surrogate|
-| Tracing calculations | 0 | 0 | 0 | 0 | |
+|  Trip mode Choice   | 75% | 75% | 25% | 25% | Missing walk and bike alternatives, all purposes, correct Os and Ds, some virtual fields, all time periods, Use actual trips instead of tours |
+| Tracing calculations | 100% | 100% | 50% | 100% | Tracing implemented for all models |
 
 ### Vectorization Difficulties To-Date
 * Household coordination (often, but not always)
-* CDAP (pretty much the whole model)
 * "has presence of" variables
 * scheduling (tours are dependent on the tours that come before them for the same person)
