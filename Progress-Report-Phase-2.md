@@ -32,8 +32,3 @@ This page maintains the percent complete for each sub-model we're working on.  T
 |  Stop destination   | 0 | 0 | 0 | 0 |   |
 |  Trip mode Choice   | 75% | 75% | 25% | 25% | Missing walk and bike alternatives, all purposes, correct Os and Ds, some virtual fields, all time periods, Use actual trips instead of tours |
 | Tracing calculations | 100% | 100% | 50% | 100% | Tracing implemented for all models |
-
-### Vectorization Difficulties To-Date
-* Household coordination (often, but not always)
-* "has presence of" variables
-* scheduling (tours are dependent on the tours that come before them for the same person)
