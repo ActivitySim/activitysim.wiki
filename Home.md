@@ -15,7 +15,7 @@ Phase I of platform development was completed in the summer of 2015.  An evaluat
 * Implementation of an Multinomial logit model
 * Partial implementation of 10 out of 29 MTC CT-RAMP sub-models
  
-Phase II of platform development began in February 2016.  The Phase II development focused on:
+Phase II of platform development began in February 2016.  The Phase II development has focused on:
 
 * Architecture Review and Testing, including development of a Getting Started tutorial
 * Skim Handling Suitable for Large Set of Skims
