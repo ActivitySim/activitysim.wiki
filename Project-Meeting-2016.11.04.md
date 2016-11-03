@@ -21,5 +21,6 @@
   - Fixed [#94](https://github.com/UDST/activitysim/issues/94) exit when no alternatives available
   - Fixed [#124](https://github.com/UDST/activitysim/issues/124) tour_mode_choice incorrectly assigns coefficients
   - Changed utility coefficients in school_location, work_location, and mandatory_scheduling expression files to prevent no-alternatives-available errors (for which we created issues [#121](https://github.com/UDST/activitysim/issues/121) and [#122](https://github.com/UDST/activitysim/issues/122)) These workarounds set utilities to -100 instead of -999 to prevent errors from being thrown so we can continue to run the tests and the model.
+   - can now comment out or set false to disable variability check now, check_for_variability: False
   - @Billy - need to fix openmatrix to work with the latest version of pytables [#123](https://github.com/UDST/activitysim/issues/123)
   - @Ben - still need to document new CDAP [#120](https://github.com/UDST/activitysim/issues/120)
