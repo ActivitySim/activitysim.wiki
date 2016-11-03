@@ -4,17 +4,17 @@
   - @Wu discuss status of SANDAG contract to prototype support for multiple zone systems
   - @Elizabeth to discuss her review plan
 
-    **Usability**  
-        - can I follow documentation to download, set up, and run?  
-        - can I change the specification easily?  
-     
-    **Accessibility**  
-	- legibility / transparency: how easy is it to understand what is going on under the hood and how to use it?  
-	- configurability/localization: how easy would it be for me to use it at my agency?  
-	- extensibility: if my model needs are slightly different, how easy is it for me to change/add to it?  
-     
-    **Completedness**  
-	- Does it do what it says it does?  
+**Usability**  
+  - can I follow documentation to download, set up, and run?  
+  - can I change the specification easily?  
+
+**Accessibility**  
+  - legibility / transparency: how easy is it to understand what is going on under the hood and how to use it?  
+  - configurability/localization: how easy would it be for me to use it at my agency?  
+  - extensibility: if my model needs are slightly different, how easy is it for me to change/add to it?
+
+**Completedness**  
+  - Does it do what it says it does? 
 
 #[Task 10 Full Model Run](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-10-additional-revisions-to-phase-1-implementation)
   - Fixed [#93](https://github.com/UDST/activitysim/issues/93) Remove NA alternatives before calculating probabilities
