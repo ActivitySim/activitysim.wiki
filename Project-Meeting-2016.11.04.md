@@ -1,7 +1,8 @@
 #[Task 1 Project Management](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-1-project-management)
   - How about a TRB meetup Sunday night?  Dinner or after dinner?
-  - Ben to update [Phase 2 Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-2)
-  - UrbanLabs review plan
+  - @Ben to update [Phase 2 Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-2)
+  - @Wu discuss status of SANDAG contract to prototype support for multiple zone systems
+  - @Elizabeth to discuss her review plan
 
     **Usability**  
         - can I follow documentation to download, set up, and run?  
@@ -10,10 +11,14 @@
     **Accessibility**  
 	- legibility / transparency: how easy is it to understand what is going on under the hood and how to use it?  
 	- configurability/localization: how easy would it be for me to use it at my agency?  
-	- extensibility: if my model needs are slighly different, how easy is it for me to change/add to it?  
+	- extensibility: if my model needs are slightly different, how easy is it for me to change/add to it?  
      
     **Completedness**  
 	- Does it do what it says it does?  
 
 #[Task 10 Full Model Run](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-10-additional-revisions-to-phase-1-implementation)
-  - Progress
+  - Fixed [#93](https://github.com/UDST/activitysim/issues/93) Remove NA alternatives before calculating probabilities
+  - Fixed [#94](https://github.com/UDST/activitysim/issues/94) exit when no alternatives available
+  - Fixed [#124](https://github.com/UDST/activitysim/issues/124) tour_mode_choice incorrectly assigns coefficients
+  - Changed utility coefficients in school_location, work_location, and mandatory_scheduling expression files to prevent no-alternatives-available errors (for which we created issues [#121](https://github.com/UDST/activitysim/issues/121) and [#122](https://github.com/UDST/activitysim/issues/122)) These workarounds set utilities to -100 instead of -999 to prevent errors from being thrown so we can continue to run the tests and the model.
+  @Billy - need to fix openmatrix to work with the latest version of pytables [#123](https://github.com/UDST/activitysim/issues/123)
