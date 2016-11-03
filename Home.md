@@ -15,15 +15,13 @@ Phase I of platform development was completed in the summer of 2015.  An evaluat
 * Implementation of an Multinomial logit model
 * Partial implementation of 10 out of 29 MTC CT-RAMP sub-models
  
-Phase II of platform development began in February 2016.  The Phase II development plan includes:
+Phase II of platform development began in February 2016.  The Phase II development focused on:
 
 * Architecture Review and Testing, including development of a Getting Started tutorial
 * Skim Handling Suitable for Large Set of Skims
 * Accessibility Calculation Procedure
-* Informed Sampling Procedure
-* Fix Random Number Sequences
 * Nested Logit Choice Model Engine
-* Inclusion of Mode Choice Logsums in Utility Functions
 * Tracing Choice Results of Households and Persons 
+* Additional Revisions to Phase 1 Implementation
  
 See the [[Phase-2-Scope-of-Work]] for more information.  
