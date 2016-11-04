@@ -1,5 +1,5 @@
 #[Task 1 Project Management](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-1-project-management)
-  - TRB meetup scheduled for Sunday @ 8pm
+  - TRB meetup scheduled for Sunday @ 8pm, location TBD
   - @Ben updated [Phase 2 Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-2)
   - Let's plan for one more meeting after Thanksgiving to go over Elizabeth's review
   - @Bill - PSRC waiting for the revised contract for next year from you
