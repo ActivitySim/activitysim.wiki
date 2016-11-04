@@ -1,9 +1,9 @@
 #[Task 1 Project Management](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-1-project-management)
-  - How about a TRB meetup Sunday night?  Dinner or after dinner?
+  - TRB meetup scheduled for Sunday @ 8pm
   - @Ben updated [Phase 2 Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-2)
-  - Let's plan for one more meeting to go over Elizabeth's review, probably after Thanksgiving?
+  - Let's plan for one more meeting after Thanksgiving to go over Elizabeth's review
   - @Wu discuss status of SANDAG contract to prototype support for multiple zone systems
-  - @Elizabeth to discuss her review plan
+  - @Elizabeth to discuss her review plan and will post her review a to new wiki page by Thanksgiving
 
 **Usability**  
   - can I follow documentation to download, set up, and run?  
