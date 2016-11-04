@@ -28,3 +28,4 @@
   - can now comment out or set false to disable variability check now, check_for_variability: False
   - @Billy - accept pull request for openmatrix fix from Jeff to work with the latest version of pytables [#123](https://github.com/UDST/activitysim/issues/123)
   - @Ben - still need to document new CDAP [#120](https://github.com/UDST/activitysim/issues/120)
+  - @Jeff - looking into issue [#117](https://github.com/UDST/activitysim/issues/117)
