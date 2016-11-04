@@ -2,6 +2,7 @@
   - TRB meetup scheduled for Sunday @ 8pm
   - @Ben updated [Phase 2 Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-2)
   - Let's plan for one more meeting after Thanksgiving to go over Elizabeth's review
+  - @Bill - PSRC waiting for the revised contract for next year from you
   - @Wu discuss status of SANDAG contract to prototype support for multiple zone systems
   - @Elizabeth to discuss her review plan and will post her review a to new wiki page by Thanksgiving
 
