@@ -3,5 +3,5 @@
   - Discuss status of next year's contract
 
 #[Task 10 Full Model Run](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-10-additional-revisions-to-phase-1-implementation)
-  - Updated code due to update in OMX library
+  - Updated code due to update in OMX library [#131](https://github.com/UDST/activitysim/pull/131)
   - @Ben and Jeff to spend the remaining contract hours on documentation and usability improvements as suggested by Elizabeth
