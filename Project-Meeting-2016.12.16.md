@@ -10,7 +10,7 @@
     - @Everyone - comments due by end of year so @Elizabeth - can finalize the memo shortly after
   - Next year's contract is still waiting on signatures from PSRC and SFCTA
     - Will hopefully be signed soon
-    - @Ben to draft scope of work on wiki for discussion at TRB
+    - @Ben to draft [Phase 3 scope of work](https://github.com/UDST/activitysim/wiki/Phase-3-Scope-of-Work) on wiki for discussion at TRB
       - Topics for the scope of work include:
         - logsums
         - intermediate stops
