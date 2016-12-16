@@ -1,4 +1,4 @@
-**DRAFT**
+#DRAFT
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
