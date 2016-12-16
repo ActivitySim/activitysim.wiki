@@ -9,7 +9,9 @@
 ****
 
 ### Task 1: Project Management
-  The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, and coordination with the AMPO agency partners.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.  Also included under this task is participation by UrbanLabs in project review/planning and QA/QC of select project deliverables.  
+  The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, and coordination with the AMPO agency partners.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.  
+
+Included under this task is participation by UrbanLabs in project review/planning and QA/QC of select project deliverables.  
   
 **Deliverable(s):** *(Due XXXX weeks from NTP)*
 - Participation in Bi-Weekly Meetings
