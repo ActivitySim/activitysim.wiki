@@ -13,6 +13,8 @@
 - [[Progress Report Phase 2]]
 - [[Meeting Notes]]
 
+###Phase 3
+- [[Phase 3 Scope of Work]]
 
 ###Governance
 - [[Governance]]
