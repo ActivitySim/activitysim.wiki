@@ -1,10 +1,10 @@
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
-[Task 2: Mode Choice Logsums in Utility Functions](#task-2-mode-choice-logsums-in-utility-functions)
-[Task 3: Shadow Pricing](#task-3-shadow-pricing) 
-[Task 4: Threading](#task-4-threading) 
-[Task 5: Data Pipelining](#task-5-data-pipelining) 
-[Task 6: Finishing Up of Phase 1 Models](#task-6-finishing-up-of-phase-1-models)
+[Task 2: Mode Choice Logsums in Utility Functions](#task-2-mode-choice-logsums-in-utility-functions)  
+[Task 3: Shadow Pricing](#task-3-shadow-pricing)   
+[Task 4: Threading](#task-4-threading)   
+[Task 5: Data Pipelining](#task-5-data-pipelining)   
+[Task 6: Finishing Up of Phase 1 Models](#task-6-finishing-up-of-phase-1-models)  
 
 ****
 
