@@ -26,3 +26,5 @@ Phase II of platform development began in February 2016.  The Phase II developme
 * Additional Revisions to Phase 1 Implementation
  
 See the [[Phase-2-Scope-of-Work]] for more information.  
+
+Phase III will be getting underway soon.  See the [[Phase-3-Scope-of-Work]] for more information.  
