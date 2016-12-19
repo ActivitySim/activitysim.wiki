@@ -22,6 +22,7 @@ Phase II of platform development began in February 2016.  The Phase II developme
 * Accessibility Calculation Procedure
 * Nested Logit Choice Model Engine
 * Tracing Choice Results of Households and Persons 
+* A complete vectorized implementation of the Coordinated Daily Activity Pattern Model (CDAP)
 * Additional Revisions to Phase 1 Implementation
  
 See the [[Phase-2-Scope-of-Work]] for more information.  
