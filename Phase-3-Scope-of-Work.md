@@ -1,4 +1,4 @@
-#DRAFT
+#DRAFT 12/20/16
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
@@ -14,7 +14,7 @@
   The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, and coordination with the AMPO agency partners.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.  UrbanLabs will twice review project progress and QA/QC select project deliverables, as identified by the AMPO partners.
   
 **Deliverable(s):** *(Due 52 weeks from NTP)*
-- Participation in Bi-Weekly Meetings
+- Management of Bi-Weekly Meetings
 - Pre- and Post-Meeting Notes
 - Invoicing and Progress Reports
 - Client Coordination
@@ -48,12 +48,15 @@ The ActivitySim Shadow Pricing module will operate on the user defined set of de
 
 ***
 ###Task 4: Threading
-The goal of this task is to.  
+The goal of this task is to revise ActivitySim to make use of multiple machine threads in order to reduce model run times.  Currently, all ActivitySim procedures run in a single thread.  Within each sub-model, operations are chunked into reasonably sized chunks (for instance 5000 tours for choosing tour mode) in order to avoid creating data structures that are too big for the available memory.  ActivitySim iterates through these chunks in a single thread and accumulates the results as needed.  
+
+Instead of iterating through the chunks, ActivitySim will concurrently operate on the chunks via multi-threading.  This means creating thread-safe shared data structures, dispatching chunks of choosers to different threads, accumulating the results in a thread-safe manner, and waiting for all the threads to complete before moving on.  We will begin this task by researching promising relevant libraries such as [Dask](http://dask.pydata.org/en/latest/), a parallel computing library written on top of numpy and pandas and Python's built-in [multiprocessing](https://docs.python.org/2/library/multiprocessing.html) library.  We will then prototype multi-threading for one sub-model and share our findings with the AMPO partners.  Upon selection of an approach, we will revise the example to use the new framework, and the updated software will be described in the online documentation.
   
 **Deliverable(s):** *(Due 28 weeks from NTP)*
-- Intelligent Use of Threading throughout ActivitySim
-- Updated Specifications and Documentation
-- Tests and Test Results  
+- Prototype Multi-Threaded Sub-Model
+- Integration of Threading into ActivitySim
+- Updated Example
+- Updated Documentation and Tests
 
 [top](#table-of-contents)  
 
@@ -61,9 +64,10 @@ The goal of this task is to.
 ###Task 5: Data Pipelining
 The goal of this task is to better manage the movement and transformation of data within ActivitySim through the development of a consistent, comprehensive, and efficient approach to data pipelining.  Currently, ActivitySim uses [orca](https://pypi.python.org/pypi/orca) to define sub-model inputs and to setup and run the sub-models.  The outputs of sub-models, which are often the inputs to later sub-models, are not explicitly defined and are simply stored in-memory and available if needed.  Nothing, including fundamental outputs such as trip matrices, is currently written to disk.
 
-The purpose of this task to develop software to make the user interface for data inputs and outputs easier and to improve the orchestration of model setup and running.  This will include the development of ActivitySim specific code for reading and writing data, getting and setting inputs and outputs of model steps, and the ability to (re)start and stop model runs midstream for debugging and testing.  Orca and/or possibly additional data pipelining libraries such as [Luigi](https://github.com/spotify/luigi) may be used.  The example will be revised to use the new data pipelining framework and the new procedures will be described in the online documentation.
+The purpose of this task to develop software to make the user interface for data inputs and outputs easier and to improve the orchestration of model setup and running.  This will include the development of ActivitySim specific code for reading and writing data, getting and setting inputs and outputs of model steps, and the ability to (re)start and stop model runs midstream for debugging and testing.  We will begin this task by researching promising relevant libraries such as Orca, [Luigi](https://github.com/spotify/luigi), and [Airflow](https://airflow.incubator.apache.org).  We will then prototype data pipelining for the first couple of sub-models and share our findings with the AMPO partners.  Upon selection of an approach, we will revise the example to use the new data pipelining framework, and the updated software will be described in the online documentation.
   
 **Deliverable(s):** *(Due 36 weeks from NTP)*
+- Prototype Data Pipelining Procedures
 - Data Pipelining Procedures
 - Updated Example
 - Updated Documentation and Tests
@@ -76,7 +80,7 @@ The purpose of this task to develop software to make the user interface for data
 The goal of this task is to continue to successfully run and verify all phase 1 implemented sub-models for the full set of zones, skims, and households in order to eliminate any significant issues in the phase 1 components.  Consultant will use the new trace feature to help identify issues.  Consultant will update any source code, documentation and tests as a result of any findings and revisions to the framework.  Consultant cost on a time and materials basis cannot exceed the task budget without authorization from the AMPO partners.
 
 **Deliverable(s):** *(Due 44 weeks from NTP)* 
- - Successful Full Model Run with All Zones, Skims, and Households of the Sub-Models Implemented in Phase 1
+ - Full Model Run with All Zones, Skims, and Households of the Sub-Models Implemented in Phase 1
  - Comparisons of Model Results to Expected Results
  - Updated Source Code, Configuration Files, Documentation, and Tests
 
