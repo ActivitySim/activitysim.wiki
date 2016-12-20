@@ -2,7 +2,7 @@
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
-[Task 2: Logsums in Utility Functions](#task-2-Logsums-in-utility-functions)  
+[Task 2: Logsums in Utility Functions](#task-2-logsums-in-utility-functions)  
 [Task 3: Shadow Pricing](#task-3-shadow-pricing)   
 [Task 4: Threading](#task-4-threading)   
 [Task 5: Data Pipelining](#task-5-data-pipelining)   
