@@ -2,10 +2,10 @@
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
-[Task 2: Logsums in Utility Functions](#task-2-logsums-in-utility-functions)  
-[Task 3: Shadow Pricing](#task-3-shadow-pricing)   
-[Task 4: Threading](#task-4-threading)   
-[Task 5: Data Pipelining](#task-5-data-pipelining)   
+[Task 2: Shadow Pricing](#task-2-shadow-pricing)   
+[Task 3: Threading](#task-3-threading)   
+[Task 4: Data Pipelining](#task-4-data-pipelining)   
+[Task 5: Logsums in Utility Functions](#task-5-logsums-in-utility-functions)  
 [Task 6: Finishing Up of Phase 1 Models](#task-6-finishing-up-of-phase-1-models)  
 
 ****
@@ -22,19 +22,7 @@
 
 [top](#table-of-contents)
 
-### Task 2: Logsums in Utility Functions
-The goal of this task is to develop the functionality to calculate discrete choice model logsums and to then make them accessible to upstream model calculations.  The most common application of this is calculating mode choice model logsums (i.e. multimodal accessibility) for each potential destination in a destination choice model.  Since ActivitySim is solving each sub-model for all choosers at once, it also needs to solve logsums for all tours/trips/etc. at once, and then store the results in-memory and/or the data store for later use in pandas expressions in other sub-models.  
-
-We will begin this task by implementing the MTC travel model one tour mode choice model and logsum calculation engine.  We will likely simplify the mode choice model by including only a handful of utility expressions in order to focus on the functionality and its correctness, rather than on the actual model design.  The simplified implementation will include at least one variable from each type of data object in order to ensure all the required data connections/interfaces are implemented.  We will revise the existing ActivitySim sub-models to use the new logsums interface.  The new procedures will be described in the online documentation.
-  
-**Deliverable(s):** *(Due 8 weeks from NTP)*
-- Simplified Mode Choice Logsums Calculation Procedure and Interface
-- Updated Sub-Models to Use Logsums Interface
-- Updated Documentation and Tests
-
-[top](#table-of-contents)  
-
-###Task 3: Shadow Pricing
+###Task 2: Shadow Pricing
 The goal of this task is to develop a shadow pricing module for the mandatory destination choice models.  Shadow pricing is an iterative mechanism that works to match estimated workers and students in each zone to input employment and enrollment totals.  The calculated shadow prices are part of the destination choice model utilities and also output to a file so they can seed subsequent model runs in order to reduce run time.  Shadow pricing in MTC travel model one is done by destination choice size variable segment (work low income, work medium income, work high income, work very high income, university, school grade, school high), zone, and walk transit sub-zone market (no walk %, short walk %, long walk %). 
 
 The ActivitySim Shadow Pricing module will operate on the user defined set of destination choice size terms segments by zone.  It will not include walk transit sub-zone markets since these are currently not in ActivitySim.  The procedure will be implemented before threading is added to ActivitySim since shadow pricing requires summing data across threads (assuming different threads process different batches of households).  The module will include the ability to save results for input to subsequent model runs. We will revise the existing ActivitySim mandatory destination choice sub-models to use the new shadow pricing code.  The new procedures will be described in the online documentation.
@@ -47,7 +35,7 @@ The ActivitySim Shadow Pricing module will operate on the user defined set of de
 [top](#table-of-contents)  
 
 ***
-###Task 4: Threading
+###Task 3: Threading
 The goal of this task is to revise ActivitySim to make use of multiple machine threads in order to reduce model run times.  Currently, all ActivitySim procedures run in a single thread.  Within each sub-model, operations are chunked into reasonably sized chunks (for instance 5000 tours for choosing tour mode) in order to avoid creating data structures that are too big for the available memory.  ActivitySim iterates through these chunks in a single thread and accumulates the results as needed.  
 
 Instead of iterating through the chunks, ActivitySim will concurrently operate on the chunks via multi-threading.  This means creating thread-safe shared data structures, dispatching chunks of choosers to different threads, accumulating the results in a thread-safe manner, and waiting for all the threads to complete before moving on.  We will begin this task by researching promising relevant libraries such as [Dask](http://dask.pydata.org/en/latest/), a parallel computing library written on top of numpy and pandas and Python's built-in [multiprocessing](https://docs.python.org/2/library/multiprocessing.html) library.  We will then prototype multi-threading for one sub-model and share our findings with the AMPO partners.  Upon selection of an approach, we will revise the example to use the new framework, and the updated software will be described in the online documentation.
@@ -61,7 +49,7 @@ Instead of iterating through the chunks, ActivitySim will concurrently operate o
 [top](#table-of-contents)  
 
 ***
-###Task 5: Data Pipelining
+###Task 4: Data Pipelining
 The goal of this task is to better manage the movement and transformation of data within ActivitySim through the development of a consistent, comprehensive, and efficient approach to data pipelining.  Currently, ActivitySim uses [Orca](https://pypi.python.org/pypi/orca) to define sub-model inputs and to setup and run the sub-models.  The outputs of sub-models, which are often the inputs to later sub-models, are not explicitly defined and are simply stored in-memory and available if needed.  Nothing, including fundamental outputs such as trip matrices, is currently written to disk.
 
 The purpose of this task to develop software to make the user interface for data inputs and outputs easier and to improve the orchestration of model setup and running.  This will include the development of ActivitySim specific code for reading and writing data, getting and setting inputs and outputs of model steps, and the ability to (re)start and stop model runs midstream for debugging and testing.  We will begin this task by researching promising relevant libraries such as Orca, [Luigi](https://github.com/spotify/luigi), and [Airflow](https://airflow.incubator.apache.org).  We will then prototype data pipelining for the first couple of sub-models and share our findings with the AMPO partners.  Upon selection of an approach, we will revise the example to use the new data pipelining framework, and the updated software will be described in the online documentation.
@@ -74,6 +62,17 @@ The purpose of this task to develop software to make the user interface for data
 
 [top](#table-of-contents)  
 
+### Task 5: Logsums in Utility Functions
+The goal of this task is to develop the functionality to calculate discrete choice model logsums and to then make them accessible to upstream model calculations.  The most common application of this is calculating mode choice model logsums (i.e. multimodal accessibility) for each potential destination in a destination choice model.  Since ActivitySim is solving each sub-model for all choosers at once, it also needs to solve logsums for all tours/trips/etc. at once, and then store the results in-memory and/or the data store for later use in pandas expressions in other sub-models.  
+
+We will begin this task by implementing the MTC travel model one tour mode choice model and logsum calculation engine.  We will likely simplify the mode choice model by including only a handful of utility expressions in order to focus on the functionality and its correctness, rather than on the actual model design.  The simplified implementation will include at least one variable from each type of data object in order to ensure all the required data connections/interfaces are implemented.  We will revise the existing ActivitySim sub-models to use the new logsums interface.  The new procedures will be described in the online documentation.
+  
+**Deliverable(s):** *(Due 8 weeks from NTP)*
+- Simplified Mode Choice Logsums Calculation Procedure and Interface
+- Updated Sub-Models to Use Logsums Interface
+- Updated Documentation and Tests
+
+[top](#table-of-contents)  
 ***
 
 ###Task 6: Finishing Up of Phase 1 Models 
