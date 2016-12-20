@@ -27,7 +27,7 @@ The goal of this task is to develop the functionality to calculate discrete choi
 
 We will begin this task by implementing the MTC travel model one tour mode choice model and logsum calculation engine.  We will likely simplify the mode choice model by including only a handful of utility expressions in order to focus on the functionality and its correctness, rather than on the actual model design.  The simplified implementation will include at least one variable from each type of data object in order to ensure all the required data connections/interfaces are implemented.  We will revise the existing ActivitySim sub-models to use the new logsums interface.  The new procedures will be described in the online documentation.
   
-**Deliverable(s):** *(Due 12 weeks from NTP)*
+**Deliverable(s):** *(Due 8 weeks from NTP)*
 - Simplified Mode Choice Logsums Calculation Procedure and Interface
 - Updated Sub-Models to Use Logsums Interface
 - Updated Documentation and Tests
@@ -39,7 +39,7 @@ The goal of this task is to develop a shadow pricing module for the mandatory de
 
 The ActivitySim Shadow Pricing module will operate on the user defined set of destination choice size terms segments by zone.  It will not include walk transit sub-zone markets since these are currently not in ActivitySim.  The procedure will be implemented before threading is added to ActivitySim since shadow pricing requires summing data across threads (assuming different threads process different batches of households).  The module will include the ability to save results for input to subsequent model runs. We will revise the existing ActivitySim mandatory destination choice sub-models to use the new shadow pricing code.  The new procedures will be described in the online documentation.
    
-**Deliverable(s):** *(Due 20 weeks from NTP)*
+**Deliverable(s):** *(Due 16 weeks from NTP)*
 - Shadow Pricing Calculation Procedure and Interface
 - Updated Mandatory Destination Choice Sub-Models to Use Shadow Pricing Module
 - Updated Documentation and Tests
@@ -50,7 +50,7 @@ The ActivitySim Shadow Pricing module will operate on the user defined set of de
 ###Task 4: Threading
 The goal of this task is to.  
   
-**Deliverable(s):** *(Due XXXX weeks from NTP)*
+**Deliverable(s):** *(Due 28 weeks from NTP)*
 - Intelligent Use of Threading throughout ActivitySim
 - Updated Specifications and Documentation
 - Tests and Test Results  
@@ -59,21 +59,23 @@ The goal of this task is to.
 
 ***
 ###Task 5: Data Pipelining
-The goal of this task is to.  
+The goal of this task is to better manage the movement and transformation of data within ActivitySim through the development of a consistent, comprehensive, and efficient approach to data pipelining.  Currently, ActivitySim uses [orca](https://pypi.python.org/pypi/orca) to define sub-model inputs and to setup and run the sub-models.  The outputs of sub-models, which are often the inputs to later sub-models, are not explicitly defined and are simply stored in-memory and available if needed.  Nothing, including fundamental outputs such as trip matrices, is currently written to disk.
+
+The purpose of this task to develop software to make the user interface for data inputs and outputs easier and to improve the orchestration of model setup and running.  This will include the development of ActivitySim specific functions/classes/etc. for reading and writing data, getting and setting inputs and outputs of model steps, starting and stopping model runs for debugging, and regression testing of sub-models.  Orca and/or possibly other data pipelining libraries such as [Luigi](https://github.com/spotify/luigi) will be used.  The example will be revised to use the new data pipelining framework and the new procedures will be described in the online documentation.
   
-**Deliverable(s):** *(Due XXXX weeks from NTP)*
+**Deliverable(s):** *(Due 36 weeks from NTP)*
 - Data Pipelining Procedures
-- Updated Specifications and Documentation
-- Tests and Test Results  
+- Updated Example
+- Updated Documentation and Tests
 
 [top](#table-of-contents)  
 
 ***
 
 ###Task 6: Finishing Up of Phase 1 Models 
-The goal of this task is to continue to successfully run and verify all phase 1 implemented sub-models for the full set of zones, skims, and households in order to eliminate any significant issues in the phase 1 components.  Consultant will use the new trace feature to help identify issues.  Consultant will update any source code, documentation and tests as a result of any findings and revisions to the framework.  Consultant cost on a time and materials basis cannot exceed the task budget without authorization from AMPO.
+The goal of this task is to continue to successfully run and verify all phase 1 implemented sub-models for the full set of zones, skims, and households in order to eliminate any significant issues in the phase 1 components.  Consultant will use the new trace feature to help identify issues.  Consultant will update any source code, documentation and tests as a result of any findings and revisions to the framework.  Consultant cost on a time and materials basis cannot exceed the task budget without authorization from the AMPO partners.
 
-**Deliverable(s):** *(Due 52 weeks from NTP)* 
+**Deliverable(s):** *(Due 44 weeks from NTP)* 
  - Successful Full Model Run with All Zones, Skims, and Households of the Sub-Models Implemented in Phase 1
  - Comparisons of Model Results to Expected Results
  - Updated Source Code, Configuration Files, Documentation, and Tests
