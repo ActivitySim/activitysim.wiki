@@ -6,7 +6,7 @@
 [Task 3: Threading](#task-3-threading)   
 [Task 4: Data Pipelining](#task-4-data-pipelining)   
 [Task 5: Logsums in Utility Functions](#task-5-logsums-in-utility-functions)  
-[Task 6: Finishing Up of Phase 1 Models](#task-6-finishing-up-of-phase-1-models)  
+[Task 6: Completing Phase 1 Models](#task-6-completing-phase-1-models)  
 
 ****
 
@@ -75,8 +75,8 @@ We will begin this task by implementing the MTC travel model one tour mode choic
 [top](#table-of-contents)  
 ***
 
-###Task 6: Finishing Up of Phase 1 Models 
-The goal of this task is to continue to successfully run and verify all phase 1 implemented sub-models for the full set of zones, skims, and households in order to eliminate any significant issues in the phase 1 components.  Consultant will use the new trace feature to help identify issues.  Consultant will update any source code, documentation and tests as a result of any findings and revisions to the framework.  Consultant cost on a time and materials basis cannot exceed the task budget without authorization from the AMPO partners.
+###Task 6: Completing Phase 1 Models 
+The goal of this task is to continue to verify, and correct as needed, the phase 1 implemented sub-models.  Consultant will work through the sub-models in order and fix any unresolved issues, such as implementing missing utility variables, additional logsums information, time windows, additional time periods, etc.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.  Consultant cost on a time and materials basis cannot exceed the task budget without authorization from the AMPO partners.
 
 **Deliverable(s):** *(Due 40 weeks from NTP)* 
  - Full Model Run with All Zones, Skims, and Households of the Sub-Models Implemented in Phase 1
