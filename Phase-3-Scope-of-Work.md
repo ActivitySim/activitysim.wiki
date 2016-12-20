@@ -27,7 +27,7 @@ The goal of this task is to develop a shadow pricing module for the mandatory de
 
 The ActivitySim Shadow Pricing module will operate on the user defined set of destination choice size terms segments by zone.  It will not include walk transit sub-zone markets since these are currently not in ActivitySim.  The procedure will be implemented before threading is added to ActivitySim since shadow pricing requires summing data across threads (assuming different threads process different batches of households).  The module will include the ability to save results for input to subsequent model runs. We will revise the existing ActivitySim mandatory destination choice sub-models to use the new shadow pricing code.  The new procedures will be described in the online documentation.
    
-**Deliverable(s):** *(Due 16 weeks from NTP)*
+**Deliverable(s):** *(Due 8 weeks from NTP)*
 - Shadow Pricing Calculation Procedure and Interface
 - Updated Mandatory Destination Choice Sub-Models to Use Shadow Pricing Module
 - Updated Documentation and Tests
@@ -40,7 +40,7 @@ The goal of this task is to revise ActivitySim to make use of multiple machine t
 
 Instead of iterating through the chunks, ActivitySim will concurrently operate on the chunks via multi-threading.  This means creating thread-safe shared data structures, dispatching chunks of choosers to different threads, accumulating the results in a thread-safe manner, and waiting for all the threads to complete before moving on.  We will begin this task by researching promising relevant libraries such as [Dask](http://dask.pydata.org/en/latest/), a parallel computing library written on top of numpy and pandas and Python's built-in [multiprocessing](https://docs.python.org/2/library/multiprocessing.html) library.  We will then prototype multi-threading for one sub-model and share our findings with the AMPO partners.  Upon selection of an approach, we will revise the example to use the new framework, and the updated software will be described in the online documentation.
   
-**Deliverable(s):** *(Due 28 weeks from NTP)*
+**Deliverable(s):** *(Due 16 weeks from NTP)*
 - Prototype Multi-Threaded Sub-Model
 - Integration of Threading into ActivitySim
 - Updated Example
@@ -54,7 +54,7 @@ The goal of this task is to better manage the movement and transformation of dat
 
 The purpose of this task to develop software to make the user interface for data inputs and outputs easier and to improve the orchestration of model setup and running.  This will include the development of ActivitySim specific code for reading and writing data, getting and setting inputs and outputs of model steps, and the ability to (re)start and stop model runs midstream for debugging and testing.  We will begin this task by researching promising relevant libraries such as Orca, [Luigi](https://github.com/spotify/luigi), and [Airflow](https://airflow.incubator.apache.org).  We will then prototype data pipelining for the first couple of sub-models and share our findings with the AMPO partners.  Upon selection of an approach, we will revise the example to use the new data pipelining framework, and the updated software will be described in the online documentation.
   
-**Deliverable(s):** *(Due 36 weeks from NTP)*
+**Deliverable(s):** *(Due 24 weeks from NTP)*
 - Prototype Data Pipelining Procedures
 - Data Pipelining Procedures
 - Updated Example
@@ -67,7 +67,7 @@ The goal of this task is to develop the functionality to calculate discrete choi
 
 We will begin this task by implementing the MTC travel model one tour mode choice model and logsum calculation engine.  We will likely simplify the mode choice model by including only a handful of utility expressions in order to focus on the functionality and its correctness, rather than on the actual model design.  The simplified implementation will include at least one variable from each type of data object in order to ensure all the required data connections/interfaces are implemented.  We will revise the existing ActivitySim sub-models to use the new logsums interface.  The new procedures will be described in the online documentation.
   
-**Deliverable(s):** *(Due 8 weeks from NTP)*
+**Deliverable(s):** *(Due 32 weeks from NTP)*
 - Simplified Mode Choice Logsums Calculation Procedure and Interface
 - Updated Sub-Models to Use Logsums Interface
 - Updated Documentation and Tests
@@ -78,7 +78,7 @@ We will begin this task by implementing the MTC travel model one tour mode choic
 ###Task 6: Finishing Up of Phase 1 Models 
 The goal of this task is to continue to successfully run and verify all phase 1 implemented sub-models for the full set of zones, skims, and households in order to eliminate any significant issues in the phase 1 components.  Consultant will use the new trace feature to help identify issues.  Consultant will update any source code, documentation and tests as a result of any findings and revisions to the framework.  Consultant cost on a time and materials basis cannot exceed the task budget without authorization from the AMPO partners.
 
-**Deliverable(s):** *(Due 44 weeks from NTP)* 
+**Deliverable(s):** *(Due 40 weeks from NTP)* 
  - Full Model Run with All Zones, Skims, and Households of the Sub-Models Implemented in Phase 1
  - Comparisons of Model Results to Expected Results
  - Updated Source Code, Configuration Files, Documentation, and Tests
