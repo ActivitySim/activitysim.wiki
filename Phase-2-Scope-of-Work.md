@@ -57,7 +57,7 @@ The goal of this task is to improve the existing skim handling capabilities in A
 
 ***
 
-###[Task 4: Accessibility Calculation Procedure](/UDST/activitysim/milestones/Phase 2: Phase 2: Accessibility Calculation Procedure)
+###[Task 4: Accessibility Calculation Procedure](/UDST/activitysim/milestones/Phase 2: Accessibility Calculation Procedure)
 The goal of this task to translate the existing MTC travel model one accessibility scripts and simplified versions of destination choice logsums into ActivitySim.  The procedure will specify the accessibility expressions in Python classes + pandas expression files, similar to other sub-models, and write the accessibilities into the local data store for use in downstream models.  Similar to the skim matrix handling procedures, we may need to reduce complexity in order to deliver a working feature within the task budget.  The accessibility components will be described in the online documentation as well.  
   
 **Deliverable(s):** *(Due 22 weeks from NTP)*
