@@ -3,8 +3,8 @@
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
 [Task 2: Shadow Pricing](#task-2-shadow-pricing)   
-[Task 3: Threading](#task-3-threading)   
-[Task 4: Data Pipelining](#task-4-data-pipelining)   
+[Task 3: Data Pipelining](#task-3-data-pipelining)   
+[Task 4: Threading](#task-4-threading)   
 [Task 5: Logsums in Utility Functions](#task-5-logsums-in-utility-functions)  
 [Task 6: Completing Phase 1 Models](#task-6-completing-phase-1-models)  
 
@@ -35,28 +35,28 @@ The ActivitySim Shadow Pricing module will operate on the user defined set of de
 [top](#table-of-contents)  
 
 ***
-###Task 3: Threading
-The goal of this task is to revise ActivitySim to make use of multiple machine threads in order to reduce model run times.  Currently, all ActivitySim procedures run in a single thread.  Within each sub-model, operations are chunked into reasonably sized chunks (for instance 5000 tours for choosing tour mode) in order to avoid creating data structures that are too big for the available memory.  ActivitySim iterates through these chunks in a single thread and accumulates the results as needed.  
+###Task 3: Data Pipelining
+The goal of this task is to better manage the movement and transformation of data within ActivitySim through the development of a consistent, comprehensive, and efficient approach to data pipelining.  Currently, ActivitySim uses [Orca](https://pypi.python.org/pypi/orca) to define sub-model inputs and to setup and run the sub-models.  The outputs of sub-models, which are often the inputs to later sub-models, are not explicitly defined and are simply stored in-memory and available if needed.  Nothing, including fundamental outputs such as trip matrices, is currently written to disk.
 
-Instead of iterating through the chunks, ActivitySim will concurrently operate on the chunks via multi-threading.  This means creating thread-safe shared data structures, dispatching chunks of choosers to different threads, accumulating the results in a thread-safe manner, and waiting for all the threads to complete before moving on.  We will begin this task by researching promising relevant libraries such as [Dask](http://dask.pydata.org/en/latest/), a parallel computing library written on top of numpy and pandas and Python's built-in [multiprocessing](https://docs.python.org/2/library/multiprocessing.html) library.  We will then prototype multi-threading for one sub-model and share our findings with the AMPO partners.  Upon selection of an approach, we will revise the example to use the new framework, and the updated software will be described in the online documentation.
+The purpose of this task to develop software to make the user interface for data inputs and outputs easier and to improve the orchestration of model setup and running.  This will include the development of ActivitySim specific code for reading and writing data, getting and setting inputs and outputs of model steps, and the ability to (re)start and stop model runs midstream for debugging and testing.  We will begin this task by researching promising relevant libraries such as Orca, [Luigi](https://github.com/spotify/luigi), and [Airflow](https://airflow.incubator.apache.org).  We will then prototype data pipelining for the first couple of sub-models and share our findings with the AMPO partners.  Upon selection of an approach, we will revise the example to use the new data pipelining framework, and the updated software will be described in the online documentation.
   
 **Deliverable(s):** *(Due 16 weeks from NTP)*
-- Prototype Multi-Threaded Sub-Model
-- Integration of Threading into ActivitySim
+- Prototype Data Pipelining Procedures
+- Data Pipelining Procedures
 - Updated Example
 - Updated Documentation and Tests
 
 [top](#table-of-contents)  
 
 ***
-###Task 4: Data Pipelining
-The goal of this task is to better manage the movement and transformation of data within ActivitySim through the development of a consistent, comprehensive, and efficient approach to data pipelining.  Currently, ActivitySim uses [Orca](https://pypi.python.org/pypi/orca) to define sub-model inputs and to setup and run the sub-models.  The outputs of sub-models, which are often the inputs to later sub-models, are not explicitly defined and are simply stored in-memory and available if needed.  Nothing, including fundamental outputs such as trip matrices, is currently written to disk.
+###Task 4: Threading
+The goal of this task is to revise ActivitySim to make use of multiple machine threads in order to reduce model run times.  Currently, all ActivitySim procedures run in a single thread.  Within each sub-model, operations are chunked into reasonably sized chunks (for instance 5000 tours for choosing tour mode) in order to avoid creating data structures that are too big for the available memory.  ActivitySim iterates through these chunks in a single thread and accumulates the results as needed.  
 
-The purpose of this task to develop software to make the user interface for data inputs and outputs easier and to improve the orchestration of model setup and running.  This will include the development of ActivitySim specific code for reading and writing data, getting and setting inputs and outputs of model steps, and the ability to (re)start and stop model runs midstream for debugging and testing.  We will begin this task by researching promising relevant libraries such as Orca, [Luigi](https://github.com/spotify/luigi), and [Airflow](https://airflow.incubator.apache.org).  We will then prototype data pipelining for the first couple of sub-models and share our findings with the AMPO partners.  Upon selection of an approach, we will revise the example to use the new data pipelining framework, and the updated software will be described in the online documentation.
+Instead of iterating through the chunks, ActivitySim will concurrently operate on the chunks via multi-threading.  This means creating thread-safe shared data structures, dispatching chunks of choosers to different threads, accumulating the results in a thread-safe manner, and waiting for all the threads to complete before moving on.  We will begin this task by researching promising relevant libraries such as [Dask](http://dask.pydata.org/en/latest/), a parallel computing library written on top of numpy and pandas and Python's built-in [multiprocessing](https://docs.python.org/2/library/multiprocessing.html) library.  We will then prototype multi-threading for one sub-model and share our findings with the AMPO partners.  Upon selection of an approach, we will revise the example to use the new framework, and the updated software will be described in the online documentation.
   
 **Deliverable(s):** *(Due 24 weeks from NTP)*
-- Prototype Data Pipelining Procedures
-- Data Pipelining Procedures
+- Prototype Multi-Threaded Sub-Model
+- Integration of Threading into ActivitySim
 - Updated Example
 - Updated Documentation and Tests
 
