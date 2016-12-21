@@ -33,7 +33,7 @@ UrbanLabs and Open Solutions Group will also provide QA/QC of select project del
 
 ***
 
-###[Task 2: Architecture Review and Testing](milestones/Phase%202:%20Architecture%20Review)
+###[Task 2: Architecture Review and Testing](/UDST/activitysim/milestones/Phase 2: Architecture Review)
 The purpose of this task is to better understand the existing ActivitySim framework.  The RSG team will thoroughly review the code, run it, and develop a few (yet defined) tests in order to better understand system strengths and limitations.  The goal of this task is to provide more depth and understanding around questions such as what functionality was partially, incorrectly, or not implemented to date? What are the data I/O relationships/interfaces between components? How is Orca used and what is its strengths and weaknesses? Etc.  The team will meet in person (and/or on the phone) in order to more efficiently learn the new framework.  The results of this task will be written up on the project site and discussed with the AMPO team.  
   
 **Deliverable(s):** *(Due 8 weeks from NTP) (Due April 22, 2016)*
@@ -45,7 +45,7 @@ The purpose of this task is to better understand the existing ActivitySim framew
 
 ***
 
-###Task 3: Skim Handling Suitable for Large Set of Skims
+###[Task 3: Skim Handling Suitable for Large Set of Skims](/UDST/activitysim/milestones/Phase 2: Skim Handling)
 The goal of this task is to improve the existing skim handling capabilities in ActivitySim in order to support all the MTC travel model one network level-of-service matrices by mode and time-of-day.  The improved system may need to store all the skims in the in-memory local data store and provide efficient vectorized query methods.  We understand that it may be required to reduce the number of skims used by the model in order to efficiently manage runtimes and memory usage throughout the system.  If this turns out to be the case, then the full set of skims would be added back into the model once this functionality has been refactored under a subsequent work order.  We will start this task by converting all the MTC travel model one skims to OMX format and then attempting to read them into the local data store.  Next, we will test a few of the frequent and complex queries in MTC travel model one, such as network LOS for stop location choice.  Depending on the performance, we will then proceed with revisions to the functionality as agreed upon by the project team.  The skim handling components will be described in the online documentation as well.
   
 **Deliverable(s):** *(Due 16 weeks from NTP)*
@@ -57,7 +57,7 @@ The goal of this task is to improve the existing skim handling capabilities in A
 
 ***
 
-###Task 4: Accessibility Calculation Procedure
+###[Task 4: Accessibility Calculation Procedure](/UDST/activitysim/milestones/Phase 2: Phase 2: Accessibility Calculation Procedure)
 The goal of this task to translate the existing MTC travel model one accessibility scripts and simplified versions of destination choice logsums into ActivitySim.  The procedure will specify the accessibility expressions in Python classes + pandas expression files, similar to other sub-models, and write the accessibilities into the local data store for use in downstream models.  Similar to the skim matrix handling procedures, we may need to reduce complexity in order to deliver a working feature within the task budget.  The accessibility components will be described in the online documentation as well.  
   
 **Deliverable(s):** *(Due 22 weeks from NTP)*
