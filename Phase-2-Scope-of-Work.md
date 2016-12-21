@@ -93,7 +93,7 @@ The goal of this task to translate the existing MTC travel model one accessibili
 
 ***
 
-###Task 7: Nested Logit Choice Model Engine
+###[Task 7: Nested Logit Choice Model Engine](/UDST/activitysim/milestones/Phase 2: Nested Logit Choice Model Engine)
 The goal of this task is to build a nested logit choice model engine similar to the multinomial logit model already available in ActivitySim.  The existing multinomial logit auto ownership model, including model specification class and CSV input table, will be converted to a nested auto ownership model in order to test and implement this feature.  The new nested logit model engine will be described in the online documentation as well.  
   
 **Deliverable(s):** *(Due 36 weeks from NTP)*
@@ -117,7 +117,7 @@ The goal of this task is to build a nested logit choice model engine similar to 
 
 ***
 
-###Task 9: Tracing Choice Results of Households and Persons
+###[Task 9: Tracing Choice Results of Households and Persons](/UDST/activitysim/milestones/Phase 2: Tracing Choice Results of Households and Persons)
 The goal of this task is to add an intelligent tracing interface to all calculation modules for a tagged person (and their household) in order to debug model results.  This feature will be turned off by default in order to reduce runtime during application.  The calculations, including utilities for all alternatives, will be traced to well-formed tables written out in an easy-to-parse format.  The tracing interface will be added to as many of the model components as feasible given the task budget. 
   
 **Deliverable(s):** *(Due 48 weeks from NTP)* 
@@ -125,7 +125,7 @@ The goal of this task is to add an intelligent tracing interface to all calculat
 - Updated Specifications and Documentation
 - Tests and Test Results
 
-###Task 10: Additional Revisions to Phase 1 Implementation 
+###[Task 10: Additional Revisions to Phase 1 Implementation](/UDST/activitysim/milestones/Phase 2: Tracing Choice Results of Households and Persons)
 (ADDED) The goal of this task is to successfully run all phase 1 implemented sub-models for the full set of zones, skims, and households in order to eliminate any significant issues in the phase 1 components.  An example significant issue to resolve is the proper handling of unavailable alternatives.  In order to get the full model run completed, Consultant will revise the code and configuration/expression files as needed.  Consultant will use the new trace feature to help identify issues.  Consultant will update any documentation and tests as a result of any revisions to the framework.  Consultant cost on a time and materials basis cannot exceed the task budget without authorization from AMPO.
 
 **Deliverable(s):** *(Due 30 weeks from NTP)* 
