@@ -4,7 +4,7 @@
 [Task 1: Project Management](#task-1-project-management)  
 [Task 2: Shadow Pricing](#task-2-shadow-pricing)   
 [Task 3: Data Pipelining](#task-3-data-pipelining)   
-[Task 4: Threading](#task-4-threading)   
+[Task 4: Multi-Threading/Processing](#task-4-multi-threading/processing)   
 [Task 5: Logsums in Utility Functions](#task-5-logsums-in-utility-functions)  
 [Task 6: Completing Phase 1 Models](#task-6-completing-phase-1-models)  
 
@@ -49,14 +49,14 @@ The purpose of this task to develop software to make the user interface for data
 [top](#table-of-contents)  
 
 ***
-###Task 4: Threading
+###Task 4: Multi-Threading/Processing
 The goal of this task is to revise ActivitySim to make use of multiple machine threads in order to reduce model run times.  Currently, all ActivitySim procedures run in a single thread.  Within each sub-model, operations are chunked into reasonably sized chunks (for instance 5000 tours for choosing tour mode) in order to avoid creating data structures that are too big for the available memory.  ActivitySim iterates through these chunks in a single thread and accumulates the results as needed.  
 
-Instead of iterating through the chunks, ActivitySim will concurrently operate on the chunks via multi-threading/processes.  This means creating thread-safe shared data structures, dispatching chunks of choosers to different threads/processes, accumulating the results in a thread/process-safe manner, and waiting for all the threads/processes to complete before moving on.  We will begin this task by researching promising relevant libraries such as [Dask](http://dask.pydata.org/en/latest/), a parallel computing library written on top of numpy and pandas and Python's built-in [multiprocessing](https://docs.python.org/2/library/multiprocessing.html) library.  Threading within process is an unlikely solution given Python's [Global Interpreter Lock (GIL)](https://docs.python.org/2/glossary.html#term-global-interpreter-lock).  We will then prototype multi-threading for one sub-model and share our findings with the AMPO partners.  Upon selection of an approach, we will revise the example to use the new framework, and the updated software will be described in the online documentation.
+Instead of iterating through the chunks, ActivitySim will concurrently operate on the chunks via multi-threading/processing.  This means creating thread/process-safe shared data structures, dispatching chunks of choosers to different threads/processes, accumulating the results in a thread/process-safe manner, and waiting for all the threads/processes to complete before moving on.  We will begin this task by researching promising relevant libraries such as [Dask](http://dask.pydata.org/en/latest/), a parallel computing library written on top of numpy and pandas and Python's built-in [multiprocessing](https://docs.python.org/2/library/multiprocessing.html) library.  Threading within process is an unlikely solution given Python's [Global Interpreter Lock (GIL)](https://docs.python.org/2/glossary.html#term-global-interpreter-lock).  We will then prototype multi-threading/processing for one sub-model and share our findings with the AMPO partners.  Upon selection of an approach, we will revise the example to use the new framework, and the updated software will be described in the online documentation.
   
 **Deliverable(s):** *(Due 24 weeks from NTP)*
-- Prototype Multi-Threaded Sub-Model
-- Integration of Threading into ActivitySim
+- Prototype Multi-Threaded/Process Sub-Model
+- Integration of Multi-Threading/Processing into ActivitySim
 - Updated Example
 - Updated Documentation and Tests
 
