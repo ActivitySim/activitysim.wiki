@@ -4,7 +4,7 @@
 [Task 1: Project Management](#task-1-project-management)  
 [Task 2: Shadow Pricing](#task-2-shadow-pricing)   
 [Task 3: Data Pipelining](#task-3-data-pipelining)   
-[Task 4: Multi-Threading/Processing](#task-4-multi-threading/processing)   
+[Task 4: Multi-Threading/Processing](#task-4-multi-threadingprocessing)   
 [Task 5: Logsums in Utility Functions](#task-5-logsums-in-utility-functions)  
 [Task 6: Completing Phase 1 Models](#task-6-completing-phase-1-models)  
 
