@@ -2,8 +2,6 @@ In developing this software platform, we strive to adhere to a best practices ap
 
 # Testing Framework
 
-A presentation on the testing infrastructure was created during a GoToMeeting presentation on June 20, and is available [here.](https://www.dropbox.com/s/xwexner9gbf4pbj/AMPO%206-20-14%2C%2011.14%20AM.mov)
-
 The testing environment has been implemented and demonstrated using the UrbanSim repository on GitHub.  We are proposing to use the same implementation for the travel model. For reference, the links below provide the implemented testing and unit test coverage infrastructure:
 
 * [py.test](http://pytest.org/latest/)
