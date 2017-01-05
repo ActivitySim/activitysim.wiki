@@ -70,7 +70,7 @@ Instead of iterating through the chunks, ActivitySim will concurrently operate o
 - Updated Documentation and Tests
 
 **Comments**
- - xxxx
+ - JEF: Multi-threading should have been built into the design of the framework from the start, but since it wasn't, this task will be the most challenging activity out of anything else in this scope of work. It will require investigation, implementation, testing, refactoring of data structures, and significant loss of hair. I suggest phasing this task first, as it could affect the data pipeline task, calculation of logsums, shadow prices, etc. - and devote of a significant portion of the overall budget to this. 
 
 [top](#table-of-contents)  
 
@@ -85,7 +85,7 @@ We will begin this task by implementing the MTC travel model one tour mode choic
 - Updated Documentation and Tests
 
 **Comments**
- - xxxx
+ - JEF: Should be ok with this task so long as you are sampling destinations, since it will be prohibitively expensive to calculate a logsum for each tour and person. An alternative, iterative approach would be to pre-calculate logsums for segments, and cache them, rather than calculate them on-the-fly. The on-the-fly logsums could then be added later. This would not work in the MAZ world though. And though you are testing this with the tour mode choice model, it should be designed in such a way that we can obtain logsums from any choice model.
 
 [top](#table-of-contents)  
 ***
