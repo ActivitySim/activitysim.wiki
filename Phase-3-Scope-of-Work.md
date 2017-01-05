@@ -36,7 +36,7 @@ The ActivitySim Shadow Pricing module will operate on the user defined set of de
 - Updated Documentation and Tests
 
 **Comments**
- - xxxx
+ - JEF: It always sort of bugged me that the shadow prices in CT-RAMP 1 were segmented by income and walk market. I am not sure why the code was designed this way but it seems like overkill, and could result in some very different prices for each segment, which isn't intuitively obvious. So I would suggest that you start simply, by calculating prices across zones. If there are convergence problems one can always add the segmentation later.
 
 [top](#table-of-contents)  
 
