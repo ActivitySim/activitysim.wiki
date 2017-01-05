@@ -20,6 +20,9 @@
 - Client Coordination
 - QA/QC of Select Deliverables
 
+**Comments**
+ - xxxx
+
 [top](#table-of-contents)
 
 ###Task 2: Shadow Pricing
@@ -31,6 +34,9 @@ The ActivitySim Shadow Pricing module will operate on the user defined set of de
 - Shadow Pricing Calculation Procedure and Interface
 - Updated Mandatory Destination Choice Sub-Models to Use Shadow Pricing Module
 - Updated Documentation and Tests
+
+**Comments**
+ - xxxx
 
 [top](#table-of-contents)  
 
@@ -46,6 +52,9 @@ The purpose of this task to develop software to make the user interface for data
 - Updated Example
 - Updated Documentation and Tests
 
+**Comments**
+ - xxxx
+
 [top](#table-of-contents)  
 
 ***
@@ -60,6 +69,9 @@ Instead of iterating through the chunks, ActivitySim will concurrently operate o
 - Updated Example
 - Updated Documentation and Tests
 
+**Comments**
+ - xxxx
+
 [top](#table-of-contents)  
 
 ### Task 5: Logsums in Utility Functions
@@ -72,6 +84,9 @@ We will begin this task by implementing the MTC travel model one tour mode choic
 - Updated Sub-Models to Use Logsums Interface
 - Updated Documentation and Tests
 
+**Comments**
+ - xxxx
+
 [top](#table-of-contents)  
 ***
 
@@ -82,5 +97,8 @@ The goal of this task is to continue to verify, and correct as needed, the phase
  - Full Model Run with All Zones, Skims, and Households of the Sub-Models Implemented in Phase 1
  - Comparisons of Model Results to Expected Results
  - Updated Source Code, Configuration Files, Documentation, and Tests
+
+**Comments**
+ - xxxx
 
 [top](#table-of-contents)  
