@@ -14,9 +14,11 @@
 
 ###Phase 3
 - [[Phase 3 Scope of Work]]
+- [[Meeting Notes]]
 
 ###Multiple Zone Systems
 - [[Multiple Zone Systems Scope of Work]]
+- [[Meeting Notes]]
 
 ###Governance
 - [[Governance]]
