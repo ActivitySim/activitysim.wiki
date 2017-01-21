@@ -5,7 +5,7 @@
 
 # Test Data
   - We will use SANDAG's data for prototyping
-  - @Ben to send request to Wu; will need all data into OMX and CSV format
+  - @Ben to send request to Wu; We need all data in OMX and CSV format
   - OMX export not working correctly in TransCAD 7; @Ben to test and follow-up with Caliper
   - If OMX export doesn't work, we will export to CSV and then convert to OMX
 
