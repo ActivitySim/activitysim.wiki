@@ -31,5 +31,5 @@
 # Project Management
   - Bi-weekly calls @ 10am before the main ActivitySim call
   - Project schedule is max 3 months
-  - Will create a branch within ActivitySim repo and turn off Travis testing
+  - Will create a branch within ActivitySim repo and turn off TravisCI and testing
   - @Wu setup call and invite ActivitySim team
