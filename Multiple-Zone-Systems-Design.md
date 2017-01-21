@@ -1,5 +1,3 @@
-# Multiple Zone Systems Design
-
 - Current ActivitySim skims object will become a NetworkLOS object
 
 - Will read in the required data, for example:
