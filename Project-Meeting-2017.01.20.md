@@ -11,7 +11,7 @@
 
 # Basic Design
   - Current ActivitySim skims object will become a NetworkLOS object
-  - Will read in the required tables:
+  - Will read in the required data, for example:
     - TAZ to TAZ skims
     - TAP to TAP skims
     - MAZ to MAZ table
