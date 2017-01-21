@@ -1,5 +1,3 @@
-# Prototype SANDAG Multiple Zone Systems In ActivitySim
-
 # Mission Statement
 The objective of this project is to prototype support for multiple zone system in ActivitySim in order to support implementation for SANDAG. 
 
