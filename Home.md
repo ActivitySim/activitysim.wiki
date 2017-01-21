@@ -27,7 +27,7 @@ Phase II of platform development began in February 2016.  The Phase II developme
 * A complete vectorized implementation of the Coordinated Daily Activity Pattern Model (CDAP)
 * Additional Revisions to Phase 1 Implementation
  
-See the [[Phase2 Scope of Work]] for more information.  
+See the [[Phase 2 Scope of Work]] for more information.  
 
 ### Phase III
 Phase III will be getting underway soon.  See the [[Phase 3 Scope of Work]] for more information.  
