@@ -7,6 +7,7 @@ with the example is on our [website](http://udst.github.io/activitysim/).
 
 ## Project Progress
 
+### Phase I
 Phase I of platform development was completed in the summer of 2015.  An evaluation of the work completed in Phase 1 can be found in the [[Phase 1 Evaluation]].  The core capabilities established in Phase I of ActivitySim development include:
 
 * Data Handling
@@ -14,7 +15,8 @@ Phase I of platform development was completed in the summer of 2015.  An evaluat
 * Model Specification and Expression Evaluation
 * Implementation of an Multinomial logit model
 * Partial implementation of 10 out of 29 MTC CT-RAMP sub-models
- 
+
+### Phase II
 Phase II of platform development began in February 2016.  The Phase II development has focused on:
 
 * Architecture Review and Testing, including development of a Getting Started tutorial
@@ -27,4 +29,8 @@ Phase II of platform development began in February 2016.  The Phase II developme
  
 See the [[Phase-2-Scope-of-Work]] for more information.  
 
+### Phase III
 Phase III will be getting underway soon.  See the [[Phase-3-Scope-of-Work]] for more information.  
+
+### Multiple Zone Systems
+Under a separate work program, SANDAG has sponsored revisions to support multiple zone systems.  See the [[Multiple-Zone-Systems-Scope-of-Work]] for more information.  
