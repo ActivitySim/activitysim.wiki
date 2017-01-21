@@ -20,9 +20,9 @@
     - TAP table
     - TAZ table
   - Will revise the expressions interface so instead of simply ``skims``, which gets a vector of TAZ OD pair data, we'll have something like:
-    - NetworkLOS.get("OTAZ","DTAZ","TIME") - vector of TAZ OD pair data
-    - NetworkLOS.get("OMAZ","DMAZ","DISTANCE") - vector of MAZ OD pair data
-    - NetworkLOS.get("OMAZ","BTAP","DISTANCE") - vector of MAZ to boarding TAPs data
+    - ``NetworkLOS.get("OTAZ","DTAZ","TIME")`` - vector of TAZ OD pair data
+    - ``NetworkLOS.get("OMAZ","DMAZ","DISTANCE")`` - vector of MAZ OD pair data
+    - ``NetworkLOS.get("OMAZ","BTAP","DISTANCE")`` - vector of MAZ to boarding TAPs data
     - etc.
   - The working specification for multiple zone system support is [here](Multiple-Zone-Systems-Design)
   - Maybe we'll have some [Cython](http://cython.org/) in there as well for complicated queries that need to be fast
