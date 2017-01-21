@@ -1,7 +1,7 @@
 
 # Overview
   - Clint and Ben reviewed the purpose and status of the ActivitySim project
-  - The purpose of this project is to prototype multiple zone system support in ActivitySim since this is the major difference between the working ActivitySim example and SANDAG's model
+  - The purpose of this project is to prototype multiple zone system support in ActivitySim since this is the major difference between the ActivitySim example and SANDAG's model
 
 # Test Data
   - We will use SANDAG's data for prototyping
