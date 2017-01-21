@@ -13,4 +13,5 @@
     - ``NetworkLOS.get("OTAZ","DTAZ","TIME")`` - vector of TAZ OD pair data
     - ``NetworkLOS.get("OMAZ","DMAZ","DISTANCE")`` - vector of MAZ OD pair data
     - ``NetworkLOS.get("OMAZ","BTAP","DISTANCE")`` - vector of MAZ to boarding TAPs data
+    - ``NetworkLOS.get_best_transit_path("OMAZ","DMAZ","CHEAP")`` - vector of MAZ OD pair best transit paths
     - etc.
