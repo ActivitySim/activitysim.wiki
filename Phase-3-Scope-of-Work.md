@@ -8,7 +8,7 @@
 [Task 5: Logsums in Utility Functions](#task-5-logsums-in-utility-functions)  
 [Task 6: Fix Random Number Sequences](#task-6-fix-random-number-sequences)  
 [Task 7: At-Work Subtour Models](#task-7-at-work-subtour-models)  
-[Task 8: Stop Models](#task-8-stop-models)  
+[Task 8: Stop-Level Models](#task-8-stop-level-models)  
 [Task 9: Completing Phase 1 Models](#task-9-completing-phase-1-models)  
 
 ### Task 1: Project Management
@@ -56,7 +56,7 @@ procedures.
 ###Task 3: Informed Sampling Procedure 
 The goal of this task is to revise the location choice sampling procedures so they intelligently sample destinations instead of simply randomly selecting a sample.  The procedure will specify the sampling expressions in pandas expression files, similar to other sub-models, and write the results into the local data store for use in downstream models.  Transit subzones will not be implemented.  The new procedures will be described in the online documentation.
   
-**Deliverable(s):** *(Due 16 weeks from NTP)*
+**Deliverable(s):** *(Due 12 weeks from NTP)*
 - Sampling Procedures
 - Updated Example
 - Updated Documentation and Tests
@@ -71,7 +71,7 @@ The goal of this task is to develop a shadow pricing module for the mandatory de
 
 The ActivitySim Shadow Pricing module will operate on the user defined set of destination choice size terms segments by zone.  It will not include walk transit sub-zone markets since these are currently not in ActivitySim.  The procedure will be implemented before multi-threading/processing is added to ActivitySim since shadow pricing requires summing data across threads/processes (assuming threads/processes process batches of households for example).  The module will include the ability to save results for input to subsequent model runs. We will revise the existing ActivitySim mandatory destination choice sub-models to use the new shadow pricing code.  The new procedures will be described in the online documentation.
    
-**Deliverable(s):** *(Due 24 weeks from NTP)*
+**Deliverable(s):** *(Due 16 weeks from NTP)*
 - Shadow Pricing Calculation Procedure and Interface
 - Updated Mandatory Destination Choice Sub-Models to Use Shadow Pricing Module
 - Updated Documentation and Tests
@@ -86,7 +86,7 @@ The goal of this task is to develop the functionality to calculate discrete choi
 
 We will begin this task by implementing the MTC travel model one tour mode choice model and logsum calculation engine.  We will likely simplify the mode choice model by including only a handful of utility expressions in order to focus on the functionality and its correctness, rather than on the actual model design.  The simplified implementation will include at least one variable from each type of data object in order to ensure all the required data connections/interfaces are implemented.  We will revise the existing ActivitySim sub-models to use the new logsums interface.  The new procedures will be described in the online documentation.
   
-**Deliverable(s):** *(Due 32 weeks from NTP)*
+**Deliverable(s):** *(Due 24 weeks from NTP)*
 - Simplified Mode Choice Logsums Calculation Procedure and Interface
 - Updated Sub-Models to Use Logsums Interface
 - Updated Documentation and Tests
@@ -100,7 +100,7 @@ We will begin this task by implementing the MTC travel model one tour mode choic
 ###Task 6: Fix Random Number Sequences 
 The goal of this task is to add the ability to fix random number sequences during the model run into order to replicate results.  MTC travel model one used a separate random number generator object for each household and then generated random numbers in sequence from the start of the run.  The model also had some additional functionality to keep track of numbers drawn before and after each sub-model in order to reset as needed, but the functions were often not called when required.  For ActivitySim, we may implement an improved version with one random number generator object and each household by person by sub-model having different random seed offsets.  The random number offsets will be pandas attributes and will be stored in the local data store so they will be available for downstream models.  The random number sequencing procedures and attributes will be described in the online documentation.  
   
-**Deliverable(s):** *(Due 40 weeks from NTP)* 
+**Deliverable(s):** *(Due 28 weeks from NTP)* 
 - Improved Random Number Seeding
 - Updated Sub-Models
 - Updated Documentation and Tests
@@ -113,7 +113,7 @@ The goal of this task is to add the ability to fix random number sequences durin
 ###Task 7: At-Work Subtour Models
 The at-work subtour generation, scheduling, and destination
 
-**Deliverable(s):** *(Due 8 weeks from NTP)*
+**Deliverable(s):** *(Due 36 weeks from NTP)*
 - At-Work Subtour models
 - Updated Example
 - Updated Documentation and Tests
@@ -123,11 +123,11 @@ The at-work subtour generation, scheduling, and destination
 
 [top](#table-of-contents)
 
-###Task 8: Stop Models
+###Task 8: Stop-Level Models
 The stop frequency, purpose, scheduling, and destination
 
-**Deliverable(s):** *(Due 8 weeks from NTP)*
-- At-Work Subtour models
+**Deliverable(s):** *(Due 44 weeks from NTP)*
+- Stop-level models
 - Updated Example
 - Updated Documentation and Tests
 
