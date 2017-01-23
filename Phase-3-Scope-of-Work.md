@@ -7,9 +7,9 @@
 [Task 4: Shadow Pricing](#task-4-shadow-pricing)  
 [Task 5: Logsums in Utility Functions](#task-5-logsums-in-utility-functions)  
 [Task 6: Fix Random Number Sequences](#task-6-fix-random-number-sequences)  
-[Task 7: Completing Phase 1 Models](#task-7-completing-phase-1-models)  
-
-****
+[Task 7: At-Work Subtour Models](#task-7-at-work-subtour-models)  
+[Task 8: Stop Models](#task-8-stop-models)  
+[Task 9: Completing Phase 1 Models](#task-9-completing-phase-1-models)  
 
 ### Task 1: Project Management
   The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, and coordination with the AMPO agency partners.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.  UrbanLabs will twice review project progress and QA/QC select project deliverables, as identified by the AMPO partners.
