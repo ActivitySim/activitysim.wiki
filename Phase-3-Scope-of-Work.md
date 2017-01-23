@@ -1,4 +1,4 @@
-#DRAFT 12/20/16
+#DRAFT 01/23/17
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
@@ -61,6 +61,11 @@ The goal of this task is to revise the location choice sampling procedures so th
 - Updated Example
 - Updated Documentation and Tests
 
+**Comments**
+ - xxxx
+
+[top](#table-of-contents)
+
 ###Task 4: Shadow Pricing
 The goal of this task is to develop a shadow pricing module for the mandatory destination choice models.  Shadow pricing is an iterative mechanism that works to match estimated workers and students in each zone to input employment and enrollment totals.  The calculated shadow prices are part of the destination choice model utilities and also output to a file so they can seed subsequent model runs in order to reduce run time.  Shadow pricing in MTC travel model one is done by destination choice size variable segment (work low income, work medium income, work high income, work very high income, university, school grade, school high), zone, and walk transit sub-zone market (no walk %, short walk %, long walk %). 
 
@@ -100,7 +105,38 @@ The goal of this task is to add the ability to fix random number sequences durin
 - Updated Sub-Models
 - Updated Documentation and Tests
 
-###Task 6: Completing Phase 1 Models 
+**Comments**
+ - xxxx
+
+[top](#table-of-contents)
+
+###Task 7: At-Work Subtour Models
+The at-work subtour generation, scheduling, and destination
+
+**Deliverable(s):** *(Due 8 weeks from NTP)*
+- At-Work Subtour models
+- Updated Example
+- Updated Documentation and Tests
+
+**Comments**
+ - xxxx
+
+[top](#table-of-contents)
+
+###Task 8: Stop Models
+The stop frequency, purpose, scheduling, and destination
+
+**Deliverable(s):** *(Due 8 weeks from NTP)*
+- At-Work Subtour models
+- Updated Example
+- Updated Documentation and Tests
+
+**Comments**
+ - xxxx
+
+[top](#table-of-contents)
+
+###Task 9: Completing Phase 1 Models 
 The goal of this task is to continue to verify, and correct as needed, the phase 1 implemented sub-models.  Consultant will work through the sub-models in order and fix any unresolved issues, such as implementing missing utility variables, additional logsums information, time windows, additional time periods, etc.  Consultant may also re-factor/organize the file/folder setup in order to improve the separation of concerns.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.  Consultant cost on a time and materials basis cannot exceed the task budget without authorization from the AMPO partners.
 
 **Deliverable(s):** *(Due 52 weeks from NTP)* 
