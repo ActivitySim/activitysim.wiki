@@ -1,13 +1,13 @@
 #DRAFT 12/20/16
 
 ### Table of Contents
-[Task 1: Project Management](#task-1-project-management)  
+[Task 1: Project Management](#task-1-project-management) 
 [Task 2: Data Pipelining](#task-2-data-pipelining) 
-[Task 3: Informed Sampling Procedure](#task-3-informed-sampling-procedure)  
-[Task 4: Shadow Pricing](#task-4-shadow-pricing)
-[Task 5: Logsums in Utility Functions](#task-5-logsums-in-utility-functions)
-[Task 6: Fix Random Number Sequences](#task-6-fix-random-number-sequences)  
-[Task 7: Completing Phase 1 Models](#task-7-completing-phase-1-models)  
+[Task 3: Informed Sampling Procedure](#task-3-informed-sampling-procedure) 
+[Task 4: Shadow Pricing](#task-4-shadow-pricing) 
+[Task 5: Logsums in Utility Functions](#task-5-logsums-in-utility-functions) 
+[Task 6: Fix Random Number Sequences](#task-6-fix-random-number-sequences) 
+[Task 7: Completing Phase 1 Models](#task-7-completing-phase-1-models) 
 
 ****
 
