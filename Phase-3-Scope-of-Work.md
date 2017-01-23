@@ -32,7 +32,16 @@ The goal of this task is to better manage the movement and transformation of dat
 The purpose of this task to develop software to make the user interface for data inputs and outputs easier and to improve the orchestration of model setup and running.  This will include the development of ActivitySim specific code for reading and writing data, getting and setting inputs and outputs of model steps, and the ability to (re)start and stop model runs midstream for debugging and testing.  We will begin this task by evaluating alternatives to Orca, such as [Luigi](https://github.com/spotify/luigi) or [Airflow](https://airflow.incubator.apache.org), since restarting within a model run is likely required and Orca does not do this easier.  We will then prototype data pipelining for the first couple of sub-models and share our findings with the AMPO partners.  Upon selection of an approach, we will revise the example to use the new data pipelining framework, and the updated software will be described in the online documentation.
 
 ```
-A note about multi-threading/processing.  ActivitySim is currently single threaded and iterates through chunks of pandas table records when solving a model.  It is planned to revise ActivitySim to concurrently operate on the chunks via multi-processing.  This means creating cross-process-safe shared data structures, dispatching chunks of choosers to different Python processes, accumulating the results in a process-safe manner, and waiting for all the processes to complete before moving on.  We will keep this approach to multi-threading/processing in mind when building the data pipelining procedures. 
+A note about multi-threading/processing.  ActivitySim is currently 
+single threaded and iterates through chunks of pandas table records 
+when solving a model.  It is planned to revise ActivitySim to 
+concurrently operate on the chunks via multi-processing.  This 
+means creating cross-process-safe shared data structures, dispatching 
+chunks of choosers to different Python processes, accumulating 
+the results in a process-safe manner, and waiting for all the 
+processes to complete before moving on.  We will keep this 
+approach to multi-threading/processing in mind when building 
+the data pipelining procedures. 
 ```
 
 **Deliverable(s):** *(Due 8 weeks from NTP)*
