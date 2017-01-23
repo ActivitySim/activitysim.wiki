@@ -114,7 +114,7 @@ The goal of this task is to add the ability to fix random number sequences durin
 [top](#table-of-contents)
 
 ###Task 7: At-Work Subtour Models
-The at-work subtour generation, scheduling, and destination
+The goal of this task is to implement the at-work subtour frequency, scheduling, and destination sub-models.  The new procedures will be described in the online documentation.
 
 **Deliverable(s):** *(Due 36 weeks from NTP)*
 - At-Work Subtour models
@@ -127,7 +127,7 @@ The at-work subtour generation, scheduling, and destination
 [top](#table-of-contents)
 
 ###Task 8: Stop-Level Models
-The stop frequency, purpose, scheduling, and destination
+The goal of this task is to implement the stop frequency, purpose, scheduling, and destination sub-models.  The new procedures will be described in the online documentation.
 
 **Deliverable(s):** *(Due 44 weeks from NTP)*
 - Stop-level models
