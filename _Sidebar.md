@@ -17,8 +17,8 @@
 - [[Meeting Notes]]
 
 ###Multiple Zone Systems
-- [[Multiple Zone Systems Scope of Work]]
-- [[Multiple Zone Systems Design]]
+- [[Scope of Work]]
+- [[Design]]
 - [[Meeting Notes]]
 
 ###Governance
