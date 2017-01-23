@@ -2,11 +2,12 @@
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
-[Task 2: Shadow Pricing](#task-2-shadow-pricing)   
-[Task 3: Data Pipelining](#task-3-data-pipelining)   
-[Task 4: Multi-Threading/Processing](#task-4-multi-threadingprocessing)   
-[Task 5: Logsums in Utility Functions](#task-5-logsums-in-utility-functions)  
-[Task 6: Completing Phase 1 Models](#task-6-completing-phase-1-models)  
+[Task 2: Data Pipelining](#task-2-data-pipelining) 
+[Task 3: Informed Sampling Procedure](#task-3-informed-sampling-procedure)  
+[Task 4: Shadow Pricing](#task-4-shadow-pricing)
+[Task 5: Logsums in Utility Functions](#task-5-logsums-in-utility-functions)
+[Task 6: Fix Random Number Sequences](#task-6-fix-random-number-sequences)  
+[Task 7: Completing Phase 1 Models](#task-7-completing-phase-1-models)  
 
 ****
 
@@ -25,28 +26,16 @@
 
 [top](#table-of-contents)
 
-###Task 2: Shadow Pricing
-The goal of this task is to develop a shadow pricing module for the mandatory destination choice models.  Shadow pricing is an iterative mechanism that works to match estimated workers and students in each zone to input employment and enrollment totals.  The calculated shadow prices are part of the destination choice model utilities and also output to a file so they can seed subsequent model runs in order to reduce run time.  Shadow pricing in MTC travel model one is done by destination choice size variable segment (work low income, work medium income, work high income, work very high income, university, school grade, school high), zone, and walk transit sub-zone market (no walk %, short walk %, long walk %). 
-
-The ActivitySim Shadow Pricing module will operate on the user defined set of destination choice size terms segments by zone.  It will not include walk transit sub-zone markets since these are currently not in ActivitySim.  The procedure will be implemented before threading is added to ActivitySim since shadow pricing requires summing data across threads (assuming threads process batches of households for example).  The module will include the ability to save results for input to subsequent model runs. We will revise the existing ActivitySim mandatory destination choice sub-models to use the new shadow pricing code.  The new procedures will be described in the online documentation.
-   
-**Deliverable(s):** *(Due 8 weeks from NTP)*
-- Shadow Pricing Calculation Procedure and Interface
-- Updated Mandatory Destination Choice Sub-Models to Use Shadow Pricing Module
-- Updated Documentation and Tests
-
-**Comments**
- - JEF: It always sort of bugged me that the shadow prices in CT-RAMP 1 were segmented by income and walk market. I am not sure why the code was designed this way but it seems like overkill, and could result in some very different prices for each segment, which isn't intuitively obvious. So I would suggest that you start simply, by calculating prices across zones. If there are convergence problems one can always add the segmentation later.
-
-[top](#table-of-contents)  
-
-***
-###Task 3: Data Pipelining
+###Task 2: Data Pipelining
 The goal of this task is to better manage the movement and transformation of data within ActivitySim through the development of a consistent, comprehensive, and efficient approach to data pipelining.  Currently, ActivitySim uses [Orca](https://pypi.python.org/pypi/orca) to define sub-model inputs and to setup and run the sub-models.  The outputs of sub-models, which are often the inputs to later sub-models, are not explicitly defined and are simply stored in-memory and available if needed.  Nothing, including fundamental outputs such as trip matrices, is currently written to disk.
 
-The purpose of this task to develop software to make the user interface for data inputs and outputs easier and to improve the orchestration of model setup and running.  This will include the development of ActivitySim specific code for reading and writing data, getting and setting inputs and outputs of model steps, and the ability to (re)start and stop model runs midstream for debugging and testing.  We will begin this task by researching promising relevant libraries such as Orca, [Luigi](https://github.com/spotify/luigi), and [Airflow](https://airflow.incubator.apache.org).  We will then prototype data pipelining for the first couple of sub-models and share our findings with the AMPO partners.  Upon selection of an approach, we will revise the example to use the new data pipelining framework, and the updated software will be described in the online documentation.
-  
-**Deliverable(s):** *(Due 16 weeks from NTP)*
+The purpose of this task to develop software to make the user interface for data inputs and outputs easier and to improve the orchestration of model setup and running.  This will include the development of ActivitySim specific code for reading and writing data, getting and setting inputs and outputs of model steps, and the ability to (re)start and stop model runs midstream for debugging and testing.  We will begin this task by evaluating alternatives to Orca, such as [Luigi](https://github.com/spotify/luigi) or [Airflow](https://airflow.incubator.apache.org), since restarting within a model run is likely required and Orca does not do this easier.  We will then prototype data pipelining for the first couple of sub-models and share our findings with the AMPO partners.  Upon selection of an approach, we will revise the example to use the new data pipelining framework, and the updated software will be described in the online documentation.
+
+```
+A note about multi-threading/processing.  ActivitySim is currently single threaded and iterates through chunks of pandas table records when solving a model.  It is planned to revise ActivitySim to concurrently operate on the chunks via multi-processing.  This means creating cross-process-safe shared data structures, dispatching chunks of choosers to different Python processes, accumulating the results in a process-safe manner, and waiting for all the processes to complete before moving on.  We will keep this approach to multi-threading/processing in mind when building the data pipelining procedures. 
+```
+
+**Deliverable(s):** *(Due 8 weeks from NTP)*
 - Prototype Data Pipelining Procedures
 - Data Pipelining Procedures
 - Updated Example
@@ -55,22 +44,28 @@ The purpose of this task to develop software to make the user interface for data
 **Comments**
  - xxxx
 
-[top](#table-of-contents)  
+[top](#table-of-contents)
 
-***
-###Task 4: Multi-Threading/Processing
-The goal of this task is to revise ActivitySim to make use of multiple machine threads in order to reduce model run times.  Currently, all ActivitySim procedures run in a single thread.  Within each sub-model, operations are chunked into reasonably sized chunks (for instance 5000 tours for choosing tour mode) in order to avoid creating data structures that are too big for the available memory.  ActivitySim iterates through these chunks in a single thread and accumulates the results as needed.  
-
-Instead of iterating through the chunks, ActivitySim will concurrently operate on the chunks via multi-threading/processing.  This means creating thread/process-safe shared data structures, dispatching chunks of choosers to different threads/processes, accumulating the results in a thread/process-safe manner, and waiting for all the threads/processes to complete before moving on.  We will begin this task by researching promising relevant libraries such as [Dask](http://dask.pydata.org/en/latest/), a parallel computing library written on top of numpy and pandas and Python's built-in [multiprocessing](https://docs.python.org/2/library/multiprocessing.html) library.  Threading within process is an unlikely solution given Python's [Global Interpreter Lock (GIL)](https://docs.python.org/2/glossary.html#term-global-interpreter-lock).  We will then prototype multi-threading/processing for one sub-model and share our findings with the AMPO partners.  Upon selection of an approach, we will revise the example to use the new framework, and the updated software will be described in the online documentation.
+###Task 3: Informed Sampling Procedure 
+The goal of this task is to revise the location choice sampling procedures so they intelligently sample destinations instead of simply randomly selecting a sample.  The procedure will specify the sampling expressions in pandas expression files, similar to other sub-models, and write the results into the local data store for use in downstream models.  Transit subzones will not be implemented.  The new procedures will be described in the online documentation.
   
-**Deliverable(s):** *(Due 24 weeks from NTP)*
-- Prototype Multi-Threaded/Process Sub-Model
-- Integration of Multi-Threading/Processing into ActivitySim
+**Deliverable(s):** *(Due 16 weeks from NTP)*
+- Sampling Procedures
 - Updated Example
 - Updated Documentation and Tests
 
+###Task 4: Shadow Pricing
+The goal of this task is to develop a shadow pricing module for the mandatory destination choice models.  Shadow pricing is an iterative mechanism that works to match estimated workers and students in each zone to input employment and enrollment totals.  The calculated shadow prices are part of the destination choice model utilities and also output to a file so they can seed subsequent model runs in order to reduce run time.  Shadow pricing in MTC travel model one is done by destination choice size variable segment (work low income, work medium income, work high income, work very high income, university, school grade, school high), zone, and walk transit sub-zone market (no walk %, short walk %, long walk %). 
+
+The ActivitySim Shadow Pricing module will operate on the user defined set of destination choice size terms segments by zone.  It will not include walk transit sub-zone markets since these are currently not in ActivitySim.  The procedure will be implemented before multi-threading/processing is added to ActivitySim since shadow pricing requires summing data across threads/processes (assuming threads/processes process batches of households for example).  The module will include the ability to save results for input to subsequent model runs. We will revise the existing ActivitySim mandatory destination choice sub-models to use the new shadow pricing code.  The new procedures will be described in the online documentation.
+   
+**Deliverable(s):** *(Due 24 weeks from NTP)*
+- Shadow Pricing Calculation Procedure and Interface
+- Updated Mandatory Destination Choice Sub-Models to Use Shadow Pricing Module
+- Updated Documentation and Tests
+
 **Comments**
- - JEF: Multi-threading should have been built into the design of the framework from the start, but since it wasn't, this task will be the most challenging activity out of anything else in this scope of work. It will require investigation, implementation, testing, refactoring of data structures, and significant loss of hair. I suggest phasing this task first, as it could affect the data pipeline task, calculation of logsums, shadow prices, etc. - and devote of a significant portion of the overall budget to this. 
+ - JEF: It always sort of bugged me that the shadow prices in CT-RAMP 1 were segmented by income and walk market. I am not sure why the code was designed this way but it seems like overkill, and could result in some very different prices for each segment, which isn't intuitively obvious. So I would suggest that you start simply, by calculating prices across zones. If there are convergence problems one can always add the segmentation later.
 
 [top](#table-of-contents)  
 
@@ -90,10 +85,18 @@ We will begin this task by implementing the MTC travel model one tour mode choic
 [top](#table-of-contents)  
 ***
 
+###Task 6: Fix Random Number Sequences 
+The goal of this task is to add the ability to fix random number sequences during the model run into order to replicate results.  MTC travel model one used a separate random number generator object for each household and then generated random numbers in sequence from the start of the run.  The model also had some additional functionality to keep track of numbers drawn before and after each sub-model in order to reset as needed, but the functions were often not called when required.  For ActivitySim, we may implement an improved version with one random number generator object and each household by person by sub-model having different random seed offsets.  The random number offsets will be pandas attributes and will be stored in the local data store so they will be available for downstream models.  The random number sequencing procedures and attributes will be described in the online documentation.  
+  
+**Deliverable(s):** *(Due 40 weeks from NTP)* 
+- Improved Random Number Seeding
+- Updated Sub-Models
+- Updated Documentation and Tests
+
 ###Task 6: Completing Phase 1 Models 
 The goal of this task is to continue to verify, and correct as needed, the phase 1 implemented sub-models.  Consultant will work through the sub-models in order and fix any unresolved issues, such as implementing missing utility variables, additional logsums information, time windows, additional time periods, etc.  Consultant may also re-factor/organize the file/folder setup in order to improve the separation of concerns.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.  Consultant cost on a time and materials basis cannot exceed the task budget without authorization from the AMPO partners.
 
-**Deliverable(s):** *(Due 40 weeks from NTP)* 
+**Deliverable(s):** *(Due 52 weeks from NTP)* 
  - Full Model Run with All Zones, Skims, and Households of the Sub-Models Implemented in Phase 1
  - Comparisons of Model Results to Expected Results
  - Updated Source Code, Configuration Files, Documentation, and Tests
