@@ -109,7 +109,7 @@ The goal of this task is to add the ability to fix random number sequences durin
 - Updated Documentation and Tests
 
 **Comments**
- - I would expect this only to be an issue with multithreading/multiprocessing? Does this make sense for this phsae that we have postponed multithreading/multiprocessing support to a later date? (jwd)
+ - I would expect this only to be an issue with multithreading/multiprocessing or when restarting a pipeline midway? The latter case has some easy trivial solutions. (jwd)
 
 [top](#table-of-contents)
 
