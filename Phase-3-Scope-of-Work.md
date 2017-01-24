@@ -114,11 +114,11 @@ The goal of this task is to add the ability to fix random number sequences durin
 [top](#table-of-contents)
 
 ###Task 7: At-Work Subtour Models
-The goal of this task is to implement the at-work subtour frequency, scheduling, and destination sub-models.  The new procedures will be described in the online documentation.
+The goal of this task is to implement the at-work subtour frequency, scheduling, and destination sub-models.  The at-work subtour frequency, scheduling, and destination sub-models are similar in form to the existing (partially) implemented non-mandatory tour frequency, departure and duration, and destination models.  However, a few key missing features of the existing models are the processing of each tour purpose, the calculation of time windowing variables, and logsums.  These missing expressions will be added to the already implemented sub-models as budget permits as well.  The new procedures will be described in the online documentation.
 
 **Deliverable(s):** *(Due 36 weeks from NTP)*
-- At-Work Subtour models
-- Updated Example
+- At-Work Subtour Models
+- Updated Example, including Expression and Config Files
 - Updated Documentation and Tests
 
 **Comments**
@@ -127,11 +127,11 @@ The goal of this task is to implement the at-work subtour frequency, scheduling,
 [top](#table-of-contents)
 
 ###Task 8: Stop-Level Models
-The goal of this task is to implement the stop frequency, purpose, scheduling, and destination sub-models.  The new procedures will be described in the online documentation.
+The goal of this task is to implement the stop frequency, purpose, scheduling, destination sampling, and destination sub-models.  The stop frequency model is similar to the tour frequency model but also requires information about the traveler's skeleton schedule (such as number of tours scheduled) and tour attributes such as purpose and start time.  The MTC travel model one stop purpose model simply samples from a probability distribution given tour purpose, direction, departure time, and person type.  The MTC travel model one stop scheduling model also samples from a probability distribution given tour purpose, direction, departure time, and trip number. The stop destination sampling model is similar to the tour destination sampling model but sequentially processes the stops from tour origin to destination when outbound and then destination to origin when inbound.  When doing so, the model calculates out-of-direction network costs in two-parts: origin to alternative stop + alternative stop to next destination.  These sequential models will be vectorized by segmenting the model by number of stops on the tour leg in order to apply the same calculation to each record.  This is essentially the same vectorization plan as was done for the CDAP re-write.  The new procedures will be described in the online documentation.
 
 **Deliverable(s):** *(Due 44 weeks from NTP)*
-- Stop-level models
-- Updated Example
+- Stop-level Models
+- Updated Example, including Expression and Config Files
 - Updated Documentation and Tests
 
 **Comments**
