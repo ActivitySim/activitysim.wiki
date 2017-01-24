@@ -29,6 +29,7 @@ This page maintains the percent complete for each sub-model we're working on.  T
 |  Stop frequency  | 0 | 0 | 0 | 0 |  |
 |  Stop purpose  | 0 | 0 | 0 | 0 |  |
 |  Stop scheduling  | 0 | 0 | 0 | 0 |  |
+|  Stop destination sampling  | 0 | 0 | 0 | 0 |   |
 |  Stop destination   | 0 | 0 | 0 | 0 |   |
 |  Trip mode Choice   | 75% | 75% | 25% | 25% | Missing walk and bike alternatives, all purposes, correct Os and Ds, some virtual fields, all time periods, Use actual trips instead of tours |
 | Tracing calculations | 100% | 100% | 50% | 100% | Tracing implemented for all models |
