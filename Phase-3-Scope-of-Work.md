@@ -106,7 +106,7 @@ The goal of this task is to add the ability to fix random number sequences durin
 For ActivitySim, we may implement an improved version with one random number generator object and each household by person by sub-model having different random seed offsets.  The random number offsets could be pandas attributes and be stored in the local data store so they will be available for downstream sub-models.  Requesting at once a vector of random numbers for all households, persons, tours, etc. is a requirement.  The random number sequencing procedures and attributes will be described in the online documentation.  
   
 **Deliverable(s):** *(Due 28 weeks from NTP)* 
-- Improved Random Number Seeding
+- Improved Random Number Management
 - Updated Sub-Models
 - Updated Documentation and Tests
 
