@@ -54,6 +54,8 @@ procedures.
 **Comments**
  - We can continue to use orca's computed column capability even if we don't use orca as our overall data pipelining technology. It is fairly powerful and concise - but also potentially baffling to newcomers unversed in functional programming and dependency injection. We should compare that approach with a couple of alternatives to assess the tradeoffs between elegance and comprehensibility. (jwd)
 
+- (Daniels, Clint) This task implements a more well-documented transition flow between sub-models. In coordination with that, I would like to see a more detailed data dictionary and formatting considered here. I think that is what is meant by updating documentation, but I would like for it to be more clear.
+
 [top](#table-of-contents)
 
 ###Task 3: Informed Sampling Procedure 
@@ -65,7 +67,7 @@ The goal of this task is to revise the location choice sampling procedures so th
 - Updated Documentation and Tests
 
 **Comments**
- - xxxx
+ - xxx
 
 [top](#table-of-contents)
 
@@ -96,6 +98,8 @@ We will begin this task by implementing the MTC travel model one tour mode choic
 
 **Comments**
  - JEF: Should be ok with this task so long as you are sampling destinations, since it will be prohibitively expensive to calculate a logsum for each tour and person. An alternative, iterative approach would be to pre-calculate logsums for segments, and cache them, rather than calculate them on-the-fly. The on-the-fly logsums could then be added later. This would not work in the MAZ world though. And though you are testing this with the tour mode choice model, it should be designed in such a way that we can obtain logsums from any choice model.
+
+- (Daniels, Clint) I am little worried this task will lead to memory bloat. Memory usage is one of the biggest problems in the current implementations of CT-RAMP. In coordination with the informed sampling procedures above, I'd like to see if there are ways we can get smarter about what needs to be available all the time and what can be pulled in and out without causing huge runtime performance problems.
 
 [top](#table-of-contents)  
 ***
@@ -152,6 +156,6 @@ The goal of this task is to continue to verify, and correct as needed, sub-model
  - Updated Source Code, Configuration Files, Documentation, and Tests
 
 **Comments**
- - xxxx
+ - (Daniels, Clint) Does this get us a fully functional replica of Travel Model One?
 
 [top](#table-of-contents)  
