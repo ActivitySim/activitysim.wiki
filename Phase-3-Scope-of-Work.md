@@ -144,7 +144,7 @@ The stop destination sampling model is similar to the tour destination sampling 
 [top](#table-of-contents)
 
 ###Task 9: Completing Phase 1 Models 
-The goal of this task is to continue to verify, and correct as needed, the phase 1 implemented sub-models.  Consultant will work through the sub-models in order and fix any unresolved issues, such as implementing missing utility variables, additional logsums information, time windows, additional time periods, etc.  Consultant may also re-factor/organize the file/folder setup in order to improve the separation of concerns.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
+The goal of this task is to continue to verify, and correct as needed, sub-models implemented in phase 1.  Consultant will work through the sub-models in order and fix as many unresolved issues, such as implementing missing utility variables, logsums information, time windows, additional time periods, etc., as budget allows.  Consultant may also re-factor/organize the file/folder setup in order to improve the separation of concerns.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
 
 **Deliverable(s):** *(Due 52 weeks from NTP)* 
  - Full Model Run with All Zones, Skims, and Households of the Sub-Models Implemented
