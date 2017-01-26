@@ -9,10 +9,11 @@ Phase 3 of ActivitySim development is focused on improving the data pipelining p
 [Task 3: Informed Sampling Procedure](#task-3-informed-sampling-procedure)  
 [Task 4: Shadow Pricing](#task-4-shadow-pricing)  
 [Task 5: Logsums in Utility Functions](#task-5-logsums-in-utility-functions)  
-[Task 6: Fix Random Number Sequences](#task-6-fix-random-number-sequences)  
+[Task 6: Joint tour models](#task-6-joint-tour-models)
 [Task 7: At-Work Subtour Models](#task-7-at-work-subtour-models)  
 [Task 8: Stop-Level Models](#task-8-stop-level-models)  
-[Task 9: Completing Phase 1 Models](#task-9-completing-phase-1-models)  
+[Task 9: Fix Random Number Sequences](#task-9-fix-random-number-sequences)  
+[Task 10: Completing Phase 1 Models](#task-10-completing-phase-1-models)  
 
 ### Task 1: Project Management
   The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, and coordination with the AMPO agency partners.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.  UrbanLabs will twice review project progress and QA/QC select project deliverables, as identified by the AMPO partners.
@@ -104,18 +105,18 @@ We will begin this task by implementing the MTC travel model one tour mode choic
 [top](#table-of-contents)  
 ***
 
-###Task 6: Fix Random Number Sequences 
-The goal of this task is to add the ability to fix random number sequences during the model run in order to replicate results under various setups.  Some example setups include: a) restarting the model run in the middle of the run and getting the same results as before, b) running the same household under different sampling plans and getting the same results (assuming there is no interaction between households, i.e. shadow pricing), and c) helping to ensure stable results across alternative network scenarios so that differences in results are due primarily to changes in inputs and not random number sequencing.  MTC travel model one has a separate random number generator object for each household and then generates random numbers in sequence from the start of the run.  The model also has some additional functionality to keep track of numbers drawn before and after each sub-model in order to be restarted, but the functions were often not called when required.  
+###Task 6: Joint Tour Models
+The goal of this task is to implement the stop frequency, purpose, scheduling, destination sampling, and destination sub-models.  The stop frequency model is similar to the tour frequency model but also requires information about the traveler's skeleton schedule (such as number of tours scheduled) and tour attributes such as purpose and start time.  The MTC travel model one stop purpose model simply samples from a probability distribution given tour purpose, direction, departure time, and person type.  The MTC travel model one stop scheduling model also samples from a probability distribution given tour purpose, direction, departure time, and trip number. 
 
-For ActivitySim, we may implement an improved version with one random number generator object and each household by person by sub-model having different random seed offsets.  The random number offsets could be pandas attributes and be stored in the local data store so they will be available for downstream sub-models.  Requesting at once a vector of random numbers given a vector of offsets for each household, person, tour, etc. is a requirement.  The random number sequencing procedures and attributes will be described in the online documentation.  
-  
-**Deliverable(s):** *(Due 28 weeks from NTP)* 
-- Improved Random Number Management
-- Updated Sub-Models
+The stop destination sampling model is similar to the tour destination sampling model but sequentially processes the stops from tour origin to destination when outbound and then destination to origin when inbound.  When doing so, the model calculates out-of-direction network costs in two-parts: origin to alternative stop + alternative stop to next destination.  We expect to vectorize these sequential models by segmenting the model by number of stops on the tour leg in order to apply the same calculation to record.  This is essentially the same vectorization plan as was done for the CDAP re-write.  The new procedures will be described in the online documentation.
+
+**Deliverable(s):** *(Due 32 weeks from NTP)*
+- Joint Tour Models
+- Updated Example, including Expression and Config Files
 - Updated Documentation and Tests
 
 **Comments**
- - I would expect this only to be an issue with multithreading/multiprocessing or when restarting a pipeline midway? The latter case has some easy trivial solutions. (jwd)
+ - xxxx
 
 [top](#table-of-contents)
 
@@ -147,7 +148,22 @@ The stop destination sampling model is similar to the tour destination sampling 
 
 [top](#table-of-contents)
 
-###Task 9: Completing Phase 1 Models 
+###Task 9: Fix Random Number Sequences 
+The goal of this task is to add the ability to fix random number sequences during the model run in order to replicate results under various setups.  Some example setups include: a) restarting the model run in the middle of the run and getting the same results as before, b) running the same household under different sampling plans and getting the same results (assuming there is no interaction between households, i.e. shadow pricing), and c) helping to ensure stable results across alternative network scenarios so that differences in results are due primarily to changes in inputs and not random number sequencing.  MTC travel model one has a separate random number generator object for each household and then generates random numbers in sequence from the start of the run.  The model also has some additional functionality to keep track of numbers drawn before and after each sub-model in order to be restarted, but the functions were often not called when required.  
+
+For ActivitySim, we may implement an improved version with one random number generator object and each household by person by sub-model having different random seed offsets.  The random number offsets could be pandas attributes and be stored in the local data store so they will be available for downstream sub-models.  Requesting at once a vector of random numbers given a vector of offsets for each household, person, tour, etc. is a requirement.  The random number sequencing procedures and attributes will be described in the online documentation.  
+  
+**Deliverable(s):** *(Due 52 weeks from NTP)* 
+- Improved Random Number Management
+- Updated Sub-Models
+- Updated Documentation and Tests
+
+**Comments**
+ - I would expect this only to be an issue with multithreading/multiprocessing or when restarting a pipeline midway? The latter case has some easy trivial solutions. (jwd)
+
+[top](#table-of-contents)
+
+###Task 10: Completing Phase 1 Models 
 The goal of this task is to continue to verify, and correct as needed, sub-models implemented in phase 1.  Consultant will work through the sub-models in order and fix as many unresolved issues, such as implementing missing utility variables, logsums information, time windows, additional time periods, etc., as budget allows.  Consultant may also re-factor/organize the file/folder setup in order to improve the separation of concerns.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
 
 **Deliverable(s):** *(Due 52 weeks from NTP)* 
