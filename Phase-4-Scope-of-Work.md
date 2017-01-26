@@ -5,7 +5,7 @@ Phase IV will focus on multi-processing, integration of multiple zone system sup
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
-[Task 2: Multi-Threading/Processing](#task-2-Multi-Threading/Processing)  
+[Task 2: Multi-Processing](#task-2-Multi-Processing)  
 [Task 3: Multiple Zones Systems](#task-3-multiple-zone-systems)  
 [Task 4: Completing Implementation](#task-4-completing-implementation)  
 
@@ -24,7 +24,7 @@ Phase IV will focus on multi-processing, integration of multiple zone system sup
 
 [top](#table-of-contents)
 
-### Task 2: Multi-Threading/Processing
+### Task 2: Multi-Processing
 The goal of this task is to revise ActivitySim to make use of multiple machine threads in order to reduce model run times. Currently, all ActivitySim procedures run in a single thread. Within each sub-model, operations are chunked into reasonably sized chunks (for instance 5000 tours for choosing tour mode) in order to avoid creating data structures that are too big for the available memory. ActivitySim iterates through these chunks in a single thread and accumulates the results as needed.
 
 Instead of iterating through the chunks, ActivitySim will concurrently operate on the chunks via multi-threading/processing. This means creating thread/process-safe shared data structures, dispatching chunks of choosers to different threads/processes, accumulating the results in a thread/process-safe manner, and waiting for all the threads/processes to complete before moving on. We will begin this task by researching promising relevant libraries such as Dask, a parallel computing library written on top of numpy and pandas and Python's built-in multiprocessing library. Threading within process is an unlikely solution given Python's Global Interpreter Lock (GIL). We will then prototype multi-threading/processing for one sub-model and share our findings with the AMPO partners. Upon selection of an approach, we will revise the example to use the new framework, and the updated software will be described in the online documentation.
