@@ -40,7 +40,7 @@ Instead of iterating through the chunks, ActivitySim will concurrently operate o
 
 [top](#table-of-contents)
 
-### Task 3: Multiple Zones Systems
+### Task 3: Multiple Zone Systems
 Integration of the [multiple zone system design](Multiple-Zone-Systems-Design).
 
 **Deliverable(s):** *(Due 24 weeks from NTP)*
