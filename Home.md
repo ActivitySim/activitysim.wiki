@@ -36,7 +36,7 @@ Phase III of ActivitySim development is focused on improving the data pipelining
 Under a separate work program, SANDAG has sponsored revisions to support multiple zone systems.  See the [[Multiple Zone Systems Scope of Work]] for more information.  
 
 ### Phase IV
-Phase IV in 2018 will focus on multi-processing, joint travel models, integration of multiple zone system support, and continued completion of remaining expressions for each sub-model. 
+Phase IV in 2018 will focus on multi-processing, integration of multiple zone system support, completion of any Phase III work pushed to next year. 
 
 ### Phase V
 Phase V in 2019 will focus on implementation in each region.
