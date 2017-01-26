@@ -134,7 +134,13 @@ The stop destination sampling model is similar to the tour destination sampling 
 [top](#table-of-contents)
 
 ###Task 8: Joint Tour Models
-The goal of this task is to implement the joint tour generation, party composition, person participation, scheduling, and destination sub-models. The new procedures will be described in the online documentation.
+The goal of this task is to implement the joint tour frequency, party composition, person participation, scheduling, and destination sub-models. The joint tour frequency and party composition models are relatively straightforward and should be easily vectorized.  The joint tour person participation model currently loops through household persons until a valid tour party is formed.  Within the loop, a switch statement based on the party composition sets up and solves the relevant expression file for a) adults only, b) children only, or c) mixed, adults and children.  After solving the relevant model, it checks for a valid party and if not, then it repeats the participation choice with new random numbers.  
+
+Vectorizing this model will require re-structuring the problem into a series of pandas tables with either rows or columns being persons or joint tours probably by party composition.  It will also require the calculation of available person time windows, which is required for other models as well.  This will likely be added to the household table as a method to calculate person time availability.  The method will accept a vector of households and/or persons and return a vector of time window availability.  
+
+The joint scheduling 
+
+The new procedures will be described in the online documentation.
 
 **Deliverable(s):** *(Due 44 weeks from NTP)*
 - Joint Tour Models
