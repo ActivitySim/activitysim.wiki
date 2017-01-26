@@ -1,7 +1,7 @@
 #DRAFT 01/23/17
 
 ### Overview
-Phase 3 of ActivitySim development is focused on improving the data pipelining procedures and implementing remaining sub-models in order to more easily add additional contributors to the effort.  Once the core features of the system are in place, with the exception of multi-processing, the plan is for a couple of the AMPO partner staff to assist in implementing the first release in 2018.
+Phase IV will focus on multi-processing, integration of multiple zone system support, and completion of any remaining Phase III work.
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
