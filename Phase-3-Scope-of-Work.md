@@ -9,9 +9,9 @@ Phase 3 of ActivitySim development is focused on improving the data pipelining p
 [Task 3: Informed Sampling Procedure](#task-3-informed-sampling-procedure)  
 [Task 4: Shadow Pricing](#task-4-shadow-pricing)  
 [Task 5: Logsums in Utility Functions](#task-5-logsums-in-utility-functions)  
-[Task 6: Joint Tour models](#task-6-joint-tour-models)  
-[Task 7: At-Work Subtour Models](#task-7-at-work-subtour-models)  
-[Task 8: Stop-Level Models](#task-8-stop-level-models)  
+[Task 6: At-Work Subtour Models](#task-6-at-work-subtour-models)  
+[Task 7: Stop-Level Models](#task-7-stop-level-models)  
+[Task 8: Joint Tour models](#task-8-joint-tour-models)  
 [Task 9: Fix Random Number Sequences](#task-9-fix-random-number-sequences)  
 [Task 10: Completing Phase 1 Models](#task-10-completing-phase-1-models)  
 
@@ -105,25 +105,10 @@ We will begin this task by implementing the MTC travel model one tour mode choic
 [top](#table-of-contents)  
 ***
 
-###Task 6: Joint Tour Models
-The goal of this task is to implement the stop frequency, purpose, scheduling, destination sampling, and destination sub-models.  The stop frequency model is similar to the tour frequency model but also requires information about the traveler's skeleton schedule (such as number of tours scheduled) and tour attributes such as purpose and start time.  The MTC travel model one stop purpose model simply samples from a probability distribution given tour purpose, direction, departure time, and person type.  The MTC travel model one stop scheduling model also samples from a probability distribution given tour purpose, direction, departure time, and trip number. 
-
-The stop destination sampling model is similar to the tour destination sampling model but sequentially processes the stops from tour origin to destination when outbound and then destination to origin when inbound.  When doing so, the model calculates out-of-direction network costs in two-parts: origin to alternative stop + alternative stop to next destination.  We expect to vectorize these sequential models by segmenting the model by number of stops on the tour leg in order to apply the same calculation to record.  This is essentially the same vectorization plan as was done for the CDAP re-write.  The new procedures will be described in the online documentation.
-
-**Deliverable(s):** *(Due 32 weeks from NTP)*
-- Joint Tour Models
-- Updated Example, including Expression and Config Files
-- Updated Documentation and Tests
-
-**Comments**
- - xxxx
-
-[top](#table-of-contents)
-
-###Task 7: At-Work Subtour Models
+###Task 6: At-Work Subtour Models
 The goal of this task is to implement the at-work subtour frequency, scheduling, and destination sub-models.  The at-work subtour frequency, scheduling, and destination sub-models are similar in form to the existing (partially) implemented non-mandatory tour frequency, departure and duration, and destination models.  However, a few key missing features of the existing models are the processing of each tour purpose, the calculation of time windowing variables, and logsums.  These missing expressions and underlying software will be as faithfully implemented as possible within the available budget (in in addition to what is done in other tasks). The new procedures will be described in the online documentation.
 
-**Deliverable(s):** *(Due 36 weeks from NTP)*
+**Deliverable(s):** *(Due 28 weeks from NTP)*
 - At-Work Subtour Models
 - Updated Example, including Expression and Config Files
 - Updated Documentation and Tests
@@ -133,13 +118,26 @@ The goal of this task is to implement the at-work subtour frequency, scheduling,
 
 [top](#table-of-contents)
 
-###Task 8: Stop-Level Models
+###Task 7: Stop-Level Models
 The goal of this task is to implement the stop frequency, purpose, scheduling, destination sampling, and destination sub-models.  The stop frequency model is similar to the tour frequency model but also requires information about the traveler's skeleton schedule (such as number of tours scheduled) and tour attributes such as purpose and start time.  The MTC travel model one stop purpose model simply samples from a probability distribution given tour purpose, direction, departure time, and person type.  The MTC travel model one stop scheduling model also samples from a probability distribution given tour purpose, direction, departure time, and trip number. 
 
 The stop destination sampling model is similar to the tour destination sampling model but sequentially processes the stops from tour origin to destination when outbound and then destination to origin when inbound.  When doing so, the model calculates out-of-direction network costs in two-parts: origin to alternative stop + alternative stop to next destination.  We expect to vectorize these sequential models by segmenting the model by number of stops on the tour leg in order to apply the same calculation to record.  This is essentially the same vectorization plan as was done for the CDAP re-write.  The new procedures will be described in the online documentation.
 
-**Deliverable(s):** *(Due 44 weeks from NTP)*
+**Deliverable(s):** *(Due 36 weeks from NTP)*
 - Stop-level Models
+- Updated Example, including Expression and Config Files
+- Updated Documentation and Tests
+
+**Comments**
+ - xxxx
+
+[top](#table-of-contents)
+
+###Task 8: Joint Tour Models
+The goal of this task is to implement the joint tour generation, party composition, person participation, scheduling, and destination sub-models. The new procedures will be described in the online documentation.
+
+**Deliverable(s):** *(Due 44 weeks from NTP)*
+- Joint Tour Models
 - Updated Example, including Expression and Config Files
 - Updated Documentation and Tests
 
@@ -153,7 +151,7 @@ The goal of this task is to add the ability to fix random number sequences durin
 
 For ActivitySim, we may implement an improved version with one random number generator object and each household by person by sub-model having different random seed offsets.  The random number offsets could be pandas attributes and be stored in the local data store so they will be available for downstream sub-models.  Requesting at once a vector of random numbers given a vector of offsets for each household, person, tour, etc. is a requirement.  The random number sequencing procedures and attributes will be described in the online documentation.  
   
-**Deliverable(s):** *(Due 52 weeks from NTP)* 
+**Deliverable(s):** *(Due 50 weeks from NTP)* 
 - Improved Random Number Management
 - Updated Sub-Models
 - Updated Documentation and Tests
