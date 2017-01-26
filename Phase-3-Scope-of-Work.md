@@ -9,7 +9,7 @@ Phase 3 of ActivitySim development is focused on improving the data pipelining p
 [Task 3: Informed Sampling Procedure](#task-3-informed-sampling-procedure)  
 [Task 4: Shadow Pricing](#task-4-shadow-pricing)  
 [Task 5: Logsums in Utility Functions](#task-5-logsums-in-utility-functions)  
-[Task 6: Joint tour models](#task-6-joint-tour-models)
+[Task 6: Joint tour models](#task-6-joint-tour-models)  
 [Task 7: At-Work Subtour Models](#task-7-at-work-subtour-models)  
 [Task 8: Stop-Level Models](#task-8-stop-level-models)  
 [Task 9: Fix Random Number Sequences](#task-9-fix-random-number-sequences)  
