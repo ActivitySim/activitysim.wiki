@@ -8,12 +8,12 @@
 - [[Phase 1 Evaluation]]
 
 ###Phase 2
-- [[Phase 2 Scope of Work]]
+- [[Scope of Work | Phase 2 Scope of Work]]
 - [[Progress Report Phase 2]]
 - [[Meeting Notes]]
 
 ###Phase 3
-- [[Phase 3 Scope of Work]]
+- [[Scope of Work | Phase 3 Scope of Work]]
 - [[Meeting Notes]]
 
 ###Multiple Zone Systems
