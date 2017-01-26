@@ -138,9 +138,9 @@ The goal of this task is to implement the joint tour frequency, party compositio
 
 Vectorizing the joint tour person participation model will require re-structuring the problem into a series of pandas tables with either rows or columns being persons or joint tours probably by party composition.  It will also require the calculation of available person time windows, which is required for the partially implemented duration models as well.  These calculations will likely be added to the household and person tables as methods to calculate person time availability.  The method will accept a vector of households or persons and return a vector of time window availability by operating a vectorized representation of person time use throughout the simulation day.
 
-The joint scheduling 
+The joint tour scheduling model is similar to the existing other partially implemented scheduling models.  It will be implemented under this task and depends on some of the key missing features noted earlier - calculation of time windows and logsums. These missing expressions and underlying software will be as faithfully implemented as possible within the available budget (in in addition to what is done in other tasks).  
 
-The new procedures will be described in the online documentation.
+The joint tour destination models are similar to the other partially implemented destination models.  The new procedures will be described in the online documentation.
 
 **Deliverable(s):** *(Due 44 weeks from NTP)*
 - Joint Tour Models
