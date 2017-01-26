@@ -5,7 +5,7 @@ Phase IV will focus on multi-processing, integration of multiple zone system sup
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
-[Task 2: Multi-Processing](#task-2-Multi-Processing)  
+[Task 2: Multi-Processing](#task-2-multi-processing)  
 [Task 3: Multiple Zones Systems](#task-3-multiple-zone-systems)  
 [Task 4: Completing Implementation](#task-4-completing-implementation)  
 
