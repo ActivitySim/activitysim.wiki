@@ -16,7 +16,7 @@
     - We need to improve the usability, organization, data pipelining design to make it easier for others to contribute
     - Contributions from others is great, but we need to manage it
     - Contributions from others may distract us from the goal of building an ABM platform for the AMPO partners first
-    - Completing the remaining sub-models is more important to multi-threading
+    - Completing the remaining sub-models is more important than adding multi-threading
     - We're pretty confident multi-processing will work for how we are proceeding with chunking and vectorization so as long as we keep this in mind, we can drop this task this year
     - We want to come back to TRB in 2018 with something that we can better share with others
     - We agreed to try to double development and funding in 2017 to speed up the project   
