@@ -14,7 +14,7 @@ This page maintains the percent complete for each sub-model we're working on.  T
 |  Mandatory tour gen   | 99% | 95% | 25% | 25% |  Ensure required virtual fields such as  roundtrip_auto_time_to_work are calculated (correctly)|
 |  Work scheduling   | 90% | 90% | 25% | 25% | Missing windowing variables, mode choice logsums, all time periods|
 |  School scheduling   | 90% | 90% | 25% | 25% | Missing windowing variables, mode choice logsums, all time periods|
-|  Joint tour generation  | 0 | 0 | 0 | 0 |  |
+|  Joint tour frequency | 0 | 0 | 0 | 0 |  |
 |  Joint tour party composition  | 0 | 0 | 0 | 0 |  |
 |  Joint tour person participation  | 0 | 0 | 0 | 0 |  |
 |  Joint tour scheduling  | 0 | 0 | 0 | 0 |  |
