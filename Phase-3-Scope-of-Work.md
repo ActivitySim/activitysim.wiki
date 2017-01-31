@@ -26,7 +26,9 @@ Phase 3 of ActivitySim development is focused on improving the data pipelining p
 - QA/QC of Select Deliverables
 
 **Comments**
- - xxxx
+ - ( Elizabeth ) **User Definition / Restructure existing processes:** Just reiterating my vote that this be a explicit task, possibly named "Design for User Effectiveness" or similar which would have subtasks to define user types and their needs and then restructure existing code to more effectively serve each of these users.  
+ - ( Elizabeth ) **Agile Project Management Practices:**  As velocity on this project increases and potentially more developers become involved, I suggest that we start using true agile project management practices with users, user-stories, etc.  
+ - ( Elizabeth ) **Management Plan and User Community Maintenance:** At TRB we had discussed specific deliverables and budget associated with developing a management plan for the future and managing any pull requests/coordination/publicity with other users.
 
 [top](#table-of-contents)
 
@@ -47,6 +49,8 @@ A note about multi-threading/processing.  ActivitySim is currently single thread
  - We can continue to use orca's computed column capability even if we don't use orca as our overall data pipelining technology. It is fairly powerful and concise - but also potentially baffling to newcomers unversed in functional programming and dependency injection. We should compare that approach with a couple of alternatives to assess the tradeoffs between elegance and comprehensibility. (jwd)
 
 - (Daniels, Clint) This task implements a more well-documented transition flow between sub-models. In coordination with that, I would like to see a more detailed data dictionary and formatting considered here. I think that is what is meant by updating documentation, but I would like for it to be more clear.
+
+- ( Elizabeth ) **Review Multiprocessing Libraries:** We discussed not implementing multiprocessing at this point, but having Jeff review the Dask library before doing any more writing so as to write new code that would easily work with it later.  This is mentioned in this task, but maybe it is a deliverable related to the design notes above in Task 1?
 
 [top](#table-of-contents)
 
