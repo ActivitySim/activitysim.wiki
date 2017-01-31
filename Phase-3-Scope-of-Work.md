@@ -128,7 +128,7 @@ For ActivitySim, we may implement an improved version with one random number gen
 - Updated Documentation and Tests
 
 **Comments**
- - I would expect this only to be an issue with multithreading/multiprocessing or when restarting a pipeline midway? The latter case has some easy trivial solutions. (jwd)
+ - ***
 
 [top](#table-of-contents)
 
