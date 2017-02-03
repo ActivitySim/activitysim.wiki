@@ -58,7 +58,7 @@ For the prototype, the utility for selecting the best tap pair is simply:
 ```
 nLOS.get_maztappairs(OMAZ,TAP,"DISTANCE") + 
 nLOS.get_maztappairs(DMAZ,TAP,"DISTANCE") +
-
+```
 
 ## SANDAG specific
 The SANDAG specific files will be converted via a Python script into the formats expected by NetworkLOS as follows:
