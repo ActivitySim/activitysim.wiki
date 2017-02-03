@@ -11,7 +11,7 @@
 
 **Follow Up**
  - ( Wu ) Exported OMX using GISDK script  
- - ( Wu ) GISDK script example
+ - ( Wu ) GISDK script [example]
 
 # Basic Design
   - Current ActivitySim skims object will become a NetworkLOS object
