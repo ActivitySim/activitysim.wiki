@@ -1,6 +1,6 @@
 ## Overview
 
-The Current ActivitySim ``skims`` object needs to support more than just TAZ to TAZ skims.  The SANDAG CT-RAMP model has three zone systems: MAZs, TAZs, and TAPs.  In order to support three zone systems, the ``skims`` object needs to be something more like a ``NetworkLOS`` object.  
+The SANDAG CT-RAMP model has three zone systems: MAZs, TAZs, and TAPs.  The Current ActivitySim ``skims`` object supports TAZ to TAZ skims.  In order to support multiple zone systems, the ``skims`` object needs to be something more like a ``NetworkLOS`` object.
 
 ## Input Data
 All input tables will be in HDF5 format and all input skim matrices in OMX format
