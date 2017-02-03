@@ -42,9 +42,10 @@ All NetworkLOS queries are vectorized, i.e. they take vector arguments and retur
 | Travel distance between MAZ-TAP pairs | ``nLOS.get_maztappairs(OMAZ,DTAP,"DISTANCE")`` | omaz vector, dtap vector, "DISTANCE" measure | returns a vector of travel distances for maz-tap pairs |
 | **Ragged Arrays** | | | |
 | Nearby TAPs for MAZs | ``nLOS.get_taps_mazs(OMAZ,"DISTANCE")`` | omaz vector, "DISTANCE" measure | returns a tuple of (maz, tap, distance) for all mazs to all nearby taps; should be sorted by distance |
-| **Transit Virtual Path Building** | | | |
+| [**Transit Virtual Path Building**](#Transit-Virtual-Path-Building)   | | | |
 | Best TAP pairs for MAZ pairs | ``nLOS.get_tappairs_mazpairs(OMAZ,DMAZ,"BEST")`` | omaz vector, dmaz vector, "BEST" criteria | returns a tuple of tap pairs (boarding tap, alighting tap) for maz pairs |
 
+## Transit Virtual Path Building
 
 ## SANDAG specific
 The SANDAG specific files will be converted via a Python script into the formats expected by NetworkLOS as follows:
