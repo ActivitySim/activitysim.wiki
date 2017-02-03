@@ -5,7 +5,7 @@ The SANDAG CT-RAMP model has three zone systems: MAZs, TAZs, and TAPs.  The Curr
 ## Input Data
 All input tables will be in HDF5 format and all input skim matrices in OMX format
 
-The inputs to the NetworkLOS object are:
+The inputs to the ``NetworkLOS`` object are:
   - NetworkData.HDF5
     - TAZ table with a ZONE key and additional optional attributes
     - MAZ table with a ZONE key and a TAZ foreign key and additional optional attributes
@@ -30,9 +30,9 @@ A pre-processor script will create the NetworkData.HDF5 file by reading the vari
   - Zone_park.csv - TAZ table
 
 ## NetworkLOS Queries
-All NetworkLOS queries are vectorized, i.e. they take vector arguments and return vectors.
+All ``NetworkLOS`` queries are vectorized, i.e. they take vector arguments and return vectors.
 
-The ``skims`` query interface will be revised to support expressions such as:
+The ``NetworkLOS``  query interface will be revised to support expressions such as:
   - ``NetworkLOS.get("OTAZ","DTAZ","TIME")`` - given a vector of OTAZs and a vector of DTAZs return a vector of TAZ OD pair data
   - ``NetworkLOS.get("OMAZ","DMAZ","DISTANCE")`` - given a vector of OMAZs and a vector of DMAZs return a vector of MAZ OD pair data
   - ``NetworkLOS.get("OMAZ","DTAP","DISTANCE")`` - given a vector of OMAZs and a vector of DTAPs return a vector of MAZ to TAP data
