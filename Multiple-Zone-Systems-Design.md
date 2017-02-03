@@ -67,7 +67,7 @@ nLOS.get_maztappairs(DMAZ,TAP,"DISTANCE") +
 ## SANDAG specific
 The SANDAG specific files will be converted via a Python script into the formats expected by NetworkLOS as follows:
   - NetworkData.HDF5:
-    - bikeMgraLogsum.csv - MAZ to MAZ table
+    - bikeMgraLogsum.csv - MAZ to MAZ table (< 2mi)
     - walkMgraTapEquivMinutes.csv - MAZ to TAP table
     - walkMgraEquivMinutes.csv - MAZ to MAZ table
     - mgra_based_input2012.csv - MAZ table
@@ -75,4 +75,4 @@ The SANDAG specific files will be converted via a Python script into the formats
     - Tap_ptye.csv - TAP table
     - Zone_term.csv - TAZ table
     - Zone_park.csv - TAZ table
-  - bikeTazLogsum.csv - converted to a TAZ to TAZ OMX skim instead
+  - bikeTazLogsum.csv - converted to a TAZ to TAZ OMX skim instead ( > 2 mi)
