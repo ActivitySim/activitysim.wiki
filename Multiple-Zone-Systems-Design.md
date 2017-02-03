@@ -64,8 +64,8 @@ nLOS.get_maztappairs(DMAZ,TAP,"DISTANCE") +
 nLOS.get_maztappairs(DMAZ,TAP,"DISTANCE") + 
 ```
 
-## SANDAG specific
-The SANDAG specific files will be converted via a Python script into the formats expected by NetworkLOS as follows:
+## SANDAG Specific File Conversions
+The SANDAG input files will be converted via a Python script into the formats expected by NetworkLOS as follows:
   - NetworkData.HDF5:
     - bikeMgraLogsum.csv - MAZ to MAZ table (< 2mi)
     - walkMgraTapEquivMinutes.csv - MAZ to TAP table
