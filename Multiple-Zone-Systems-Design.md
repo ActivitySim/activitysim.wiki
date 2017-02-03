@@ -51,7 +51,8 @@ The transit virtual path builder (TVPB) selects the best tap pairs for a given O
   - BTAP attributes such as station quality
   - BTAP to ATAP attributes such as travel time
   - ATAP attributes such as station quality
-  - ATAP to DMAZ attributes such as distance
+  - ATAP to DMAZ attributes such as distance  
+
 For the prototype, the utility for selecting the best tap pair is simply:
 
 ```
