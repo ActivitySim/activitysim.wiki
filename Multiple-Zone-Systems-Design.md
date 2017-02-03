@@ -15,7 +15,7 @@ The inputs to the NetworkLOS object will be:
 | MAZ   | ZONE                  | TAZ            | MAZ data; additional optional attributes; nest within TAZs    |
 | TAP   | ZONE                  | MAZ            | TAP data; additional optional attributes; point within an MAZ |
 | MAZtoMAZ | (OMAZ, DMAZ, MODE) |                | MAZ to nearby MAZs data; additional optional attributes       | 
-| MAZtoTAP | (OMAZ, DTAP, MODE) |                | MAZ to nearby TAPs data; additional optional attributes       |
+| MAZtoTAP | (MAZ, TAP, MODE) |                | MAZ to nearby TAPs data; additional optional attributes       |
 
   - OMX skim matrix files
 
@@ -46,6 +46,18 @@ All NetworkLOS queries are vectorized, i.e. they take vector arguments and retur
 | Best TAP pairs for MAZ pairs | ``nLOS.get_tappairs_mazpairs(OMAZ,DMAZ,"BEST")`` | omaz vector, dmaz vector, "BEST" criteria | returns a tuple of tap pairs (boarding tap, alighting tap) for maz pairs |
 
 ## Transit Virtual Path Building
+The transit virtual path builder (TVPB) selects the best tap pairs for a given OMAZ and DMAZ given a user specified transit path utility that combines the following costs:
+  - OMAZ to BTAP attributes such as distance
+  - BTAP attributes such as station quality
+  - BTAP to ATAP attributes such as travel time
+  - ATAP attributes such as station quality
+  - ATAP to DMAZ attributes such as distance
+For the prototype, the utility for selecting the best tap pair is simply:
+
+```
+nLOS.get_maztappairs(OMAZ,TAP,"DISTANCE") + 
+nLOS.get_maztappairs(DMAZ,TAP,"DISTANCE") +
+
 
 ## SANDAG specific
 The SANDAG specific files will be converted via a Python script into the formats expected by NetworkLOS as follows:
