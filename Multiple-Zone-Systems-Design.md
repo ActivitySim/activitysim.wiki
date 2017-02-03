@@ -33,8 +33,8 @@ A pre-processor script will create the NetworkData.HDF5 file by reading the vari
 All NetworkLOS queries are vectorized, i.e. they take vector arguments and return vectors.
 
 The ``skims`` query interface will be revised to support expressions such as:
-  - ``NetworkLOS.get("OTAZ","DTAZ","TIME")`` - vector of TAZ OD pair data
-  - ``NetworkLOS.get("OMAZ","DMAZ","DISTANCE")`` - vector of MAZ OD pair data
-  - ``NetworkLOS.get("OMAZ","DTAP","DISTANCE")`` - vector of MAZ to TAP data
-  - ``NetworkLOS.get_best_transit_path("OMAZ","DMAZ","CHEAP")`` - vector of best (OTAP, DTAP) pairs data
+  - ``NetworkLOS.get("OTAZ","DTAZ","TIME")`` - given a vector of OTAZs and a vector of DTAZs return a vector of TAZ OD pair data
+  - ``NetworkLOS.get("OMAZ","DMAZ","DISTANCE")`` - given a vector of OMAZs and a vector of DMAZs return a vector of MAZ OD pair data
+  - ``NetworkLOS.get("OMAZ","DTAP","DISTANCE")`` - given a vector of OMAZs and a vector of DTAPs return a vector of MAZ to TAP data
+  - ``NetworkLOS.get_tap_pairs("OMAZ","DMAZ","BEST")`` - given a vector of OMAZs and a vector of DMAZs return a vector of best TAP pairs (OTAP, DTAP) data
   - @Ben - todo
