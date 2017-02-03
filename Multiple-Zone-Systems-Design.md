@@ -33,18 +33,18 @@ All NetworkLOS queries are vectorized, i.e. they take vector arguments and retur
 | Get TAZ for TAPs | ``nLOS.get_tap(TAP,"TAZ")`` | tap vector, "TAZ" attribute | returns a vector of TAZ for the TAP vector |
 | Get MAZ for TAPs | ``nLOS.get_tap(TAP,"MAZ")`` | tap vector, "MAZ" attribute | returns a vector of MAZ for the TAP vector |
 | Get TAZ for MAZs | ``nLOS.get_maz(MAZ,"TAZ")`` | maz vector, "TAZ" attribute | returns a vector of TAZ for the MAZ vector |
-| Get an optional attribute of TAPs | ``nLOS.get_tap(TAP,"CANPNR")`` | tap vector, "CANPNR" attribute | returns a vector of can park and ride for the TAP vector |
-| Get an optional attribute of MAZs | ``nLOS.get_maz(TAP,"HASTRANSIT")`` | maz vector, "HASTRANSIT" attribute | returns a vector of MAZ has transit access for the MAZ vector |
-| Get an optional attribute of TAZs | ``nLOS.get_taz(TAZ,"XXXXX")`` | taz vector, "XXXXX" attribute | returns a vector of XXXXX for the TAZ vector |
+| Get an optional attribute of TAPs | ``nLOS.get_tap(TAP, "CANPNR")`` | tap vector, "CANPNR" attribute | returns a vector of can park and ride for the TAP vector |
+| Get an optional attribute of MAZs | ``nLOS.get_maz(TAP, "HASTRANSIT")`` | maz vector, "HASTRANSIT" attribute | returns a vector of MAZ has transit access for the MAZ vector |
+| Get an optional attribute of TAZs | ``nLOS.get_taz(TAZ, "XXXXX")`` | taz vector, "XXXXX" attribute | returns a vector of XXXXX for the TAZ vector |
 | **OD data** | | | |
-| Travel time between TAZ pairs | ``nLOS.get_tazpairs(OTAZ,DTAZ,TIMEPERIOD,"TIME")`` | otaz vector, dtaz vector, time period vector, "TIME" measure | returns a vector of travel times for taz pairs |
-| Travel distance between MAZ pairs | ``nLOS.get_mazpairs(OMAZ,DMAZ,MODE,"DISTANCE")`` | omaz vector, dmaz vector, mode vector, "DISTANCE" measure | returns a vector of travel distances for maz pairs |
-| Travel distance between MAZ-TAP pairs | ``nLOS.get_maztappairs(OMAZ,DTAP,MODE,"DISTANCE")`` | omaz vector, dtap vector, mode vector, "DISTANCE" measure | returns a vector of travel distances for maz-tap pairs |
-| Travel times between TAP pairs | ``nLOS.get_tappairs(OTAP,DTAP,TIMEPERIOD, "TIME")`` | otap vector, dtap vector, time period vector, "TIME" measure | returns a vector of travel times for tap pairs |
+| Travel time between TAZ pairs | ``nLOS.get_tazpairs(OTAZ,DTAZ, TIMEPERIOD,"TIME")`` | otaz vector, dtaz vector, time period vector, "TIME" measure | returns a vector of travel times for taz pairs |
+| Travel distance between MAZ pairs | ``nLOS.get_mazpairs(OMAZ,DMAZ, MODE,"DISTANCE")`` | omaz vector, dmaz vector, mode vector, "DISTANCE" measure | returns a vector of travel distances for maz pairs |
+| Travel distance between MAZ-TAP pairs | ``nLOS.get_maztappairs(OMAZ,DTAP, MODE,"DISTANCE")`` | omaz vector, dtap vector, mode vector, "DISTANCE" measure | returns a vector of travel distances for maz-tap pairs |
+| Travel times between TAP pairs | ``nLOS.get_tappairs(OTAP,DTAP, TIMEPERIOD, "TIME")`` | otap vector, dtap vector, time period vector, "TIME" measure | returns a vector of travel times for tap pairs |
 | **Ragged Arrays** | | | |
-| Nearby TAPs for MAZs | ``nLOS.get_taps_mazs(OMAZ,"DISTANCE")`` | omaz vector, optional "DISTANCE" measure | returns a table of (maz, tap, distance) for all mazs to all nearby taps; should be sorted by distance if desired |
+| Nearby TAPs for MAZs | ``nLOS.get_taps_mazs(OMAZ, "DISTANCE")`` | omaz vector, optional "DISTANCE" measure | returns a table of (maz, tap, distance) for all mazs to all nearby taps; should be sorted by distance if desired |
 | [**Transit Virtual Path Building**](#transit-virtual-path-building)   | | | |
-| Best TAP pairs for MAZ pairs | ``nLOS.get_tappairs_mazpairs(OMAZ,DMAZ,TIMEPERIOD,"BEST")`` | omaz vector, dmaz vector, time period vector, "BEST" criteria | returns a tuple of tap pairs (boarding tap, alighting tap) for maz pairs |
+| Best TAP pairs for MAZ pairs | ``nLOS.get_tappairs_mazpairs(OMAZ,DMAZ, TIMEPERIOD,"BEST")`` | omaz vector, dmaz vector, time period vector, "BEST" criteria | returns a tuple of tap pairs (boarding tap, alighting tap) for maz pairs |
 
 ## Transit Virtual Path Building
 The transit virtual path builder (TVPB) selects the best tap pairs for a given OMAZ and DMAZ given a user specified transit path utility that combines the following costs:
