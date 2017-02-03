@@ -11,9 +11,9 @@ The inputs to the NetworkLOS object will be:
 
 | Table | Primary Key(s)        | Foreign Key(s) | Notes                          |
 |-------|-----------------------|----------------| ------------------------------ |
-| TAZ   | ZONE                  |                | TAZ data; additional optional attributes |
-| MAZ   | ZONE                  | TAZ            | MAZ data; additional optional attributes; nest within TAZs    |
-| TAP   | ZONE                  | MAZ            | TAP data; additional optional attributes; point within an MAZ |
+| TAZ   | TAZ                  |                | TAZ data; additional optional attributes |
+| MAZ   | MAZ                  | TAZ            | MAZ data; additional optional attributes; nest within TAZs    |
+| TAP   | TAP                  | MAZ            | TAP data; additional optional attributes; point within an MAZ |
 | MAZtoMAZ | (OMAZ, DMAZ, MODE) |                | MAZ to nearby MAZs data; additional optional attributes       | 
 | MAZtoTAP | (MAZ, TAP, MODE) |                | MAZ to nearby TAPs data; additional optional attributes       |
 
