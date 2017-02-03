@@ -67,11 +67,11 @@ dmaz_atap_table = nLOS.get_taps_mazs(DMAZ)
 omaz_btap_atap_dmaz_table = ...
 
 # Step 4 - get data for each path leg
-omaz_btap_atap_dmaz_table.omaz_btap_cost = nLOS.get_maztappairs(OMAZ,BTAP,MODE,"DISTANCE")
+omaz_btap_atap_dmaz_table.omaz_btap_cost = nLOS.get_maztappairs(OMAZ,BTAP, MODE,"DISTANCE")
 omaz_btap_atap_dmaz_table.btap_cost = nLOS.get_tap(BTAP,"QUALITY")
-omaz_btap_atap_dmaz_table.btap_atap_cost = nLOS.get_tappairs(BTAP,ATAP,TIMEPERIOD,"TIME")
+omaz_btap_atap_dmaz_table.btap_atap_cost = nLOS.get_tappairs(BTAP,ATAP, TIMEPERIOD,"TIME")
 omaz_btap_atap_dmaz_table.atap_cost = nLOS.get_tap(ATAP,"QUALITY")
-omaz_btap_atap_dmaz_table.dmaz_atap_cost = nLOS.get_maztappairs(DMAZ,ATAP,MODE,"DISTANCE")
+omaz_btap_atap_dmaz_table.dmaz_atap_cost = nLOS.get_maztappairs(DMAZ,ATAP, MODE,"DISTANCE")
 
 # Step 5 - calculate utility 
 omaz_btap_atap_dmaz_table.totalcost = omaz_btap_cost + btap_cost + 
