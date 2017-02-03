@@ -42,7 +42,7 @@ All NetworkLOS queries are vectorized, i.e. they take vector arguments and retur
 | Travel distance between MAZ-TAP pairs | ``nLOS.get_maztappairs(OMAZ,DTAP,"DISTANCE")`` | omaz vector, dtap vector, "DISTANCE" measure | returns a vector of travel distances for maz-tap pairs |
 | Travel times between TAP pairs | ``nLOS.get_tappairs(OTAP,DTAP,"TIME")`` | otap vector, dtap vector, "TIME" measure | returns a vector of travel times for tap pairs |
 | **Ragged Arrays** | | | |
-| Nearby TAPs for MAZs | ``nLOS.get_taps_mazs(OMAZ,"DISTANCE")`` | omaz vector, "DISTANCE" measure | returns a tuple of (maz, tap, distance) for all mazs to all nearby taps; should be sorted by distance |
+| Nearby TAPs for MAZs | ``nLOS.get_taps_mazs(OMAZ,"DISTANCE")`` | omaz vector, optional "DISTANCE" measure | returns a tuple of (maz, tap, distance) for all mazs to all nearby taps; should be sorted by distance if desired |
 | [**Transit Virtual Path Building**](#transit-virtual-path-building)   | | | |
 | Best TAP pairs for MAZ pairs | ``nLOS.get_tappairs_mazpairs(OMAZ,DMAZ,"BEST")`` | omaz vector, dmaz vector, "BEST" criteria | returns a tuple of tap pairs (boarding tap, alighting tap) for maz pairs |
 
@@ -54,14 +54,32 @@ The transit virtual path builder (TVPB) selects the best tap pairs for a given O
   - ATAP attributes such as station quality
   - ATAP to DMAZ attributes such as distance  
 
-For the prototype, the utility for selecting the best tap pair is simply:
+For the prototype, a simply vectorized algorithm for selecting the best tap pair is as follows:
 
 ```
-nLOS.get_maztappairs(OMAZ,TAP,"DISTANCE") + 
-nLOS.get_maztappairs(DMAZ,TAP,"DISTANCE") + 
-nLOS.get_maztappairs(DMAZ,TAP,"DISTANCE") + 
-nLOS.get_maztappairs(DMAZ,TAP,"DISTANCE") + 
-nLOS.get_maztappairs(DMAZ,TAP,"DISTANCE") + 
+# Step 1 - get nearby boarding TAPs
+omaz_btap_table = nLOS.get_taps_mazs(OMAZ)
+
+# Step 2 - get nearby alighting TAPs
+dmaz_atap_table = nLOS.get_taps_mazs(DMAZ)
+
+# Step 3 - merge into one table with all boarding and alighting combinations
+omaz_btap_atap_dmaz_table = ...
+
+# Step 4 - get data for each path leg
+omaz_btap_atap_dmaz_table.omaz_btap_cost = nLOS.get_maztappairs(OMAZ,BTAP,"DISTANCE")
+omaz_btap_atap_dmaz_table.btap_cost = nLOS.get_tap(BTAP,"QUALITY")
+omaz_btap_atap_dmaz_table.btap_atap_cost = nLOS.get_tappairs(BTAP,ATAP,"TIME")
+omaz_btap_atap_dmaz_table.atap_cost = nLOS.get_tap(ATAP,"QUALITY")
+omaz_btap_atap_dmaz_table.dmaz_atap_cost = nLOS.get_maztappairs(DMAZ,ATAP,"DISTANCE")
+
+# Step 5 - calculate utility 
+omaz_btap_atap_dmaz_table.totalcost = omaz_btap_cost + btap_cost + btap_atap_cost + atap_cost + dmaz_atap_cost
+
+# Step 5 - select best
+gb = omaz_btap_atap_dmaz_table.grouby(omaz,mdaz)
+gb.minimum(totalcost)
+
 ```
 
 ## SANDAG Specific File Conversions
