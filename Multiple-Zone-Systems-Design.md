@@ -21,8 +21,8 @@ The inputs to the NetworkLOS object will be:
 
 | Files | Primary Key(s)           | Foreign Key(s) | Notes                                 |
 |-------|--------------------------|----------------| ------------------------------------- |
-| *     | (OTAZ, DTAZ, TIMEPERIOD) |                | multiple TAZ to TAZ skim matrix files |
-| *     | (OTAP, DTAP, TIMEPERIOD) |                | multiple TAP to TAP skim matrix files |
+| *     | (OTAZ, DTAZ, TIMEPERIOD) |                | multiple TAZ to TAZ skims per file and multiple files possible |
+| *     | (OTAP, DTAP, TIMEPERIOD) |                | multiple TAP to TAP skims per file and multiple files possible |
 
 ## NetworkLOS Queries
 All NetworkLOS queries are vectorized, i.e. they take vector arguments and return vectors.  The NetworkLOS query interface will be revised to support expressions such as:
