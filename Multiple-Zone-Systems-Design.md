@@ -40,6 +40,7 @@ All NetworkLOS queries are vectorized, i.e. they take vector arguments and retur
 | Travel time between TAZ pairs | ``nLOS.get_tazpairs(OTAZ,DTAZ,TIMEPERIOD,"TIME")`` | otaz vector, dtaz vector, timeperiod vector, "TIME" measure | returns a vector of travel times for taz pairs |
 | Travel distance between MAZ pairs | ``nLOS.get_mazpairs(OMAZ,DMAZ,"DISTANCE")`` | omaz vector, dmaz vector, "DISTANCE" measure | returns a vector of travel distances for maz pairs |
 | Travel distance between MAZ-TAP pairs | ``nLOS.get_maztappairs(OMAZ,DTAP,"DISTANCE")`` | omaz vector, dtap vector, "DISTANCE" measure | returns a vector of travel distances for maz-tap pairs |
+| Travel times between TAP pairs | ``nLOS.get_tappairs(OTAP,DTAP,"TIME")`` | otap vector, dtap vector, "TIME" measure | returns a vector of travel times for tap pairs |
 | **Ragged Arrays** | | | |
 | Nearby TAPs for MAZs | ``nLOS.get_taps_mazs(OMAZ,"DISTANCE")`` | omaz vector, "DISTANCE" measure | returns a tuple of (maz, tap, distance) for all mazs to all nearby taps; should be sorted by distance |
 | [**Transit Virtual Path Building**](#transit-virtual-path-building)   | | | |
@@ -57,7 +58,10 @@ For the prototype, the utility for selecting the best tap pair is simply:
 
 ```
 nLOS.get_maztappairs(OMAZ,TAP,"DISTANCE") + 
-nLOS.get_maztappairs(DMAZ,TAP,"DISTANCE") +
+nLOS.get_maztappairs(DMAZ,TAP,"DISTANCE") + 
+nLOS.get_maztappairs(DMAZ,TAP,"DISTANCE") + 
+nLOS.get_maztappairs(DMAZ,TAP,"DISTANCE") + 
+nLOS.get_maztappairs(DMAZ,TAP,"DISTANCE") + 
 ```
 
 ## SANDAG specific
