@@ -14,8 +14,8 @@ The inputs to the NetworkLOS object are:
     - MAZ to nearby TAPs network LOS table with (OMAZ, DTAP, MODE) key and additional optional attributes
 
   - OMX skim matrix files
-    - multiple TAZ to TAZ skim matrix files with (OTAZ, DTAZ) key
-    - multiple TAP to TAP skim matrix files with (OTAP, DTAP) key
+    - multiple TAZ to TAZ skim matrix files with (OTAZ, DTAZ, TIMEPERIOD) key
+    - multiple TAP to TAP skim matrix files with (OTAP, DTAP, TIMEPERIOD) key
 
 ## SANDAG specific
 A pre-processor script will create the NetworkData.HDF5 file by reading the various SANDAG specific files as follows:
