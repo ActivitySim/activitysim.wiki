@@ -30,6 +30,9 @@ All NetworkLOS queries are vectorized, i.e. they take vector arguments and retur
 | Query                      | Example                                          | Arguments          | Notes       |
 | ---------------------------|--------------------------------------------------|--------------------| ----------- |
 | **Attributes**                 | | | |
+| Get TAZ for TAPs | ``nLOS.get_tap(TAP,"TAZ")`` | tap vector, "TAZ" attribute | returns a vector of TAZ for the TAP vector |
+| Get MAZ for TAPs | ``nLOS.get_tap(TAP,"MAZ")`` | tap vector, "MAZ" attribute | returns a vector of MAZ for the TAP vector |
+| Get TAZ for MAZs | ``nLOS.get_maz(MAZ,"TAZ")`` | maz vector, "TAZ" attribute | returns a vector of TAZ for the MAZ vector |
 | Can park and ride at TAPs | ``nLOS.get_tap(TAP,"CANPNR")`` | tap vector, "CANPNR" attribute | returns a vector of can park and ride for the TAP vector |
 | MAZ has transit access | ``nLOS.get_maz(TAP,"HASTRANSIT")`` | maz vector, "HASTRANSIT" attribute | returns a vector of MAZ has transit access for the MAZ vector |
 | TAZ attribute | ``nLOS.get_taz(TAZ,"XXXXX")`` | taz vector, "XXXXX" attribute | returns a vector of XXXXX for the TAZ vector |
