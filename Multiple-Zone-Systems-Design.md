@@ -47,23 +47,23 @@ All NetworkLOS queries are vectorized, i.e. they take vector arguments and retur
 | Best TAP pairs for MAZ pairs | ``nLOS.get_tappairs_mazpairs(OMAZ,DMAZ, TIMEPERIOD,"BEST")`` | omaz vector, dmaz vector, time period vector, "BEST" criteria | returns a tuple of tap pairs (boarding tap, alighting tap) for maz pairs |
 
 ## Transit Virtual Path Building
-The transit virtual path builder (TVPB) selects the best tap pairs for a given OMAZ and DMAZ given a user specified transit path utility that combines the following costs:
-  - OMAZ to BTAP attributes such as travel time
-  - BTAP attributes such as station quality (in the form of equivalent minutes)
-  - BTAP to ATAP attributes such as travel time
-  - ATAP attributes such as station quality (in the form of equivalent minutes)
-  - ATAP to DMAZ attributes such as travel time
+The transit virtual path builder (TVPB) selects the best tap pairs for a given OMAZ and DMAZ given a user specified transit path utility that combines five elements:
+  - OMAZ to BTAP attributes (such as travel time)
+  - BTAP attributes (such as station quality (in the form of equivalent minutes))
+  - BTAP to ATAP attributes (such as travel time)
+  - ATAP attributes (such as station quality (in the form of equivalent minutes))
+  - ATAP to DMAZ attributes (such as travel time)
 
-For the prototype, a simply vectorized algorithm for selecting the best tap pair looks something like:
+For the prototype, a simple vectorized algorithm for selecting the best tap pair might look something like:
 
 ```
-# Step 1 - get nearby boarding TAPs
+# Step 1 - get nearby boarding TAPs to origin
 omaz_btap_table = nLOS.get_taps_mazs(OMAZ)
 
-# Step 2 - get nearby alighting TAPs
+# Step 2 - get nearby alighting TAPs to destination
 dmaz_atap_table = nLOS.get_taps_mazs(DMAZ)
 
-# Step 3 - merge into one table with all boarding and alighting combinations
+# Step 3 - merge into one big pandas table with all boarding and alighting combinations
 omaz_btap_atap_dmaz_table = ...
 
 # Step 4 - get data for each path leg
@@ -73,7 +73,7 @@ omaz_btap_atap_dmaz_table.btap_atap_cost = nLOS.get_tappairs(BTAP,ATAP,TIME,"TIM
 omaz_btap_atap_dmaz_table.atap_cost = nLOS.get_tap(ATAP,"QUALITY")
 omaz_btap_atap_dmaz_table.dmaz_atap_cost = nLOS.get_maztappairs(DMAZ,ATAP,MODE,"TIME")
 
-# Step 5 - calculate utility 
+# Step 5 - calculate total utility 
 omaz_btap_atap_dmaz_table.totalcost = omaz_btap_cost + btap_cost + 
   btap_atap_cost + atap_cost + dmaz_atap_cost
 
