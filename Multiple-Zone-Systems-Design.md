@@ -37,7 +37,7 @@ All NetworkLOS queries are vectorized, i.e. they take vector arguments and retur
 | MAZ has transit access | ``nLOS.get_maz(TAP,"HASTRANSIT")`` | maz vector, "HASTRANSIT" attribute | returns a vector of MAZ has transit access for the MAZ vector |
 | TAZ attribute | ``nLOS.get_taz(TAZ,"XXXXX")`` | taz vector, "XXXXX" attribute | returns a vector of XXXXX for the TAZ vector |
 | **OD data** | | | |
-| Travel time between TAZ pairs | ``nLOS.get_tazpairs(OTAZ,DTAZ,"TIME")`` | otaz vector, dtaz vector, "TIME" measure | returns a vector of travel times for taz pairs |
+| Travel time between TAZ pairs | ``nLOS.get_tazpairs(OTAZ,DTAZ,{"TIME","TIMEPERIOD"})`` | otaz vector, dtaz vector, "TIME" measure | returns a vector of travel times for taz pairs |
 | Travel distance between MAZ pairs | ``nLOS.get_mazpairs(OMAZ,DMAZ,"DISTANCE")`` | omaz vector, dmaz vector, "DISTANCE" measure | returns a vector of travel distances for maz pairs |
 | Travel distance between MAZ-TAP pairs | ``nLOS.get_maztappairs(OMAZ,DTAP,"DISTANCE")`` | omaz vector, dtap vector, "DISTANCE" measure | returns a vector of travel distances for maz-tap pairs |
 | **Ragged Arrays** | | | |
