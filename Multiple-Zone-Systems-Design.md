@@ -77,9 +77,10 @@ omaz_btap_atap_dmaz_table.dmaz_atap_cost = nLOS.get_maztappairs(DMAZ,ATAP,"DISTA
 omaz_btap_atap_dmaz_table.totalcost = omaz_btap_cost + btap_cost + btap_atap_cost + atap_cost + dmaz_atap_cost
 
 # Step 5 - select best
-gb = omaz_btap_atap_dmaz_table.grouby(omaz,mdaz)
-gb.minimum(totalcost)
+grouped = omaz_btap_atap_dmaz_table.grouby([omaz,mdaz])
+grouped['totalcost'].idxmin()
 
+#Step 6 - get best btap and atap for each MAZ pair
 ```
 
 ## SANDAG Specific File Conversions
