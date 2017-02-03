@@ -1,40 +1,48 @@
 ## Overview
 
-The SANDAG CT-RAMP model has three zone systems: MAZs, TAZs, and TAPs.  The Current ActivitySim ``skims`` object supports TAZ to TAZ skims.  In order to support multiple zone systems, the ``skims`` object needs to be something more like a ``NetworkLOS`` object.
+The SANDAG CT-RAMP model has three zone systems: MAZs, TAZs, and TAPs.  ActivitySim currently supports only one zone system.  In addition, the ``skims`` object supports only TAZ to TAZ skims.  In order to support multiple zone systems, the skims object will be re-imagined as something more like a ``NetworkLOS`` object.  The NetworkLOS object will allow the user to read multiple types of network level-of-service data and then query it in vectorized form.  
 
 ## Input Data
-All input tables will be in HDF5 format and all input skim matrices in OMX format
+NetworkLOS will support two types of inputs: pandas DataFrames in an HDF5 file and skim matrices in an OMX file.
 
-The inputs to the ``NetworkLOS`` object are:
+The inputs to the NetworkLOS object will be:
+
   - NetworkData.HDF5
-    - TAZ table with a ZONE key and additional optional attributes
-    - MAZ table with a ZONE key and a TAZ foreign key and additional optional attributes
-    - TAP table with a ZONE key and a MAZ foreign key and additional optional attributes
-    - MAZ to nearby MAZs network LOS table with (OMAZ, DMAZ, MODE) key and additional optional attributes
-    - MAZ to nearby TAPs network LOS table with (OMAZ, DTAP, MODE) key and additional optional attributes
+
+| Table | Primary Key(s)        | Foreign Key(s) | Notes                          |
+|-------|-----------------------|----------------| ------------------------------ |
+| TAZ   | ZONE                  |                | TAZ data; additional optional attributes |
+| MAZ   | ZONE                  | TAZ            | MAZ data; additional optional attributes; nest within TAZs    |
+| TAP   | ZONE                  | MAZ            | TAP data; additional optional attributes; point within an MAZ |
+| MAZtoMAZ | (OMAZ, DMAZ, MODE) |                | MAZ to nearby MAZs data; additional optional attributes       | 
+| MAZtoTAP | (OMAZ, DTAP, MODE) |                | MAZ to nearby TAPs data; additional optional attributes       |
 
   - OMX skim matrix files
-    - multiple TAZ to TAZ skim matrix files with (OTAZ, DTAZ, TIMEPERIOD) key
-    - multiple TAP to TAP skim matrix files with (OTAP, DTAP, TIMEPERIOD) key
 
-## SANDAG specific
-A pre-processor script will create the NetworkData.HDF5 file by reading the various SANDAG specific files as follows:
-  - bikeTazLogsum.csv - convert to TAZ to TAZ OMX skim
-  - bikeMgraLogsum.csv - MAZ to MAZ table
-  - walkMgraTapEquivMinutes.csv - MAZ to TAP table
-  - walkMgraEquivMinutes.csv - MAZ to MAZ table
-  - mgra_based_input2012.csv - MAZ table
-  - Accessam.csv - convert from TAZ to TAP to MAZ to TAP table
-  - Tap_ptye.csv - TAP table
-  - Zone_term.csv - TAZ table
-  - Zone_park.csv - TAZ table
+| Files | Primary Key(s)           | Foreign Key(s) | Notes                                 |
+|-------|--------------------------|----------------| ------------------------------------- |
+| *     | (OTAZ, DTAZ, TIMEPERIOD) |                | multiple TAZ to TAZ skim matrix files |
+| *     | (OTAP, DTAP, TIMEPERIOD) |                | multiple TAP to TAP skim matrix files |
 
 ## NetworkLOS Queries
-All ``NetworkLOS`` queries are vectorized, i.e. they take vector arguments and return vectors.
+All NetworkLOS queries are vectorized, i.e. they take vector arguments and return vectors.  The NetworkLOS query interface will be revised to support expressions such as:
 
-The ``NetworkLOS``  query interface will be revised to support expressions such as:
-  - ``NetworkLOS.get("OTAZ","DTAZ","TIME")`` - given a vector of OTAZs and a vector of DTAZs return a vector of TAZ OD pair data
-  - ``NetworkLOS.get("OMAZ","DMAZ","DISTANCE")`` - given a vector of OMAZs and a vector of DMAZs return a vector of MAZ OD pair data
-  - ``NetworkLOS.get("OMAZ","DTAP","DISTANCE")`` - given a vector of OMAZs and a vector of DTAPs return a vector of MAZ to TAP data
-  - ``NetworkLOS.get_tap_pairs("OMAZ","DMAZ","BEST")`` - given a vector of OMAZs and a vector of DMAZs return a vector of best TAP pairs (OTAP, DTAP) data
-  - @Ben - todo
+| Query                      | Example                                          | Arguments          | Notes       |
+| ---------------------------|--------------------------------------------------|--------------------| ----------- |
+| Travel time between TAZ pairs | ``NetworkLOS.get_tazpairs(OTAZ,DTAZ,"TIME")`` | otaz vector, dtaz vector, "TIME" measure | returns a vector of travel times for taz pairs |
+| Travel distance between MAZ pairs | ``NetworkLOS.get_mazpairs(OMAZ,DMAZ,"DISTANCE")`` | omaz vector, dmaz vector, "DISTANCE" measure | returns a vector of travel distances for maz pairs |
+| Travel distance between MAZ-TAP pairs | ``NetworkLOS.get_maztappairs(OMAZ,DTAP,"DISTANCE")`` | omaz vector, dtap vector, "DISTANCE" measure | returns a vector of travel distances for maz-tap pairs |
+| Best TAP pairs for MAZ pairs | ``NetworkLOS.get_tappairs_mazpairs(OMAZ,DMAZ,"BEST")`` | omaz vector, dmaz vector, "BEST" criteria | returns a tuple of tap pairs (boarding tap, alighting tap) for maz pairs |
+
+## SANDAG specific
+The SANDAG specific files will be converted via a Python script into the formats expected by NetworkLOS as follows:
+  - NetworkData.HDF5:
+    - bikeMgraLogsum.csv - MAZ to MAZ table
+    - walkMgraTapEquivMinutes.csv - MAZ to TAP table
+    - walkMgraEquivMinutes.csv - MAZ to MAZ table
+    - mgra_based_input2012.csv - MAZ table
+    - Accessam.csv - convert from TAZ to TAP to MAZ to TAP table
+    - Tap_ptye.csv - TAP table
+    - Zone_term.csv - TAZ table
+    - Zone_park.csv - TAZ table
+  - bikeTazLogsum.csv - converted to a TAZ to TAZ OMX skim instead
