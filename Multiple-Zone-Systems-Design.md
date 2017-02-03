@@ -33,6 +33,9 @@ All NetworkLOS queries are vectorized, i.e. they take vector arguments and retur
 | Travel distance between MAZ pairs | ``NetworkLOS.get_mazpairs(OMAZ,DMAZ,"DISTANCE")`` | omaz vector, dmaz vector, "DISTANCE" measure | returns a vector of travel distances for maz pairs |
 | Travel distance between MAZ-TAP pairs | ``NetworkLOS.get_maztappairs(OMAZ,DTAP,"DISTANCE")`` | omaz vector, dtap vector, "DISTANCE" measure | returns a vector of travel distances for maz-tap pairs |
 | Best TAP pairs for MAZ pairs | ``NetworkLOS.get_tappairs_mazpairs(OMAZ,DMAZ,"BEST")`` | omaz vector, dmaz vector, "BEST" criteria | returns a tuple of tap pairs (boarding tap, alighting tap) for maz pairs |
+| Can park and ride at TAPs | ``NetworkLOS.get_tap(TAP,"CANPNR")`` | tap vector, "CANPNR" attribute | returns a vector of can park and ride for the TAP vector |
+| MAZ has transit access | ``NetworkLOS.get_maz(TAP,"HASTRANSIT")`` | maz vector, "HASTRANSIT" attribute | returns a vector of MAZ has transit access for the MAZ vector |
+| TAZ attribute | ``NetworkLOS.get_taz(TAZ,"XXXXX")`` | taz vector, "XXXXX" attribute | returns a vector of XXXXX for the TAZ vector |
 
 ## SANDAG specific
 The SANDAG specific files will be converted via a Python script into the formats expected by NetworkLOS as follows:
