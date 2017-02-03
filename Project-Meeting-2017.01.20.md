@@ -11,7 +11,7 @@
 
 **Follow Up**
  - ( Wu ) Exported OMX using GISDK script  
- - ( Wu ) GISDK script [here](Multiple-Zone-Systems-Design)
+ - ( Wu ) GISDK script [example](Multiple-Zone-Systems-Design)
 
 # Basic Design
   - Current ActivitySim skims object will become a NetworkLOS object
