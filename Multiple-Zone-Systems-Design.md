@@ -48,11 +48,11 @@ All NetworkLOS queries are vectorized, i.e. they take vector arguments and retur
 
 ## Transit Virtual Path Building
 The transit virtual path builder (TVPB) selects the best tap pairs for a given OMAZ and DMAZ given a user specified transit path utility that combines the following costs:
-  - OMAZ to BTAP attributes such as distance
-  - BTAP attributes such as station quality
+  - OMAZ to BTAP attributes such as travel time
+  - BTAP attributes such as station quality (in the form of equivalent minutes)
   - BTAP to ATAP attributes such as travel time
-  - ATAP attributes such as station quality
-  - ATAP to DMAZ attributes such as distance  
+  - ATAP attributes such as station quality (in the form of equivalent minutes)
+  - ATAP to DMAZ attributes such as travel time
 
 For the prototype, a simply vectorized algorithm for selecting the best tap pair looks something like:
 
@@ -67,11 +67,11 @@ dmaz_atap_table = nLOS.get_taps_mazs(DMAZ)
 omaz_btap_atap_dmaz_table = ...
 
 # Step 4 - get data for each path leg
-omaz_btap_atap_dmaz_table.omaz_btap_cost = nLOS.get_maztappairs(OMAZ,BTAP, MODE,"DISTANCE")
+omaz_btap_atap_dmaz_table.omaz_btap_cost = nLOS.get_maztappairs(OMAZ,BTAP,MODE,"TIME")
 omaz_btap_atap_dmaz_table.btap_cost = nLOS.get_tap(BTAP,"QUALITY")
-omaz_btap_atap_dmaz_table.btap_atap_cost = nLOS.get_tappairs(BTAP,ATAP, TIMEPERIOD,"TIME")
+omaz_btap_atap_dmaz_table.btap_atap_cost = nLOS.get_tappairs(BTAP,ATAP,TIME,"TIME")
 omaz_btap_atap_dmaz_table.atap_cost = nLOS.get_tap(ATAP,"QUALITY")
-omaz_btap_atap_dmaz_table.dmaz_atap_cost = nLOS.get_maztappairs(DMAZ,ATAP, MODE,"DISTANCE")
+omaz_btap_atap_dmaz_table.dmaz_atap_cost = nLOS.get_maztappairs(DMAZ,ATAP,MODE,"TIME")
 
 # Step 5 - calculate utility 
 omaz_btap_atap_dmaz_table.totalcost = omaz_btap_cost + btap_cost + 
