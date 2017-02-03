@@ -54,7 +54,7 @@ The transit virtual path builder (TVPB) selects the best tap pairs for a given O
   - ATAP attributes such as station quality
   - ATAP to DMAZ attributes such as distance  
 
-For the prototype, a simply vectorized algorithm for selecting the best tap pair is as follows:
+For the prototype, a simply vectorized algorithm for selecting the best tap pair looks something like:
 
 ```
 # Step 1 - get nearby boarding TAPs
@@ -74,13 +74,14 @@ omaz_btap_atap_dmaz_table.atap_cost = nLOS.get_tap(ATAP,"QUALITY")
 omaz_btap_atap_dmaz_table.dmaz_atap_cost = nLOS.get_maztappairs(DMAZ,ATAP,"DISTANCE")
 
 # Step 5 - calculate utility 
-omaz_btap_atap_dmaz_table.totalcost = omaz_btap_cost + btap_cost + btap_atap_cost + atap_cost + dmaz_atap_cost
+omaz_btap_atap_dmaz_table.totalcost = omaz_btap_cost + btap_cost + 
+  btap_atap_cost + atap_cost + dmaz_atap_cost
 
-# Step 5 - select best
+# Step 6 - select best
 grouped = omaz_btap_atap_dmaz_table.grouby([omaz,mdaz])
 grouped['totalcost'].idxmin()
 
-#Step 6 - get best btap and atap for each MAZ pair
+#Step 7 - get best btap and atap for each MAZ pair
 ```
 
 ## SANDAG Specific File Conversions
