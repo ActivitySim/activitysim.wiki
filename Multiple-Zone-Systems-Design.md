@@ -11,9 +11,9 @@ The inputs to the NetworkLOS object will be:
 
 | Table | Primary Key(s)        | Foreign Key(s) | Notes                          |
 |-------|-----------------------|----------------| ------------------------------ |
-| TAZ   | TAZ                  |                | TAZ data; additional optional attributes |
-| MAZ   | MAZ                  | TAZ            | MAZ data; additional optional attributes; nest within TAZs    |
-| TAP   | TAP                  | MAZ            | TAP data; additional optional attributes; point within an MAZ |
+| TAZ   | TAZ                  |                | All TAZs with additional optional attributes |
+| MAZ   | MAZ                  | TAZ            | All MAZs with additional optional attributes; nest within TAZs    |
+| TAP   | TAP                  | MAZ            | All TAPs with additional optional attributes; point within an MAZ |
 | MAZtoMAZ | (OMAZ, DMAZ, MODE) |                | MAZ to nearby MAZs data; additional optional attributes       | 
 | MAZtoTAP | (MAZ, TAP, MODE) |                | MAZ to nearby TAPs data; additional optional attributes       |
 
@@ -95,3 +95,4 @@ The SANDAG input files will be converted via a Python script into the formats ex
     - Zone_park.csv -> TAZ
   - bikelogsum.omx: 
     - bikeTazLogsum.csv (bike logsums for OD pairs > 2 mi)  -> TAZ to TAZ OMX matrix
+A TAZ and TAP skim are read in in order to get all TAZs and TAPs for the writing TAZ and TAP data.
