@@ -83,7 +83,7 @@ grouped['totalcost'].idxmin()
 ```
 
 ## SANDAG Specific File Conversions
-The SANDAG input files will be converted via a Python script into the formats expected by NetworkLOS as follows:
+The SANDAG input files are converted via [this Python script](https://github.com/UDST/activitysim/blob/master/scripts/SandagNetworkLOS.py) into the formats expected by NetworkLOS as follows:
   - NetworkData.HDF5:
     - bikeMgraLogsum.csv (bike logsums for OD pairs < 2mi) -> MAZtoMAZ 
     - walkMgraTapEquivMinutes.csv -> MAZtoTAP
