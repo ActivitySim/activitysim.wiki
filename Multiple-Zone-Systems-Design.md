@@ -85,12 +85,12 @@ grouped['totalcost'].idxmin()
 ## SANDAG Specific File Conversions
 The SANDAG input files will be converted via a Python script into the formats expected by NetworkLOS as follows:
   - NetworkData.HDF5:
-    - bikeMgraLogsum.csv - MAZ to MAZ table (bike logsums for OD pairs < 2mi)
-    - walkMgraTapEquivMinutes.csv - MAZ to TAP table
-    - walkMgraEquivMinutes.csv - MAZ to MAZ table
-    - mgra_based_input2012.csv - MAZ table
-    - Accessam.csv - convert from TAZ to TAP to MAZ to TAP table
-    - Tap_ptye.csv - TAP table
-    - Zone_term.csv - TAZ table
-    - Zone_park.csv - TAZ table
-  - bikeTazLogsum.csv - converted to a TAZ to TAZ OMX skim instead (bike logsums for OD pairs > 2 mi)
+    - bikeMgraLogsum.csv (bike logsums for OD pairs < 2mi) -> MAZtoMAZ 
+    - walkMgraTapEquivMinutes.csv -> MAZtoTAP
+    - walkMgraEquivMinutes.csv -> MAZtoMAZ
+    - mgra_based_input2012.csv -> MAZ
+    - Accessam.csv -> MAZtoTAP
+    - Tap_ptye.csv -> TAP
+    - Zone_term.csv -> TAZ
+    - Zone_park.csv -> TAZ
+  - bikeTazLogsum.csv (bike logsums for OD pairs > 2 mi) -> TAZ to TAZ OMX skim
