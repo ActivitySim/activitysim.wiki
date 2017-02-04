@@ -93,4 +93,5 @@ The SANDAG input files will be converted via a Python script into the formats ex
     - Tap_ptye.csv -> TAP
     - Zone_term.csv -> TAZ
     - Zone_park.csv -> TAZ
-  - bikelogsum.omx: bikeTazLogsum.csv (bike logsums for OD pairs > 2 mi)
+  - bikelogsum.omx: 
+    - bikeTazLogsum.csv (bike logsums for OD pairs > 2 mi)  -> TAZ to TAZ OMX matrix
