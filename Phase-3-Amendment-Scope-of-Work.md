@@ -65,22 +65,7 @@ The joint tour destination models are similar to the other partially implemented
 
 [top](#table-of-contents)
 
-###Task 4: Fix Random Number Sequences 
-The goal of this task is to add the ability to fix random number sequences during the model run in order to replicate results under various setups.  Some example setups include: a) restarting the model run in the middle of the run and getting the same results as before, b) running the same household under different sampling plans and getting the same results (assuming there is no interaction between households, i.e. shadow pricing), and c) helping to ensure stable results across alternative network scenarios so that differences in results are due primarily to changes in inputs and not random number sequencing.  MTC travel model one has a separate random number generator object for each household and then generates random numbers in sequence from the start of the run.  The model also has some additional functionality to keep track of numbers drawn before and after each sub-model in order to be restarted, but the functions were often not called when required.  
-
-For ActivitySim, we may implement an improved version with one random number generator object and each household by person by sub-model having different random seed offsets.  The random number offsets could be pandas attributes and be stored in the local data store so they will be available for downstream sub-models.  Requesting at once a vector of random numbers given a vector of offsets for each household, person, tour, etc. is a requirement.  The random number sequencing procedures and attributes will be described in the online documentation.  
-  
-**Deliverable(s):** *(Due XXXX weeks from NTP)* 
-- Improved Random Number Management
-- Updated Sub-Models
-- Updated Documentation and Tests
-
-**Comments**
- - ***
-
-[top](#table-of-contents)
-
-###Task 5: Informed Sampling Procedure 
+###Task 4: Informed Sampling Procedure 
 The goal of this task is to revise the location choice sampling procedures so they intelligently sample destinations instead of simply randomly selecting a sample.  The procedure will specify the sampling expressions in pandas expression files, similar to other sub-models, and write the results into the local data store for use in downstream models.  Transit subzones will not be implemented.  The new procedures will be described in the online documentation.
   
 **Deliverable(s):** *(Due XXXX weeks from NTP)*
@@ -93,7 +78,7 @@ The goal of this task is to revise the location choice sampling procedures so th
 
 [top](#table-of-contents)
 
-###Task 6: Shadow Pricing
+###Task 5: Shadow Pricing
 The goal of this task is to develop a shadow pricing module for the mandatory destination choice models.  Shadow pricing is an iterative mechanism that works to match estimated workers and students in each zone to input employment and enrollment totals.  The calculated shadow prices are part of the destination choice model utilities and also output to a file so they can seed subsequent model runs in order to reduce run time.  Shadow pricing in MTC travel model one is done by destination choice size variable segment (work low income, work medium income, work high income, work very high income, university, school grade, school high), zone, and walk transit sub-zone market (no walk %, short walk %, long walk %). 
 
 The ActivitySim Shadow Pricing module will operate on the user defined set of destination choice size terms segments by zone.  It will not include walk transit sub-zone markets since these are currently not in ActivitySim.  The procedure will be implemented before multi-threading/processing is added to ActivitySim since shadow pricing requires summing data across threads/processes (assuming threads/processes process batches of households for example).  The module will include the ability to save results for input to subsequent model runs. We will revise the existing ActivitySim mandatory destination choice sub-models to use the new shadow pricing code.  The new procedures will be described in the online documentation.
@@ -109,7 +94,7 @@ The ActivitySim Shadow Pricing module will operate on the user defined set of de
 
 [top](#table-of-contents)  
 
-###Task 7: Completing Phase 1 Models 
+###Task 6: Completing Phase 1 Models 
 The goal of this task is to continue to verify, and correct as needed, sub-models implemented in phase 1.  Consultant will work through the sub-models in order and fix as many unresolved issues, such as implementing missing utility variables, logsums information, time windows, additional time periods, etc., as budget allows.  Consultant may also re-factor/organize the file/folder setup in order to improve the separation of concerns.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
 
 **Deliverable(s):** *(Due XXXX weeks from NTP)* 
