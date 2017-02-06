@@ -17,7 +17,7 @@
     - SFCTA signed the contract so agencies should be able to fund next week
     - AMPO should be able to issue an NTP within two weeks
     - We will move up the random number sequencing task to after data pipeling since it is related
-    - We agreed to split the complete Phase 3 scope of work into two parts - the [funded scope of work](Phase-3-Scope-of-Work) and the [remaining tasks]((Phase-3-Amendment-Scope-of-Work) that will hopefully be funded later this year
+    - We agreed to split the complete Phase 3 scope of work into two parts - the [funded scope of work](Phase-3-Scope-of-Work) and the [remaining tasks](Phase-3-Amendment-Scope-of-Work) that will hopefully be funded later this year
   - Contributions by others
     - Maybe later this year agency staff can start helping as well?
 
