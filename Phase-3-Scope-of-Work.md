@@ -1,7 +1,7 @@
 #DRAFT 01/23/17
 
 ### Overview
-Phase 3 of ActivitySim development is focused on improving the data pipelining procedures and implementing remaining sub-models in order to more easily add additional contributors to the effort.  Once the core features of the system are in place, the plan is for a couple of the AMPO partner staff to assist in implementing the first release in 2018.  This scope of work covers the first half of 2017.  See the [Phase 3 Amendment Scope of Work] for work planned in the second half of 2017.  
+Phase 3 of ActivitySim development is focused on improving the data pipelining procedures and implementing remaining sub-models in order to more easily add additional contributors to the effort.  Once the core features of the system are in place, the plan is for a couple of the AMPO partner staff to assist in implementing the first release in 2018.  This scope of work covers the first half of 2017.  See the [[Amendment Scope of Work | Phase 3 Amendment Scope of Work]] for work planned in the second half of 2017.  
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
