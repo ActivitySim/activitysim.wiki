@@ -1,4 +1,4 @@
-# Multiple Zone Systems (10 am Pacific)
+# Multiple zone systems (10 am Pacific)
   - @Ben reviewed the working [design](Multiple-Zone-Systems-Design)
   - @Wu sent over all the network LOS CSV files and is still working on the OMX files
   - A GISDK script to export TransCAD matrices to OMX is [here](https://github.com/osPlanning/omx/wiki/TransCAD)
