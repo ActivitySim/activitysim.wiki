@@ -22,7 +22,7 @@
     - Maybe later this year agency staff can start helping as well?
 
 #Estimation mode
-  - @Stefan - Daysim's estimation mode, which reads survey records, and outputs ALOGIT F12 files for input to ALOGIT for re-estimating coefficients, would be a nice feature to have. 
+  - @Stefan - Daysim's estimation mode, which reads survey records, and outputs ALOGIT F12 files for input to ALOGIT for re-estimating coefficients, would be a nice feature 
   - Would be difficult to do since ActivitySim, like CT-RAMP, supports user defined expressions
   - Not in the workplan today, but maybe later
   
