@@ -66,7 +66,7 @@ For ActivitySim, we may implement an improved version with one random number gen
 
 [top](#table-of-contents)
 
-### Task 3: Logsums in Utility Functions
+### Task 4: Logsums in Utility Functions
 The goal of this task is to develop the functionality to calculate discrete choice model logsums and to then make them accessible to upstream model calculations.  The most common application of this is calculating mode choice model logsums (i.e. multimodal accessibility) for each potential destination in a destination choice model.  Since ActivitySim is solving each sub-model for all choosers at once, it also needs to solve logsums for all tours/trips/etc. at once, and then store the results in-memory and/or the data store for later use in pandas expressions in other sub-models.  
 
 We will begin this task by implementing the MTC travel model one tour mode choice model and logsum calculation engine.  We will likely simplify the mode choice model by including only a handful of utility expressions in order to focus on the functionality and its correctness, rather than on the actual model design.  The simplified implementation will include at least one variable from each type of data object in order to ensure all the required data connections/interfaces are implemented.  We will revise the existing ActivitySim sub-models to use the new logsums interface.  The new procedures will be described in the online documentation.
@@ -84,7 +84,7 @@ We will begin this task by implementing the MTC travel model one tour mode choic
 [top](#table-of-contents)  
 ***
 
-###Task 4: At-Work Subtour Models
+###Task 5: At-Work Subtour Models
 The goal of this task is to implement the at-work subtour frequency, scheduling, and destination sub-models.  The at-work subtour frequency, scheduling, and destination sub-models are similar in form to the existing (partially) implemented non-mandatory tour frequency, departure and duration, and destination models.  However, a few key missing features of the existing models are the processing of each tour purpose, the calculation of time windowing variables, and logsums.  These missing expressions and underlying software will be as faithfully implemented as possible within the available budget (in in addition to what is done in other tasks). The new procedures will be described in the online documentation.
 
 **Deliverable(s):** *(Due 24 weeks from NTP)*
@@ -97,7 +97,7 @@ The goal of this task is to implement the at-work subtour frequency, scheduling,
 
 [top](#table-of-contents)
 
-###Task 10: Completing Phase 1 Models 
+###Task 6: Completing Phase 1 Models 
 The goal of this task is to continue to verify, and correct as needed, sub-models implemented in phase 1.  Consultant will work through the sub-models in order and fix as many unresolved issues, such as implementing missing utility variables, logsums information, time windows, additional time periods, etc., as budget allows.  Consultant may also re-factor/organize the file/folder setup in order to improve the separation of concerns.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
 
 **Deliverable(s):** *(Due 30 weeks from NTP)* 
