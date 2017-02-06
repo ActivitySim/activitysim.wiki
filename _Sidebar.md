@@ -14,6 +14,7 @@
 
 ###Phase 3
 - [[Scope of Work | Phase 3 Scope of Work]]
+- [[Amendment Scope of Work | Phase 3 Amendment Scope of Work]]
 - [[Meeting Notes]]
 
 ###Multiple Zone Systems
