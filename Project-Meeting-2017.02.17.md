@@ -1,5 +1,5 @@
 ## Multiple Zone Systems
-  - New branch multi-zone created with a example_multi folder 
+  - New branch [multi-zone](https://github.com/UDST/activitysim/tree/multi-zone) created with a example_multi folder 
   - All the code is in a folder called ‘extensions’ in the example_multi folder
   - The driver is called simulation.py
   - It is not a finished working example, just a place for the prototype to live
