@@ -78,7 +78,7 @@ omaz_btap_atap_dmaz_table.totalcost = omaz_btap_cost + btap_cost +
   btap_atap_cost + atap_cost + dmaz_atap_cost
 
 # Step 6 - select best and return (btap,atap) tuple for each MAZ pair
-grouped = omaz_btap_atap_dmaz_table.grouby([omaz,mdaz])
+grouped = omaz_btap_atap_dmaz_table.grouby([omaz,dmaz])
 grouped['totalcost'].idxmin()
 ```
 
