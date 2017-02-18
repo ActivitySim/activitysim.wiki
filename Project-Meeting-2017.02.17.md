@@ -16,19 +16,19 @@
 
 ## ActivitySim Project Management
   - Existing contract will be amended; RSG is currently reviewing the draft
-  - AMPO to issue NTP today, ahead of the amendment
+  - @AMPO to issue NTP today, ahead of the amendment
   - @Clint wants to make sure everyone gets their paperwork and payment in
 
 ### Governance discussion
   - Please comment on Joe's governance memo by mid-next week
-  - @Joe to eventually update wiki [Governance](https://github.com/UDST/activitysim/wiki/Governance) page
+  - @Joe to eventually update wiki [Governance](https://github.com/UDST/activitysim/wiki/Governance)
   - A few thoughts from the discussion:
     - maybe we should create an ActivitySim Github organization instead of UDST?
-    - Other new modeling software organizations include [TLUMIP](https://github.com/tlumip), [VisionEval](https://github.com/gregorbj/VisionEval) coming soon, [matsim](https://github.com/matsim)
-    - There are two types of owners to better define: the project owners and the implementation owners
-    - maybe [Zephyr ](http://zephyrtransport.org/) will be the project owner eventually?
-    - maybe we think of these owners as sustaining members that come and go (sort of like public radio)
+    - Other new modeling software organizations include [TLUMIP](https://github.com/tlumip), [VisionEval](https://github.com/gregorbj/VisionEval) coming soon, and [matsim](https://github.com/matsim)
+    - There are two types of owners to better define: the project owners (such as the agency partners) and the implementation owners (such as RSG) 
+    - maybe [Zephyr](http://zephyrtransport.org/) will be the project owner eventually?
+    - maybe we think of 'owners' as sustaining members that come and go (sort of like public radio)?
     - maybe Dave joining Sidewalk Labs is a good chance to work on our collaboration plan?
     - having a clear development roadmap will make collaboration with others easier
-    - the ODOT populationSim project is another opportunity for us to work on our collaboration
+    - the ODOT populationSim project is an opportunity for us to work on our collaboration efforts
   - @Joe to synthesize comments by next meeting
