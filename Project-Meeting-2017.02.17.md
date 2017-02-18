@@ -1,23 +1,34 @@
 ## Multiple Zone Systems
   - New branch [multi-zone](https://github.com/UDST/activitysim/tree/multi-zone) created with a example_multi folder 
-  - All the code is in a folder called ‘extensions’ in the example_multi folder
-  - The driver is called simulation.py
-  - It is not a finished working example, just a place for the prototype to live
-  - The data is too big for GitHub, but there is an update import_data.py script that builds the three data files used in the example:  
-    - NetworkData.h5 has the dataframes in it: TAP, TAZ. MAZ, MAZtoMAZ, MAZtoTAP
-    - Two skim omx files (tap and taz skims) that use the ActivitySim naming conventions for 3d skims (e.g. PREM_BUS_FARE__AM and PREM_BUS_FARE__PM).  The PM data is fake for now.
-  - Implemented all the NetworkLOS Queries in the table on the wiki except for Transit Virtual Path Building (get_tappairs_mazpairs)
+  - All the code is in a folder called ‘extensions’ in the example_multi folder; the driver is called simulation.py
+  - The data is too big for GitHub, but there is an update import_data.py script that builds the example data 
+  - Implemented all the NetworkLOS Queries in the table on the wiki except for TVPB (get_tappairs_mazpairs)
   - All the queries are vectorized and are all pretty performant, though they have not been benchmarked or optimized. 
   - Need to write the internal documentation for existing code
-  - There are [problems with missing data](https://github.com/UDST/activitysim/issues/153) that we need to discuss with SANDAG; will update the input test data as a result
+  - There are [problems with missing data](https://github.com/UDST/activitysim/issues/153) that we need to discuss
 
 ### Next steps
   - @Wu prepare TAP to MAZ and TAP to LOTMAZ 
   - @Ben re-build input data
   - @Ben test performance of queries
   - @Jeff start on TVPB queries when he returns
-  - We're spent ~2/3 of the project budget
+  - We have spent ~2/3 of the project budget
 
 ## ActivitySim Project Management
-  - Discuss contracting / NTP
-  - Discuss Joe's governance memo
+  - Contract will be amended; RSG is currently reviewing the draft
+  - AMPO to issue NTP today, ahead of the amendment
+  - @Clint wants to make sure everyone gets their paperwork and payment in
+
+### Governance discussion
+  - Please comment on Joe's governance memo by mid-next week
+  - @Joe to eventually update wiki [Governance](https://github.com/UDST/activitysim/wiki/Governance) page
+  - A few thoughts from the discussion:
+    - maybe we should create an ActivitySim Github organization instead of UDST?
+    - Other new modeling software organizations include [TLUMIP](https://github.com/tlumip), [VisionEval](https://github.com/gregorbj/VisionEval) coming soon, [matsim](https://github.com/matsim)
+    - There are two types of owners to better define: the project owners and the implementation owners
+    - maybe [Zephyr ](http://zephyrtransport.org/) will be the project owner eventually?
+    - maybe we think of these owners as sustaining members that come and go (sort of like public radio)
+    - maybe Dave joining Sidewalk Labs is a good chance to work on our collaboration plan?
+    - having a clear development roadmap will make collaboration with others easier
+    - the ODOT populationSim project is another opportunity for us to work on our collaboration
+  - @Joe to synthesize comments by next meeting
