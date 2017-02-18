@@ -11,6 +11,13 @@
   - Need to write the internal documentation for existing code
   - There are [problems with missing data](https://github.com/UDST/activitysim/issues/153) that we need to discuss with SANDAG; will update the input test data as a result
 
+### Next steps
+  - @Wu prepare TAP to MAZ and TAP to LOTMAZ 
+  - @Ben re-build input data
+  - @Ben test performance of queries
+  - @Jeff start on TVPB queries when he returns
+  - We're spent ~2/3 of the project budget
+
 ## ActivitySim Project Management
   - Discuss contracting / NTP
   - Discuss Joe's governance memo
