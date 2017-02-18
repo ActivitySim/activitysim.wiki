@@ -15,7 +15,7 @@
   - We have spent ~2/3 of the project budget
 
 ## ActivitySim Project Management
-  - Contract will be amended; RSG is currently reviewing the draft
+  - Existing contract will be amended; RSG is currently reviewing the draft
   - AMPO to issue NTP today, ahead of the amendment
   - @Clint wants to make sure everyone gets their paperwork and payment in
 
