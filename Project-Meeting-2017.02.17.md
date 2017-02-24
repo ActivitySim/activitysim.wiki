@@ -1,7 +1,7 @@
 ## Multiple Zone Systems
   - New branch [multi-zone](https://github.com/UDST/activitysim/tree/multi-zone) created with a example_multi folder 
   - All the code is in a folder called ‘extensions’ in the example_multi folder; the driver is called simulation.py
-  - The data is too big for GitHub, but there is an update import_data.py script that builds the example data 
+  - The data is too big for GitHub, but there is an updated import_data.py script that builds the example data 
   - Implemented all the NetworkLOS Queries in the table on the wiki except for TVPB (get_tappairs_mazpairs)
   - All the queries are vectorized and are all pretty performant, though they have not been benchmarked or optimized. 
   - Need to write the internal documentation for existing code
