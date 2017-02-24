@@ -1,9 +1,9 @@
 ## Overview
 
-The SANDAG CT-RAMP model has three zone systems: MAZs, TAZs, and TAPs.  ActivitySim currently supports only one zone system.  In addition, the ``skims`` object supports only TAZ to TAZ skims.  In order to support multiple zone systems, the skims object will be re-imagined as something more like a ``NetworkLOS`` object.  The NetworkLOS object will allow the user to read multiple types of network level-of-service data and then query it in vectorized form.  
+The SANDAG CT-RAMP model has three zone systems: MAZs (microzones), TAZs, and TAPs (transit access points).  ActivitySim currently supports only one zone system, typically TAZs.  In addition, the ``skims`` object supports only TAZ to TAZ skims.  In order to support multiple zone systems, the skims object will be re-imagined as something more like a ``NetworkLOS`` object.  The NetworkLOS object will allow the user to read multiple types of network level-of-service data and then query it in vectorized form.  
 
 ## Input Data
-NetworkLOS will support two types of inputs: pandas DataFrames in an HDF5 file and skim matrices in an OMX file.
+NetworkLOS will support two types of inputs: pandas DataFrames in an HDF5 file and skim matrices in OMX files.
 
 The inputs to the NetworkLOS object will be:
 
@@ -14,8 +14,8 @@ The inputs to the NetworkLOS object will be:
 | TAZ   | TAZ                  |                | All TAZs with additional optional attributes |
 | MAZ   | MAZ                  | TAZ            | All MAZs with additional optional attributes; nest within TAZs    |
 | TAP   | TAP                  | MAZ            | All TAPs with additional optional attributes; point within an MAZ |
-| MAZtoMAZ | (OMAZ, DMAZ, MODE) |                | MAZ to nearby MAZs data; additional optional attributes       | 
-| MAZtoTAP | (MAZ, TAP, MODE) |                | MAZ to nearby TAPs data; additional optional attributes       |
+| MAZtoMAZ | (OMAZ, DMAZ) |                | MAZ to nearby MAZs network cost data; additional optional attributes       | 
+| MAZtoTAP | (MAZ, TAP) |                | MAZ to nearby TAPs network cost data; additional optional attributes       |
 
   - OMX skim matrix files
 
@@ -34,12 +34,12 @@ All NetworkLOS queries are vectorized, i.e. they take vector arguments and retur
 | Get MAZ for TAPs | ``nLOS.get_tap(TAP,"MAZ")`` | tap vector, "MAZ" attribute | returns a vector of MAZ for the TAP vector |
 | Get TAZ for MAZs | ``nLOS.get_maz(MAZ,"TAZ")`` | maz vector, "TAZ" attribute | returns a vector of TAZ for the MAZ vector |
 | Get an optional attribute of TAPs | ``nLOS.get_tap(TAP, "CANPNR")`` | tap vector, "CANPNR" attribute | returns a vector of can park and ride for the TAP vector |
-| Get an optional attribute of MAZs | ``nLOS.get_maz(TAP, "HASTRANSIT")`` | maz vector, "HASTRANSIT" attribute | returns a vector of MAZ has transit access for the MAZ vector |
-| Get an optional attribute of TAZs | ``nLOS.get_taz(TAZ, "XXXXX")`` | taz vector, "XXXXX" attribute | returns a vector of XXXXX for the TAZ vector |
+| Get an optional attribute of MAZs | ``nLOS.get_maz(MAZ, "HASTRANSIT")`` | maz vector, "HASTRANSIT" attribute | returns a vector of MAZ has transit access for the MAZ vector |
+| Get an optional attribute of TAZs | ``nLOS.get_taz(TAZ, "HASTAPS")`` | taz vector, "HASTAPS" attribute | returns a vector of HASTAPS for the TAZ vector |
 | **OD data** | | | |
 | Travel time between TAZ pairs | ``nLOS.get_tazpairs(OTAZ,DTAZ, TIMEPERIOD,"TIME")`` | otaz vector, dtaz vector, time period vector, "TIME" measure | returns a vector of travel times for taz pairs |
-| Travel distance between MAZ pairs | ``nLOS.get_mazpairs(OMAZ,DMAZ, MODE,"DISTANCE")`` | omaz vector, dmaz vector, mode vector, "DISTANCE" measure | returns a vector of travel distances for maz pairs |
-| Travel distance between MAZ-TAP pairs | ``nLOS.get_maztappairs(OMAZ,DTAP, MODE,"DISTANCE")`` | omaz vector, dtap vector, mode vector, "DISTANCE" measure | returns a vector of travel distances for maz-tap pairs |
+| Walk travel distance between MAZ pairs | ``nLOS.get_mazpairs(OMAZ,DMAZ, "WALK_DISTANCE")`` | omaz vector, dmaz vector, "WALK_DISTANCE" measure | returns a vector of walk travel distances for maz pairs |
+| Bike travel distance between MAZ-TAP pairs | ``nLOS.get_maztappairs(OMAZ,DTAP, "BIKE_DISTANCE")`` | omaz vector, dtap vector, "BIKE_DISTANCE" measure | returns a vector of bike travel distances for maz-tap pairs |
 | Travel times between TAP pairs | ``nLOS.get_tappairs(OTAP,DTAP, TIMEPERIOD, "TIME")`` | otap vector, dtap vector, time period vector, "TIME" measure | returns a vector of travel times for tap pairs |
 | **Ragged Arrays** | | | |
 | Nearby TAPs for MAZs | ``nLOS.get_taps_mazs(OMAZ, "DISTANCE")`` | omaz vector, optional "DISTANCE" measure | returns a table of (maz, tap, distance) for all mazs to all nearby taps; should be sorted by distance if desired |
@@ -81,6 +81,7 @@ omaz_btap_atap_dmaz_table.totalcost = omaz_btap_cost + btap_cost +
 grouped = omaz_btap_atap_dmaz_table.grouby([omaz,dmaz])
 grouped['totalcost'].idxmin()
 ```
+Another option for implementation is to build a small network of the path combinations and solve the problem using a shortest path algorithm.  This may need to be implemented in Cython for performance reasons, since the operation is not easily vectorized.  
 
 ## SANDAG Specific File Conversions
 The SANDAG input files are converted via [this Python script](https://github.com/UDST/activitysim/blob/master/scripts/SandagNetworkLOS.py) into the formats expected by NetworkLOS as follows:
@@ -96,4 +97,4 @@ The SANDAG input files are converted via [this Python script](https://github.com
   - bikelogsum.omx: 
     - bikeTazLogsum.csv (bike logsums for OD pairs > 2 mi)  -> TAZ to TAZ OMX matrix
 
-The TAZ skim - impdan_AM.omx - and the TAP skim - implocl_AM.omx - are read in as well to get the total set of TAZ and TAP numbers.
+The TAZ skims - impdan_AM.omx and impdan_PM.omx - and the TAP skim - implocl_AM.omx and implocl_PM.omx - are read in as well to get the total set of TAZ and TAP numbers.
