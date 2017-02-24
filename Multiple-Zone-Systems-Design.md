@@ -94,7 +94,7 @@ The SANDAG input files are converted via [this Python script](https://github.com
     - Tap_ptye.csv -> TAP
     - Zone_term.csv -> TAZ
     - Zone_park.csv -> TAZ
-    - Taps.csv -> TAP - (this is a new file that contains every TAP and its associated MAZ and (parking) LOTMAZ 
+    - Taps.csv -> TAP - (this is a new file with every TAP and its MAZ and (parking) LOTMAZ)
   - bikelogsum.omx: 
     - bikeTazLogsum.csv (bike logsums for OD pairs > 2 mi)  -> TAZ to TAZ OMX matrix
 
