@@ -98,4 +98,4 @@ The SANDAG input files are converted via [this Python script](https://github.com
   - bikelogsum.omx: 
     - bikeTazLogsum.csv (bike logsums for OD pairs > 2 mi)  -> TAZ to TAZ OMX matrix
 
-The TAZ skims - impdan_AM.omx and impdan_PM.omx - and the TAP skim - implocl_AM.omx and implocl_PM.omx - are read in as well to get the total set of TAZ and TAP numbers.
+The impdan_AM.omx and impdan_PM.omx TAZ skims and the implocl_AM.omx and implocl_PM.omx TAP skims are read in as well to get the complete set of TAZ and TAP numbers.
