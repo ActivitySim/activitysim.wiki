@@ -95,7 +95,13 @@ The SANDAG input files are converted via [this Python script](https://github.com
     - Zone_term.csv -> TAZ
     - Zone_park.csv -> TAZ
     - Taps.csv (this is a new file with every TAP and its MAZ and (parking) LOTMAZ) -> TAP
-  - bikelogsum.omx: 
-    - bikeTazLogsum.csv (bike logsums for OD pairs > 2 mi)  -> TAZ to TAZ OMX matrix
-
-The impdan_AM.omx and impdan_PM.omx TAZ skims and the implocl_AM.omx and implocl_PM.omx TAP skims are read in as well to get the complete set of TAZ and TAP numbers.
+  - taz_skims.omx - TAZ to TAZ skims:
+    - bikeTazLogsum.csv (bike logsums for OD pairs > 2 mi) -> bike_logum, bike_time skims
+    - impdan_AM.omx -> various AM time period drive alone no toll skims for testing
+    - impdan_PM.omx -> various PM time period drive alone no toll skims for testing
+  - tap_skims_locl.omx - TAP to TAP skims for LOCAL BUS set:
+    - implocl_AMo.omx -> various AM time period local bus skims for testing
+    - implocl_PMo.omx -> various PM time period local bus skims for testing
+  - tap_skims_prem.omx - TAP to TAP skims for PREM BUS set:
+    - impprem_AMo.omx -> various AM time period premium service skims for testing
+    - impprem_PMo.omx -> various PM time period premium service skims for testing
