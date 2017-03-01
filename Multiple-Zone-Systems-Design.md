@@ -45,6 +45,7 @@ All NetworkLOS queries are vectorized, i.e. they take vector arguments and retur
 | Nearby TAPs for MAZs | ``nLOS.get_taps_mazs(OMAZ, "DISTANCE")`` | omaz vector, optional "DISTANCE" measure | returns a table of (maz, tap, distance) for all mazs to all nearby taps; should be sorted by distance if desired |
 | [**Transit Virtual Path Building**](#transit-virtual-path-building)   | | | |
 | Best TAP pairs for MAZ pairs | ``nLOS.get_tappairs_mazpairs(OMAZ,DMAZ, TIMEPERIOD,"BEST")`` | omaz vector, dmaz vector, time period vector, "BEST" criteria | returns a tuple of tap pairs (boarding tap, alighting tap) for maz pairs |
+| Best TAP pairs for MAZ pairs for skim set 1 | ``nLOS.get_tappairs_mazpairs(OMAZ,DMAZ, TIMEPERIOD,"SKIMSET1", "BEST")`` | omaz vector, dmaz vector, time period vector, skim set 1, "BEST" criteria | returns a tuple of tap pairs (boarding tap, alighting tap) for maz pairs for skim set 1 |
 
 ## Transit Virtual Path Building
 The transit virtual path builder (TVPB) selects the best tap pairs for a given OMAZ and DMAZ given a user specified transit path utility that combines five elements:
