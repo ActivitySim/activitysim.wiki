@@ -22,7 +22,7 @@ The inputs to the NetworkLOS object will be:
 | Files | Primary Key(s)           | Foreign Key(s) | Notes                                 |
 |-------|--------------------------|----------------| ------------------------------------- |
 | *.omx     | (OTAZ, DTAZ, TIMEPERIOD) |                | multiple TAZ to TAZ skims per file and multiple files possible |
-| *.omx     | (OTAP, DTAP, TIMEPERIOD) |                | multiple TAP to TAP skims per file and multiple files possible |
+| *.omx     | (OTAP, DTAP, TIMEPERIOD) |                | multiple TAP to TAP skims per file and multiple files possible; a different file for each skim set is typical, such as local_bus or premium |
 
 ## NetworkLOS Queries
 All NetworkLOS queries are vectorized, i.e. they take vector arguments and return vectors.  The NetworkLOS query interface will be revised to support expressions such as:
@@ -54,7 +54,7 @@ The transit virtual path builder (TVPB) selects the best tap pairs for a given O
   - ATAP attributes (such as station quality (in the form of equivalent minutes))
   - ATAP to DMAZ attributes (such as travel time)
 
-For the prototype, a simple vectorized algorithm for selecting the best tap pair might look something like:
+This process is repeated for each skim set - such as local_bus versus premium or set1, set2, set3, etc. - and then the best path across sets is selected.  In reality the usage of the TVPB is more complicated than this, but this is sufficient behavior for now.  For the prototype, a simple vectorized algorithm for selecting the best tap pair might look something like:
 
 ```
 # Step 1 - get nearby boarding TAPs to origin
@@ -66,18 +66,18 @@ dmaz_atap_table = nLOS.get_taps_mazs(DMAZ)
 # Step 3 - merge into one big pandas table with all boarding and alighting combinations
 omaz_btap_atap_dmaz_table = ...
 
-# Step 4 - get data for each path leg
+# Step 4 - get data for each path leg for this skim set
 omaz_btap_atap_dmaz_table.omaz_btap_cost = nLOS.get_maztappairs(OMAZ,BTAP,MODE,"TIME")
 omaz_btap_atap_dmaz_table.btap_cost = nLOS.get_tap(BTAP,"QUALITY")
 omaz_btap_atap_dmaz_table.btap_atap_cost = nLOS.get_tappairs(BTAP,ATAP,TIME,"TIME")
 omaz_btap_atap_dmaz_table.atap_cost = nLOS.get_tap(ATAP,"QUALITY")
 omaz_btap_atap_dmaz_table.dmaz_atap_cost = nLOS.get_maztappairs(DMAZ,ATAP,MODE,"TIME")
 
-# Step 5 - calculate total utility 
+# Step 5 - calculate total utility
 omaz_btap_atap_dmaz_table.totalcost = omaz_btap_cost + btap_cost + 
   btap_atap_cost + atap_cost + dmaz_atap_cost
 
-# Step 6 - select best and return (btap,atap) tuple for each MAZ pair
+# Step 6 - select best and return (btap,atap) tuple for each MAZ pair for this skim set
 grouped = omaz_btap_atap_dmaz_table.grouby([omaz,dmaz])
 grouped['totalcost'].idxmin()
 ```
