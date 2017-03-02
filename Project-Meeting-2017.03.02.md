@@ -1,4 +1,4 @@
-## [Multiple Zone Systems](https://github.com/UDST/activitysim/wiki/Multiple-Zone-Systems-Design)
+## [Multiple Zone Systems Network LOS](https://github.com/UDST/activitysim/wiki/Multiple-Zone-Systems-Design)
   - Basic multi-zone networkLOS prototype will be complete by COB Friday
   - See the [Readme](https://github.com/UDST/activitysim/tree/multi-zone/example_multi) for running the example
   - All queries are vectorized and fast
