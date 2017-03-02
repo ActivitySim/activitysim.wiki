@@ -17,7 +17,7 @@
 ## [Random Number Sequences](https://github.com/UDST/activitysim/wiki/Phase-3-Scope-of-Work#task-3-fix-random-number-sequences)
   - Started working on as-stable-as-possible random number sequencing across scenarios, sample rates, etc.
   - This feature works in conjunction with the restartable data pipeline
-  - A random number stream is attached to each household, person, and trip and then an offset is used for each run sub-model
+  - A random number stream is attached to each household, person, and trip and then an offset is used for each sub-model that is run
   - For example, when the model runs sub-model A it uses the first offset, sub-model B uses the second offset, and sub-model C uses the third offset.  If we restart the model run at sub-model C, it sees in the datastore that sub-models A and B were run and therefore offsets 1 and 2 already used. 
   - @RSG will have more to share on our next call
 
