@@ -9,7 +9,7 @@
 
 ## [Data Pipelining](https://github.com/UDST/activitysim/wiki/Phase-3-Scope-of-Work#task-2-data-pipelining)
   - Started working on data pipelining revisions, mainly support for restartable model runs
-  - For example, we have a model with three sub-models A, B, and C.  Yesterday we ran sub-models A, B, and C, and today we want to re-run sub-model C.  Yesterday when we ran the model, the data store kept track of the fact that sub-models A, B, and C were run.  Today when we run just sub-model C, ActivitySim first checks to make sure sub-models A and B were run and then it runs sub-model C.
+  - For example, we have a model with three sub-models A, B, and C.  Yesterday we ran sub-models A, B, and C and when we ran the model, the data store kept track of the fact that sub-models A, B, and C were run.  Today when we run just sub-model C, ActivitySim first checks to make sure sub-models A and B were run and then it runs sub-model C.
   - Not using a new framework, but instead creating our own so it can work with orca
   - We are reducing our dependency on orca though
   - @RSG will have more to share on our next call
@@ -18,7 +18,7 @@
   - Started working on as-stable-as-possible random number sequencing across scenarios, sample rates, etc.
   - This feature works in conjunction with the restartable data pipeline
   - A random number stream is attached to each household, person, and trip and then an offset is used for each sub-model that is run
-  - For example, when the model runs sub-model A it uses the first offset, sub-model B uses the second offset, and sub-model C uses the third offset.  If we restart the model run at sub-model C, it sees in the datastore that sub-models A and B were run and therefore offsets 1 and 2 already used. 
+  - For example, wh.en the model runs sub-model A it uses the first offset, sub-model B uses the second offset, and sub-model C uses the third offset.  If we restart the model run at sub-model C, it sees in the datastore that sub-models A and B were run and therefore offsets 1 and 2 have already been used as well.
   - @RSG will have more to share on our next call
 
 ### Governance
