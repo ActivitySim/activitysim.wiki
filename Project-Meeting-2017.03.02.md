@@ -21,6 +21,6 @@
   - For example, wh.en the model runs sub-model A it uses the first offset, sub-model B uses the second offset, and sub-model C uses the third offset.  If we restart the model run at sub-model C, it sees in the datastore that sub-models A and B were run and therefore offsets 1 and 2 have already been used as well.
   - @RSG will have more to share on our next call
 
-### Governance
+### [Governance](https://github.com/UDST/activitysim/wiki/Governance)
   - Many revisions and comments have been added to Joe's document
   - @Joe to summarize, revise, finalize
