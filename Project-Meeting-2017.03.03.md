@@ -34,4 +34,4 @@
   - Let's try for a draft governance plan on the wiki before the ActivitySim presentation at the TRB Planning Applications conference in May
 
 ### Project management
-  - @Ben updated the project milestones for Phase 3 and re-assigned some issues
+  - @Ben updated the [project milestones](https://github.com/UDST/activitysim/milestones) for Phase 3 and re-assigned some issues
