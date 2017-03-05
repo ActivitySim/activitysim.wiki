@@ -23,6 +23,9 @@
   - The offsets are by sub-model run order, not sub-model name; this is more flexible and avoids requiring an a priori dictionary
   - @RSG will have more to share on our next call and draft a [Design | Data-Pipelining-and-Random-Number-Sequencing-Design] page
 
+### Project management
+  - @Ben updated the project milestones for Phase 3 and re-assigned some issues
+
 ### [Governance](https://github.com/UDST/activitysim/wiki/Governance)
   - The project team had many comments on Joe's governance questions
   - Based on the comments, Joe drafted an ActivitySim Governance document based on the [Apache Forrest governance document](http://forrest.apache.org/guidelines.html)
