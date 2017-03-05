@@ -1,5 +1,5 @@
 ## [Multiple Zone Systems Network LOS](https://github.com/UDST/activitysim/wiki/Multiple-Zone-Systems-Design)
-  - Basic multi-zone network LOS engine prototype will be complete by COB Friday
+  - Multi-zone network LOS engine prototype will be complete by COB Friday
   - See the [Readme](https://github.com/UDST/activitysim/tree/multi-zone/example_multi) for running the example
   - All queries are vectorized and fast
   - Still working on the basic transit virtual path building (TVPB) query
