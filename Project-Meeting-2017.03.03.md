@@ -9,7 +9,7 @@
 
 ## [Data Pipelining](https://github.com/UDST/activitysim/wiki/Phase-3-Scope-of-Work#task-2-data-pipelining)
   - Started working on data pipelining revisions, mainly support for restartable model runs
-  - For example, we have a model with three sub-models A, B, and C.  Yesterday we ran sub-models A, B, and C and when we ran the model, the data store kept track of the fact that sub-models A, B, and C were run.  Today when we run just sub-model C, ActivitySim first checks to make sure sub-models A and B were run and then it runs sub-model C.
+  - For example, we have a model with three sub-models A, B, and C.  Yesterday we ran sub-models A, B, and C and the data store kept track of the fact that sub-models A, B, and C were run.  Today when we run just sub-model C, ActivitySim first checks to make sure sub-models A and B were run and then it runs sub-model C.
   - Not using a new framework, but instead creating our own so it can work with orca
   - We are reducing our dependency on orca though
   - @RSG will have more to share on our next call
@@ -22,5 +22,11 @@
   - @RSG will have more to share on our next call
 
 ### [Governance](https://github.com/UDST/activitysim/wiki/Governance)
-  - Many revisions and comments have been added to Joe's document
-  - @Joe to summarize, revise, finalize
+  - The project team had many comments on Joe's governance questions
+  - Based on the comments, Joe drafted an ActivitySim Governance document based on the [Apache Forrest governance document](http://forrest.apache.org/guidelines.html)
+  - Joe added the idea of *Funders* to the Project Management Committee (PMC)
+    - For the time being, merit is funding
+    - Committers can become PMC members once the funders get what they wanted
+    - Funding is by organization
+  - @Everyone please review and comment next week so @Joe can revise 
+  - Let's try for a draft governance plan on the wiki before the ActivitySim presentation at the TRB Planning Applications conference in May
