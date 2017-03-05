@@ -6,7 +6,7 @@
   - Restartable model runs.  For example, we have a model with three sub-models A, B, and C.  Yesterday we ran sub-models A, B, and C and today we want to just run sub-model C with different settings.  We need to keep track of the state of the system after sub-models A and B are run since they are presumably inputs to sub-model C.  
   - We need to run household auto ownership for a household and get the same random number draw regardless of the computer used, if other households are being simulated at the same time, or if inputs changed (i.e. it is a different scenario). 
   - We need as-stable-as-possible random number sequencing across scenarios and sample rates for households, persons, tours, trips, sub-models, etc.
-  - We need stable random numbers to work with restartable data pipelining as well.
+  - We need stable random numbers with restartable data pipelining
 
 ## Design
   - Create our own framework so it can work with orca
