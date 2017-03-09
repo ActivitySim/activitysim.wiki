@@ -37,9 +37,12 @@ All NetworkLOS queries are vectorized, i.e. they take vector arguments and retur
 | Get an optional attribute of MAZs | ``nLOS.get_maz(MAZ, "HASTRANSIT")`` | maz vector, "HASTRANSIT" attribute | returns a vector of MAZ has transit access for the MAZ vector |
 | Get an optional attribute of TAZs | ``nLOS.get_taz(TAZ, "HASTAPS")`` | taz vector, "HASTAPS" attribute | returns a vector of HASTAPS for the TAZ vector |
 | **OD data** | | | |
-| Travel time between TAZ pairs | ``nLOS.get_tazpairs3d(OTAZ,DTAZ, TIMEPERIOD,"TIME")`` | otaz vector, dtaz vector, time period vector, "TIME" measure | returns a vector of travel times for taz pairs |
+| Travel time between TAZ pairs | ``nLOS.get_tazpairs(OTAZ,DTAZ, "TIME")`` | otaz vector, dtaz vector, "TIME" measure | returns a vector of travel times for taz pairs |
+| Travel time between TAZ pairs | ``nLOS.get_tazpairs3d(OTAZ,DTAZ, TIMEPERIOD,"TIME")`` | otaz vector, dtaz vector, time 
+period vector, "TIME" measure | returns a vector of travel times for taz pairs |
 | Walk travel distance between MAZ pairs | ``nLOS.get_mazpairs(OMAZ,DMAZ, "WALK_DISTANCE")`` | omaz vector, dmaz vector, "WALK_DISTANCE" measure | returns a vector of walk travel distances for maz pairs |
 | Bike travel distance between MAZ-TAP pairs | ``nLOS.get_maztappairs(OMAZ,DTAP, "BIKE_DISTANCE")`` | omaz vector, dtap vector, "BIKE_DISTANCE" measure | returns a vector of bike travel distances for maz-tap pairs |
+| Travel times between TAP pairs | ``nLOS.get_tappairs(OTAP,DTAP, "TIME")`` | otap vector, dtap vector, "TIME" measure | returns a vector of travel times for tap pairs |
 | Travel times between TAP pairs | ``nLOS.get_tappairs3d(OTAP,DTAP, TIMEPERIOD, "TIME")`` | otap vector, dtap vector, time period vector, "TIME" measure | returns a vector of travel times for tap pairs |
 | **Ragged Arrays** | | | |
 | Nearby TAPs for MAZs | ``nLOS.get_taps_mazs(OMAZ, "DISTANCE")`` | omaz vector, optional "DISTANCE" measure | returns a table of (maz, tap, distance) for all mazs to all nearby taps; should be sorted by distance if desired |
