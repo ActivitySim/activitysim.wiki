@@ -27,7 +27,7 @@ Phase 3 of ActivitySim development is focused on improving the data pipelining p
 
 [top](#table-of-contents)
 
-###Task 2: Data Pipelining
+### Task 2: Data Pipelining
 The goal of this task is to better manage the movement and transformation of data within ActivitySim through the development of a consistent, comprehensive, and efficient approach to data pipelining.  Currently, ActivitySim uses [Orca](https://pypi.python.org/pypi/orca) to define sub-model inputs and to setup and run the sub-models.  The outputs of sub-models, which are often the inputs to later sub-models, are not explicitly defined and are simply stored in-memory and available if needed.  Nothing, including fundamental outputs such as trip matrices, is currently written to disk.
 
 The purpose of this task to develop software to make the user interface for data inputs and outputs easier and to improve the orchestration of model setup and running.  This will include the development of ActivitySim specific code for reading and writing data, getting and setting inputs and outputs of model steps, and the ability to (re)start and stop model runs midstream for debugging and testing.  We will begin this task by evaluating alternatives to Orca, such as [Luigi](https://github.com/spotify/luigi) or [Airflow](https://airflow.incubator.apache.org), since restarting within a model run is likely required and Orca wasn't built with this in mind.  We will then prototype data pipelining for the first couple of sub-models and share our findings with the AMPO partners.  Upon selection of an approach, we will revise the example to use the new data pipelining framework, and the updated software will be described in the online documentation.
@@ -49,7 +49,7 @@ A note about multi-threading/processing.  ActivitySim is currently single thread
 
 [top](#table-of-contents)
 
-###Task 3: Fix Random Number Sequences 
+### Task 3: Fix Random Number Sequences 
 The goal of this task is to add the ability to fix random number sequences during the model run in order to replicate results under various setups.  Some example setups include: a) restarting the model run in the middle of the run and getting the same results as before, b) running the same household under different sampling plans and getting the same results (assuming there is no interaction between households, i.e. shadow pricing), and c) helping to ensure stable results across alternative network scenarios so that differences in results are due primarily to changes in inputs and not random number sequencing.  MTC travel model one has a separate random number generator object for each household and then generates random numbers in sequence from the start of the run.  The model also has some additional functionality to keep track of numbers drawn before and after each sub-model in order to be restarted, but the functions were often not called when required.  
 
 For ActivitySim, we may implement an improved version with one random number generator object and each household by person by sub-model having different random seed offsets.  The random number offsets could be pandas attributes and be stored in the local data store so they will be available for downstream sub-models.  Requesting at once a vector of random numbers given a vector of offsets for each household, person, tour, etc. is a requirement.  The random number sequencing procedures and attributes will be described in the online documentation.  
@@ -82,7 +82,7 @@ We will begin this task by implementing the MTC travel model one tour mode choic
 [top](#table-of-contents)  
 ***
 
-###Task 5: At-Work Subtour Models
+### Task 5: At-Work Subtour Models
 The goal of this task is to implement the at-work subtour frequency, scheduling, and destination sub-models.  The at-work subtour frequency, scheduling, and destination sub-models are similar in form to the existing (partially) implemented non-mandatory tour frequency, departure and duration, and destination models.  However, a few key missing features of the existing models are the processing of each tour purpose, the calculation of time windowing variables, and logsums.  These missing expressions and underlying software will be as faithfully implemented as possible within the available budget (in in addition to what is done in other tasks). The new procedures will be described in the online documentation.
 
 **Deliverable(s):** *(Due 24 weeks from NTP)*
@@ -95,7 +95,7 @@ The goal of this task is to implement the at-work subtour frequency, scheduling,
 
 [top](#table-of-contents)
 
-###Task 6: Completing Phase 1 Models 
+### Task 6: Completing Phase 1 Models 
 The goal of this task is to continue to verify, and correct as needed, sub-models implemented in phase 1.  Consultant will work through the sub-models in order and fix as many unresolved issues, such as implementing missing utility variables, logsums information, time windows, additional time periods, etc., as budget allows.  Consultant may also re-factor/organize the file/folder setup in order to improve the separation of concerns.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
 
 **Deliverable(s):** *(Due 30 weeks from NTP)* 
