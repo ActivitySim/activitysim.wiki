@@ -1,6 +1,6 @@
 ## Scope of Work
-  - [Data Pipelining](https://github.com/UDST/activitysim/wiki/Phase-3-Scope-of-Work#task-2-data-pipelining)
-  - [Random Number Sequences](https://github.com/UDST/activitysim/wiki/Phase-3-Scope-of-Work#task-3-fix-random-number-sequences)
+  - [Data Pipelining](Phase-3-Scope-of-Work#task-2-data-pipelining)
+  - [Random Number Sequences](Phase-3-Scope-of-Work#task-3-fix-random-number-sequences)
 
 ## Use Cases
   - Restartable model runs.  For example, we have a model with three sub-models A, B, and C.  Yesterday we ran sub-models A, B, and C and today we want to just run sub-model C with different settings.  We need to keep track of the state of the system after sub-models A and B are run since they are presumably inputs to sub-model C.  
@@ -8,11 +8,42 @@
   - We need as-stable-as-possible random number sequencing across scenarios and sample rates for households, persons, tours, trips, sub-models, etc.
   - We need stable random numbers with restartable data pipelining
 
-## Design
+## Design Ideas
   - Create our own framework so it can work with orca
   - We are reducing our dependency on orca, but not abandoning it since that would be too expensive
   - Orca tables are being saved to the datastore as pandas data frames and then being wrapped as orca tables on I/O
   - Each household, person, tour, trip, sub-model has a random number stream and offset.  For example, when the model runs sub-model A it uses the first offset, sub-model B uses the second offset, and sub-model C uses the third offset.  If we restart the model run at sub-model C, it sees in the datastore that sub-models A and B were run and that offsets 1 and 2 have already been used as well.
   - The offsets are by sub-model run order, not sub-model name; this is more flexible and avoids requiring an a priori dictionary
 
+## Overview Approach
+  - The 
 
+```
+<class 'pandas.io.pytables.HDFStore'> File path: pipeline.h5
+
+/accessibility/compute_accessibility              (shape->[25,21])
+
+/checkpoints                                      (shape->[12,11])
+
+/households/compute_accessibility                 (shape->[1000,64])
+/households/auto_ownership_simulate               (shape->[1000,67])
+/households/cdap_simulate                         (shape->[1000,68])
+
+/land_use/compute_accessibility                   (shape->[25,49])
+
+/mandatory_tours/mandatory_tour_frequency         (shape->[766,4])
+/mandatory_tours/mandatory_scheduling             (shape->[766,5])
+
+/non_mandatory_tours/non_mandatory_tour_frequency (shape->[1256,4])
+/non_mandatory_tours/destination_choice           (shape->[1256,5])
+/non_mandatory_tours/non_mandatory_scheduling     (shape->[1256,6])
+
+/persons/compute_accessibility                    (shape->[1549,50])
+/persons/school_location_simulate                 (shape->[1549,54])
+/persons/workplace_location_simulate              (shape->[1549,59])
+/persons/cdap_simulate                            (shape->[1549,64])
+/persons/mandatory_tour_frequency                 (shape->[1549,69])
+/persons/non_mandatory_tour_frequency             (shape->[1549,72])
+
+/tours/tour_mode_choice_simulate                  (shape->[2022,37])
+```
