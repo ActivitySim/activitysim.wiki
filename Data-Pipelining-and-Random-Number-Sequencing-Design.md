@@ -16,7 +16,31 @@
   - The offsets are by sub-model run order, not sub-model name; this is more flexible and avoids requiring an a priori dictionary
 
 ## Overview Approach
-  - The 
+Here is a revised model run setup:
+
+```
+_MODELS = [
+    'compute_accessibility',
+    'school_location_simulate',
+    'workplace_location_simulate',
+    'auto_ownership_simulate',
+    'cdap_simulate',
+    'mandatory_tour_frequency',
+    'mandatory_scheduling',
+    'non_mandatory_tour_frequency',
+    'destination_choice',
+    'non_mandatory_scheduling',
+    'tour_mode_choice_simulate',
+    # 'trip_mode_choice_simulate'
+]
+
+#resume_after = 'mandatory_scheduling'
+resume_after = None
+
+pipeline.run(models=_MODELS, resume_after=resume_after)
+```
+
+And here is the contents of the data pipeline HDF5 file, which contains the state of any changed table after each sub-model.  
 
 ```
 <class 'pandas.io.pytables.HDFStore'> File path: pipeline.h5
@@ -47,3 +71,4 @@
 
 /tours/tour_mode_choice_simulate                  (shape->[2022,37])
 ```
+
