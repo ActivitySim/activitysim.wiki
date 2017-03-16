@@ -1,6 +1,6 @@
 ## [Multiple Zone Systems Network LOS](Multiple-Zone-Systems-Design)
   - Will review progress from [last meeting](Project-Meeting-2017.03.03)
-  - Merged code into master, but not implemented for the example, tests, documentation [#159]
+  - Merged code into master, but not implemented for the example, tests, documentation [#159](https://github.com/UDST/activitysim/issues/159)
 
 ## [Data Pipelining](Phase-3-Scope-of-Work#task-2-data-pipelining)
   - [pipeline](https://github.com/UDST/activitysim/tree/pipeline) branch committed
@@ -8,7 +8,7 @@
   - todos:
     - write code docs
     - update ActivitySim documentation
-    - make the current saving table-states debug statements prettier and put in the log file [#160]
+    - make the current saving table-states debug statements prettier and put in the log file [#160](https://github.com/UDST/activitysim/issues/160)
   - It would be good to clean-up the reading and processing of input data (i.e. the default namespace) now that pipelining is implemented.  @Everyone - can we do this?  This probably means
     - creating new model steps for loading and processing inputs
     - making the default tables just tables with key columns
@@ -23,13 +23,14 @@
   - todos:
     - write code docs
     - update ActivitySim documentation
-    - add random number offset for trips, in addition to households, persons, tours [#161]
-    - add random number to trace results [#162]
-    - add random numbers for each model for each chooser to the relevant tables [#163] - households get auto own rnum for example
+    - add random number offset for trips, in addition to households, persons, tours [#161](https://github.com/UDST/activitysim/issues/161)
+    - add random number to trace results [#162](https://github.com/UDST/activitysim/issues/162)
+    - add random numbers for each model for each chooser to the relevant tables [#163](https://github.com/UDST/activitysim/issues/163) - households get auto own rnum for example
   - Updated [Design | Data-Pipelining-and-Random-Number-Sequencing-Design] page
 
 ## [Logsum](Phase-3-Scope-of-Work#task-4-logsums-in-utility-functions)
   - started thinking about how to incorporate logsums - see [Adding-Logsums]
+  - see [#164](https://github.com/UDST/activitysim/issues/164) as well
   - will prototype revisions and report back to the team
 
 ### [Governance](Governance)
