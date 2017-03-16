@@ -15,8 +15,8 @@
   - Each household, person, tour, trip, sub-model has a random number stream and offset.  For example, when the model runs sub-model A it uses the first offset, sub-model B uses the second offset, and sub-model C uses the third offset.  If we restart the model run at sub-model C, it sees in the datastore that sub-models A and B were run and that offsets 1 and 2 have already been used as well.
   - The offsets are by sub-model run order, not sub-model name; this is more flexible and avoids requiring an a priori dictionary
 
-## Overview Approach
-Here is a revised model run setup:
+## Quick Overview
+The revised model run setup looks like this:
 
 ```
 _MODELS = [
@@ -40,7 +40,7 @@ resume_after = None
 pipeline.run(models=_MODELS, resume_after=resume_after)
 ```
 
-And here is the contents of the data pipeline HDF5 file, which contains the state of any changed pandas DataFrame after each sub-model.  
+Here is the contents of the data pipeline HDF5 file, which contains the state of pandas DataFrames after each sub-model if they are revised by the sub-model.  You can see that the number of columns changes as the sub-models are run.
 
 ```
 <class 'pandas.io.pytables.HDFStore'> File path: pipeline.h5
@@ -72,3 +72,4 @@ And here is the contents of the data pipeline HDF5 file, which contains the stat
 /tours/tour_mode_choice_simulate                  (shape->[2022,37])
 ```
 
+The random number sequencing
