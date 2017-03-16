@@ -26,10 +26,10 @@
     - add random number offset for trips, in addition to households, persons, tours [#161](https://github.com/UDST/activitysim/issues/161)
     - add random number to trace results [#162](https://github.com/UDST/activitysim/issues/162)
     - add random numbers for each model for each chooser to the relevant tables [#163](https://github.com/UDST/activitysim/issues/163) - households get auto own rnum for example
-  - Updated [Design | Data-Pipelining-and-Random-Number-Sequencing-Design] page
+  - Updated [Design|Data-Pipelining-and-Random-Number-Sequencing-Design] page
 
 ## [Logsum](Phase-3-Scope-of-Work#task-4-logsums-in-utility-functions)
-  - started thinking about how to incorporate logsums - see [#Adding-Logsums]
+  - started thinking about how to incorporate logsums - see [Adding-Logsums](Adding-Logsums)
   - see [#164](https://github.com/UDST/activitysim/issues/164) as well
   - will prototype revisions and report back to the team
 
