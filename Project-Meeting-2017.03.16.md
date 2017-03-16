@@ -29,7 +29,7 @@
     - add random numbers for each model for each chooser to the relevant tables [#163](https://github.com/UDST/activitysim/issues/163) - households get auto own rnum for example
   - Updated [Design](Data-Pipelining-and-Random-Number-Sequencing-Design) page
 
-## [Logsum](Phase-3-Scope-of-Work#task-4-logsums-in-utility-functions)
+## [Logsums](Phase-3-Scope-of-Work#task-4-logsums-in-utility-functions)
   - started thinking about how to incorporate logsums - see [Adding-Logsums](Adding-Logsums)
   - see [#164](https://github.com/UDST/activitysim/issues/164) as well
   - will prototype revisions and report back to the team
