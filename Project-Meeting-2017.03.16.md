@@ -4,7 +4,7 @@
 
 ## [Data Pipelining](Phase-3-Scope-of-Work#task-2-data-pipelining)
   - [pipeline](https://github.com/UDST/activitysim/tree/pipeline) branch committed
-  - Example updated and run on the full example as well (but using all available RAM 160GB)
+  - Example updated and partially run on the full example as well (used all available RAM 160GB)
   - todos:
     - write code docs
     - update ActivitySim documentation
@@ -19,7 +19,7 @@
 
 ## [Random Number Sequences](Phase-3-Scope-of-Work#task-3-fix-random-number-sequences)
   - Random number sequencing in the pipeline branch as well
-  - Example updated and run on the full example as well
+  - Example updated and partially run on the full example as well
   - todos:
     - write code docs
     - update ActivitySim documentation
