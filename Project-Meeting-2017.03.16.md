@@ -15,7 +15,7 @@
     - moving all the orca computed columns to a mtctm1 folder/namespace for example
     - (maybe recoding the computed columns as an expressions file instead)
   - Running the full example is pretty slow and using 3% of the CPU power.  Maybe we should experiment with multi-processing in order to gauge the data pipeline performance?  But this is no small task...
-  - Updated [Design | Data-Pipelining-and-Random-Number-Sequencing-Design] page
+  - Updated [Design](Data-Pipelining-and-Random-Number-Sequencing-Design) page
 
 ## [Random Number Sequences](Phase-3-Scope-of-Work#task-3-fix-random-number-sequences)
   - Random number sequencing in the pipeline branch as well
@@ -26,7 +26,7 @@
     - add random number offset for trips, in addition to households, persons, tours [#161](https://github.com/UDST/activitysim/issues/161)
     - add random number to trace results [#162](https://github.com/UDST/activitysim/issues/162)
     - add random numbers for each model for each chooser to the relevant tables [#163](https://github.com/UDST/activitysim/issues/163) - households get auto own rnum for example
-  - Updated [Design|Data-Pipelining-and-Random-Number-Sequencing-Design] page
+  - Updated [Design](Data-Pipelining-and-Random-Number-Sequencing-Design) page
 
 ## [Logsum](Phase-3-Scope-of-Work#task-4-logsums-in-utility-functions)
   - started thinking about how to incorporate logsums - see [Adding-Logsums](Adding-Logsums)
