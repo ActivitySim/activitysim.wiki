@@ -40,7 +40,7 @@ resume_after = None
 pipeline.run(models=_MODELS, resume_after=resume_after)
 ```
 
-And here is the contents of the data pipeline HDF5 file, which contains the state of any changed table after each sub-model.  
+And here is the contents of the data pipeline HDF5 file, which contains the state of any changed pandas DataFrame after each sub-model.  
 
 ```
 <class 'pandas.io.pytables.HDFStore'> File path: pipeline.h5
