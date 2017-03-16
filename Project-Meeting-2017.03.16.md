@@ -8,6 +8,7 @@
   - todos:
     - write code docs
     - update ActivitySim documentation
+    - get running on full example; maybe we should just write the additional fields after each model step?
     - make the current saving table-states debug statements prettier and put in the log file [#160](https://github.com/UDST/activitysim/issues/160)
   - It would be good to clean-up the reading and processing of input data (i.e. the default namespace) now that pipelining is implemented.  @Everyone - can we do this?  This probably means
     - creating new model steps for loading and processing inputs
