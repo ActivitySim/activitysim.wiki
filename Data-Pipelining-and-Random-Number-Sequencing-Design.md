@@ -82,10 +82,10 @@ Here is the contents of the data pipeline HDF5 file, which contains the state of
   - It does so by specifying a seed based on the global seed, household id, person id, tour id, (soon trip id), and model step offset.  The equation is: 
     
 ```
-chooser.index * (number of models for chooser) + chooser model offset + global seed offset
+chooser.index * number of models for chooser + chooser model offset + global seed offset
 
 for example
-  household.id * (2) + 0 + 1
+  household.id * 2 + 0 + 1
 where:
   household.id = household table index
   2 = number of household level models - auto ownership and cdap
