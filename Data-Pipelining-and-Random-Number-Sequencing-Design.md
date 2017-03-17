@@ -79,7 +79,7 @@ Here is the contents of the data pipeline HDF5 file, which contains the state of
 ### Random number sequencing
   - Random number generation is done using numpy's [Mersenne Twister PNRG](https://docs.scipy.org/doc/numpy/reference/generated/numpy.random.RandomState.html)
   - ActivitySim uses a stream of random numbers for each household id, person id, tour id, (soon trip id), and model step offset
-  - It does so by specifying a seed based on the global seed, household id, person id, tour id, (soon trip id), and model step offset.  The equation is: 
+  - The seed (offset/starting point) is based on the global seed, household id, person id, tour id, (soon trip id), and model step offset.  The equation looks something like this: 
     
 ```
 chooser.index * number of models for chooser + chooser model offset + global seed offset
@@ -92,6 +92,6 @@ where:
   0 = first household model - auto ownership
   1 = global seed offset for testing the same model under different random global seeds
 ```
-  - The offsets for each channel (i.e. table, such as households), offset (for calculating the offset), and step_name (i.e. model step) are saved after each model step
+  - The offsets for each channel (i.e. table, such as households), offset (for reloading the offset), and step_name (i.e. model step) are saved after each model step
   - The offsets are saved (pickled) to the prng_channels column in the checkpoints DataFrame in the pipeline datastore
   - The sequencing is thread/process safe for eventual multiprocessor support
