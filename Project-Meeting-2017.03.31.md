@@ -1,3 +1,6 @@
+## Data Piplining and Random Number Sequencing
+  - Will provide update
+
 ## [Logsums](Phase-3-Scope-of-Work#task-4-logsums-in-utility-functions)
   - started thinking about how to incorporate logsums - see [Adding Logsums](Adding-Logsums)
   - see [#164](https://github.com/UDST/activitysim/issues/164) as well
