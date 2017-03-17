@@ -72,4 +72,4 @@ Here is the contents of the data pipeline HDF5 file, which contains the state of
 /tours/tour_mode_choice_simulate                  (shape->[2022,37])
 ```
 
-The random number sequencing
+The random number sequencing is done using [numpy's Mersenne Twister pseudo-random number generator](https://docs.scipy.org/doc/numpy/reference/generated/numpy.random.RandomState.html) and an intelligent approach to calculating seeds as a function of household id, person id, tour id, (soon trip id), and model step offset.  
