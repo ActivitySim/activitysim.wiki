@@ -15,7 +15,6 @@ The focus of this effort is on testing performance of critical &#39;building blo
 
 Intel® Xeon® Processor E5-2650 v3 @ 2.30GHz; 256 RAM; 20 cores; Windows Server 2012 R2 Std, 64-bit
 
-  ** **
 
 3) **Limitations:**
 
