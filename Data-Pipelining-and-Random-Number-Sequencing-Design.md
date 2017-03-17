@@ -15,7 +15,9 @@
   - Each household, person, tour, trip, sub-model has a random number stream and offset.  For example, when the model runs sub-model A it uses the first offset, sub-model B uses the second offset, and sub-model C uses the third offset.  If we restart the model run at sub-model C, it sees in the datastore that sub-models A and B were run and that offsets 1 and 2 have already been used as well.
   - The offsets are by sub-model run order, not sub-model name; this is more flexible and avoids requiring an a priori dictionary
 
-## Quick Overview
+## Quick Overview of the In-Development Implementation
+
+### Pipeline
 The revised model run setup looks like this:
 
 ```
@@ -74,4 +76,22 @@ Here is the contents of the data pipeline HDF5 file, which contains the state of
 /tours/tour_mode_choice_simulate                  (shape->[2022,37])
 ```
 
-The random number sequencing is done using numpy's [Mersenne Twister PNRG](https://docs.scipy.org/doc/numpy/reference/generated/numpy.random.RandomState.html).  ActivitySim calculates a stream of random numbers for each household id, person id, tour id, (soon trip id), and model step offset.  It does so by specifying a seed based on the household id, person id, tour id, (soon trip id), and model step offset.  The offsets for each channel (i.e. table, such as households), offset (for calculating the offset), and step_name (i.e. model step) are saved after each model step.  The offsets are saved (pickled) to the prng_channels column in the checkpoints DataFrame in the pipeline datastore.
+### Random number sequencing
+  - Random number generation is done using numpy's [Mersenne Twister PNRG](https://docs.scipy.org/doc/numpy/reference/generated/numpy.random.RandomState.html)
+  - ActivitySim uses a stream of random numbers for each household id, person id, tour id, (soon trip id), and model step offset
+  - It does so by specifying a seed based on the global seed, household id, person id, tour id, (soon trip id), and model step offset.  The equation is: 
+    
+```
+chooser.index * (number of models for chooser) + chooser model offset + global seed offset
+
+for example
+  household.id * (2) + 0 + 1
+where:
+  household.id = household table index
+  2 = number of household level models - auto ownership and cdap
+  0 = first household model - auto ownership
+  1 = global seed offset for testing the same model under different random global seeds
+```
+  - The offsets for each channel (i.e. table, such as households), offset (for calculating the offset), and step_name (i.e. model step) are saved after each model step
+  - The offsets are saved (pickled) to the prng_channels column in the checkpoints DataFrame in the pipeline datastore
+  - The sequencing is thread/process safe for eventual multiprocessor support
