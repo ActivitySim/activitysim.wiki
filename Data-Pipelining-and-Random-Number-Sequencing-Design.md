@@ -37,6 +37,8 @@ _MODELS = [
 #resume_after = 'mandatory_scheduling'
 resume_after = None
 
+pipeline.get_rn_generator().set_base_seed(0) #global seed
+
 pipeline.run(models=_MODELS, resume_after=resume_after)
 ```
 
