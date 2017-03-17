@@ -1,9 +1,13 @@
 ## [Multiple Zone Systems Network LOS](Multiple-Zone-Systems-Design)
   - Will review progress from [last meeting](Project-Meeting-2017.03.03)
   - Merged code into master, but not implemented for the example, tests, documentation [#159](https://github.com/UDST/activitysim/issues/159)
+  - @Wu ran a series of tests with millions of queries and will post the results on the wiki.  Overall the results are promising.  
+  - TAZ skim access is much faster than TAP skims though, which is due to using lookups instead of indexes [#167](https://github.com/UDST/activitysim/issues/167)
+  - Scoped project is complete and RSG will invoice
+  - @SANDAG and RSG will discuss amending the contract to complete the two issues above
 
 ## [Data Pipelining](Phase-3-Scope-of-Work#task-2-data-pipelining)
-  - [pipeline](https://github.com/UDST/activitysim/tree/pipeline) branch committed
+  - pipeline branch committed and merged
   - Example updated and partially run on the full example as well (used all available RAM 160GB)
   - todos:
     - write code docs
