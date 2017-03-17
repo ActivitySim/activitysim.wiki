@@ -72,4 +72,4 @@ Here is the contents of the data pipeline HDF5 file, which contains the state of
 /tours/tour_mode_choice_simulate                  (shape->[2022,37])
 ```
 
-The random number sequencing is done using [numpy's Mersenne Twister pseudo-random number generator](https://docs.scipy.org/doc/numpy/reference/generated/numpy.random.RandomState.html) and an intelligent approach to calculating seeds as a function of household id, person id, tour id, (soon trip id), and model step offset.  
+The random number sequencing is done using numpy's [Mersenne Twister PNRG](https://docs.scipy.org/doc/numpy/reference/generated/numpy.random.RandomState.html).  ActivitySim calculates a stream of random numbers for each household id, person id, tour id, (soon trip id), and model step offset.  It does so by specifying a seed based on the household id, person id, tour id, (soon trip id), and model step offset.  The state of the random number streams (channels) are pickled (serialized) after each model step.  The states are saved to the prng_channels column in the pandas DataFrame checkpoints in the pipeline datastore.
