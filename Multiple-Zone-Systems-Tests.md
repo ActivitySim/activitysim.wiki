@@ -122,7 +122,7 @@ The frequency of method calls (Table 5) are derived from the total number of tri
 
 Table 5: Trip Mode Choice Test Scenarios
 
-| ** ** | **Method** | **Trip Mode 1** | **Trip Mode 2** | **Trip Mode 3** | **Trip Mode 4** |
+|  | **Method** | **Trip Mode 1** | **Trip Mode 2** | **Trip Mode 3** | **Trip Mode 4** |
 | --- | --- | --- | --- | --- | --- |
 | transit available trips |   | 10% | 25% | 33% | 50% |
 | walk available trips |   | 25% | 50% | 60% | 75% |
