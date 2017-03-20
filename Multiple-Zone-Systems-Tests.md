@@ -189,7 +189,7 @@ Table 9 is a performance summary of each individual method per unit (10000 as on
 
 Table 9: Individual Method Performance per Unit (10000)
 
-|   | Runtime/10000 |   |   |   |
+|   | Runtime |   |   |   |
 | --- | --- | --- | --- | --- |
 | Test size |        10,000 |         100,000 |         1,000,000 |       10,000,000 |        50,000,000 |
 | get\_taz() |           0.008 |              0.005 |                 0.007 |                  0.041 |                   0.206 |
