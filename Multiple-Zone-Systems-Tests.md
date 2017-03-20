@@ -41,7 +41,7 @@ For each model component in Table 1, we estimated the computational burden of re
 
 Table 1: SANDAG CT-RAMP Resident Models
 
-| **Model Components** | **DMU** | **#Units** | **Skims** | **Alts** | **Method** | **calls/alt** | **times called** | ** Burden** | **Test** | **Note** |
+| **Model Components** | **DMU** | **#Units** | **Skims** | **Alts** | **Method** | **Calls/Alt** | **Times called** |  Burden | **Test** | **Note** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Work location | #workers |         1,313,256 | OP\_GP\_DIST | 30 | taz\_skims() | 1 |                39,397,680 |  Med. |  Yes |   |
 | School location | #students |            965,880 | OP\_GP\_DIST | 30 | taz\_skims() | 1 |                28,976,400 |  Med. |  Yes |   |
@@ -123,7 +123,7 @@ The frequency of method calls (Table 5) are derived from the total number of tri
 
 Table 5: Trip Mode Choice Test Scenarios
 
-| ** ** | **Method** | **Trip Mode 1** | **Trip Mode 2** | **Trip Mode 3** | **Trip Mode 4** |
+|  | **Method** | **Trip Mode 1** | **Trip Mode 2** | **Trip Mode 3** | **Trip Mode 4** |
 | --- | --- | --- | --- | --- | --- |
 | transit available trips |   | 10% | 25% | 33% | 50% |
 | walk available trips |   | 25% | 50% | 60% | 75% |
