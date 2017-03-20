@@ -118,7 +118,7 @@ The burden of computing mode choice utility is mitigated because many trips only
 - 33% trips have access to transit; 60% trips have access to walk and bike; 100% trips have access to drive
 - 50% trips have access to transit; 75% trips have access to walk and bike; 100% trips have access to drive
 
-The frequency of method calls (Table 5) are derived from the total number of trips and mode availability assumptions above.  For example, taz\_skims(), get\_maz\_pairs() and TVPB are called 568,231,216 (, 5,073,493 (100% of all 10,146,986 trips have access to drive mode, each trip has 14 auto mode alternatives, and each alternative uses 4 skims), 2,536,747 bike and walk distance calls each), and 1,014,699 times respectively in scenario 1.
+The frequency of method calls (Table 5) are derived from the total number of trips and mode availability assumptions above.  For example, taz\_skims(), get\_maz\_pairs() and TVPB are called 568,231,216 (100% of all 10,146,986 trips have access to drive mode, each trip has 14 auto mode alternatives, and each alternative uses 4 skims), 5,073,493 (2,536,747 bike and walk distance calls each), and 1,014,699 times respectively in scenario 1.
 
 Table 5: Trip Mode Choice Test Scenarios
 
