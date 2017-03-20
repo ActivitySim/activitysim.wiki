@@ -111,7 +111,7 @@ Table 4: Trip Mode Choice Skims
 | # TVPB Calls | 1 | TVPB | best transit path |
 | # auto alternatives | 14 |   |   |
 
-The burden of computing mode choice utility is mitigated because many trips only have access to a subset of the 26 mode alternatives due to the maximum allowed walk, bike, walk to transit, and drive to transit time thresholds.  However, this also makes it difficult to estimate how many modes are available to a trip because mode availability depends on trip origin and destination.  In this effort, we constructed 4 hypothetical trip mode choice scenarios (Table 5) that represents various levels of mode availability to trips:
+The burden of computing mode choice utility is mitigated because many trips only have access to a subset of the 26 mode alternatives due to the maximum allowed walk, bike, walk to transit, and drive to transit time thresholds.  However, this also makes it difficult to estimate how many modes are available to a trip because mode availability depends on trip origin and destination.  In this effort, we constructed 4 hypothetical trip mode choice scenarios (Table 5) that represent various levels of mode availability to trips:
 
 - 10% trips have access to transit; 25% trips have access to walk and bike; 100% trips have access to drive
 - 25% trips have access to transit; 50% trips have access to walk and bike; 100% trips have access to drive
