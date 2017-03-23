@@ -36,4 +36,4 @@
 | Stop Mode | Trip | 1 |   |
 | Stop CBD Parking Location | Trip | 1 |   |
 | Stop Trip Depart Time | Trip | While loop, max 100 |   |
-| Total |   | &lt;400 |   |
+| Total |   | &lt;400 | &lt;700  |
