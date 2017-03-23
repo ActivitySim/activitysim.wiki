@@ -1,4 +1,4 @@
-The approximate number of random numbers consumed by MTC TM1 sub-models is below.
+The approximate number of random numbers consumed by MTC TM1 sub-models.
 
 | MTC Travel Model One Sub-Model | Table | Max Random Numbers | Typical Iterations |
 | --- | --- | --- | --- |
