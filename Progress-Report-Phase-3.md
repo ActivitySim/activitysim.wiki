@@ -1,6 +1,6 @@
 This page maintains the percent complete for each MTC TM1 sub-model in the example.  There are separate percent completes for the code, the completeness of the model specification, the documentation, and the tests.  Many of the model variables require (complex) coding so the distinction between the code and the model specification is a bit grey, but generally useful.  
 
-**This table was significantly revised as compared to the [Progress Report Phase 2](Progress-Report-Phase-2) table in order to better illustrate the model steps.**
+**This table was significantly revised as compared to the [Progress Report Phase 2](Progress-Report-Phase-2) table in order to better illustrate what the actual pipeline model steps will be.**
 
 | **Sub-Model** | **Table** | **Code %** | **Model %** | **Docs %** | **Tests %** | **Notes** |
 | --- | --- | --- | --- | --- | --- | --- |
