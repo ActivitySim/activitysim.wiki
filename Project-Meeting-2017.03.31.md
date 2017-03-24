@@ -16,4 +16,4 @@
   - Can we have a draft online by the TRB Planning Applications conference in May?
 
 ## Project Management
-  - Create a [Progress Report Phase 3](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3) based on the better description of the model steps required to implement MTC TM1.  This table better illustrates the amount of remaining work to do. 
+  - Create a [Progress Report Phase 3](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3) page based on the random numbers by sub-model table, since this is a better description of the model steps required to implement MTC TM1
