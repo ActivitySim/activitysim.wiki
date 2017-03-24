@@ -3,7 +3,7 @@
   - We're revising/testing to instead re-seed the PRNG on-the-fly; performance tests are promising so far
   - Models will then register with ActivitySim how many random numbers they might need and what type they are; see table of [max random numbers](https://github.com/UDST/activitysim/wiki/Max-Random-Numbers) by TM1 sub-model
   - Created [create_simple_trips](https://github.com/UDST/activitysim/blob/master/activitysim/defaults/models/create_trips.py) model step for better testing and modeling of trip data
-  - Corrected sample sizes so random number usage is accurate [#170](https://github.com/UDST/activitysim/issues/170)
+  - Corrected sample sizes so random number usage is accurate [#158](https://github.com/UDST/activitysim/issues/158)
   - Added random numbers to tracing [#162](https://github.com/UDST/activitysim/issues/162)
   - @RSG - update documentation and add steps to add a new module (such as `create_simple_trips`)
 
