@@ -5,7 +5,7 @@
   - Created [create_simple_trips](https://github.com/UDST/activitysim/blob/master/activitysim/defaults/models/create_trips.py) model step for better testing and modeling of trip data
   - Corrected sample sizes so random number usage is accurate [#158](https://github.com/UDST/activitysim/issues/158)
   - Added random numbers to tracing [#162](https://github.com/UDST/activitysim/issues/162)
-  - @RSG - update documentation and add steps to add a new module (such as `create_simple_trips`)
+  - @RSG - update documentation, including steps to add a new module (such as `create_simple_trips`)
 
 ## [Logsums](Phase-3-Scope-of-Work#task-4-logsums-in-utility-functions)
   - Started thinking about how to incorporate logsums - see [Adding Logsums](Adding-Logsums)
