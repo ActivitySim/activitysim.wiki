@@ -31,7 +31,7 @@ This page maintains the percent complete for each MTC TM1 sub-model in the examp
 | Indiv NonMan Tour Departure Time And Duration | Tour | 80% | 80% | 25% | 25% | Missing windowing variables, mode choice logsums, start/end times need to be included for all previous trips rather than single previous trip |
 | AtWork Subtour Frequency | Person |  |  |  |  | Not yet implemented |
 | AtWork Subtour Location Sample | Tour |  |  |  | Not yet implemented |
-| AtWork Subtour Location | Tour |  |  |  |  | Not yet implemented |
+| AtWork Subtour Location | Tour |  |  |  |  |  | Not yet implemented |
 | AtWork Subtour Mode | Tour |  |  |  |  | Not yet implemented |
 | AtWork Subtour Departure Time And Duration | Tour |  |  |  |  | Not yet implemented |
 | Stop Frequency | Tour |  |  |  |  | Not yet implemented |
