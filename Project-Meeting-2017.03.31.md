@@ -8,7 +8,7 @@
   - @RSG - update documentation, including steps to add a new module (such as `create_simple_trips`)
 
 ## [Logsums](Phase-3-Scope-of-Work#task-4-logsums-in-utility-functions)
-  - Started thinking about how to incorporate logsums - see [Adding Logsums](Adding-Logsums)
+  - Started thinking about how to incorporate logsums, see [Adding Logsums](Adding-Logsums)
   - See [#164](https://github.com/UDST/activitysim/issues/164) as well
   - Plan to prototype revisions and report back to the team
 
