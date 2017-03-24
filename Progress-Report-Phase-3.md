@@ -38,6 +38,6 @@ This page maintains the percent complete for each MTC TM1 sub-model in the examp
 | Stop Purpose | Trip |  |  |  |  | Not yet implemented |
 | Stop Location Sample | Trip |  |  |  |  | Not yet implemented |
 | Stop Location | Trip |  |  |  |  | Not yet implemented |
-| Stop Mode | Trip | 75% | 75% | 25% | 25% | Missing walk and bike alternatives, all purposes, some virtual fields, all time periods, using just two trips per tour for now and very simple expressions |
+| Stop Mode | Trip | 25% | 25% | 25% | 25% | Missing walk and bike alternatives, all purposes, some virtual fields, all time periods, using just two trips per tour for now and very simple expressions |
 | Stop CBD Parking Location | Trip |  |  |  |  | Not yet implemented |
 | Stop Trip Depart Time | Trip |  |  |  |  | Not yet implemented |
