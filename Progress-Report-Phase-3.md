@@ -12,7 +12,7 @@ This page maintains the percent complete for each MTC TM1 sub-model in the examp
 | Auto Ownership | Household | 90% | 90% | 25% | 25% | Missing auto time savings complex variable |
 | Free Parking | Household |  |  |  |  | Not yet implemented |
 | Coordinated Daily Activity Pattern (CDAP) | Household | 95% | 95% | 25% | 95% | Missing usual work and school location and work at home variables ; re-written to be vectorized |
-| CDAP Household Persons 6+ | Person | 95% | 95% | 95% | 95% | 95% |
+| CDAP Household Persons 6+ | Person | 95% | 95% | 95% | 95% |  |
 | Mandatory Tour Freq | Person | 99% | 95% | 25% | 25% | Ensure required virtual fields such as roundtrip\_auto\_time\_to\_work are calculated (correctly) |
 | Mandatory Tour Time Of Day | Tour | 90% | 90% | 25% | 25% | Missing windowing variables, mode choice logsums, all time periods |
 | Mandatory Tour Mode | Tour | 80% | 80% | 25% | 25% | Missing walk and bike alternatives, all purposes, correct Os and Ds, some virtual fields, all time periods |
