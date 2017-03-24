@@ -2,7 +2,7 @@ This page maintains the percent complete for each MTC TM1 sub-model in the examp
 
 **This table was significantly revised as compared to the [Progress Report Phase 2](Progress-Report-Phase-2) table in order to better illustrate the model steps.**
 
-| **MTC Travel Model One Sub-Model** | **Table** | **Code %** | **Model %** | **Docs %** | **Tests %** | **Notes** |
+| **Sub-Model** | **Table** | **Code %** | **Model %** | **Docs %** | **Tests %** | **Notes** |
 | --- | --- | --- | --- | --- | --- | --- |
 | Accessibilities | Zone | 100% | 100% | 50% | 100% | replacement for MTC&#39;s accessibilities Cube script |
 | Usual Work Location Sample | Person | 0 | 0 | 0 | 0 | 0 |
