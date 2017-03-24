@@ -1,4 +1,4 @@
-This page maintains the percent complete for each sub-model we're working on.  There are separate percent completes for the code, the completeness of the model specification, the documentation, and the tests.  Many of the model variables require (complex) coding so the distinction between the code and the model specification is a bit grey, but generally useful.
+This page maintains the percent complete for each sub-model we're working on.  There are separate percent completes for the code, the completeness of the model specification, the documentation, and the tests.  Many of the model variables require (complex) coding so the distinction between the code and the model specification is a bit grey, but generally useful.  **Note that this table was revised significantly from the previous progress report tables in order to better illustrate the sub-models to be implemented.**
 
 |  Model Name   |  Code % |  Model % | Docs % | Tests % |  Notes |
 | --- | --- | --- | --- | --- | ---|
@@ -32,4 +32,45 @@ This page maintains the percent complete for each sub-model we're working on.  T
 |  Stop destination sampling  | 0 | 0 | 0 | 0 |   |
 |  Stop destination   | 0 | 0 | 0 | 0 |   |
 |  Trip mode Choice   | 75% | 75% | 25% | 25% | Missing walk and bike alternatives, all purposes, correct Os and Ds, some virtual fields, all time periods, Use actual trips instead of tours |
-| Tracing calculations | 100% | 100% | 50% | 100% | Tracing implemented for all models |
+
+
+Max number of random numbers consumed by MTC TM1 sub-models
+
+| MTC Travel Model One Sub-Model | Table | Max Random Numbers | 
+| --- | --- | --- |
+| Usual Work Location Sample | Person | 30 |
+| Usual Work Location | Person | 1 |
+| Usual School Location Sample | Person | 30 |
+| Usual School Location | Person | 1 |
+| Auto Ownership | Household | 1 | 
+| Free Parking | Household | 1 |   
+| Coordinated Daily Activity Pattern (CDAP) | Household | 1 |   
+| CDAP Household Persons 6+ | Person | HH Size - 5 |   
+| Mandatory Tour Freq | Person | 1 |   
+| Mandatory Tour Time Of Day | Tour | 1 |   
+| Mandatory Tour Mode | Tour | 1 |   
+| Joint Tour Frequency | Household | 1 |   
+| Joint Tour Composition | Tour | 1 |   
+| Joint Tour Participation | Tour | While loop, max ~30 |   
+| Joint Tour Location Sample | Tour | 30 |   
+| Joint Tour Location | Tour | 1 |   
+| Joint Tour Mode | Tour | 1 |   
+| Joint Tour Departure Time And Duration | Tour | 1 |   
+| Indiv NonMan Tour Frequency | Person | 1 |   
+| Indiv NonMan Tour Frequency Extension | Person | While loop, max ~30 |   
+| Indiv NonMan Tour Location Sample | Tour | 30 |   
+| Indiv NonMan Tour Location | Tour | 1 |   
+| Indiv NonMan Tour Mode | Tour | 1 |   
+| Indiv NonMan Tour Departure Time And Duration | Tour | 1 |   
+| AtWork Subtour Frequency | Person | 1 |   
+| AtWork Subtour Location Sample | Tour | 30 |   
+| AtWork Subtour Location | Tour | 1 |   
+| AtWork Subtour Mode | Tour | 1 |   
+| AtWork Subtour Departure Time And Duration | Tour | 1 |   
+| Stop Frequency | Tour | 1 |   
+| Stop Purpose | Trip | 1 |   
+| Stop Location Sample | Trip | 30 |   
+| Stop Location | Trip | 1 |   
+| Stop Mode | Trip | 1 |   
+| Stop CBD Parking Location | Trip | 1 |   
+| Stop Trip Depart Time | Trip | While loop, max 100 |   
