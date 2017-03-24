@@ -1,4 +1,4 @@
-Number of random numbers consumed by MTC TM1 sub-models.  
+Max number of random numbers consumed by MTC TM1 sub-models
 
 | MTC Travel Model One Sub-Model | Table | Max Random Numbers | Typical Iterations |
 | --- | --- | --- | --- |
