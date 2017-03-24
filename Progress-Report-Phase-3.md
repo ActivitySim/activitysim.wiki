@@ -26,8 +26,8 @@ This page maintains the percent complete for each MTC TM1 sub-model in the examp
 | Indiv NonMan Tour Frequency | Person | 80% | 80% | 25% | 25% | Missing residual window variables, joint tours variables |
 | Indiv NonMan Tour Frequency Extension | Person |  |  |  |  | Not yet implemented |
 | Indiv NonMan Tour Location Sample | Tour |  |  |  |  | Not yet implemented |
-| Indiv NonMan Tour Location | Tour | 80% | 80% | 25% | 25% | Missing logsums, destination sampling and sampling correction factors; all purposes, all skims; tours need to be converted to &quot;escort kids&quot; and &quot;escort no kids&quot; |
-| Indiv NonMan Tour Mode | Tour | 0 | 0 | 0 | 0 | 0 |
+| Indiv NonMan Tour Location | Tour | 80% | 80% | 25% | 25% | Missing logsums and sampling correction factors; all purposes, all skims; tours need to be converted to &quot;escort kids&quot; and &quot;escort no kids&quot; using simple sampling |
+| Indiv NonMan Tour Mode | Tour | 80% | 80% | 25% | 25% | Missing walk and bike alternatives, all purposes, correct Os and Ds, some virtual fields, all time periods |
 | Indiv NonMan Tour Departure Time And Duration | Tour | 80% | 80% | 25% | 25% | Missing windowing variables, mode choice logsums, start/end times need to be included for all previous trips rather than single previous trip |
 | AtWork Subtour Frequency | Person |  |  |  |  | Not yet implemented |
 | AtWork Subtour Location Sample | Tour |  |  |  |  | Not yet implemented |
