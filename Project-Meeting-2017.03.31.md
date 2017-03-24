@@ -1,6 +1,6 @@
 ## Data Pipelining and Random Number Sequencing
   - A PRNG object for each hh, person, tour type, trip type uses too much memory
-  - We're revising/testing to instead re-seed the PRNG on-the-fly; performance tests are promising so far
+  - @RSG - revising/testing to instead re-seed the PRNG on-the-fly; performance tests are promising so far
   - Models will then register with ActivitySim how many random numbers they might need and what type they are; see table of [max random numbers](https://github.com/UDST/activitysim/wiki/Max-Random-Numbers) by TM1 sub-model
   - Created [create_simple_trips](https://github.com/UDST/activitysim/blob/master/activitysim/defaults/models/create_trips.py) model step for better testing and modeling of trip data
   - Corrected sample sizes so random number usage is accurate [#158](https://github.com/UDST/activitysim/issues/158)
