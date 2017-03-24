@@ -4,7 +4,7 @@ This page maintains the percent complete for each MTC TM1 sub-model in the examp
 
 | **Sub-Model** | **Table** | **Code %** | **Model %** | **Docs %** | **Tests %** | **Notes** |
 | --- | --- | --- | --- | --- | --- | --- |
-| Accessibilities | Zone | 100% | 100% | 50% | 100% | replacement for MTC&#39;s accessibilities Cube script |
+| Accessibilities | Zone | 100% | 100% | 50% | 100% | replacement for MTC accessibilities Cube script |
 | Usual Work Location Sample | Person |  |  |  |  | Not yet implemented |
 | Usual Work Location | Person | 80% | 80% | 25% | 25% | Missing logsums and sampling correction factors, roundtrip\_auto\_time\_to\_work output, shadow pricing, using simple sampling |
 | Usual School Location Sample | Person |  |  |  |  | Not yet implemented |
