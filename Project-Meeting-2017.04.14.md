@@ -8,6 +8,6 @@
   - So, we'll have two repos, in part to help with testing, and also with integration with other projects like the popSim and bca4abm projects
   - @RSG - discuss proposed plan (which is related to the governance plan discussion) before we do much more work
 
-## Governance / Management
+## Governance / management
   - @Joe - discuss updates to governance plan
 
