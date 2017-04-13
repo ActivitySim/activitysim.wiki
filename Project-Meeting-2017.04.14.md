@@ -1,7 +1,5 @@
-## Progress
-  - Discuss progress from [last meeting](Project-Meeting-2017.03.31)
-
 ## Pipelining and random numbers
+  - Discuss progress from [last meeting](Project-Meeting-2017.03.31)
   - Coding complete and full model runs successfully [#88](https://github.com/UDST/activitysim/issues/88)
   - @RSG - update documentation since this is a significant revision to the framework
 
