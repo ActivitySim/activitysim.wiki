@@ -6,9 +6,8 @@
   - @RSG - update documentation since this is a significant revision to the framework
 
 ## Separating defaults (mtctm1) from the core
-  - We began prototyping a cleaner separation of concerns, as dicussed [here](https://github.com/UDST/activitysim/wiki/Project-Meeting-2017.03.16) and [#169](https://github.com/UDST/activitysim/issues/88)
-  - We want to create an additional repo, in part to help with the testing as well
-  - This will help for integration with other efforts - ODOT populationSim and FHWA bca4abm
+  - We began prototyping a better separation of concerns, as discussed [here](https://github.com/UDST/activitysim/wiki/Project-Meeting-2017.03.16) and [#169](https://github.com/UDST/activitysim/issues/88)
+  - So, we'll have two repos, in part to help with testing, and also with integration with the ODOT popSim and FHWA bca4abm projects
   - Let's discuss a plan (which is related to the governance plan discussion) before we do a bunch of work
 
 ## Governance
