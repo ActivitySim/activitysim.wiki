@@ -10,5 +10,5 @@
 
 ## Governance
   - @Joe - discuss updates to governance plan
-  - @Ben - I think we should move to github.com/activitysim, create the ownership team, and start putting projects under there
+  - @Ben - I think we should move to an ActivitySim organization account, create the ownership team, and start putting projects under there
 
