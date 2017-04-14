@@ -16,5 +16,5 @@
   - @RSG - discuss proposed plan (which is related to the governance plan discussion) before we do much more work
 
 ## Governance / management
+  - Updated the [Development](https://udst.github.io/activitysim/development.html) page to better describe our existing technical governance / management 
   - @Joe - discuss updates to governance plan
-
