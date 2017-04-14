@@ -1,20 +1,37 @@
 ## Pipelining and random numbers
-  - Discuss progress from [last meeting](Project-Meeting-2017.03.31)
+  - Discussed progress from [last meeting](Project-Meeting-2017.03.31)
   - Coding complete and full model runs successfully [#88](https://github.com/UDST/activitysim/issues/88)
   - @RSG - update documentation since this is a significant revision to the framework
+  - Created new issue [#179](https://github.com/UDST/activitysim/issues/179) for future potential pipelining improvements
+  - Full model run uses a lot of RAM (~150GB) so let's pay attention to this as we move forward
+    - Our dependence on orca may be part of the issue
+  - Discussed the more complete [progress report ](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3)
 
 ## Separating defaults (mtctm1) from the core
   - We began prototyping a better separation of concerns, as discussed in Elizabeth's review and also a bit [here](https://github.com/UDST/activitysim/wiki/Project-Meeting-2017.03.16) and [#169](https://github.com/UDST/activitysim/issues/88)
-  - We suggest two repos, in part to help with testing, and also with integration with other projects like the popSim and bca4abm projects   
-
-    Question/Comment from E: I am in support of "separate repos for separate things" in general.  If we fast-
-    forward to how most agencies are going to use it, they will have their own folder of "models" which they will 
-    probably put under version control and we will want to view the changes to those models separately from 
-    changes to ActivitySim itself.  However, I think it is still useful to have a working model "packaged" with 
-    activitysim.  It doesn't have to be called "default", it could be called "base" or "examples" or something 
-    else.  I'm not sure how this helps with testing?  
-  - @RSG - discuss proposed plan (which is related to the governance plan discussion) before we do much more work
+  - We discussed two options for doing this:
+    - Separating things into two repos - core and example/defaults/model
+    - Separating things into sub-packages - activitysim.core and activitysim.model
+  - Some comments
+    - having a working model "packaged" with activitysim is really helpful for new users 
+    - Separate repos would make it so we don't download everyone's model every time we sync
+    - We don't want the urbansim problem, which is every region is a separate branch and they are never resolved
+    - Keeping all the code in one repo makes the management/admin easier as issues, milestones, etc. are in one place; Elizabeth said we can now do collective issues/dashboard by organization though
+    - Elizabeth grabbed github.com/ActivitySim so we could move to that organization
+    - And we can have an organization landing page such as ActivitySim.org (which is available by the way)
+    - ODOT PopSim would benefit from a cleaner interface for some of the ActivitySim code that is planned to be used in it
+    - ActivitySim would benefit from some of the enhancements made to the core package as part of the ODOT popSim work
+    - Joe doesn't want the needs of other projects to distract us from the needs of this project
+    - Think of ActivitySim as a toolkit - logit models, skim managers, expression solvers, etc + an ABM
+    - Eventually integration with other projects like BCA is good, but maybe not right now 
+  - This was a lively discussion and we ended with:
+    - Split activitysim into activitysim.core and activitysim.model 
+    - fork activitysim for ODOT popSim, make revisions, and create a pull request.  Once we have a pull request, we'll discuss it with the PMC since this will make the conversation more concrete
 
 ## Governance / management
   - Updated the [Development](https://udst.github.io/activitysim/development.html) page to better describe our existing technical governance / management 
-  - @Joe - discuss updates to governance plan
+  - Joe discussed updates to governance plan
+  - Next steps
+    - @Joe to work on admin section
+    - @Clint (and Ben) to work on code management section
+    - Plan to post draft on wiki by TRB Planning Applications conference 
