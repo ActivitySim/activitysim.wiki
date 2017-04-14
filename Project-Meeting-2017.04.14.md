@@ -11,7 +11,7 @@
   - We began prototyping a better separation of concerns, as discussed in Elizabeth's review and also a bit [here](https://github.com/UDST/activitysim/wiki/Project-Meeting-2017.03.16) and [#169](https://github.com/UDST/activitysim/issues/88)
   - We discussed two options for doing this:
     - Separating things into two repos - core and example/defaults/model
-    - Separating things into sub-packages - activitysim.core and activitysim.model
+    - Separating things into clearer sub-packages - activitysim.core and activitysim.model
   - Some comments
     - having a working model "packaged" with activitysim is really helpful for new users 
     - Separate repos would make it so we don't download everyone's model every time we sync
