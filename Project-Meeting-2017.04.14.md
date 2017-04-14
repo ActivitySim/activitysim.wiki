@@ -13,7 +13,7 @@
     - Separating things into two repos - core and example/defaults/model
     - Separating things into clearer sub-packages - activitysim.core and activitysim.model
   - Some comments
-    - having a working model "packaged" with activitysim is really helpful for new users 
+    - Having a working model "packaged" with activitysim is really helpful for new users 
     - Separate repos would make it so we don't download everyone's model every time we sync
     - We don't want the urbansim problem, which is every region is a separate branch and they are never resolved
     - Keeping all the code in one repo makes the management/admin easier as issues, milestones, etc. are in one place; Elizabeth said we can now do collective issues/dashboard by organization though
@@ -25,14 +25,14 @@
     - Think of ActivitySim as a toolkit - logit models, skim managers, expression solvers, etc + an ABM
   - This was a lively discussion and we ended with:
     - Better split activitysim into activitysim.core and activitysim.model since it helps clean up the code and make it more modular and extensible
-    - fork activitysim for ODOT popSim, make revisions, and create a pull request.  Once we have a pull request, we'll discuss it with the PMC since this will make the conversation more concrete
-    - we'll continue to discuss this in further discussions
+    - Fork activitysim for ODOT popSim, make revisions, and create a pull request.  Once we have a pull request, we'll discuss it with the PMC since this will make the conversation more concrete
+    - We'll continue to discuss this in further discussions
 
 ## Governance / management
   - Updated the [Development](https://udst.github.io/activitysim/development.html) page to better describe our existing technical governance / management 
   - Joe discussed updates to governance plan
   - Clint wants to make sure AMPO remains a strong partner
   - Next steps
-    - @Joe to work on admin section
-    - @Clint (and Ben) to work on code management section
+    - @Joe work on admin section
+    - @Clint (and Ben) work on code management section
     - Plan to post draft on wiki by TRB Planning Applications conference 
