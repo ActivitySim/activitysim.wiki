@@ -26,7 +26,7 @@
   - This was a lively discussion and we ended with:
     - Better split activitysim into activitysim.core and activitysim.model since it helps clean up the code and make it more modular and extensible
     - Fork activitysim for ODOT popSim, make revisions, and create a pull request.  Once we have a pull request, we'll discuss it with the PMC since this will make the conversation more concrete
-    - We'll continue to discuss this in further discussions
+    - We'll continue to discuss this further
 
 ## Governance / management
   - Updated the [Development](https://udst.github.io/activitysim/development.html) page to better describe our existing technical governance / management 
