@@ -24,7 +24,7 @@
     - Eventually integration with other projects like BCA is good, but maybe not right now 
     - Think of ActivitySim as a toolkit - logit models, skim managers, expression solvers, etc + an ABM
   - This was a lively discussion and we ended with:
-    - Split activitysim into activitysim.core and activitysim.model 
+    - Better split activitysim into activitysim.core and activitysim.model since it helps clean up the code and make it more modular and extensible
     - fork activitysim for ODOT popSim, make revisions, and create a pull request.  Once we have a pull request, we'll discuss it with the PMC since this will make the conversation more concrete
 
 ## Governance / management
