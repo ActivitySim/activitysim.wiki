@@ -5,7 +5,7 @@
   - Created new issue [#179](https://github.com/UDST/activitysim/issues/179) for future potential pipelining improvements
   - Full model run uses a lot of RAM (~150GB) so let's pay attention to this as we move forward
     - Our dependence on orca may be part of the issue
-  - Discussed the more complete [progress report ](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3)
+  - Discussed the more complete [progress report ](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3) that we'll use moving forward
 
 ## Separating defaults (mtctm1) from the core
   - We began prototyping a better separation of concerns, as discussed in Elizabeth's review and also a bit [here](https://github.com/UDST/activitysim/wiki/Project-Meeting-2017.03.16) and [#169](https://github.com/UDST/activitysim/issues/88)
