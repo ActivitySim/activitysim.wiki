@@ -30,6 +30,7 @@
 ## Governance / management
   - Updated the [Development](https://udst.github.io/activitysim/development.html) page to better describe our existing technical governance / management 
   - Joe discussed updates to governance plan
+  - Clint wants to make sure AMPO remains a strong partner
   - Next steps
     - @Joe to work on admin section
     - @Clint (and Ben) to work on code management section
