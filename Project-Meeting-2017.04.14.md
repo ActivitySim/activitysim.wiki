@@ -17,7 +17,7 @@
     - Separate repos would make it so we don't download everyone's model every time we sync
     - We don't want the urbansim problem, which is every region is a separate branch and they are never resolved
     - Keeping all the code in one repo makes the management/admin easier as issues, milestones, etc. are in one place; Elizabeth said we can now do collective issues/dashboard by organization though
-    - Elizabeth grabbed github.com/ActivitySim so we could move to it if we want and we can have an organization landing page
+    - Elizabeth grabbed github.com/ActivitySim so we could move there and create multiple repos + we can have an organization landing page
     - ODOT PopSim would benefit from a cleaner interface for some of the ActivitySim code that is planned to be used in it such as pipelining and expression solving
     - ActivitySim would benefit from some of the enhancements made to the core package as part of the ODOT popSim work
     - Joe doesn't want the needs of other projects to distract us from the needs of this project
