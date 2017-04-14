@@ -21,8 +21,8 @@
     - ODOT PopSim would benefit from a cleaner interface for some of the ActivitySim code that is planned to be used in it such as pipelining and expression solving
     - ActivitySim would benefit from some of the enhancements made to the core package as part of the ODOT popSim work
     - Joe doesn't want the needs of other projects to distract us from the needs of this project
-    - Think of ActivitySim as a toolkit - logit models, skim managers, expression solvers, etc + an ABM
     - Eventually integration with other projects like BCA is good, but maybe not right now 
+    - Think of ActivitySim as a toolkit - logit models, skim managers, expression solvers, etc + an ABM
   - This was a lively discussion and we ended with:
     - Split activitysim into activitysim.core and activitysim.model 
     - fork activitysim for ODOT popSim, make revisions, and create a pull request.  Once we have a pull request, we'll discuss it with the PMC since this will make the conversation more concrete
