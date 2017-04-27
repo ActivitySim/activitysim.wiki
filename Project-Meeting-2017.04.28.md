@@ -7,5 +7,5 @@
 ## Governance
   - @Joe and @Clint to discuss progress
 
-## SANDAG multiple zone systems contract extension
+## SANDAG multiple zone systems
   - We have NTP on the extension to integrate and speed-up the prototype [#167](https://github.com/UDST/activitysim/issues/167)
