@@ -1,5 +1,5 @@
 ## Separating core from model (mtctm1)
-  - We forked the repo and significantly cleaned up the package organization, which is needed for a few already documented reasons
+  - We forked the repo and significantly cleaned up the package organization
   - Draft pull request to discuss - https://github.com/UDST/activitysim/pull/180
   - Still need to revise the documentation as a result (and also for the pipelining and random number sequences)
   - We plan to merge after updating the documentation
