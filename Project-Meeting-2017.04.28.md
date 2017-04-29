@@ -5,7 +5,7 @@
     - activitysim.core - logit, pipeline, expressions, tracing, etc
     - activitysim.mtctm1 - example sub-models
     - activitysim.cdap
-  - We decided to revise this to be:
+  - On the call we decided to revise this to be:
     - activitysim.core
     - activitysim.abm
       - models - example sub-models
