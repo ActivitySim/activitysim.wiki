@@ -11,4 +11,4 @@
   - Plan has been updated so let's discuss and finalize
   - @Ben will post on the wiki
   - Any other comments on the TRB PA presentation?
-  - @Ben will build an updated package for pypi for those interested at the conference
+  - @Ben will post an updated package on pypi for those interested at the conference
