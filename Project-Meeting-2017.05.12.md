@@ -1,5 +1,5 @@
 # Pipelining and random numbers
-  - @Ben working on update to the end user documentation
+  - @Ben working on updates to the end user documentation
   - Will be done by COB Friday
 
 # Better repository organization
