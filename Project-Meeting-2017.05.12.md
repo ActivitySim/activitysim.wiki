@@ -1,14 +1,16 @@
 # Pipelining and random numbers
-  - @Ben working on updates to the end user documentation
+  - @Ben working on updates to the end user documentation for pipeline, random numbers, simple trip model, etc.
   - Will be done by COB Friday
 
 # Better repository organization
-  - @Jeff made the changes we discussed last time
-  - Tests are failing due to a new version of pandas
-  - Will fix by tomorrow and merge pull request
+  - @Jeff made the changes we discussed last time, including moving cdap under abm.models
+  - Will complete Friday and merge pull request
+  - There was some discussion about where tests should eventually belong in the repo
+  - @Ben will post an updated package on pypi for those interested at the conference
 
 # Governance plan and presentation
-  - Plan has been updated so let's discuss and finalize
-  - @Ben will post on the wiki
-  - Any other comments on the TRB PA presentation?
-  - @Ben will post an updated package on pypi for those interested at the conference
+  - @Joe and @Clint updated the plan
+  - Everyone is ok with PMC membership being those whose contribute to the AMPO development fund for the time being
+  - This can be revised later if there is a compelling reason; just talk to the PMC
+  - The PMC will vote for a chair, see issue [#184](https://github.com/UDST/activitysim/issues/184)
+  - @Joe will finalize governance plan and post on the [Governance Plan](https://github.com/UDST/activitysim/wiki/Governance) page
