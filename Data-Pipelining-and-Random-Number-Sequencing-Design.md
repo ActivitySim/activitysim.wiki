@@ -92,7 +92,5 @@ where:
   0 = first household model - auto ownership
   1 = global seed offset for testing the same model under different random global seeds
 ```
-  - The offsets for each channel (i.e. table, such as households), offset (for reloading the offset), and step_name (i.e. model step) are saved after each model step
-  - The offsets are saved (pickled) to the prng_channels column in the checkpoints DataFrame in the pipeline datastore
   - Tour id is segmented by tour type 
   - The sequencing is thread/process safe for eventual multiprocessor support
