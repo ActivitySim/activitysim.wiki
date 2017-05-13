@@ -29,21 +29,23 @@ The PMC chair is a PMC member whose sole additional responsibility is to manage 
 ### PMC contractor
 The PMC contractor is the lead organization contracting with the AMPO Research Foundation to provide ActivitySim software development, project administration and documentation services.
 
-## PROJECT MANAGEMENT COMMITTEE (PMC)
+## Project Management Committee (PMC)
+
 Initially, the group of PMC members are the funders. Ultimately, the PMC will evolve to include developers or committers.   PMC members can be as active as they choose, with no pressure from the project. People can be quiet and speak up occasionally when they see a topic that motivates them enough to contribute to the discussion or to cast a vote. Individual PMC members do not need to be involved in every aspect of the project. As a group, the PMC will maintain sufficient oversight.
 
 The responsibilities of the PMC include:
-Be familiar with these project guidelines
-Support oversight of the commit log messages and ensure that the codebase does not have copyright and license issues, and that the project is heading in the desired direction.
-Support oversight of the development community resources to ensure that the open development ideals are upheld.
+
+* Be familiar with these project guidelines
+* Support oversight of the commit log messages and ensure that the codebase does not have copyright and license issues, and that the project is heading in the desired direction.
+* Support oversight of the development community resources to ensure that the open development ideals are upheld.
 Resolve license disputes regarding products of the project, including other supporting software that is re-distributed.
-Developing and managing a roadmap for new features and product enhancements that will be considered for each product release, determining release plans and approving official releases..
-Guide the direction of the project.
-Strive for and help to facilitate a harmonious productive community.
-Nominate new PMC members and committers.
-Support maintenance of the project's shared resources, including the codebase repository, issue management, websites.
-Speak on behalf of the project.
-Maintain these and other guidelines of the project.
+* Develop and managing a roadmap for new features and product enhancements that will be considered for each product release, determining release plans and approving official releases..
+* Guide the direction of the project.
+* Strive for and help to facilitate a harmonious productive community.
+* Nominate new PMC members and committers.
+* Support maintenance of the project's shared resources, including the codebase repository, issue management, websites.
+* Speak on behalf of the project.
+* Maintain these and other guidelines of the project.
 
 The PMC can discuss certain issues in private. However, every effort is made to conduct all discussions in public.
 
@@ -52,18 +54,24 @@ Membership of the PMC is by invitation only and must receive consensus approval 
 A PMC member is considered "emeritus" by their own declaration, e.g. perhaps personal reasons. Please send a note to the PMC and we will follow up to request acknowledgement of the Board. An emeritus member may request reinstatement to the PMC. Such reinstatement is subject to consensus approval of the PMC members. Membership of the PMC can be revoked by unanimous consensus of PMC members (other than the member in question).
 
 At the direction of the PMC, the PMC contractor may act on behalf of the PMC.  
-CURRENT PROJECT MANAGEMENT COMMITTEE
-Joe Castiglione, SFCTA
-Clint Daniels, SANDAG
-Guy Rousseau, ARC
-Stefan Coe, PSRC
-Lisa Zorn, MTC
 
-ELECTING NEW COMMITTERS AND PMC MEMBERS
+### Current Project Management Committee
+* Joe Castiglione, SFCTA
+* Stefan Coe, PSRC
+* Clint Daniels, SANDAG
+* Guy Rousseau, ARC
+* Lisa Zorn, MTC
+
+### Electing New Committers and PMC Members
+
 When new people are committed and consistent, PMC members will discuss each case to ensure that the PMC is in agreement. The private vote among the PMC is to enable a frank discussion and so that we do not conduct public discussions about people.  Ultimately, new committers should ideally also become new PMC members as well. Otherwise they do not have a binding vote and so we would create classes of committers. When invited, a new committer is permitted to choose not to be on the PMC. 
-DECISION-MAKING
+
+## Decision-Making
+
 Different types of decisions require different forms of approval. This section defines how voting is performed, the types of approval, and which types of decision require which type of approval.  Most day-to-day operations do not require explicit voting - just get on and do the work. See the "Lazy approval" type described below.
-Voting
+
+### Voting
+
 Certain actions and decisions regarding the project are made by voting by PMC memberst. Where necessary (e.g. discussion and vote about specific people to be new committers) PMC voting may take place in confidence. Presentation and discussion of the proposal should have happened prior to the vote. Voting is carried out via GitHub? Votes are expressed using one of the following symbols 
 
 Vote Type
