@@ -1,4 +1,4 @@
-> ## Mission of ActivitySim
+## Mission of ActivitySim
 
 The creation and maintenance of an advanced, open-source, activity-based travel behavior modeling software based on best software development practices for distribution at no charge to the public. 
 
@@ -74,50 +74,33 @@ Different types of decisions require different forms of approval. This section d
 
 Certain actions and decisions regarding the project are made by voting by PMC memberst. Where necessary (e.g. discussion and vote about specific people to be new committers) PMC voting may take place in confidence. Presentation and discussion of the proposal should have happened prior to the vote. Voting is carried out via GitHub? Votes are expressed using one of the following symbols 
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-
 | Vote Type     | Description   |
 | ------------- | ------------- |
 | +1 | "Yes," "Agree," or "the action should be performed." |
+| -1 | “No,” “Disagree,” or “the action should not be performed.” On issues where consensus is required, this vote counts as a veto. All vetoes must contain an explanation of why the veto is appropriate. Vetoes with no explanation are void. It may also be appropriate for a -1 vote to include an alternative course of action. |
+| Abstain | People can abstain from voting. They can either remain silent or express their reason. |
 
-+1
-"Yes," "Agree," or "the action should be performed."
--1
-“No,” “Disagree,” or “the action should not be performed.”  On issues where consensus is required, this vote counts as a veto. All vetoes must contain an explanation of why the veto is appropriate. Vetoes with no explanation are void. It may also be appropriate for a -1 vote to include an alternative course of action.
-Abstain
-People can abstain from voting. They can either remain silent or express their reason.
+### Types of Approval
 
-Types of Approval
 Different actions require different types of approval:
 
-Approval Type
-Approval Requirement
-Consensus
-Majority of PMC “+1” votes and no PMC vetoes
-Lazy majority
-Majority of PMC “+1” votes 
-Lazy approval
-Implicit allowance unless a “-1” PMC vote is received, at which time, depending on the type of action, either lazy majority or consensus approval must be obtained.
-⅔ majority
-⅔ of PMC “+1” votes
-Unanimous consensus
-All PMC “+1” votes
+| Approval Type | Approval Requirement |
+| Consensus | Majority of PMC “+1” votes and no PMC vetoes |
+| Lazy majority | Majority of PMC “+1” votes |
+| Lazy approval | Implicit allowance unless a “-1” PMC vote is received, at which time, depending on the type of action, either lazy majority or consensus approval must be obtained. |
+| ⅔ majority | ⅔ of PMC “+1” votes |
+| Unanimous consensus | All PMC “+1” votes |
 
-Vetoes
+### Vetoes
+
 A valid veto cannot be over-ruled, it can only be withdrawn by its issuer. Any veto must be accompanied by reasoning and be prepared to defend it.  The validity of a veto, if challenged, can be confirmed by anyone who has a binding vote. This does not necessarily signify agreement with the veto - merely that the veto is valid. In case of disputes about whether a veto is valid, then opinion of the PMC chair is final. If you disagree with a valid veto, then you must engage the person casting the veto to further discuss the issues. The vetoer is obliged to vote early and to then work with the community to resolve the matter.  If a veto is not withdrawn, the action that has been vetoed must be reversed in a timely manner.
-Actions
+
+### Actions
+
 This section describes the various actions which are undertaken within the project, the corresponding approval required for that action, and those who have binding votes over the action.
 
-Action
-Description
-Application
-Binding votes
-Code change
-A change made to a codebase of the project by a committer. This includes source code, documentation, website content, etc.
-Lazy approval
-PMC
+| Action | Description | Application | Binding votes |
+| Code change | A change made to a codebase of the project by a committer. This includes source code, documentation, website content, etc. | Lazy approval | PMC |
 Release plan
 Defines the timetable and actions for a release. A release plan cannot be vetoed (hence lazy majority).
 Lazy majority
