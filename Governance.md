@@ -1,13 +1,13 @@
-## MISSION OF ACTIVITYSIM
+## Mission of ActivitySim
 
 The creation and maintenance of an advanced, open-source, activity-based travel behavior modeling software based on best software development practices for distribution at no charge to the public. 
 
 The primary purpose of this endeavor is to unify the best practices in activity-based travel models for transportation policy analysis and reducing the cost of ownership for public agencies.
 
-## ROLES & RESPONSIBILITIES
+## Roles & Responsibilities
 
 ActivitySim is a meritocracy with the following roles:
-User
+### User
 A user is someone that uses ActivitySim. They contribute by providing feedback to developers in the form of bug reports and feature suggestions. Users participate by helping other users.
 Developer
 A developer is any user who contributes to a project in the form of code or documentation. They take extra steps to participate in a project, are active in the online development discussion, provide patches, documentation, suggestions, and criticism.
