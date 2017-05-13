@@ -7,28 +7,29 @@ The primary purpose of this endeavor is to unify the best practices in activity-
 ## Roles & Responsibilities
 
 ActivitySim is a meritocracy with the following roles:
-###User
+
+### User
 A user is someone that uses ActivitySim. They contribute by providing feedback to developers in the form of bug reports and feature suggestions. Users participate by helping other users.
 
-###Developer
+### Developer
 A developer is any user who contributes to a project in the form of code or documentation. They take extra steps to participate in a project, are active in the online development discussion, provide patches, documentation, suggestions, and criticism.
 
-###Committer
+### Committer
 A committer is a developer that was given write access to the code repository and has a signed Contributor License Agreement (CLA) on file on the project GitHub site.  The purpose of this agreement is to clearly define the terms under which intellectual property has been contributed to ActivitySim and thereby allow us to defend the project should there be a legal dispute regarding the software at some future time. Not needing to depend on other people for the patches, Committers are actually making short-term decisions for the project. The Project Management Committee (PMC) can (even tacitly) agree and approve it into permanency, or they can reject it. 
 
-###Funder
+### Funder
 A funder is an organization who contributes at least $35,000 in the past 12 months to the ActivitySim Development Fund managed by the AMPO Research Foundation.  The Fund is used to pay for software development, including project administration and documentation as needed, and can be performed by Developers and/or Committers.  
 
-###PMC member
+### PMC member
 PMC membership is based on merit.  Until December 31, 2021, merit is determined by contributions of funds to the ActivitySim Development Fund, and thus the  initial PMC members are the funders.  Ultimately, the PMC will evolve to include developers or committers that are elected due to merit based on the contributions of code to support the evolution of the project and demonstration of commitment to the project. PMC members have write access to the code repository, the right to vote for the community-related decisions and the right to propose an active user for committership. The PMC as a whole is the entity that controls the project, nobody else. In particular, the PMC must vote on any formal release of their project's software products.  The PMC makes the decisions, not the individual committers.
 
-###PMC chair
+### PMC chair
 The PMC chair is a PMC member whose sole additional responsibility is to manage PMC voting.  This includes announcing votes, setting timeframes for votes, identifying the type of approval required (if not readily apparent), ensuring that a quorum is established as required by the type of approval, and adjudicating disputes about the validity of vetoes. 
 
-###PMC contractor
+### PMC contractor
 The PMC contractor is the lead organization contracting with the AMPO Research Foundation to provide ActivitySim software development, project administration and documentation services.
 
-##PROJECT MANAGEMENT COMMITTEE (PMC)
+## PROJECT MANAGEMENT COMMITTEE (PMC)
 Initially, the group of PMC members are the funders. Ultimately, the PMC will evolve to include developers or committers.   PMC members can be as active as they choose, with no pressure from the project. People can be quiet and speak up occasionally when they see a topic that motivates them enough to contribute to the discussion or to cast a vote. Individual PMC members do not need to be involved in every aspect of the project. As a group, the PMC will maintain sufficient oversight.
 
 The responsibilities of the PMC include:
