@@ -1,4 +1,4 @@
-## Mission of ActivitySim
+> ## Mission of ActivitySim
 
 The creation and maintenance of an advanced, open-source, activity-based travel behavior modeling software based on best software development practices for distribution at no charge to the public. 
 
@@ -74,8 +74,14 @@ Different types of decisions require different forms of approval. This section d
 
 Certain actions and decisions regarding the project are made by voting by PMC memberst. Where necessary (e.g. discussion and vote about specific people to be new committers) PMC voting may take place in confidence. Presentation and discussion of the proposal should have happened prior to the vote. Voting is carried out via GitHub? Votes are expressed using one of the following symbols 
 
-Vote Type
-Description
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+
+| Vote Type     | Description   |
+| ------------- | ------------- |
+| +1 | "Yes," "Agree," or "the action should be performed." |
+
 +1
 "Yes," "Agree," or "the action should be performed."
 -1
