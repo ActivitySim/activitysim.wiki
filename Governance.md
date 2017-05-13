@@ -1,10 +1,10 @@
-# MISSION OF ACTIVITYSIM
+## MISSION OF ACTIVITYSIM
 
 The creation and maintenance of an advanced, open-source, activity-based travel behavior modeling software based on best software development practices for distribution at no charge to the public. 
 
 The primary purpose of this endeavor is to unify the best practices in activity-based travel models for transportation policy analysis and reducing the cost of ownership for public agencies.
 
-ROLES & RESPONSIBILITIES
+## ROLES & RESPONSIBILITIES
 
 ActivitySim is a meritocracy with the following roles:
 User
