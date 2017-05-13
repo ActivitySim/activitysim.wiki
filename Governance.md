@@ -85,6 +85,7 @@ Certain actions and decisions regarding the project are made by voting by PMC me
 Different actions require different types of approval:
 
 | Approval Type | Approval Requirement |
+| ------------- | ------------- |
 | Consensus | Majority of PMC “+1” votes and no PMC vetoes |
 | Lazy majority | Majority of PMC “+1” votes |
 | Lazy approval | Implicit allowance unless a “-1” PMC vote is received, at which time, depending on the type of action, either lazy majority or consensus approval must be obtained. |
@@ -100,6 +101,7 @@ A valid veto cannot be over-ruled, it can only be withdrawn by its issuer. Any v
 This section describes the various actions which are undertaken within the project, the corresponding approval required for that action, and those who have binding votes over the action.
 
 | Action | Description | Application | Binding votes |
+| ------------- | ------------- |
 | Code change | A change made to a codebase of the project by a committer. This includes source code, documentation, website content, etc. | Lazy approval | PMC |
 Release plan
 Defines the timetable and actions for a release. A release plan cannot be vetoed (hence lazy majority).
