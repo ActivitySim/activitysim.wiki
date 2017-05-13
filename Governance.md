@@ -103,62 +103,38 @@ This section describes the various actions which are undertaken within the proje
 | Action | Description | Application | Binding votes |
 | ------------- | ------------- | ------------- | ------------- |
 | Code change | A change made to a codebase of the project by a committer. This includes source code, documentation, website content, etc. | Lazy approval | PMC |
-Release plan
-Defines the timetable and actions for a release. A release plan cannot be vetoed (hence lazy majority).
-Lazy majority
-PMC
-Product release
-When a release of one of the project's products is ready, a vote is required to accept the release as an official release of the project. A release cannot be vetoed (hence lazy majority).
-Lazy majority
-PMC
-Adoption of new codebase
-When the codebase for an existing, released product is to be replaced with an alternative codebase.
-⅔ majority
-PMC
-Creation of new sub-project
-When a new sub-project within an existing code base is to be created
-⅔ majority
-PMC
-New committer
-When a new committer is proposed for the project.
-Consensus approval
-PMC
-New PMC member
-When a new member is proposed for the PMC.
-Consensus approval
-PMC
-Select PMC chair
-When a new PMC chair is required
-Consensus approval
-PMC
-Reinstate emeritus member
-An emeritus PMC member can be reinstated.
-Consensus approval
-PMC (excl member in question)
-Committer removal
-When removal of commit privileges is sought.
-Unanimous consent
-PMC (excl member in question, if applicable)
-PMC member removal
-When removal of a PMC member is sought.
-Unanimous consent
-PMC (excl member in question)
-Determine whether another vote should be in confidence
-When decisions necessitate privacy
-Consensus approval
-PMC (excl member in question, if applicable)
+| Release plan | Defines the timetable and actions for a release. A release plan cannot be vetoed (hence lazy majority). | Lazy majority | PMC |
+| Product release | When a release of one of the project's products is ready, a vote is required to accept the release as an official release of the project. A release cannot be vetoed (hence lazy majority). | Lazy majority | PMC |
+| Adoption of new codebase | When the codebase for an existing, released product is to be replaced with an alternative codebase. | ⅔ majority | PMC |
+| Creation of new sub-project | When a new sub-project within an existing code base is to be created | ⅔ majority | PMC |
+| New committer | When a new committer is proposed for the project. | Consensus approval | PMC |
+| New PMC member | When a new member is proposed for the PMC. | Consensus approval | PMC |
+| Select PMC chair | When a new PMC chair is required | Consensus approval | PMC |
+| Reinstate emeritus member | An emeritus PMC member can be reinstated. | Consensus approval | PMC (excl member in question)|
+| Committer removal | When removal of commit privileges is sought. | Unanimous consent | PMC (excl member in question, if applicable)|
+| PMC member removal | When removal of a PMC member is sought. | Unanimous consent | PMC (excl member in question)|
+| Determine whether another vote should be in confidence | When decisions necessitate privacy | Consensus approval | PMC (excl member in question, if applicable)| 
 
-Voting timeframes
+### Voting timeframes
+
 Votes are normally open for a period of one to two weeks to allow all active voters time to consider the vote. If the vote has not achieved a quorum (the PMC chair decides if sufficient people have voted), then it can be extended for up to one additional month. If still no quorum, then the vote fails, and would need to be raised again later. Votes relating to code changes are not subject to a strict timetable, but should be made as timely as possible.
-Voting procedure
+
+### Voting procedure
+
 Discussion about the topic would have already happened in a [Proposal] thread to express the issues and opinions. The [Vote] thread is to ratify the proposal if that is felt to be necessary.  The instigator shares the Vote proposal with the PMC. Describe the issue with no ambiguity and in a positive sense. Define the date and time for the end of the vote period.  Votes are expressed using the voting symbols defined above. Voters can change their vote during the timeframe. At the end of the vote period, the instigator tallies the number of final votes and reports the results.
-Ultimatum and breakdown
+
+### Ultimatum and breakdown
+
 For breakdown situations and those requiring unanimous consensus, if this consensus cannot be reached within the extended timeframe, then the PMC Chair will make the ultimate decision.
-COMMUNICATION CHANNELS
+
+## Communication Channels
+
 The primary mechanism for communication is the project’s GitHub site.  Anyone can participate, no matter what their time zone. A reliable searchable archive of past discussion is built. Oversight is enabled. Many eyes ensures that the project evolves in a consistent direction.  Other communication channels may also be used, if only for a specific purpose and not permanently available. This policy ensures that solutions are available in the mailing list archives and enables people to respond at whatever time that they choose. 
 
 Private discussions are discouraged. 
-CODE MANAGEMENT
+
+## Code Management
+
 This section of the governance document provides the overarching philosophy of coding in the ActivitySim project. This document is not intended to be a technical guide for coding standard or technique. The ActivitySim development documentation covers the specific details of the contributing to the ActivitySim project.
 Software Philosophy
 ActivitySim is implemented in Python, and makes heavy use of the vectorized backend C/C++ libraries in pandas and numpy. The core design principle of the system is vectorization of for loops, and this principle is woven into the system wherever reasonable. As a result, the Python portions of the software can be thought of as more of an orchestrator, data processor, etc. that integrates a series of C/C++ vectorized data table and matrix operations. 
