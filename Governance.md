@@ -101,7 +101,7 @@ A valid veto cannot be over-ruled, it can only be withdrawn by its issuer. Any v
 This section describes the various actions which are undertaken within the project, the corresponding approval required for that action, and those who have binding votes over the action.
 
 | Action | Description | Application | Binding votes |
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- |
 | Code change | A change made to a codebase of the project by a committer. This includes source code, documentation, website content, etc. | Lazy approval | PMC |
 Release plan
 Defines the timetable and actions for a release. A release plan cannot be vetoed (hence lazy majority).
