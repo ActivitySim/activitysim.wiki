@@ -1,3 +1,13 @@
+
+### Table of Contents
+  - [Mission of ActivitySim](#mission-of-activitysim)
+  - [Roles & Responsibilities](#roles--responsibilities)
+  - [Project Management Committee](#project-management-committee-pmc)
+  - [Decision Making](#decision-making)
+  - [Communication Channels](#communication-channels)
+  - [Code Management](#code-management)
+  - [Contribution & Acknowledgement](#contribution--acknowledgement)
+
 ## Mission of ActivitySim
 
 The creation and maintenance of an advanced, open-source, activity-based travel behavior modeling software based on best software development practices for distribution at no charge to the public. 
