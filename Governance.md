@@ -195,8 +195,7 @@ A complete description of the ActivitySim Code Testing framework are covered in 
 
 ### Documentation
 
-All contributions must include complete documentation.  
-If any of the documentation components are missing or deemed insufficient, the PMC will not accept the pull request. Each documentation component is intended to ensure that contributions are well understood by the community of developers, reviewers, and users.
+All contributions must include complete documentation. If any of the documentation components are missing or deemed insufficient, the PMC will not accept the pull request. Each documentation component is intended to ensure that contributions are well understood by the community of developers, reviewers, and users.
 
 A complete description of the ActivitySim documentation guidelines are covered in the ActivitySim Development Documentation.
 
