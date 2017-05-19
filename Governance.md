@@ -14,6 +14,8 @@ The creation and maintenance of an advanced, open-source, activity-based travel 
 
 The primary purpose of this endeavor is to unify the best practices in activity-based travel models for transportation policy analysis and reducing the cost of ownership for public agencies.
 
+[top](#table-of-contents)  
+
 ## Roles & Responsibilities
 
 ActivitySim is a meritocracy with the following roles:
@@ -38,6 +40,8 @@ The PMC chair is a PMC member whose sole additional responsibility is to manage 
 
 ### PMC contractor
 The PMC contractor is the lead organization contracting with the AMPO Research Foundation to provide ActivitySim software development, project administration and documentation services.
+
+[top](#table-of-contents)  
 
 ## Project Management Committee (PMC)
 
@@ -76,13 +80,15 @@ At the direction of the PMC, the PMC contractor may act on behalf of the PMC.
 
 When new people are committed and consistent, PMC members will discuss each case to ensure that the PMC is in agreement. The private vote among the PMC is to enable a frank discussion and so that we do not conduct public discussions about people.  Ultimately, new committers should ideally also become new PMC members as well. Otherwise they do not have a binding vote and so we would create classes of committers. When invited, a new committer is permitted to choose not to be on the PMC. 
 
+[top](#table-of-contents)  
+
 ## Decision-Making
 
 Different types of decisions require different forms of approval. This section defines how voting is performed, the types of approval, and which types of decision require which type of approval.  Most day-to-day operations do not require explicit voting - just get on and do the work. See the "Lazy approval" type described below.
 
 ### Voting
 
-Certain actions and decisions regarding the project are made by voting by PMC memberst. Where necessary (e.g. discussion and vote about specific people to be new committers) PMC voting may take place in confidence. Presentation and discussion of the proposal should have happened prior to the vote. Voting is carried out via GitHub? Votes are expressed using one of the following symbols 
+Certain actions and decisions regarding the project are made by voting by PMC members. Where necessary (e.g. discussion and vote about specific people to be new committers) PMC voting may take place in confidence. Presentation and discussion of the proposal should have happened prior to the vote. Voting is carried out via GitHub? Votes are expressed using one of the following symbols 
 
 | Vote Type     | Description   |
 | ------------- | ------------- |
@@ -137,11 +143,15 @@ Discussion about the topic would have already happened in a [Proposal] thread to
 
 For breakdown situations and those requiring unanimous consensus, if this consensus cannot be reached within the extended timeframe, then the PMC Chair will make the ultimate decision.
 
+[top](#table-of-contents)  
+
 ## Communication Channels
 
 The primary mechanism for communication is the project’s GitHub site.  Anyone can participate, no matter what their time zone. A reliable searchable archive of past discussion is built. Oversight is enabled. Many eyes ensures that the project evolves in a consistent direction.  Other communication channels may also be used, if only for a specific purpose and not permanently available. This policy ensures that solutions are available in the mailing list archives and enables people to respond at whatever time that they choose. 
 
 Private discussions are discouraged. 
+
+[top](#table-of-contents)  
 
 ## Code Management
 
@@ -157,7 +167,7 @@ The code base is designed to be regional or geography agnostic until implemented
 
 ### Style
 
-The ActivitySim project adheres to strict style guidelines. This adherence ensures a tidy code base that is readable and usable by the largest audience possible. These guidelines and their strict enforcement also reduces potential coding errors due to convoluted or uncommon coding styles. The ActivitySim style guidelines are covered in the Activitysim development documentation.
+The ActivitySim project adheres to strict style guidelines. This adherence ensures a tidy code base that is readable and usable by the largest audience possible. These guidelines and their strict enforcement also reduces potential coding errors due to convoluted or uncommon coding styles. The ActivitySim style guidelines are covered in the ActivitySim development documentation.
 
 ### Contributions
 
@@ -167,7 +177,7 @@ The responsibility for fixing errors or bugs identified in the code review is th
 
 Code review is a great opportunity for new developers to learn the code base while contributing immediately to the overall project. Code review is also a great way to win the hearts and minds of the PMC and other developers on the project.
 
-A complete description of the ActivitySim Code Review and Contribution are covered in the Activitysim Development Documentation.
+A complete description of the ActivitySim Code Review and Contribution are covered in the ActivitySim Development Documentation.
 
 ### Licensing
 
@@ -181,14 +191,16 @@ Before any deployment or code merge, the ActivitySim code must pass all tests. A
 
 The PMC will also establish unit test coverage goals and enforce a minimum threshold of test coverage of each new pull request.
 
-A complete description of the ActivitySim Code Testing framework are covered in the Activitysim Development Documentation.
+A complete description of the ActivitySim Code Testing framework are covered in the ActivitySim Development Documentation.
 
 ### Documentation
 
 All contributions must include complete documentation.  
 If any of the documentation components are missing or deemed insufficient, the PMC will not accept the pull request. Each documentation component is intended to ensure that contributions are well understood by the community of developers, reviewers, and users.
 
-A complete description of the ActivitySim documentation guidelines are covered in the Activitysim Development Documentation.
+A complete description of the ActivitySim documentation guidelines are covered in the ActivitySim Development Documentation.
+
+[top](#table-of-contents)  
 
 ## Contribution & Acknowledgement
 
