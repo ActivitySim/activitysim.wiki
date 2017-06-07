@@ -1,4 +1,5 @@
 ### Meeting Notes
+- [[June 9, 2017|Project Meeting 2017.06.09]]
 - [[May 12, 2017|Project Meeting 2017.05.12]]
 - [[April 28, 2017|Project Meeting 2017.04.28]]
 - [[April 14, 2017|Project Meeting 2017.04.14]]
