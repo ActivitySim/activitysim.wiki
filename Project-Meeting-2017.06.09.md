@@ -25,6 +25,7 @@
   - We're going to get back into this work now that the populationSim work is slowing down
   - We're planning to speed up the pandas queries and formally integrate this into the code base
   - It will be under activitysim.core and the activitysim.abm example will be updated as well
+  - @Jeff to do this next
 
 ## Project Management
   - Starting in a few weeks, Jeff will be halftime for the summer
