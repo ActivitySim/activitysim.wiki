@@ -32,3 +32,8 @@
   - We're planning to complete the tasks above and then start on logsums
   - We've spent about 40% of the phase 3 funds
   - Can we still accelerate the funding in the second half of the year?
+  - Game plan for adding new members from interested stakeholders at AppCon
+     - Washington
+     - Philadelphia
+     - Minneapolis
+     - Milwaukee
