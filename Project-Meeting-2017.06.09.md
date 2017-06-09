@@ -4,6 +4,7 @@
   - This will make it easier for a user to get started and to customize/extend the models
   - We can also move the orca dynamic columns into expression files eventually (but this may come later due to resources)
   - @Ben to start on this, based on what we're doing with the BCA and PopSim projects
+  - This would be under Task 6 - Completing Phase 1 Models
 
 ## Parcel Buffering Step
   - @Stefan wants to build the existing DaySim parcel buffering procedures into ActivitySim
@@ -28,4 +29,5 @@
 ## Project Management
   - Starting in a few weeks, Jeff will be halftime for the summer
   - We're planning to complete the tasks above and then start on logsums
-  - We've talked about accelerating the funding in the second half of the year - what's the status of this?
+  - We've spent about 40% of the phase 3 funds
+  - Can we still accelerate the funding in the second half of the year?
