@@ -37,3 +37,5 @@
      - Philadelphia
      - Minneapolis
      - Milwaukee
+     - Cincinnati
+     - Detroit
