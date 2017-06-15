@@ -9,8 +9,7 @@
 ## Parcel Buffering Step
   - @Stefan wants to build the existing DaySim parcel buffering procedures into ActivitySim
   - This will require a new sub-module, maybe activitysim.abm.models.buffering
-  - It will need its own example/test, probably PSRC data
-  - It will use an input loading step
+  - It will need its own example/test, probably PSRC data, and an input loading step
   - @PSRC to get started by forking the repo
   - Support for this will not be part of this contract so PSRC and RSG to discuss other options
   - Once ready, ActivitySim team will consider/review a pull request
@@ -18,8 +17,7 @@
 ## Contributing PopulationSim
   - We're almost at the point where we can contribute the first working version of populationSim into ActivitySim
   - This will require a new sub-model, maybe activitysim.popsim
-  - It will need its own example/test - we're currently using the Corvallis-Albany-Lebanon region of Oregon
-  - It will use an input loading step
+  - It will need its own example/test - we're currently using the CALM region of Oregon, and an input loading step
   - We plan to fork the repo, add this, and issue a pull request for review
   - Maybe MTC can try setting this up and adding an MTC example to the project eventually?
 
