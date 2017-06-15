@@ -34,4 +34,5 @@
   - We will work on multiple zone systems and Task 4 logsums next
   - We've spent about 40% of the phase 3 funds
   - SANDAG is interested in accelerating the funding in the second half of the year.  SFCTA wants to see more progress before revising the funding schedule.  @PSRC to discuss payment/funding and get back to the group.
-  - A number of agencies are interested in potentially joining the project.  The most promising appears to be MWCOG (Washington DC).  Other interested agencies include Philadelphia, Minneapolis, Cincinnati, Milwaukee, and Detroit.  @Clint to reach out to MWCOG about next steps and also thank the others.  MWCOG is the most promising since it doesn't have an ABM, is on the east coast, and is a very complex region.
+  - A number of agencies are interested in potentially joining the project.  The most promising appears to be MWCOG (Washington DC).  Other interested agencies include Philadelphia, Minneapolis, Cincinnati, Milwaukee, and Detroit.  MWCOG is the most promising since it doesn't have an ABM, is on the east coast, and is a very complex region.
+  - @Clint to reach out to MWCOG about next steps and also thank the others.  
