@@ -12,8 +12,7 @@
   - The AMPO partners are in agreement to keep working through the MTC TM1 example implementation
   - PSRC has made a lot of progress in building a [buffering step](https://github.com/stefancoe/activitysim/commits/develop) into ActivitySim
     - Hopefully done in a few weeks, maybe we can integrate as part of next year's work program
-    - Using a sample of parcels for the example
     - Added a new module to asim core for network queries
-    - Needs to get the testing and documentation together
+    - Needs to get the testing (using a sample of parcels) and documentation together
     - Should use a feature branch instead of develop branch since it may sit unmerged for awhile
   - Next time we'll discuss @Clint's outreach to other MPOs
