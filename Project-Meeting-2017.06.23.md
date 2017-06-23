@@ -11,7 +11,7 @@
   - The team is not concerned about the earlier [ActivitySim](http://permalink.lanl.gov/object/tr?what=info:lanl-repo/lareport/LA-UR-08-07134) project since it appears to not be active and there does not appear to be any copyright/licensing issues
   - The AMPO partners are in agreement to keep working through the MTC TM1 example implementation
   - PSRC has made a lot of progress in building a [buffering step](https://github.com/stefancoe/activitysim/commits/develop) into ActivitySim
-    - Hopefully done in a few weeks
+    - Hopefully done in a few weeks, maybe we can integrate as part of next year's work program
     - Using a sample of parcels for the example
     - Added a new module to asim core for network queries
     - Needs to get the testing and documentation together
