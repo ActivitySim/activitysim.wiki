@@ -10,5 +10,10 @@
   - @RSG to start on [logsums additions](https://github.com/UDST/activitysim/wiki/Adding-Logsums) next week
   - The team is not concerned about the earlier [ActivitySim](http://permalink.lanl.gov/object/tr?what=info:lanl-repo/lareport/LA-UR-08-07134) project since it appears to not be active and there does not appear to be any copyright/licensing issues
   - The AMPO partners are in agreement to keep working through the MTC TM1 example implementation
-  - PSRC has a made a lot of great progress in building a [buffering step (https://github.com/stefancoe/activitysim/commits/develop) into ActivitySim
+  - PSRC has a made a lot of great progress in building a [buffering step](https://github.com/stefancoe/activitysim/commits/develop) into ActivitySim
+    - Hopefully done in a few weeks
+    - Using a sample of parcels for the example
+    - Added a a new module to asim core for network queries
+    - Needs to get the testing and documentation together
+    - Should use a feature branch instead of develop branch since it may sit unmerged for awhile
   - Next time we'll discuss @Clint's outreach to other MPOs
