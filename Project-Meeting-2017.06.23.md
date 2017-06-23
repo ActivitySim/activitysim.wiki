@@ -10,4 +10,4 @@
   - Discuss the other earlier [ActivitySim](http://permalink.lanl.gov/object/tr?what=info:lanl-repo/lareport/LA-UR-08-07134) project
   - Update from @Joe and others on the AMPO partner's discussion about priorities
   - Update from @Clint on reaching out to other MPOs
-  - Update from @Stefan on PSRC's efforts to build a buffering step into ActivitySim
+  - Update from @Stefan on PSRC's efforts to build a buffering step into ActivitySim. Here is their [fork](https://github.com/stefancoe/activitysim/commits/develop).
