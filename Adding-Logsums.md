@@ -1,5 +1,8 @@
-## Getting Started
+
+## Task
   - [Scope of Work](Phase-3-Scope-of-Work#task-4-logsums-in-utility-functions)
+
+## Getting Started
   - Will start by implementing just the work location choice model logsum needs in order to draft a vectorized approach
   - Will create two new model steps and revise the existing step:
     - `workplace_location_sample` - will use a similar expression file as today (but without the logsum expression), but will build a table of workers * all zones in order to select a sample of alternative work locations for the next model.  This selects 30 locations from the 1450 zones.  It does 30 picks and returns the pick count as well, since this is used in the later model step as an alternative correction factor. 
