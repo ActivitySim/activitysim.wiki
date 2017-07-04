@@ -4,4 +4,4 @@
   - We'd like to go ahead and implement the availability rules now as well and plan to do them as expressions instead of orca calculated columns
 
 # Project management
-  - @Clint update us on his discussions with other MPOs
+  - @Clint discuss outreach to interested MPOs
