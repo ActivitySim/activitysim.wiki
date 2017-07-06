@@ -9,4 +9,4 @@
   - @Clint discuss outreach to interested MPOs
 
 # Multiple zone systems
-  - @Wu discuss the results of his performance tests
+  - @Wu discuss results of the updated performance tests
