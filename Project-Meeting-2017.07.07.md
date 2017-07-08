@@ -19,6 +19,7 @@
   - For most tested methods, the improved software is 30-80 times faster
   - Previously, two model components ("stop location" and "trip mode choices") were not able to complete most of the test scenarios that mimic SANDAG settings, except one trip mode choice scenario, due to the extreme runtime.  With the software improvements, all tests finished within reasonable runtime
   - See Wu's memo for more details
+  - @Wu update/create new [tests page](https://github.com/UDST/activitysim/wiki/Multiple-Zone-Systems-Tests)
   - With the remaining budget, we'll look into speeding up ``get_taps_mazs``
 
 # Buffering
