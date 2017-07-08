@@ -23,5 +23,5 @@
 
 # Buffering
   - Stefan confirmed this week that the results of the parcel buffering in ActivitySim are the same as in Soundcast
-  - He is pretty close to issuing a pull request once he clean things up a bit
+  - He is pretty close to issuing a pull request once he cleans things up a bit
   - He expects a bit of back in forth before the request is actually accepted, but thinks it is time for feedback
