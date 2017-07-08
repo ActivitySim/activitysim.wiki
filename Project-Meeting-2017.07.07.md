@@ -11,7 +11,7 @@
   - We're on budget and have spent around 50% of the budget
   - We should finish up the logsums task in a few weeks and then we have two smaller tasks remaining
   - So we should be done with this phase of work in a few months
-  - I'll share the phase 3 amendment scope and cost estimate with the group so they work on accelerated funding
+  - I'll share the [phase 3 amendment scope](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work) and cost estimate with the group so they work on accelerated funding
   - @Clint discuss outreach to interested MPOs next time
 
 # Multiple zone systems
