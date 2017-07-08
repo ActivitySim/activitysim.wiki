@@ -21,7 +21,7 @@
   - See Wu's memo for more details
   - With the remaining budget, we'll look into speeding up ``get_taps_mazs``
 
-# PSRC Buffering
+# Buffering
   - Stefan confirmed this week that the results of the parcel buffering work in ActivitySim are the same as in Soundcast
   - He is pretty close to issuing a pull request once he clean things up a bit
   - He expects a bit of back in forth before the request is actually accepted, but thinks it is time for feedback
