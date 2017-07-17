@@ -1,6 +1,6 @@
 
-## Scope
-  - [Task](Phase-3-Scope-of-Work#task-4-logsums-in-utility-functions)
+## Scope of Work
+  - Scoped [Task 4 Logsums](Phase-3-Scope-of-Work#task-4-logsums-in-utility-functions)
 
 ## Getting Started
   - Will start by implementing just the work location choice model logsum needs in order to draft a vectorized approach
