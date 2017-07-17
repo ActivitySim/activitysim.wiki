@@ -14,3 +14,21 @@
     - The logit class gets a new method, `get_logsum`, which returns the logsum (composite utility across all modes). 
     - Then `asim.simple_simulate` and `mode_choice_simulate` need to be revised to support two use cases: calculating utilities and making choice.  Setting up and calculating utilities is required in both cases.  
     - Finally, the `mode` class needs to be revised to support calculating work location mode logsums using the `workplace_location_logsums` table calculated above.
+
+## Sample Correction Factor
+The sample correction factor is calculated as follows:
+```
+freq = how often an alternative is sampled (i.e. the pick_count)
+prob = probability of the alternative
+correction_factor = log(freq/prob)
+```
+For example:
+```
+freq              1.00	2.00	3.00	4.00	5.00
+prob              0.30	0.30	0.30	0.30	0.30
+correction factor 1.20	1.90	2.30	2.59	2.81
+```
+As the alternative is oversampled, its utility goes up for final selection.  The unique set of alternatives is passed to the final choice model and the correction factor is included in the utility.  The correction factor is capped by the ```min(correction_factor,60)``` expression.  
+
+In order to make the vectorized implementation easier, a good solution is to
+keep the full set of alternatives (including duplicates), put the correction factor on each alternative (record), and then NA the utility of the duplicate alternatives before calculating the probability.  Adding an ```isDuplicate``` attribute to each alternative allows us to add an expression to the final choice model like: ```isDuplicate * -99999``` in order to make the alternative unavailable.  This makes it so we don't have to modify the correction factor and/or the probabilities, while allowing us to keep the existing assumed fixed set of alternatives.
