@@ -1,6 +1,6 @@
 ## Logsums
   - The [logsums branch](https://github.com/UDST/activitysim/tree/logsums) is largely complete
-  - Work location choice and school location choice now include intelligent sampling and logsums
+  - Work and school location choice now include intelligent sampling and logsums
   - Required revisions to the entire chain of modules, as described [here](https://github.com/UDST/activitysim/wiki/Adding-Logsums) 
   - Both models also include intelligent sampling as well now, as described [here](https://github.com/UDST/activitysim/wiki/Adding-Logsums) 
   - Revised chunk_size setting to be smarter: it now specifies the number of values in chunk (total size), not just number of chunk rows
