@@ -11,5 +11,6 @@
   - @We need to update documentation since this is a major revision
 
 ## Project management
+  - Discuss [Phase 3 amendment scope](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work)
   - Updates on additional funding later this year
   - Wu replace Clint on the PMC
