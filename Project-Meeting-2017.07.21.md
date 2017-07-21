@@ -7,7 +7,7 @@
   - Improved handling of data type issues in low level dot operations and this significantly improved runtimes of all models 
   - Copied the mode_choice expression file and removed attributes not available for work/school location in order to avoid the pre-processing that doesn't apply to the logsums and instead created a logsums expression file for now; @We need to go back and fix this 
   - Tests implemented 
-  - @We need to test on full model setup (all zones, hhs, skims)
+  - @We need to test with more complete setup (all zones, all hhs, all skims)
   - @We need to update documentation since this is a major revision
 
 ## Project management
