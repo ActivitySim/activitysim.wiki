@@ -72,7 +72,7 @@ At the direction of the PMC, the PMC contractor may act on behalf of the PMC.
 ### Current Project Management Committee
 * [Joe Castiglione](https://github.com/joecastiglione), [SFCTA](http://www.sfcta.org/) (Chair)
 * [Stefan Coe](https://github.com/stefancoe), [PSRC](https://www.psrc.org/)
-* [Clint Daniels](https://github.com/danielsclint), [SANDAG](http://www.sandag.org/)
+* [Wu Sun](https://github.com/wusun2), [SANDAG](http://www.sandag.org/)
 * [Guy Rousseau](https://github.com/guyrousseau), [ARC](http://www.atlantaregional.com/)
 * [Lisa Zorn](https://github.com/lmz), [MTC](http://mtc.ca.gov/)
 
