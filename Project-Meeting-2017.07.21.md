@@ -19,8 +19,7 @@
     - Discussed [Phase 3 amendment scope](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work) and some revisions are needed
     - Intelligent sampling can be removed from the scope since it has been implemented
     - Use "full scale example" instead of "full model run"
-    - Change Task 6 "Completing Phase 1 Models" to something like "Complete Initial Implementation of All Sub-Models"
-    - Need to more explicitly list out what will be done under this task
+    - Change Task 6 "Completing Phase 1 Models" to something like "Complete Initial Implementation of All Sub-Models"; need to more explicitly list out what will be done under this task
     - Likely cost estimate to deliver the Phase 3 amendment SOW will be more than the funding available so we'll start with the revised SOW and cut it back after we know how much funding we'll have
     - @Ben revise SOW
     - SFCTA, SANDAG can probably accelerate funding; PSRC probably not; @MTC, ARC to check
