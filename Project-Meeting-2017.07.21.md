@@ -8,11 +8,24 @@
   - Created a logsums expression file for now by copying the mode_choice expression file and removing attributes not available for work/school location in order to avoid the pre-processing that doesn't apply; @We need to go back and fix this 
   - Tests implemented 
   - All other models do not include logsums in the utility expressions at this time
-  - @We need to test with more complete setup (all zones, all hhs, all skims)
+  - @We need to test with the full scale example (all zones, all hhs, all skims)
   - @We need to update documentation since this is a major revision
 
 ## Project management
-  - Discuss [Phase 3 amendment scope](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work)
-  - Intelligent sampling can be removed from the scope since its been implemented
-  - Updates on additional funding later this year
-  - Wu is replacing Clint on the PMC
+  - Existing Phase
+    - Will start on [Task 5](https://github.com/UDST/activitysim/wiki/Phase-3-Scope-of-Work#task-5-at-work-subtour-models) once Logsums complete
+    - Need to update [Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3) 
+  - Next Phase
+    - Discussed [Phase 3 amendment scope](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work) and some revisions are needed
+    - Intelligent sampling can be removed from the scope since its been implemented
+    - Use "full scale example" instead of "full model run"
+    - Change Task 6 "Completing Phase 1 Models" to something like "Complete Initial Implementation of All Sub-Models"
+    - Need to more explicitly list out what will be done under this task
+    - Likely cost estimate to deliver the Phase 3 amendment SOW will be more than the funding available so we'll start with the revised SOW and cut it back after we know how much funding we'll have
+    - @Ben revise SOW
+    - SFCTA, SANDAG can probably accelerate funding; PSRC probably not; @MTC, ARC to check
+    - Likely an NTPO in October
+  - [PMC](https://github.com/UDST/activitysim/wiki/Governance#project-management-committee-pmc)
+    - Wu is replacing Clint on the PMC
+    - @Wu to follow-up with Clint and Joe about existing outreach efforts
+    - Bill suggested a separate call for this discussion
