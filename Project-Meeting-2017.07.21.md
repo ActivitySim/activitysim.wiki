@@ -5,7 +5,7 @@
   - Both models also include intelligent sampling as well now, as described [here](https://github.com/UDST/activitysim/wiki/Adding-Logsums) 
   - Revised chunk_size setting to be smarter: it now specifies the number of values in chunk (total size), not just number of chunk rows
   - Improved handling of data type issues in low level dot operations and this significantly improved runtimes of all models 
-  - Copied the mode_choice expression file and removed attributes not available for work/school location in order to avoid the pre-processing that doesn't apply to the logsums and instead created a logsums expression file for now; @We need to go back and fix this 
+  - Created a logsums expression file for now by copying the mode_choice expression file and removing attributes not available for work/school location in order to avoid the pre-processing that doesn't apply; @We need to go back and fix this 
   - Tests implemented 
   - @We need to test with more complete setup (all zones, all hhs, all skims)
   - @We need to update documentation since this is a major revision
