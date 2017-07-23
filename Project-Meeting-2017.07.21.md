@@ -27,4 +27,4 @@
   - [PMC](https://github.com/UDST/activitysim/wiki/Governance#project-management-committee-pmc)
     - Wu is replacing Clint on the PMC
     - @Wu to follow-up with Clint and Joe about existing outreach efforts
-    - Bill suggested a separate call for this discussion
+    - Bill suggested a separate call for the outreach discussion
