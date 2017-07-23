@@ -7,10 +7,12 @@
   - Improved handling of data type issues in low level dot operations and this significantly improved runtimes of all models 
   - Created a logsums expression file for now by copying the mode_choice expression file and removing attributes not available for work/school location in order to avoid the pre-processing that doesn't apply; @We need to go back and fix this 
   - Tests implemented 
+  - All other models do not include logsums in the utility expressions at this time
   - @We need to test with more complete setup (all zones, all hhs, all skims)
   - @We need to update documentation since this is a major revision
 
 ## Project management
   - Discuss [Phase 3 amendment scope](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work)
+  - Intelligent sampling can be removed from the scope since its been implemented
   - Updates on additional funding later this year
-  - Wu replace Clint on the PMC
+  - Wu is replacing Clint on the PMC
