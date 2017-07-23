@@ -17,7 +17,7 @@
     - @Ben update [Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3) 
   - Next Phase
     - Discussed [Phase 3 amendment scope](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work) and some revisions are needed
-    - Intelligent sampling can be removed from the scope since its been implemented
+    - Intelligent sampling can be removed from the scope since it has been implemented
     - Use "full scale example" instead of "full model run"
     - Change Task 6 "Completing Phase 1 Models" to something like "Complete Initial Implementation of All Sub-Models"
     - Need to more explicitly list out what will be done under this task
