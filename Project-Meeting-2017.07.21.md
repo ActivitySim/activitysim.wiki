@@ -14,7 +14,7 @@
 ## Project management
   - Existing Phase
     - Will start on [Task 5](https://github.com/UDST/activitysim/wiki/Phase-3-Scope-of-Work#task-5-at-work-subtour-models) once Logsums complete
-    - Need to update [Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3) 
+    - @Ben update [Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3) 
   - Next Phase
     - Discussed [Phase 3 amendment scope](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work) and some revisions are needed
     - Intelligent sampling can be removed from the scope since its been implemented
