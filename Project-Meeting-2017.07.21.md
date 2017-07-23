@@ -22,7 +22,7 @@
     - Change Task 6 "Completing Phase 1 Models" to something like "Complete Initial Implementation of All Sub-Models"; need to more explicitly list out what will be done under this task
     - Cost estimate to deliver the Phase 3 amendment SOW will be more than the funding available so we'll start with the revised SOW and cut it back after we know how much funding we'll have
     - @Ben revise SOW
-    - SFCTA, SANDAG can probably accelerate funding; PSRC probably not; @MTC, ARC to check
+    - Accelerate funding? SFCTA - yes, SANDAG - yes, PSRC - no, MTC - check, ARC - check
     - Likely start work in October
   - [PMC](https://github.com/UDST/activitysim/wiki/Governance#project-management-committee-pmc)
     - Wu is replacing Clint on the PMC
