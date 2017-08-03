@@ -7,7 +7,7 @@ This draft scope of work is for the second half of 2018. See the [[Phase 3 Scope
 [Task 1: Project Management](#task-1-project-management)  
 [Task 2: Stop-Level Models](#task-2-stop-level-models)  
 [Task 3: Joint Tour models](#task-3-joint-tour-models)   
-[Task 4: Shadow Pricing](#task-4-shadow-pricing)
+[Task 4: Shadow Pricing](#task-4-shadow-pricing)  
 [Task 5: Complete Initial Implementation of All Sub-Models](#task-5-complete-initial-implementation-of-all-sub-models)  
 
 ### Task 1: Project Management
