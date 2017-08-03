@@ -84,11 +84,13 @@ The ActivitySim Shadow Pricing module will operate on the user defined set of de
 The goal of this task is to continue to verify, and correct as needed, sub-models implemented in phase 1.  Consultant will work through the sub-models in order and fix as many unresolved issues, such as implementing missing utility variables, logsums information, time windows, additional time periods, etc., as budget allows.  Consultant may also re-factor/organize the file/folder setup in order to improve the separation of concerns.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
 
 **Deliverable(s):** *(Due XXXX weeks from NTP)* 
- - Full Model Run with All Zones, Skims, and Households of the Sub-Models Implemented
- - Comparisons of Model Results to Expected Results
+ - Full Scale Example Model Run (All Zones, Skims, and Households) of the Initially Implemented Sub-Models 
+ - Informal Comparisons of Model Results to Expected Results
  - Updated Source Code, Configuration Files, Documentation, and Tests
 
 **Comments**
  - (Daniels, Clint) Does this get us a fully functional replica of Travel Model One?
+ - It gets us closer.  Upon completion of this task, we will have the initial version of the code and model structure in place.  There will still be some missing utility expression components (and in some cases, some coding to produce them) 
+  - The next phase of work - [Phase 4](https://github.com/UDST/activitysim/wiki/Phase-4-Scope-of-Work) There is still work remaining 
 
 [top](#table-of-contents)  
