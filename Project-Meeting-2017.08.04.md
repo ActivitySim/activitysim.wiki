@@ -10,5 +10,5 @@
   - @We still need to update documentation for the logsums revision
 
 ## Project management
-  - Updated [Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3) 
+  - Updated the Phase 3 [Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3) 
   - Made some progress updating the [Phase 3 Amendment SOW](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work), but @still need to complete it
