@@ -11,4 +11,4 @@
 
 ## Project management
   - Updated [Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3) 
-  - @Still need to complete revisions to the Phase 3 amendment SOW
+  - Made some progress updating the [Phase 3 Amendment SOW](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work), but @still need to complete it
