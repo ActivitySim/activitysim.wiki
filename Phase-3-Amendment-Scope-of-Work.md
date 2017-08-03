@@ -90,7 +90,6 @@ The goal of this task is to continue to verify, and correct as needed, sub-model
 
 **Comments**
  - (Daniels, Clint) Does this get us a fully functional replica of Travel Model One?
- - It gets us closer.  Upon completion of this task, we will have the initial version of the code and model structure in place.  There will still be some missing utility expression components (and in some cases, some coding to produce them) 
-  - The next phase of work - [Phase 4](https://github.com/UDST/activitysim/wiki/Phase-4-Scope-of-Work) There is still work remaining 
+ - It gets us closer.  Upon completion of this task, we will have the initial version of the code and model structure in place.  There will still be some missing utility expression components that need to be completed.  In some cases, this also means writing some code to produce the data items.  See also the next phase of work - [Phase 4](https://github.com/UDST/activitysim/wiki/Phase-4-Scope-of-Work). 
 
 [top](#table-of-contents)  
