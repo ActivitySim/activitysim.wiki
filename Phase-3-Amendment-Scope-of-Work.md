@@ -7,9 +7,8 @@ This draft scope of work is for the second half of 2018. See the [[Phase 3 Scope
 [Task 1: Project Management](#task-1-project-management)  
 [Task 2: Stop-Level Models](#task-2-stop-level-models)  
 [Task 3: Joint Tour models](#task-3-joint-tour-models)   
-[Task 4: Informed Sampling Procedure](#task-4-informed-sampling-procedure)  
-[Task 5: Shadow Pricing](#task-5-shadow-pricing)  
-[Task 6: Completing Phase 1 Models](#task-6-completing-phase-1-models)  
+[Task 4: Shadow Pricing](#task-4-shadow-pricing)
+[Task 5: Complete Initial Implementation of All Sub-Models](#task-5-complete-initial-implementation-of-all-sub-models)  
 
 ### Task 1: Project Management
   The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, and coordination with the AMPO agency partners.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.  UrbanLabs will twice review project progress and QA/QC select project deliverables, as identified by the AMPO partners.
@@ -65,20 +64,7 @@ The joint tour destination models are similar to the other partially implemented
 
 [top](#table-of-contents)
 
-### Task 4: Informed Sampling Procedure 
-The goal of this task is to revise the location choice sampling procedures so they intelligently sample destinations instead of simply randomly selecting a sample.  The procedure will specify the sampling expressions in pandas expression files, similar to other sub-models, and write the results into the local data store for use in downstream models.  Transit subzones will not be implemented.  The new procedures will be described in the online documentation.
-  
-**Deliverable(s):** *(Due XXXX weeks from NTP)*
-- Destination Choice Sampling Procedures
-- Updated Example
-- Updated Documentation and Tests
-
-**Comments**
- - JEF: Is the intelligent destination choice sampling procedure really needed at this stage? I am asking because it isn’t strictly necessary to get the model software fully implemented and producing results, and doesn’t affect the rest of the code in the way that, for example, logsums and random number sequences do.
-
-[top](#table-of-contents)
-
-### Task 5: Shadow Pricing
+### Task 4: Shadow Pricing
 The goal of this task is to develop a shadow pricing module for the mandatory destination choice models.  Shadow pricing is an iterative mechanism that works to match estimated workers and students in each zone to input employment and enrollment totals.  The calculated shadow prices are part of the destination choice model utilities and also output to a file so they can seed subsequent model runs in order to reduce run time.  Shadow pricing in MTC travel model one is done by destination choice size variable segment (work low income, work medium income, work high income, work very high income, university, school grade, school high), zone, and walk transit sub-zone market (no walk %, short walk %, long walk %). 
 
 The ActivitySim Shadow Pricing module will operate on the user defined set of destination choice size terms segments by zone.  It will not include walk transit sub-zone markets since these are currently not in ActivitySim.  The procedure will be implemented before multi-threading/processing is added to ActivitySim since shadow pricing requires summing data across threads/processes (assuming threads/processes process batches of households for example).  The module will include the ability to save results for input to subsequent model runs. We will revise the existing ActivitySim mandatory destination choice sub-models to use the new shadow pricing code.  The new procedures will be described in the online documentation.
@@ -94,7 +80,7 @@ The ActivitySim Shadow Pricing module will operate on the user defined set of de
 
 [top](#table-of-contents)  
 
-### Task 6: Completing Phase 1 Models 
+### Task 5: Complete Initial Implementation of All Sub-Models
 The goal of this task is to continue to verify, and correct as needed, sub-models implemented in phase 1.  Consultant will work through the sub-models in order and fix as many unresolved issues, such as implementing missing utility variables, logsums information, time windows, additional time periods, etc., as budget allows.  Consultant may also re-factor/organize the file/folder setup in order to improve the separation of concerns.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
 
 **Deliverable(s):** *(Due XXXX weeks from NTP)* 
