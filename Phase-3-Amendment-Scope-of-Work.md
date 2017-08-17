@@ -1,7 +1,5 @@
-# DRAFT 01/23/17
-
 ### Overview
-This draft scope of work is for the second half of 2018. See the [[Phase 3 Scope of Work]] for work planned in the first half of 2017.
+This draft scope of work is for the second half of 2017. See the [[Phase 3 Scope of Work]] for work planned in the first half of 2017.
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
@@ -21,10 +19,14 @@ This draft scope of work is for the second half of 2018. See the [[Phase 3 Scope
 - QA/QC of Select Deliverables
 
 **Comments**
- - ( Elizabeth ) **User Definition / Restructure existing processes:** Just reiterating my vote that this be a explicit task, possibly named "Design for User Effectiveness" or similar which would have subtasks to define user types and their needs and then restructure existing code to more effectively serve each of these users.  
+ - ( Elizabeth ) **User Definition / Restructure existing processes:** Just reiterating my vote that this be a explicit task, possibly named "Design for User Effectiveness" or similar which would have subtasks to define user types and their needs and then restructure existing code to more effectively serve each of these users.
+ - Based on my understanding of the PMC's priorities, translating MTC TM1 components and sub-models to the new framework is the focus right now.  After we initially complete this exercise, then we'll begin to explicitly focus on the user experience.
  - ( Elizabeth ) **Agile Project Management Practices:**  As velocity on this project increases and potentially more developers become involved, I suggest that we start using true agile project management practices with users, user-stories, etc.  
+ - See previous comment.
  - ( Elizabeth ) **Management Plan and User Community Maintenance:** At TRB we had discussed specific deliverables and budget associated with developing a management plan for the future and managing any pull requests/coordination/publicity with other users.  
+ - See previous comment.
  - ( Elizabeth ) **Add Additional Contributors:** I agree that doubling Jeff's time makes sense as it wasn't too significant to begin with.  However, one way to test usability/maintainability/extensibility is to have multiple contributors.  @lmz suggested she would be interested in peeling off a task or two and I'm guessing other agency staff and potentially other consulting resources may be good to get involved.
+ - @stefancoe is building the DaySim buffering process into Asim.  @lmz is probably too busy these days to get into the code, but we're happy to get her involved if she wants.
 
 [top](#table-of-contents)
 
@@ -42,6 +44,7 @@ The stop destination sampling model is similar to the tour destination sampling 
 
 **Comments**
  - JEF: There are problems with the current CT-RAMP implementation in stop frequency\purpose that result in simulation errors (dead-ends) under certain circumstances that we need to fix in these models. 
+  - We're plan to implement fixes as best we can once we have the basic implementation up and running.
 
 [top](#table-of-contents)
 
@@ -67,7 +70,7 @@ The joint tour destination models are similar to the other partially implemented
 ### Task 4: Shadow Pricing
 The goal of this task is to develop a shadow pricing module for the mandatory destination choice models.  Shadow pricing is an iterative mechanism that works to match estimated workers and students in each zone to input employment and enrollment totals.  The calculated shadow prices are part of the destination choice model utilities and also output to a file so they can seed subsequent model runs in order to reduce run time.  Shadow pricing in MTC travel model one is done by destination choice size variable segment (work low income, work medium income, work high income, work very high income, university, school grade, school high), zone, and walk transit sub-zone market (no walk %, short walk %, long walk %). 
 
-The ActivitySim Shadow Pricing module will operate on the user defined set of destination choice size terms segments by zone.  It will not include walk transit sub-zone markets since these are currently not in ActivitySim.  The procedure will be implemented before multi-threading/processing is added to ActivitySim since shadow pricing requires summing data across threads/processes (assuming threads/processes process batches of households for example).  The module will include the ability to save results for input to subsequent model runs. We will revise the existing ActivitySim mandatory destination choice sub-models to use the new shadow pricing code.  The new procedures will be described in the online documentation.
+The ActivitySim Shadow Pricing module will operate on the user defined set of destination choice size terms by zone and purpose only.  It will not include walk transit sub-zone markets since these are currently not in ActivitySim.  It will also not include income segmentation for now.  The procedure will be implemented before multi-threading/processing is added to ActivitySim since shadow pricing requires summing data across threads/processes (assuming threads/processes process batches of households for example).  The module will include the ability to save results for input to subsequent model runs. We will revise the existing ActivitySim mandatory destination choice sub-models to use the new shadow pricing code.  The new procedures will be described in the online documentation.
    
 **Deliverable(s):** *(Due XXXX weeks from NTP)*
 - Shadow Pricing Calculation Procedure and Interface
@@ -76,12 +79,12 @@ The ActivitySim Shadow Pricing module will operate on the user defined set of de
 
 **Comments**
  - JEF: It always sort of bugged me that the shadow prices in CT-RAMP 1 were segmented by income and walk market. I am not sure why the code was designed this way but it seems like overkill, and could result in some very different prices for each segment, which isn't intuitively obvious. So I would suggest that you start simply, by calculating prices across zones. If there are convergence problems one can always add the segmentation later.
- - JEF: Is the shadow pricing procedure really needed at this stage? I am asking because it isn’t strictly necessary to get the model software fully implemented and producing results, and doesn’t affect the rest of the code in the way that, for example, logsums and random number sequences do.
+  - We'll just do prices by purpose and zone for now, as noted above.
 
 [top](#table-of-contents)  
 
 ### Task 5: Complete Initial Implementation of All Sub-Models
-The goal of this task is to continue to verify, and correct as needed, sub-models implemented in phase 1.  Consultant will work through the sub-models in order and fix as many unresolved issues, such as implementing missing utility variables, logsums information, time windows, additional time periods, etc., as budget allows.  Consultant may also re-factor/organize the file/folder setup in order to improve the separation of concerns.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
+The goal of this task is to continue to verify, and correct as needed, sub-models implemented in phase 1.  Consultant will work through the sub-models in order and fix as many unresolved issues, such as implementing missing utility variables, logsums information, time windows, additional time periods, etc., as budget allows.  Consultant will also re-factor/organize the file/folder setup in order to improve the separation of concerns as budget permits and as the PMC desires.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
 
 **Deliverable(s):** *(Due XXXX weeks from NTP)* 
  - Full Scale Example Model Run (All Zones, Skims, and Households) of the Initially Implemented Sub-Models 
