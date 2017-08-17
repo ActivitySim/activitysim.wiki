@@ -85,7 +85,7 @@ The ActivitySim Shadow Pricing module will operate on the user defined set of de
 [top](#table-of-contents)
 
 ### Task 5: Parking Models
-There are two parking models in TM1: free parking eligibility at the person level and CBD parking location choice at the stop/trip level.  The free parking eligibility model uses household and person level information (including work location choice) to identify if the person has free parking at work / school.  The CBD parking location model is segmented by mandatory free, mandatory paid, and non-mandatory and is only run if the stop destination choice is the user specified CBD (as coded as a TAZ attribute).  It uses a distance skim and parking cost by TAZ.  Unlike other parking location models, the TM1 parking CBD location model is not shadow priced (i.e. iterated based on capacity).  The new procedures will be described in the online documentation.
+MTC TM1 has two parking models: free parking eligibility at the person level and CBD parking location choice at the stop/trip level.  The free parking eligibility model uses household and person level information (including work location choice) to identify if the person has free parking at work.  The CBD parking location model is segmented by mandatory free, mandatory paid, and non-mandatory and is only run if the stop destination choice is the user specified CBD (as coded as a TAZ attribute).  The model requires a distance skim and parking cost by TAZ.  Unlike other parking location models, the TM1 CBD parking location model is not shadow priced (i.e. iterated based on capacity).  The new procedures will be described in the online documentation.
 
 **Deliverable(s):** *(Due XXXX weeks from NTP)*
 - Parking Models
@@ -93,7 +93,7 @@ There are two parking models in TM1: free parking eligibility at the person leve
 - Updated Documentation and Tests
 
 **Comments**
- - ( Joe ) Are the parking models to be implemented? ( Ben ) Yep, they are now in the scope.
+ - ( Joe ) Are the parking models to be implemented? ( Ben ) Yes, they are now in the scope.
 
 [top](#table-of-contents)  
 
