@@ -20,7 +20,7 @@ This draft scope of work is for the second half of 2017. See the [[Phase 3 Scope
 
 **Comments**
  - ( Elizabeth ) **User Definition / Restructure existing processes:** Just reiterating my vote that this be a explicit task, possibly named "Design for User Effectiveness" or similar which would have subtasks to define user types and their needs and then restructure existing code to more effectively serve each of these users.
- - ( Ben ) Based on my understanding of the PMC's priorities, translating MTC TM1 components and sub-models to the new framework is the focus right now.  After we initially complete this exercise, then we'll begin to explicitly focus on the user experience.
+ - ( Ben ) Based on my understanding of the PMC's priorities, translating MTC TM1 components and sub-models to the new framework is the focus right now.  After we initially complete this exercise, then we'll begin to more explicitly focus on the user experience.
  - ( Elizabeth ) **Agile Project Management Practices:**  As velocity on this project increases and potentially more developers become involved, I suggest that we start using true agile project management practices with users, user-stories, etc.  
  - ( Ben ) See previous comment.
  - ( Elizabeth ) **Management Plan and User Community Maintenance:** At TRB we had discussed specific deliverables and budget associated with developing a management plan for the future and managing any pull requests/coordination/publicity with other users.  
