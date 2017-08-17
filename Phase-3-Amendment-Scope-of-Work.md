@@ -106,7 +106,7 @@ The goal of this task is to continue to verify, and correct as needed, sub-model
  - Updated Source Code, Configuration Files, Documentation, and Tests
 
 **Comments**
- - ( Joe ) Under what scope / tasks are the completion of individual non-mandatory models?  ( Ben )  Under this task, and the work needs to be prioritized along with other items on the clean-up to do list.  The two sub-models to implement are the tour frequency extension and tour location sample models.
+ - ( Joe ) Under what scope / tasks are the completion of individual non-mandatory models?  ( Ben )  Under this task, and the work needs to be prioritized along with other items on the clean-up to do list.  The two sub-models that are currently not at all implemented are the individual non-mandatory tour frequency extension and tour location sample models.  The first is a choice model based on an input probability table by person type, mandatory tour participation indicator, joint tour participation indicator, non-mandatory tour type, and the likelihood of zero, one, or two additional tours.  The second is essentially the same as the now implemented work/school destination choice sample models, but for non-mandatory travel (i.e. shop, eatout, etc.).  
  - ( Clint ) Does this get us a fully functional replica of Travel Model One? ( Ben ) It gets us closer.  Upon completion of this task, we will have the initial version of the code and model structure in place.  There will still be some missing utility expression components that need to be completed.  In some cases, this also means writing some code to produce the data items.  See also the next phase of work, [Phase 4](https://github.com/UDST/activitysim/wiki/Phase-4-Scope-of-Work). 
 
 [top](#table-of-contents)  
