@@ -1,6 +1,6 @@
 ## Logsums
   - Fully implemented (see [#192](https://github.com/UDST/activitysim/pull/192)) sparse alternatives sets so that duplicate alternatives are dropped (and pick_count recorded) when the sample is initially created, so that logsums are only computed for unique alternatives, and the final interaction simulate only considers unique alternatives. This speeds up logsum computation and final interaction simulate runtimes considerably.
-  - Tested the full scale example (all zones, all hhs, all skims) but ran into a [bug](https://github.com/UDST/activitysim/issues/193) that Jeff is investigating
+  - Tested the full scale example (all zones, all hhs, all skims) but ran into a [bug](https://github.com/UDST/activitysim/issues/193) that Jeff fixed.  We also experimented with different chunk sizes to get better runtimes while not running into memory problems.
   - Started updating the documentation for the logsums revision and then will merge the pull request once done.  I'll pull from the [design notes](Adding-Logsums).  @Ben to finish.
   
 ## Project management
