@@ -9,7 +9,7 @@
   - @Lisa, Wu to check on funding for FY2018; SFCTA, ARC are a go; PSRC needs to wait until July 2018
   - Once the scope is final, @Bill will send the FY2018 invoice to the partners
   - @Joe, Wu talked with MWCOG and they are interested in joining, but probably not for a little while.  They are working through a model update strategic plan which has an ABM development project in around 3 years, and then 2 years for ABM deployment.  This works well with the ActivitySim project since the platform will be ready for prime time by then.
-  - @Bill, Guy will share ActivitySim at the AMPO travel modeling working group meeting.  They can use the Planning Apps [[slides|ActivitySim_TRBPA.pptx]] as a starting point.  The conference is 9/25-26 in Washington DC.
+  - @Bill, Guy will share ActivitySim at the AMPO travel modeling working group meeting in DC on 9/25.  They can use the Planning Apps [[slides|ActivitySim_TRBPA.pptx]] as a starting point.
   - I'll starting planning two TRB meetups again this year - an informal get together and a scoping meeting
 
 ## Multiple zone systems
