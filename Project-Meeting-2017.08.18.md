@@ -6,7 +6,7 @@
 ## Project management
   - Updated the [Phase 3 Amendment SOW](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work) and [Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3) and shared cost estimate for @everyone to review
   - Some discussion about whether we should do multi-processing/threading now instead of [[later|Phase-4-Scope-of-Work]], but we decided to continue with the workplan we have since we're building the software with chunking, which is the foundation for multi-processing/threading.
-  - @Lisa, Wu to check on funding for FY2018; SFCTA, ARC are a go; PSRC needs to wait until July 2018
+  - @Lisa, Wu to check on funding for FY2018; SFCTA, ARC are a go; PSRC will wait until 7/2018
   - Once the scope is final, @Bill will send the FY2018 invoice to the partners
   - @Joe, Wu talked with MWCOG and they are interested in joining, but probably not for a little while.  They are working through a model update strategic plan which has an ABM development project in around 3 years, and then 2 years for ABM deployment.  This works well with the ActivitySim project since the platform will be ready for prime time by then.
   - @Bill, Guy will share ActivitySim at the AMPO travel modeling working group meeting in DC on 9/25.  They can use the Planning Apps [[slides|ActivitySim_TRBPA.pptx]] as a starting point.
