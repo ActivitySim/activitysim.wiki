@@ -3,12 +3,12 @@ The goal of this task is to implement the at-work subtour models. The at-work su
 
 ## New Model Steps
 The following sub-model steps need to be added to the data pipeline:
-  - AtWork Subtour [Frequency](#atwork-subtour-frequency) - Tour level model
-  - AtWork Subtour [Location Sample](#atwork-subtour-location-sample) - Tour level model
-  - AtWork Subtour [Location Logsums](#atwork-subtour-location-logsums) - Tour level model
-  - AtWork Subtour [Location](#atwork-subtour-location) - Tour level model
-  - AtWork Subtour [Departure Time And Duration](#atwork-subtour-departure-time-and-duration) - Tour level model
-  - AtWork Subtour [Mode](#atwork-subtour-mode) - Tour level model
+  - AtWork Subtour [Frequency](#atwork-subtour-frequency)
+  - AtWork Subtour [Location Sample](#atwork-subtour-location-sample)
+  - AtWork Subtour [Location Logsums](#atwork-subtour-location-logsums)
+  - AtWork Subtour [Location](#atwork-subtour-location)
+  - AtWork Subtour [Departure Time And Duration](#atwork-subtour-departure-time-and-duration)
+  - AtWork Subtour [Mode](#atwork-subtour-mode)
 
 ## AtWork Subtour Frequency
   - Choosers: work tours
@@ -38,11 +38,11 @@ This model is the same as the existing workplace location model except it operat
   - Outputs: at-work tour destination zone
 
 ## AtWork Subtour Departure Time And Duration
-This model is the same as the existing tour mode chilocation model except it operates on the at-work tours.  Skims are indexed as follows: odt_skims = tour_origin, alt_zone, MD and dot_skims = alt_zone, tour_origin, MD.
+This model is the same as the existing mandatory tour scheduling model except it operates on the at-work tours.  Skims are indexed as follows: odt_skims = tour_origin, alt_zone, depart_time_alt and dot_skims = alt_zone, tour_origin, arrival_time_back_home_alt.  Unlike the other departure time and duration models, the at-work subtour model does not require mode choice logsums.
   - Choosers: at-work tours
-  - Alternatives: alternative zones from the sample step
+  - Alternatives: alternative departure and arrival back at origin (from 5am to midnight in 1 hr increments, 190 total)
   - Dependent tables: skims, size terms, land use
-  - Outputs: at-work tour destination zone
+  - Outputs: at-work tour departure and arrival back at origin
 
 ## AtWork Subtour Mode
 At-work subtour mode choice is essentially already done by `tour_mode_choice_simulate, ` although an explicit model step needs to be added that operates only on at-work tours. Skims are indexed as follows: odt_skims = tour_origin, alt_zone, out_period and dot_skims = alt_zone, tour_origin, in_period.
