@@ -27,7 +27,7 @@ This model is the same as the existing workplace location sample model except it
 This model is the same as the existing workplace location logsums model except it operates on the at-work tours.  Skims are indexed as follows: odt_skims = tour_origin, alt_zone, MD and dot_skims = alt_zone, tour_origin, MD.
   - Choosers: at-work tours * number of alternative zones
   - Alternatives: N/A
-  - Dependent tables: skims, size terms, household, person, land use, accessibility
+  - Dependent tables: skims, size terms, household, person, land use, accessibility, work tour
   - Outputs: logsums for the alternative zone set for each at-work tour
 
 ## AtWork Subtour Location
@@ -41,12 +41,12 @@ This model is the same as the existing workplace location model except it operat
 This model is the same as the existing mandatory tour scheduling model except it operates on the at-work tours.  Skims are indexed as follows: odt_skims = tour_origin, alt_zone, depart_time_alt and dot_skims = alt_zone, tour_origin, arrival_time_back_home_alt.  Unlike the other departure time and duration models, the at-work subtour model does not require mode choice logsums.
   - Choosers: at-work tours
   - Alternatives: alternative departure and arrival back at origin (from 5am to midnight in 1 hr increments, 190 total)
-  - Dependent tables: skims, size terms, land use
+  - Dependent tables: skims, person, land use, work tour
   - Outputs: at-work tour departure and arrival back at origin
 
 ## AtWork Subtour Mode
 At-work subtour mode choice is essentially already done by `tour_mode_choice_simulate, ` although an explicit model step needs to be added that operates only on at-work tours. Skims are indexed as follows: odt_skims = tour_origin, alt_zone, out_period and dot_skims = alt_zone, tour_origin, in_period.
   - Choosers: at-work tours
   - Alternatives: modes
-  - Dependent tables: skims, size terms, household, person, land use, accessibility
+  - Dependent tables: skims, size terms, household, person, land use, accessibility, work tour
   - Outputs: at-work tour mode
