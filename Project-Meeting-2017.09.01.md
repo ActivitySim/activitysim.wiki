@@ -9,7 +9,7 @@
 
 ## Additional Cleanup
   - Starting on [Task 6](https://github.com/UDST/activitysim/wiki/Phase-3-Scope-of-Work#task-6-completing-phase-1-models) now
-  - Cleaning up model step naming (including input files, dependent functions, tracing, logging, etc.) to be more consistent with the [Progress Report(https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3).  For example, the existing `destination_choice` model is actually `non_mandatory_tour_destination_choice`.  
+  - Cleaning up model step naming (including input files, dependent functions, tracing, logging, etc.) to be more consistent with the [Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3).  For example, the existing `destination_choice` model is actually `non_mandatory_tour_destination_choice`.  
 
 ## Project Management
   - Discuss FY2018 funding update
