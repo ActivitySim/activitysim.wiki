@@ -14,7 +14,7 @@ The new sub-model steps to add to the data pipeline are:
   - Choosers: work tours
   - Alternatives: none, 1 eating out tour, 1 business tour, 1 maintenance tour, 2 business tours, 1 eating out tour + 1 business tour
   - Dependent tables: household, person, accessibility
-  - Outputs: work tour subtour frequency choice, new at-work tours (with tour origin zone only at this point)
+  - Outputs: work tour subtour frequency choice, at-work tours table (with tour origin zone only at this point)
 
 ## AtWork Subtour Location Sample
 This model is the same as the existing workplace location sample model except it operates on the at-work tours.  Skims are indexed as follows: odt_skims = tour_origin, alt_zone, MD and dot_skims = alt_zone, tour_origin, MD.
