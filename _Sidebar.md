@@ -19,6 +19,7 @@
 - [[Data Pipelining & Random Number Sequencing Design | Data-Pipelining-and-Random-Number-Sequencing-Design]]
 - [[Max Random Numbers|Max-Random-Numbers]]
 - [[Adding Logsums|Adding-Logsums]]
+- [[At-Work Models|At-Work-Subtour-Models]]
 - [[Meeting Notes]]
 
 ### Multiple Zone Systems
