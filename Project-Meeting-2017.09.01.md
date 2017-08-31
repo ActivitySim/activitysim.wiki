@@ -4,7 +4,7 @@
   - Task complete 
 
 ## At-Work Subtour Models
-  - Starting on [Task 5 now](https://github.com/UDST/activitysim/wiki/Phase-3-Scope-of-Work#task-5-at-work-subtour-models)
+  - Starting on [Task 5](https://github.com/UDST/activitysim/wiki/Phase-3-Scope-of-Work#task-5-at-work-subtour-models) now
   - Initial thoughts / design are documented [here](https://github.com/UDST/activitysim/wiki/At-Work-Subtour-Models)
 
 ## Project Management
