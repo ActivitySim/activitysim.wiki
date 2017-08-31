@@ -3,12 +3,12 @@ The goal of this task is to implement the at-work subtour models. The at-work su
 
 ## New Model Steps
 The new sub-model steps to add to the data pipeline are:
-  - AtWork Subtour Frequency - Tour level model
-  - AtWork Subtour Location Sample - Tour level model
-  - AtWork Subtour Location Logsums - Tour level model
-  - AtWork Subtour Location - Tour level model
-  - AtWork Subtour Departure Time And Duration - Tour level model
-  - AtWork Subtour Mode	- Tour level model
+  - AtWork Subtour [Frequency](#atwork-subtour-frequency) - Tour level model
+  - AtWork Subtour [Location Sample](#atwork-subtour-location-sample) - Tour level model
+  - AtWork Subtour [Location Logsums](#atwork-subtour-location-logsums) - Tour level model
+  - AtWork Subtour [Location](#atwork-subtour-location) - Tour level model
+  - AtWork Subtour [Departure Time And Duration](#atwork-subtour-departure-time-and-duration) - Tour level model
+  - AtWork Subtour [Mode](#atwork-subtour-mode) - Tour level model
 
 ## AtWork Subtour Frequency
   - Choosers: work tours
