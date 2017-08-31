@@ -52,4 +52,11 @@ At-work subtour mode choice is essentially already done by `tour_mode_choice_sim
   - Outputs: at-work tour mode
 
 ## Time Windows
-In order to implement departure time and duration correctly, person time windows need to be implemented.  This is missing from the existing mandatory and non-mandatory scheduling models as well.  
+In order to implement the departure time and duration models, person time windows are needed.  Time windows are abreast time periods that are available for scheduling travel.  Time windows are stored in the person table or a person_time_window table and each row is a person and each time period (5am to midnight in 1 hr increments) is a column.  Each column is coded as follows:
+  - 0 - unscheduled, available
+  - 1 - scheduled, unavailable, middle of a tour
+  - 2 - scheduled, start of a tour, is available as the last period of another tour
+  - 3 - scheduled, end of a tour, is available as the first period of another tour
+  - 4 - scheduled, end or start of a tour, available for this period only
+
+Note that time windows are missing from the existing mandatory and non-mandatory scheduling models as well.  
