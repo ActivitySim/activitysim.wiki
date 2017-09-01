@@ -15,3 +15,7 @@
   - Discuss FY2018 funding update
   - Discuss Berkeley SMART Mobility collaboration and meeting
   - Discuss AMPO travel modeling working group presentation
+
+## Buffering
+  - Stefan started working on testing this week
+  - He should be able to wrap up testing and documentation within the next few weeks
