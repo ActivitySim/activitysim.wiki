@@ -59,4 +59,4 @@ In order to implement the departure time and duration models, person time window
   - 3 - scheduled, end of a tour, is available as the first period of another tour
   - 4 - scheduled, end or start of a tour, available for this period only
 
-Note that time windows are missing from the existing mandatory and non-mandatory scheduling models as well.  
+Note that time windows are missing from the existing scheduling models as well.  Once person time windows are available, a number of person time window overlap variables can be calculated, which are required for the joint travel models for example.
