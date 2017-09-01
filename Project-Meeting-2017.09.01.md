@@ -18,4 +18,4 @@
 
 ## Buffering
   - Stefan started working on testing this week
-  - He should be able to wrap up testing and documentation within the next few weeks
+  - He should be able to wrap up testing and documentation within the next month or so
