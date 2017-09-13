@@ -1,4 +1,4 @@
-## Model step clean-up
+## Example model step clean-up
 
 ## Pipeline step arguments
 
