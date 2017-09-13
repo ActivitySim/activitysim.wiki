@@ -4,4 +4,4 @@
 
 ## Testing on Windows
 
-## Preparation for the Tuesday meeting with Berkeley
+## Berkeley meeting prep
