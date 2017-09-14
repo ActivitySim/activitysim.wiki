@@ -12,8 +12,7 @@
   - After that, start on person time window management
 
 ## Testing
-  - During clean-up, we realized we broke [testing on Windows](https://github.com/UDST/activitysim/issues/197)
-  - It works on Travis and Mac, but not Windows - it appears to be issues with logging/std/err/out and omx file handling
+  - During clean-up, we realized we broke [testing on Windows](https://github.com/UDST/activitysim/issues/197).  It works on Travis and Mac
   - @Can you try the [testing steps](https://udst.github.io/activitysim/development.html) and let us know if you run into problems?
 
 ## Berkeley meeting prep
