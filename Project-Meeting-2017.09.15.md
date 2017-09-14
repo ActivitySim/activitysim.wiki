@@ -6,7 +6,9 @@
     - non_mandatory_scheduling  --> non_mandatory_tour_scheduling
   - Merged cleaned-up version to master and posted new package to pypi
   - Working on adding [arguments](https://github.com/UDST/activitysim/issues/198) to the pipeline model steps to make reuse of model components easier
-  - After that, in a couple days, start on person time window management
+    - 'location_sample', TYPE='non_mandatory_tour',
+    - 'location_sample, TYPE='atwork_subtour',
+  - After that, start on person time window management
 
 ## Testing
   - During clean-up, we realized the [testing doesn't quite work on Windows](https://github.com/UDST/activitysim/issues/197)
