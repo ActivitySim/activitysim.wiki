@@ -1,6 +1,9 @@
 ## At-work subtours
   - Completed [plan](At-Work-Subtour-Models) for implementation
-  - Cleaned-up/revised some of the model step names, including expression files and user documentation
+  - Cleaned-up/revised some of the model step names, including expression files, logging/tracing, and user documentation
+    - mandatory_scheduling --> mandatory_tour_scheduling
+    - destination_choice  --> non_mandatory_tour_destination_choice
+    - non_mandatory_scheduling  --> non_mandatory_tour_scheduling
   - Merged cleaned-up version to master and posted new package to pypi
   - Working on adding [arguments](https://github.com/UDST/activitysim/issues/198) to the pipeline model steps to make reuse of model components easier
   - After that, in a couple days, start on person time window management
