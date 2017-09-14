@@ -4,7 +4,7 @@
     - mandatory_scheduling --> mandatory_tour_scheduling
     - destination_choice  --> non_mandatory_tour_destination_choice
     - non_mandatory_scheduling  --> non_mandatory_tour_scheduling
-  - Also improved the getting started guide and added more links throughout the documentation
+  - Also improved the getting started guide with more details, linking, better organization, etc.
   - Merged cleaned-up version to master and posted new package to pypi
   - Working on adding [arguments](https://github.com/UDST/activitysim/issues/198) to the pipeline model steps to make reuse of model components easier, for example
     - 'location_sample', TYPE='non_mandatory_tour',
