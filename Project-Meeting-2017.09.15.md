@@ -10,10 +10,11 @@
     - 'location_sample', TYPE='non_mandatory_tour',
     - 'location_sample, TYPE='atwork_subtour',
   - After that, start on person time window management
+  - Will need to update the person time window table after running work location too since it's used for the at-work models
 
 ## Testing
   - During clean-up, we realized we broke [testing on Windows](https://github.com/UDST/activitysim/issues/197).  It works on Travis and Mac
-  - @Can you try the [testing steps](https://udst.github.io/activitysim/development.html) and let us know if you run into problems?
+  - It is broken for @Stefan as well on windows; @Jeff looking into it on his Windows box
 
 ## Berkeley meeting prep
   - The meeting agenda is as follows:
@@ -22,5 +23,5 @@
     - Schedules
     - Key staff / participants
     - Inter-project coordination
-  - Do we need to do any prep?  If so, what should we do and who should do it?
+  - Joe will share the [[Governance]] info and I'll share the [[Roadmap | Home#project-progress--roadmap]]
 
