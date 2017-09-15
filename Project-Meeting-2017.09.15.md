@@ -14,7 +14,7 @@
 
 ## Testing
   - During clean-up, we realized we broke [testing on Windows](https://github.com/UDST/activitysim/issues/197).  It works on Travis and Mac
-  - It is broken for @Stefan as well on windows; @Jeff looking into it on his Windows box
+  - It is broken for @Stefan as well on Windows; @Jeff looking into it on his Windows box
 
 ## Berkeley meeting prep
   - The meeting agenda is as follows:
