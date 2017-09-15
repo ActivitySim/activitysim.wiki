@@ -24,4 +24,7 @@
     - Key staff / participants
     - Inter-project coordination
   - Joe will share the [[Governance]] info and I'll share the [[Roadmap | Home#project-progress--roadmap]]
+  - We should put together some procedures for reviewing contributions and providing feedback
+  - The VisionEval [contributor review process](https://github.com/gregorbj/VisionEval/wiki/Contribution-Review-Criteria) is a good starting point;  
+  - @Joe, with help from others, will work on an ActivitySim version
 
