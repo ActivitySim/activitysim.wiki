@@ -10,7 +10,7 @@
     - 'location_sample', TYPE='non_mandatory_tour',
     - 'location_sample, TYPE='atwork_subtour',
   - After that, start on person time window management
-  - Will need to update the person time window table after running work location too since it's used for the at-work models
+  - Will need to update the person time window table after running the earlier models since it's an input to the at-work models
 
 ## Testing
   - During clean-up, we realized we broke [testing on Windows](https://github.com/UDST/activitysim/issues/197).  It works on Travis and Mac
