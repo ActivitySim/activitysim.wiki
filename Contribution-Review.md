@@ -18,7 +18,7 @@ To submit a contribution for review, issue a pull request with a comment introdu
 ## Feedback
 The PMC will provide feedback for each review criteria above and tag each submittal category as follows:
 
-| Status                         | Software | Documentation	| Tests/Examples | 
+| Status                         | Code     | Documentation	| Tests/Examples | 
 |--------------------------------|----------|-------------------|----------------|
 | Accept                         |          |                   |                |
 | Accept but recommend revisions |          |                   |                |
