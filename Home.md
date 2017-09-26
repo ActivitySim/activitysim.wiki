@@ -5,6 +5,8 @@ ActivitySim is an open platform for activity-based travel modeling. It emerged f
 Additional information about the ActivitySim software design, as well as how to get started
 with the example is on our [website](http://udst.github.io/activitysim/).  You may also be interested in our [presentation](ActivitySim_TRBPA.pptx) at the 2017 TRB Planning Applications conference.  
 
+If you are interested in contributing to ActivitySim, please review the [Contribution Review Criteria (Contribution-Review).
+
 ## Project Progress & Roadmap
 
 ### Phase I
