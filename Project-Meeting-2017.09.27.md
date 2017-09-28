@@ -15,5 +15,5 @@
   - placeholder for [contribution review criteria](https://github.com/UDST/activitysim/wiki/Contribution-Review) on the wiki.  By COB 10/6, @Joe to draft questions in a Google Doc and share with the team.
   - we will test out our questions and review process with Stefan's upcoming buffering pull request
   - who reviews pull requests?  The PMC (and PMC contractor if desired), and its a lazy majority, so at least a couple people
-  - @Joe to setup another call with Berkeley to discuss collaboration plans since the group is still unsure how best to proceed.
+  - @Joe to setup another call with Berkeley to discuss collaboration plans since the group is still unsure how best to proceed
   
