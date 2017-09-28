@@ -1,6 +1,6 @@
 # At-work subtours task
   - started implementing person time windows [here](https://github.com/UDST/activitysim/tree/time-windows)
-  - mandatory and non-mandatory scheduling models need to implement time windows as well, so we're going to revise them.  
+  - mandatory and non-mandatory scheduling models need to implement time window management as well, so we're going to revise them.  
     - This means we'll be redirecting some of the at-work subtour resources to fixing the existing man and non-man models.
 
 # Continued clean-up of implementation
