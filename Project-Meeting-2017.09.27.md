@@ -6,7 +6,7 @@
   - pipeline arguments implemented and tested now
   - testing on windows fixed
     - testing can't run boxed on Windows, and so data leaked between tests
-    - orca injectables makes all this difficult to manage, so we wrapped orca with an inject wrapper class which allows us to track all orca stuff and then added a "roll all inputs back to their initial state at the start of the tests" function
+    - orca injectables makes all this difficult to manage, so we wrapped orca with an inject wrapper class which allows us to track all orca actions and then added a "roll all inputs back to their initial state at the start of the tests" function
     - we're slowly moving away from the orca injectables and plan to eventually just load data explicitly when we need it
   - both implemented in [this](https://github.com/UDST/activitysim/pull/199) pull request
   - need to update documentation
