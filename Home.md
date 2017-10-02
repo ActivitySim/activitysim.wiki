@@ -32,13 +32,13 @@ Phase II of platform development began in February 2016.  The Phase II developme
 See the [[Phase 2 Scope of Work]] for more information.  
 
 ### Phase III
-Phase III of ActivitySim development is focused on improving the data pipelining procedures, stable random number generation, inclusion of logsums, and implementing some of the remaining sub-models in order to more easily add additional contributors to the effort. Once the core features of the system are in place, the plan is for some of the AMPO partner staff to assist in implementing the first release in 2018. See the [[Phase 3 Scope of Work]] and [[Phase 3 Amendment Scope of Work]] for more information.  
+Phase III of ActivitySim development is focused on improving the data pipelining procedures, stable random number generation, inclusion of logsums, and implementing some of the remaining sub-models in order to more easily add additional contributors to the effort. Once the core features of the system are in place, the plan is for some of the AMPO partner staff to assist in implementing the first release in late 2018. See the [[Phase 3 Scope of Work]] and [[Phase 3 Amendment Scope of Work]] for more information.  
 
 ### Multiple Zone Systems
 Under a separate work program, SANDAG has sponsored prototyping revisions to support multiple zone systems.  See the [[Multiple Zone Systems Scope of Work]] for more information.  
 
 ### Phase IV
-Phase IV in 2018 will focus on multi-processing, integration of multiple zone system support, and completion of any remaining Phase III work.  See the draft [[Phase 4 Scope of Work]] for more information.  
+Phase IV in 2019 will focus on multi-processing, integration of multiple zone system support, and completion of any remaining Phase III work.  See the draft [[Phase 4 Scope of Work]] for more information.  
 
 ### Phase V
 Phase V in 2019 will focus on implementation in each region.
