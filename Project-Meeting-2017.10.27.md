@@ -1,5 +1,5 @@
 # Time windows
-  - @Ben to test with full example and update user documentation
+  - @Ben to test with full example, update user documentation, and merge to master
 
 # At-work subtours
   - remaining [task 6](https://github.com/UDST/activitysim/wiki/Phase-3-Scope-of-Work#task-6-completing-phase-1-models) budget being used for at-work subtours
@@ -11,7 +11,7 @@
     - atwork_subtour_destination_simulate
     - atwork_subtour_scheduling
     - atwork_subtour_mode_choice_simulate
-  - @Ben to test with full example and update user documentation
+  - @Ben to test with full example, update user documentation, and merge to master
 
 # Project management
   - Jeff done with Phase 3 for now
