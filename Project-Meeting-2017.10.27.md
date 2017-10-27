@@ -14,7 +14,7 @@
   - @Ben to test with full example, update user documentation, and merge to master
 
 # Project management
-  - Jeff done with Phase 3 and @Ben will exhaust the remaining budget in a few weeks 
+  - Jeff done with Phase 3 and Ben will exhaust the remaining budget in a few weeks 
   - @PMC to work on getting the amendment executed
   - @RSG to revise scope, schedule, and budget once budget is set
   - first task under the amendment will be joint travel models
