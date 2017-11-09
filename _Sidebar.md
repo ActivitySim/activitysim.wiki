@@ -21,6 +21,12 @@
 - [[At-Work Models|At-Work-Subtour-Models]]
 - [[Meeting Notes]]
 
+### Multiple Zone Systems
+- [[Scope of Work | Multiple Zone Systems Scope of Work]]
+- [[Design | Multiple Zone Systems Design]]
+- [[Meeting Notes]]
+- [[Multiple Zone Systems Tests]]
+
 ### Phase 3 Amendment 
 - [[Amendment Scope of Work | Phase 3 Amendment Scope of Work]]
 - [[Progress Report Phase 3]]
@@ -28,11 +34,7 @@
 - [[Stop Models Design | Stop-Models-Design]]
 - [[Meeting Notes]]
 
-### Multiple Zone Systems
-- [[Scope of Work | Multiple Zone Systems Scope of Work]]
-- [[Design | Multiple Zone Systems Design]]
-- [[Meeting Notes]]
-- [[Multiple Zone Systems Tests]]
+
 
 ### Phase 4
 - 2018
