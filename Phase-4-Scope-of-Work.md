@@ -2,11 +2,11 @@
 Phase IV in the second half of 2018 will focus on shadow pricing, parking models, multi-processing, and integration of multiple zone system support.
 
 ### Table of Contents
-[Task 1: Project Management](#task-1-project-management)
+[Task 1: Project Management](#task-1-project-management)  
 [Task 2: Shadow Pricing](#task-2-shadow-pricing)  
 [Task 3: Parking Models](#task-3-parking-models)  
 [Task 4: Multi-Processing](#task-4-multi-processing)  
-[Task 5: Multiple Zones Systems](#task-5-multiple-zone-systems)
+[Task 5: Multiple Zones Systems](#task-5-multiple-zone-systems)  
 [Task 6: Completing Implementation](#task-6-completing-implementation)  
 
 ### Task 1: Project Management
