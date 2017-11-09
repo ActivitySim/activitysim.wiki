@@ -6,5 +6,5 @@
 # Documentation and testing
   - Latest updates successfully tested on Windows
   - 100 hhs example runs on Windows
-  - All hhs example run on Windows still running - should be done tomorrow
+  - Still running all hhs example run on Windows - should be done tomorrow and I'll report runtimes
   - @Ben working on documentation updates for model args, testing on Windows, time windows, and at-work subtour
