@@ -1,5 +1,5 @@
 ### Overview
-Phase IV in the second half of 2018 will focus on shadow pricing, parking models, multi-processing, integration of multiple zone system support, and completion of any remaining Phase III work.
+Phase IV in the second half of 2018 will focus on shadow pricing, parking models, multi-processing, and integration of multiple zone system support.
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)
