@@ -14,12 +14,18 @@
 
 ### Phase 3
 - [[Scope of Work | Phase 3 Scope of Work]]
-- [[Amendment Scope of Work | Phase 3 Amendment Scope of Work]]
 - [[Progress Report Phase 3]]
 - [[Data Pipelining & Random Number Sequencing Design | Data-Pipelining-and-Random-Number-Sequencing-Design]]
 - [[Max Random Numbers|Max-Random-Numbers]]
 - [[Adding Logsums|Adding-Logsums]]
 - [[At-Work Models|At-Work-Subtour-Models]]
+- [[Meeting Notes]]
+
+### Phase 3 Amendment 
+- [[Amendment Scope of Work | Phase 3 Amendment Scope of Work]]
+- [[Progress Report Phase 3]]
+- [[Joint Travel Design | Joint-Travel-Design]]
+- [[Stop Models Design | Stop-Models-Design]]
 - [[Meeting Notes]]
 
 ### Multiple Zone Systems
