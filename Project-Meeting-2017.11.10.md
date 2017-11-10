@@ -7,5 +7,5 @@
 # Documentation and testing
   - Latest updates successfully tested on Windows
   - 100 hhs example runs on Windows
-  - Still running all hhs example run on Windows, which will take around 35 hours or so.  The [last full run](https://github.com/UDST/activitysim/issues/194) took 17 hours.
+  - Still running all hhs example run on Windows, which will probably take ~35 hours.  The [last full run](https://github.com/UDST/activitysim/issues/194) took 17 hours.
   - @Ben working on documentation updates for model args, testing on Windows, time windows, and at-work subtour
