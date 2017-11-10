@@ -66,7 +66,7 @@ The stop destination sampling model is similar to the tour destination sampling 
 The goal of this task is to continue to verify, and correct as needed, all implemented sub-models.  Consultant will work through the sub-models in order and fix as many unresolved issues, such as implementing missing utility variables, logsums information, time windows, additional time periods, etc., as budget allows.  Unresolved issues are noted in the [Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3) or the [Issues](https://github.com/UDST/activitysim/issues).  Consultant will also re-factor/organize the file/folder setup in order to improve the separation of concerns as budget permits and as the PMC desires.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
 
 **Deliverable(s):** *(Due 24 weeks from NTP)* 
- - Full Scale Example Model Run (All Zones, Skims, and Households) of the Initially Implemented Sub-Models 
+ - Full Scale Example Model Run (All Zones, Skims, and Households) of All Implemented Sub-Models 
  - Informal Comparisons of Model Results to Expected Results
  - Updated Source Code, Configuration Files, Documentation, and Tests
 
