@@ -2,6 +2,7 @@
   - Review [Phase 3 amendment](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work) scope of work
   - Confirm TRB meeting Tuesday at 12:30
   - @Joe - [contribution review questions](https://github.com/UDST/activitysim/wiki/Contribution-Review) update
+  - @Stefan ready to start pull request for buffering extension
 
 # Documentation and testing
   - Latest updates successfully tested on Windows
