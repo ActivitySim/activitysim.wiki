@@ -1,8 +1,8 @@
 # Project management
-  - Review [Phase 3 amendment](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work) scope of work
-  - Confirm TRB meeting Tuesday at 12:30
-  - @Joe - [contribution review questions](https://github.com/UDST/activitysim/wiki/Contribution-Review) update
-  - @Stefan ready to start pull request for buffering extension
+  - [Phase 3 amendment](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work) scope of work looks good - @Bill to prepare contract
+  - TRB meeting Tuesday at 12:30 works for everyone - @Bill to reserve space and plan a lunch option
+  - @Joe draft [contribution review questions](https://github.com/UDST/activitysim/wiki/Contribution-Review) by end of the month
+  - @Stefan ready to start pull request for buffering extension after that
 
 # Documentation and testing
   - Latest updates successfully tested on Windows
