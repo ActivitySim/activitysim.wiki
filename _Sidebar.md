@@ -34,10 +34,8 @@
 - [[Stop Models Design | Stop-Models-Design]]
 - [[Meeting Notes]]
 
-
-
 ### Phase 4
-- 2018
+- Fall 2018
 - [[Draft Scope of Work | Phase 4 Scope of Work]]
 
 ### Phase 5
