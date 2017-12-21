@@ -1,5 +1,5 @@
 ### Overview
-The period of performance for this scope of work is late 2017 through Spring 2018. See the [[Phase 3 Scope of Work]] for work completed in 2017.
+The period of performance for this scope of work is the first half of 2018. See the [[Phase 3 Scope of Work]] for work completed in 2017.
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
