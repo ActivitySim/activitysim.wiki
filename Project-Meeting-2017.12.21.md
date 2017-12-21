@@ -1,4 +1,4 @@
-## Contracting
+## Project Management
   - Budget for next round of funding will be about $165k, @Bill to finalize after the call
   - I will finalize scope and cost estimate after that and send to Bill for the draft contract
   - Amendment will be for 12 months, but we'll work ahead of schedule so we can amend if desired
