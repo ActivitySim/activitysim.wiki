@@ -20,7 +20,7 @@ increasing test size from 10,000 to 50,000,000.
 
 Table 1: Individual Method Performance before Software Improvements
 
-| ** **                      | **Before Software Improvements (sec.)** |             |               |                |                |
+|      seconds                 | **Before Software Improvements** |             |               |                |                |
 |----------------------------|-----------------------------------------|-------------|---------------|----------------|----------------|
 | **Test size**              | **10,000**                              | **100,000** | **1,000,000** | **10,000,000** | **50,000,000** |
 | **get\_taz()**             | 0.008                                   | 0.048       | 0.722         | 40.92          | 1030.5         |
@@ -34,7 +34,7 @@ Table 1: Individual Method Performance before Software Improvements
 
 Table 2: Individual Method Performance after Software Improvements
 
-| ** **                      | **After Software Improvements (sec.)** |             |               |                |                |
+| seconds                     | **After Software Improvements** |             |               |                |                |
 |----------------------------|----------------------------------------|-------------|---------------|----------------|----------------|
 | **Test size**              | **10,000**                             | **100,000** | **1,000,000** | **10,000,000** | **50,000,000** |
 | **get\_taz()**             | 0.011                                  | 0.017       | 0.179         | 3.149          | 12.72          |
@@ -48,7 +48,7 @@ Table 2: Individual Method Performance after Software Improvements
 
 Table 3: Individual Method Performance Before/After Comparisons
 
-| ** **                      | **Before Runtime/After Runtime** |             |               |                |                |
+| ratio                      | **Before Runtime/After Runtime** |             |               |                |                |
 |----------------------------|----------------------------------|-------------|---------------|----------------|----------------|
 | **Test size**              | **10,000**                       | **100,000** | **1,000,000** | **10,000,000** | **50,000,000** |
 | **get\_taz()**             | 0.7                              | 2.8         | 4.0           | 13.0           | 81.0           |
@@ -68,7 +68,7 @@ Tables 4 and 5 are performance summaries of each individual method per unit (100
 
 Table 4: Individual Method Performance per Unit (10000) before Software Improvements
 
-| ** **                      | **Before Software Improvements (sec.)** |             |               |                |                |
+| seconds                      | **Before Software Improvements** |             |               |                |                |
 |----------------------------|-----------------------------------------|-------------|---------------|----------------|----------------|
 | **Test size**              | **10,000**                              | **100,000** | **1,000,000** | **10,000,000** | **50,000,000** |
 | **get\_taz()**             | 0.0080                                  | 0.0048      | 0.0072        | 0.0409         | 0.2061         |
@@ -82,7 +82,7 @@ Table 4: Individual Method Performance per Unit (10000) before Software Improvem
 
 Table 5: Individual Method Performance per Unit (10000) after Software Improvements
 
-| ** **                      | **After Software Improvements (sec.)** |             |               |                |                |
+| seconds                      | **After Software Improvements** |             |               |                |                |
 |----------------------------|----------------------------------------|-------------|---------------|----------------|----------------|
 | **Test size**              | **10,000**                             | **100,000** | **1,000,000** | **10,000,000** | **50,000,000** |
 | **get\_taz()**             | 0.0110                                 | 0.0017      | 0.0018        | 0.0031         | 0.0025         |
@@ -134,6 +134,6 @@ Table 6: Method Performance by Model Component
   - Although method taz\_skims() has a similar performance as before, it is not a bottleneck because it is fast even before the code improvements.
   - Method get\_taps\_mazs() also has similar performance as before, indicating the need for further improvement.
   - Two model components, stop location and trip mode choices are identified as bottlenecks in the previous tests. We were not able to complete most of the test scenarios that mimic SANDAG settings, except one trip mode choice scenario, due to the extreme runtime. With the software improvements, all tests finished within reasonable runtime, more specifically:
-  - We were not able to complete stop location choice test with 1,522,047,900 get\_maz\_paris() calls before. Now the runtime is less than 0.5 hour.
-  - We were not able to complete 3 of the 4 trip mode choice tests when transit virtual path building (TVPB) procedure calls are set to 2,536,747, 3,348,505, and 5,073,493. Now these tests finish in 0.3, 0.4, and 0.6 hour respectively.
+    - We were not able to complete stop location choice test with 1,522,047,900 get\_maz\_paris() calls before. Now the runtime is less than 0.5 hour.
+    - We were not able to complete 3 of the 4 trip mode choice tests when transit virtual path building (TVPB) procedure calls are set to 2,536,747, 3,348,505, and 5,073,493. Now these tests finish in 0.3, 0.4, and 0.6 hour respectively.
   - Although the TVPB is implemented like the one in CT-RAMP, the TVPB expression is simplified with no probability computation and no Monte Carlo choice. To have a better understanding of the performance of trip mode choice, a critical component, it is recommended to expand TVPB with a more realistic expression, probability computation, and Monte Carlo choices.
