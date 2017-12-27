@@ -1,5 +1,3 @@
-# Revised Multiple Zone Branch Performance Tests
-
 ## Objectives 
 
 As summarized [here](Multiple-Zone-Systems-Tests), SANDAG staff (@wusun2) found that accessing TAP skims and
