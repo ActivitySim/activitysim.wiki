@@ -132,7 +132,7 @@ Table 6: Method Performance by Model Component
   - For most tested methods, the improved software is 30-80 times faster, including get\_taz(), get\_tap(), get\_maz(), tap\_skims(), get\_maz\_pairs(), and get\_maz\_tap\_pairs().
   - In the previous tests, performance of most methods deteriorates when test size increases. This issue has been solved; runtime increases linearly as test size increases.
   - Although method taz\_skims() has a similar performance as before, it is not a bottleneck because it is fast even before the code improvements.
-  - Method get\_taps\_mazs() also has similar performance as before, indicating the need for further improvement.  See issue [#167](https://github.com/UDST/activitysim/issues/167)
+  - Method get\_taps\_mazs() also has similar performance as before, indicating the need for further improvement.  See issue [#167](https://github.com/UDST/activitysim/issues/167).
   - Two model components, stop location and trip mode choices are identified as bottlenecks in the previous tests. We were not able to complete most of the test scenarios that mimic SANDAG settings, except one trip mode choice scenario, due to the extreme runtime. With the software improvements, all tests finished within reasonable runtime, more specifically:
     - We were not able to complete stop location choice test with 1,522,047,900 get\_maz\_paris() calls before. Now the runtime is less than 0.5 hour.
     - We were not able to complete 3 of the 4 trip mode choice tests when transit virtual path building (TVPB) procedure calls are set to 2,536,747, 3,348,505, and 5,073,493. Now these tests finish in 0.3, 0.4, and 0.6 hour respectively.
