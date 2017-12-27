@@ -62,7 +62,7 @@ Table 3: Individual Method Performance Before/After Comparisons
 
 Figure 1 Runtime before/after Software Improvement by Method (test size=50,000,000)
 
-![](media/image1.png){width="5.4170024059492565in" height="3.0208333333333335in"}
+![](images/sandag-test-1.png)
 
 Tables 4 and 5 are performance summaries of each individual method per unit (10000) derived from Tables 1 and 2.
 
@@ -96,11 +96,11 @@ Table 5: Individual Method Performance per Unit (10000) after Software Improveme
 
 Figure 2 Method get\_taz() Runtime per Unit (10000) before/after Software Improvement
 
-![](media/image2.png){width="4.552083333333333in" height="2.7362937445319333in"}
+![](images/sandag-test-2.png)
 
 Figure 3 Method tap\_skims() Runtime per Unit (10000) before/after Software Improvement
 
-![](media/image3.png){width="4.572916666666667in" height="2.7488167104111985in"}
+![](images/sandag-test-3.png)
 
 Table 6 is a performance summary by model component.
 
