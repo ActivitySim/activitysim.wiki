@@ -106,7 +106,7 @@ Table 6 is a performance summary by model component.
 
 Table 6: Method Performance by Model Component
 
-| **Model Component**             | **Relevant Methods**  | **Test Size** | **Before** | **After** | **Before/After** |           |      |
+| **Model Component**             | **Relevant Methods**  | **Test Size** | **Before** | **Before** | **After** |           | **After**     | **Before/After**
 |---------------------------------|-----------------------|---------------|------------|-----------|------------------|-----------|------|
 |                                 |                       |               | **sec.**   | **hr.**   | **sec.**         | **hr.**   |      |
 | **Mandatory tour mode choice**  | **taz\_skims()**      | 68,374,080    | 24         | 0.01      | 23               | 0.006     | 1.0  |
