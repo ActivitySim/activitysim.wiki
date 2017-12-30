@@ -8,5 +8,5 @@
 
 ## Meeting agenda
   - Discuss adding new partners
-  - Discuss integrating [PopulationSim](https://github.com/RSGInc/populationsim), [Benefits Calculator](https://github.com/RSGInc/bca4abm), and PSRC's buffering tools
+  - Discuss integrating [PopulationSim](https://github.com/RSGInc/populationsim), [Benefits Calculator](https://github.com/RSGInc/bca4abm), and PSRC's buffered measures calculator (for DaySim)
   - Discuss this year's [work program](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work)
