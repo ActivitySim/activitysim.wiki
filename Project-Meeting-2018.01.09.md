@@ -7,6 +7,7 @@
   - [Final test results](https://github.com/UDST/activitysim/wiki/Revised-Multiple-Zone-Systems-Tests) posted
 
 ## Meeting agenda
+  - Discuss this year's [work program](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work)
   - Discuss adding new partners
   - Discuss integrating [PopulationSim](https://github.com/RSGInc/populationsim), [Benefits Calculator](https://github.com/RSGInc/bca4abm), and PSRC's buffered measures calculator (for DaySim)
-  - Discuss this year's [work program](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work)
+  - Time to move to ActivitySim.org?
