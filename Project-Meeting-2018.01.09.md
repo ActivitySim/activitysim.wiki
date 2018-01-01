@@ -10,12 +10,12 @@
   - Discuss this year's [work program](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work)
   - Discuss adding new partners
   - Discuss integrating [PopulationSim](https://github.com/RSGInc/populationsim), [Benefits Calculator](https://github.com/RSGInc/bca4abm), and Stefan's buffering calculator (originally built for DaySim)
-  - Time to setup ActivitySim.org and link to github.com/activitysim?
-  - We could setup the following projects:
-    - activitysim/website (activitysim.org)
-    - activitysim/core
-    - activitysim/abm
-    - activitysim/populationsim
-    - activitysim/bca 
-    - activitysim/buffering
+    - Time to setup ActivitySim.org and link to github.com/activitysim?
+    - We could setup the following projects:
+      - activitysim/website (activitysim.org)
+      - activitysim/core
+      - activitysim/abm
+      - activitysim/populationsim
+      - activitysim/bca 
+      - activitysim/buffering
 
