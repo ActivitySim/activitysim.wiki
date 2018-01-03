@@ -1,12 +1,12 @@
-#[Task 1 Project Management](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-1-project-management)
+# [Task 1 Project Management](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-1-project-management)
   - Drafted [Phase 3 scope of work](https://github.com/UDST/activitysim/wiki/Phase-3-Scope-of-Work) for discussion
   - Experimented with [multiprocessing](https://docs.python.org/2/library/multiprocessing.html) for scoping
 
-#[Task 10 Full Model Run](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-10-additional-revisions-to-phase-1-implementation)
+# [Task 10 Full Model Run](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-10-additional-revisions-to-phase-1-implementation)
   - Updated [Getting Started Guide](https://udst.github.io/activitysim/gettingstarted.html) based on comments from Elizabeth
   - Posted updated [package](https://pypi.python.org/pypi/activitysim) on PyPi
 
-#Phase 3 Scoping Discussion
+# Phase 3 Scoping Discussion
   - We reviewed Phase 2 and everyone agreed that it went really well
   - @Ken and @Lisa will be taking over for MTC and @Stefan for PSRC
   - There is significant interest from folks outside the project - other MPOs, private firms, other consultants, etc.
