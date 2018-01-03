@@ -1,6 +1,7 @@
 ## Documentation and release
   - [Contribution review questions](https://github.com/UDST/activitysim/wiki/Contribution-Review) updated
   - All documentation updated, develop merged to master, and new release posted to [pypi](https://pypi.python.org/pypi/activitysim)
+   - [Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3) updated
 
 ## SANDAG multiple zone system prototype
   - Project completed
