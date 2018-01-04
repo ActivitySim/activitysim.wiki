@@ -1,22 +1,27 @@
-## Documentation and release
-  - [Contribution review questions](https://github.com/UDST/activitysim/wiki/Contribution-Review) updated
-  - All documentation updated, develop merged to master, and new release posted to [pypi](https://pypi.python.org/pypi/activitysim)
-   - [Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3) updated
-
 ## SANDAG multiple zone system prototype
-  - Project completed
-  - [Final test results](https://github.com/UDST/activitysim/wiki/Revised-Multiple-Zone-Systems-Tests) posted
+  - Project completed and [final test results](https://github.com/UDST/activitysim/wiki/Revised-Multiple-Zone-Systems-Tests) posted
+  - Made some additional speed-ups due to sampling improvements
 
-## Meeting agenda
-  - Discuss this year's [work program](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work)
-  - Discuss adding new partners
-  - Discuss integrating [PopulationSim](https://github.com/RSGInc/populationsim), [Benefits Calculator](https://github.com/RSGInc/bca4abm), and Buffering Calculator (@scoe)
-    - Is it time to setup ActivitySim.org and link to github.com/activitysim?
-    - We could setup the following projects:
-      - activitysim/website (activitysim.org)
-      - activitysim/core
-      - activitysim/abm
-      - activitysim/populationsim
-      - activitysim/bca 
-      - activitysim/buffering
-
+## Documentation and release
+  - Finished outstanding documentation updates, merged develop into master, and posted a new release to [pypi](https://pypi.python.org/pypi/activitysim)
+  - Updated the [Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3)
+  - Drafted initial [contribution review questions](https://github.com/UDST/activitysim/wiki/Contribution-Review) for review
+  
+## TRB meeting agenda
+  - Discuss [work program](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work) for 1st half of 2018 
+  - Discuss improvements to the administrative management of ActivitySim:
+    - The related [PopulationSim](https://github.com/RSGInc/populationsim), [benefits calculator](https://github.com/RSGInc/bca4abm), and buffering tool (@scoe) packages are all close to done
+    - Plus, some additional agencies are getting serious about getting involved
+    - To continue to formalize the ActivitySim effort, I'd like us to:
+      - Adopt [github.com/activitysim](https://github.com/activitysim) as our official home, similar to [tlumip](https://github.com/tlumip), [visioneval](https://github.com/visioneval), [astropy](https://github.com/astropy), etc.
+      - Add the PMC as organization owners
+      - Transfer UDST/activitysim to activitysim/activitysim
+      - Redirect ActivitySim.org to github.com/activitysim.  I bought ActivitySim.org last weekend for $10 for the PMC.
+      - Create a lightweight website for the project that links to the repos, the wikis, issues, etc. and is hosted on GitHub.  See astropy's [site](https://github.com/astropy/astropy.github.com) for example.
+      - Add a page describing affiliated packages, much like astropy [does](http://www.astropy.org/affiliated/index.html), and link to PopulationSim, bca (benefits calculator), and the buffering tool that Stefan is working on.  Like astropy, we can attribute the packages as stable, in-development, etc.  
+      - Update the Governance document as needed
+      - This will only take a couple days of effort and we can share the cost across the multiple related project - asim, popsim, bca
+  - Discuss our response to agencies interested in joining the effort, especially
+    - what should be included in a scope for an ABM model development RFP later this year
+    - schedule concerns
+    - etc.
