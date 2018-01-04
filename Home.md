@@ -37,14 +37,19 @@ Phase III of ActivitySim development started in early 2017 and focused on:
  * stable random number generation
  * inclusion of logsums
  * implementation of person time window management
-  * at-work subtours
+ * at-work subtours
+
 and some additional refactoring of the framework. See the [[Phase 3 Scope of Work]] for more information.  
 
 ### Multiple Zone Systems
-Under a separate work program, SANDAG has sponsored prototyping revisions to support multiple zone systems.  See the [[Multiple Zone Systems Scope of Work]] for more information.  
+Under a separate work program, SANDAG sponsored prototyping revisions to support multiple zone systems.  See the [[Multiple Zone Systems Scope of Work]] and [[Revised Multiple Zone Systems Tests]] for more information.
 
 ### Phase III Amendment 
-The Phase III Amendment of ActivitySim development will begin in 2018 and will focus on joint tour models and stop level models.  See the [[Phase 3 Amendment Scope of Work]] for more information.  
+The Phase III Amendment of ActivitySim development will begin in 2018 and will focus on
+ * joint tour models
+ * stop level models
+
+See the [[Phase 3 Amendment Scope of Work]] for more information.  
 
 ### Phase IV
 Phase IV in the second half of 2018 will focus on shadow pricing, parking models, multi-processing, integration of multiple zone system support, and completion of any remaining work.  See the draft [[Phase 4 Scope of Work]] for more information.  
