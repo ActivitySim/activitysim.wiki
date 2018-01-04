@@ -18,7 +18,7 @@
       - Transfer UDST/activitysim to activitysim/activitysim (the old site will redirect)
       - Redirect ActivitySim.org to github.com/activitysim.  I bought ActivitySim.org last weekend for $10 for the PMC.
       - Create a very lightweight website for the project that links to the repos, the wiki, issues, etc. and is hosted on GitHub.  See VisionEval's [site](http://visioneval.org) and [source repo](https://github.com/VisionEval/visioneval.github.io) for example.
-      - Add a page describing affiliated packages, much like astropy [does](http://www.astropy.org/affiliated/index.html), and link to PopulationSim, the benefits calculator, and the buffering tool.  Like astropy, we can attribute the packages as stable, in-development, etc.  
+      - Add a page describing affiliated packages, much like astropy [does](http://www.astropy.org/affiliated/index.html), with links to popsim, bca, etc. 
       - Update the Governance document as needed
       - This will only take a couple days of effort and the costs can be shared across projects
   - Discuss our response to agencies interested in joining the effort, especially:
