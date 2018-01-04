@@ -1,6 +1,6 @@
 ## SANDAG multiple zone system prototype
   - Project completed and [final test results](https://github.com/UDST/activitysim/wiki/Revised-Multiple-Zone-Systems-Tests) posted
-  - Made some additional speed-ups due to sampling improvements
+  - Made some additional speed-ups due to sampling improvements, as described in [#167](https://github.com/UDST/activitysim/issues/167)
 
 ## Documentation and release
   - Finished outstanding documentation updates, merged develop into master, updated issues and milestones
