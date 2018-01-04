@@ -3,7 +3,7 @@
   - Made some additional speed-ups due to sampling improvements
 
 ## Documentation and release
-  - Finished outstanding documentation updates, merged develop into master
+  - Finished outstanding documentation updates, merged develop into master, updated issues and milestones
   - Posted a new release to [pypi](https://pypi.python.org/pypi/activitysim)
   - Updated the [Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3)
   - Drafted initial [contribution review questions](https://github.com/UDST/activitysim/wiki/Contribution-Review) for review
@@ -11,7 +11,7 @@
 ## TRB meeting agenda
   - Discuss [work program](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work) for 1st half of 2018 
   - Discuss improvements to the administrative management of ActivitySim:
-    - The related [PopulationSim](https://github.com/RSGInc/populationsim), [benefits calculator](https://github.com/RSGInc/bca4abm), and buffering tool (@scoe) packages are all close to done
+    - The related [PopulationSim](https://github.com/RSGInc/populationsim), [benefits calculator](https://github.com/RSGInc/bca4abm), and buffering tool (@stefancoe) packages are all close to done
     - And some additional agencies are getting serious about getting involved
     - So, to continue to formalize the ActivitySim effort, I think we should:
       - Adopt [github.com/activitysim](https://github.com/activitysim) as our official home, similar to [tlumip](https://github.com/tlumip), [visioneval](https://github.com/visioneval), [astropy](https://github.com/astropy), etc.
