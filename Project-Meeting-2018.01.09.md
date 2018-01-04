@@ -17,7 +17,7 @@
       - Adopt [github.com/activitysim](https://github.com/activitysim) as our official home, similar to [tlumip](https://github.com/tlumip), [visioneval](https://github.com/visioneval), [astropy](https://github.com/astropy), etc. and make the PMC members the organization owners
       - Transfer UDST/activitysim to activitysim/activitysim (the old site will redirect)
       - Redirect ActivitySim.org to github.com/activitysim
-      - Create a very lightweight website for the project that links to the repos, the wiki, issues, etc. and is hosted on GitHub.  See VisionEval's [site](http://visioneval.org) and [source repo](https://github.com/VisionEval/visioneval.github.io) for example.
+      - Create a very lightweight website for the project that is hosted on GitHub.  See VisionEval's [site](http://visioneval.org) and [source repo](https://github.com/VisionEval/visioneval.github.io) for example.
       - Add a page describing affiliated packages, much like astropy [does](http://www.astropy.org/affiliated/index.html), with links to popsim, bca, etc. 
       - Update the Governance document as needed
       - This should only take a couple days of effort and we can share costs among projects
