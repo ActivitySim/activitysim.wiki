@@ -10,7 +10,7 @@
   
 ## TRB meeting agenda
   - Discuss [work program](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work) for 1st half of 2018 
-  - Discuss improvements to the administrative management of the consortium:
+  - Discuss improvements to the repository administration:
     - We're getting significant interest from additional potential partners
     - The related [PopulationSim](https://github.com/RSGInc/populationsim), [benefits calculator](https://github.com/RSGInc/bca4abm), and buffering tool (@stefancoe) packages are all close to done
     - So, to continue to formalize the ActivitySim effort, I think we should:
