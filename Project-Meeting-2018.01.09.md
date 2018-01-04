@@ -6,7 +6,7 @@
   - Finished outstanding documentation updates, merged develop into master, updated issues and milestones
   - Posted a new release to [pypi](https://pypi.python.org/pypi/activitysim)
   - Updated the [Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3)
-  - Drafted initial [contribution review questions](https://github.com/UDST/activitysim/wiki/Contribution-Review) for review
+  - Drafted initial [Contribution Review Questions](https://github.com/UDST/activitysim/wiki/Contribution-Review) for review
   
 ## TRB meeting agenda
   - Discuss [work program](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work) for 1st half of 2018 
