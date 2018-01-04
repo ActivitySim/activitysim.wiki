@@ -18,7 +18,7 @@
       - Transfer UDST/activitysim to activitysim/activitysim (the old site will redirect)
       - Redirect ActivitySim.org to github.com/activitysim
       - Create a very lightweight website for the project that is hosted on GitHub.  See VisionEval's [site](http://visioneval.org) and [source repo](https://github.com/VisionEval/visioneval.github.io) for example.
-      - Add a page describing affiliated packages, much like astropy [does](http://www.astropy.org/affiliated/index.html), with links to popsim, bca, etc. **JC: **Making clear that these are not yet formally part of the activitysim project, though long term vision to unite all these projects/packages.
+      - Add a page describing affiliated packages, much like astropy [does](http://www.astropy.org/affiliated/index.html), with links to popsim, bca, etc. JC: Making clear that these are not yet formally part of the activitysim project/governance, though long term vision to unite all these projects/packages.
       - Update the Governance document as needed
       - This should only take a couple days of effort and we can share costs
   - Discuss our response to agencies interested in joining the effort, especially:
