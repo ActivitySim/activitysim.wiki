@@ -20,7 +20,7 @@
       - Create a very lightweight website for the project that is hosted on GitHub.  See VisionEval's [site](http://visioneval.org) and [source repo](https://github.com/VisionEval/visioneval.github.io) for example.
       - Add a page describing affiliated packages, much like astropy [does](http://www.astropy.org/affiliated/index.html), with links to popsim, bca, etc. 
       - Update the Governance document as needed
-      - This should only take a couple days of effort and we can share costs among projects
+      - This should only take a couple days of effort and we can share costs
   - Discuss our response to agencies interested in joining the effort, especially:
     - what should be included in a scope for an activitysim ABM model development RFP
     - schedule / timing
