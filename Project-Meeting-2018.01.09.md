@@ -3,7 +3,8 @@
   - Made some additional speed-ups due to sampling improvements
 
 ## Documentation and release
-  - Finished outstanding documentation updates, merged develop into master, and posted a new release to [pypi](https://pypi.python.org/pypi/activitysim)
+  - Finished outstanding documentation updates, merged develop into master
+  - Posted a new release to [pypi](https://pypi.python.org/pypi/activitysim)
   - Updated the [Progress Report](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3)
   - Drafted initial [contribution review questions](https://github.com/UDST/activitysim/wiki/Contribution-Review) for review
   
