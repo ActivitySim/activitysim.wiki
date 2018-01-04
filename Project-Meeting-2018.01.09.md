@@ -14,8 +14,7 @@
     - The related [PopulationSim](https://github.com/RSGInc/populationsim), [benefits calculator](https://github.com/RSGInc/bca4abm), and buffering tool (@stefancoe) packages are all close to done
     - And some additional agencies are getting serious about getting involved
     - So, to continue to formalize the ActivitySim effort, I think we should:
-      - Adopt [github.com/activitysim](https://github.com/activitysim) as our official home, similar to [tlumip](https://github.com/tlumip), [visioneval](https://github.com/visioneval), [astropy](https://github.com/astropy), etc.
-      - Make the PMC organization owners
+      - Adopt [github.com/activitysim](https://github.com/activitysim) as our official home, similar to [tlumip](https://github.com/tlumip), [visioneval](https://github.com/visioneval), [astropy](https://github.com/astropy), etc. and make the PMC members the organization owners
       - Transfer UDST/activitysim to activitysim/activitysim (the old site will redirect)
       - Redirect ActivitySim.org to github.com/activitysim.  I bought ActivitySim.org last weekend for $10 for the PMC.
       - Create a lightweight website for the project that links to the repos, the wiki, issues, etc. and is hosted on GitHub.  See astropy's [site](https://github.com/astropy/astropy.github.com) for example.
