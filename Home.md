@@ -32,7 +32,13 @@ Phase II of platform development began in February 2016.  The Phase II developme
 See the [[Phase 2 Scope of Work]] for more information.  
 
 ### Phase III
-Phase III of ActivitySim development started in early 2017 and focused on improving the data pipelining procedures, stable random number generation, inclusion of logsums, implementation of person time window management, at-work subtours, and some additional refactoring of the framework. See the [[Phase 3 Scope of Work]] for more information.  
+Phase III of ActivitySim development started in early 2017 and focused on:
+ * improving the data pipelining procedures
+ * stable random number generation
+ * inclusion of logsums
+ * implementation of person time window management
+  * at-work subtours
+and some additional refactoring of the framework. See the [[Phase 3 Scope of Work]] for more information.  
 
 ### Multiple Zone Systems
 Under a separate work program, SANDAG has sponsored prototyping revisions to support multiple zone systems.  See the [[Multiple Zone Systems Scope of Work]] for more information.  
