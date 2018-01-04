@@ -17,7 +17,7 @@
       - Add the PMC as organization owners
       - Transfer UDST/activitysim to activitysim/activitysim
       - Redirect ActivitySim.org to github.com/activitysim.  I bought ActivitySim.org last weekend for $10 for the PMC.
-      - Create a lightweight website for the project that links to the repos, the wikis, issues, etc. and is hosted on GitHub.  See astropy's [site](https://github.com/astropy/astropy.github.com) for example.
+      - Create a lightweight website for the project that links to the repos, the wiki, issues, etc. and is hosted on GitHub.  See astropy's [site](https://github.com/astropy/astropy.github.com) for example.
       - Add a page describing affiliated packages, much like astropy [does](http://www.astropy.org/affiliated/index.html), and link to PopulationSim, bca (benefits calculator), and the buffering tool that Stefan is working on.  Like astropy, we can attribute the packages as stable, in-development, etc.  
       - Update the Governance document as needed
       - This will only take a couple days of effort and we can share the cost across the multiple related project - asim, popsim, bca
