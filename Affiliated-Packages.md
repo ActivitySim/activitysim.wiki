@@ -4,8 +4,8 @@ An affiliated package is an activity-based modeling related Python package that 
 
 | Package Name  | Description           | Status         | Repository                               | PyPI | 
 | ------------- | --------------------- | -------------- | ---------------------------------------- | ---- |
-| PopulationSim | Population Synthesis  | Stable         | https://github.com/RSGInc/populationsim  |      |
-| bca4abm       | Benefit Cost Analysis | In-Development | https://github.com/RSGInc/bca4abm        |      |
+| PopulationSim | Population Synthesis  | In Development | https://github.com/RSGInc/populationsim  |      |
+| bca4abm       | Benefit Cost Analysis | In Development | https://github.com/RSGInc/bca4abm        |      |
 
 ## Becoming an Affiliated Package
 If you are a developer of an activity-based modeling related package and would like your package to become affiliated with the ActivitySim Project, contact a member of the [PMC](Governance#project-management-committee-pmc).  The PMC will then consider your package based on the [Contribution Review Criteria](Contribution-Review) and the Governance [Code Management](Governance#code-management).
