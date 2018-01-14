@@ -32,7 +32,7 @@
       - PSRC and SFCTA are DaySim model designs and have multiple zone systems as well
       - An agency without an ABM is also a good candidate
       - Maybe we should migrate the current example to ARC's data instead of MTC's
-  - Response to agencies interested in joining the effort, especially:
+  - Response to agencies interested in joining the effort:
     - We assume new agencies will join the consortium and contribute financially each year like the rest of the agencies
     - This gets them into the prioritization discussion about how to spend the annual budget
     - In order to develop a new activitysim-based model in a region, then the agency should issue a separate RFP with a task for "localization" of the framework, which includes modifying/adding/removing features and updating utilities, data, reporting, etc. as needed for their local needs
