@@ -29,7 +29,7 @@
   - Initial ideas around who might first adopt the new platform
       - ARC is a good candidate since it has a very similar model design to the example and uses one zone system (TAZs)
       - MTC and SANDAG both use multiple zone systems so likely to wait until this feature is added
-      - PSRC and SFCTA are DaySim models and both have multiple zone systems as well
+      - PSRC and SFCTA are DaySim model designs and have multiple zone systems as well
       - An agency without an ABM is also a good candidate
       - Maybe we should migrate the current example to ARC's data instead of MTC's
   - Response to agencies interested in joining the effort, especially:
