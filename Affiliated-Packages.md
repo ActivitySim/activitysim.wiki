@@ -1,7 +1,5 @@
 An affiliated package is an activity-based modeling related Python package that is not part of the activitysim core package, but has requested to be included as part of the ActivitySim project. These packages demonstrate a commitment to ActivitySim’s goal of building a shared, open, platform that can be easily adapted, is robust, efficient, and is well-maintained.  Although these packages are not yet formally part of the ActivitySim project/governance, the long term vision is to better unite all these projects/packages.
 
-## Affiliated Packages
-
 | Package Name  | Description           | Status         | Repository                       | PyPI | 
 | ------------- | --------------------- | -------------- | -------------------------------- | ---- |
 | PopulationSim | Population Synthesis  | In Development | [github.com/RSGInc/populationsim](http://github.com/RSGInc/populationsim) |      |
