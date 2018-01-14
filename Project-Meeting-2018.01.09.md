@@ -26,7 +26,7 @@
       - Add a page describing affiliated packages, much like astropy [does](http://www.astropy.org/affiliated/index.html), with links to popsim, bca, etc. JC: Making clear that these are not yet formally part of the activitysim project/governance, though long term vision to unite all these projects/packages.
       - Update the Governance document as needed
       - @Stefan to refactor the buffering model to be an affiliated package
-  - Initial ideas around who might first adopt the new platform
+  - Initial thoughts around who might first adopt the new platform
       - ARC is a good candidate since it has a very similar model design to the example and uses one zone system (TAZs)
       - MTC and SANDAG both use multiple zone systems so likely to wait until this feature is added
       - PSRC and SFCTA are DaySim model designs and have multiple zone systems as well
