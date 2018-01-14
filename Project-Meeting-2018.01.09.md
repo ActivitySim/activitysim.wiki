@@ -36,4 +36,4 @@
     - We assume new agencies will join the consortium and contribute financially each year like the rest of the agencies
     - This gets them into the prioritization discussion about how to spend the annual budget
     - In order to develop an activitysim-based model in a region, the agency should issue a separate RFP with a task for "localization" of the framework, which includes modifying/adding/removing features and updating utilities, data, reporting, etc. as needed for their local needs
-    - We're planning a beta release around next TRB, so serious localization could happen after that
+    - We're planning a beta release around next TRB, so localization could happen after that
