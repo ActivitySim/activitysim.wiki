@@ -13,7 +13,7 @@
 ## TRB meeting
   - Discussed [work program](https://github.com/UDST/activitysim/wiki/Phase-3-Amendment-Scope-of-Work) for 1st half of 2018
     - Bill should be forwarding the contract to RSG any day
-    - Will be for 12 months, but we plan to work ahead of schedule so we can add funds for additional work in the second half of the year
+    - Contract will be for 12 months, but we plan to work ahead of schedule so we can add funds for additional work in the second half of the year
     - Trip models will be more difficult to implement than the joint travel models so maybe we should do them first
   - Discussed improvements to the repository administration:
     - We're getting significant interest from additional potential partners
