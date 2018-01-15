@@ -1,14 +1,14 @@
 ## Pipelining and random numbers
   - Discussed progress from [last meeting](Project-Meeting-2017.03.31)
-  - Coding complete and full model runs successfully [#88](https://github.com/UDST/activitysim/issues/88)
+  - Coding complete and full model runs successfully [#88](https://github.com/activitysim/activitysim/issues/88)
   - @RSG - update documentation since this is a significant revision to the framework
-  - Created new issue [#179](https://github.com/UDST/activitysim/issues/179) for future potential pipelining improvements
+  - Created new issue [#179](https://github.com/activitysim/activitysim/issues/179) for future potential pipelining improvements
   - Full model run uses a lot of RAM (~150GB) so let's pay attention to this as we move forward
     - Our dependence on orca may be part of the issue
-  - Discussed the more complete [progress report ](https://github.com/UDST/activitysim/wiki/Progress-Report-Phase-3) that we'll use moving forward
+  - Discussed the more complete [progress report ](https://github.com/activitysim/activitysim/wiki/Progress-Report-Phase-3) that we'll use moving forward
 
 ## Separating defaults (mtctm1) from the core
-  - We began prototyping a better separation of concerns, as discussed in Elizabeth's review and also a bit [here](https://github.com/UDST/activitysim/wiki/Project-Meeting-2017.03.16) and [#169](https://github.com/UDST/activitysim/issues/88)
+  - We began prototyping a better separation of concerns, as discussed in Elizabeth's review and also a bit [here](https://github.com/activitysim/activitysim/wiki/Project-Meeting-2017.03.16) and [#169](https://github.com/activitysim/activitysim/issues/88)
   - We discussed two options for doing this:
     - Separating things into two repos - core and example/defaults/model
     - Separating things into clearer sub-packages - activitysim.core and activitysim.model
@@ -29,7 +29,7 @@
     - We'll continue to discuss this further
 
 ## Governance / management
-  - Updated the [Development](https://udst.github.io/activitysim/development.html) page to better describe our existing technical governance / management 
+  - Updated the [Development](https://activitysim.github.io/activitysim/development.html) page to better describe our existing technical governance / management 
   - Joe discussed updates to governance plan
   - Clint wants to make sure AMPO remains a strong partner
   - Next steps

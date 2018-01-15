@@ -1,11 +1,11 @@
 ## Multiple Zone Systems
-  - New branch [multi-zone](https://github.com/UDST/activitysim/tree/multi-zone) created with a example_multi folder 
+  - New branch [multi-zone](https://github.com/activitysim/activitysim/tree/multi-zone) created with a example_multi folder 
   - All the code is in a folder called ‘extensions’ in the example_multi folder; the driver is called simulation.py
   - The data is too big for GitHub, but there is an updated import_data.py script that builds the example data 
   - Implemented all the NetworkLOS Queries in the table on the wiki except for TVPB (get_tappairs_mazpairs)
   - All the queries are vectorized and are all pretty performant, though they have not been benchmarked or optimized. 
   - Need to write the internal documentation for existing code
-  - There are [problems with missing data](https://github.com/UDST/activitysim/issues/153) that we need to discuss
+  - There are [problems with missing data](https://github.com/activitysim/activitysim/issues/153) that we need to discuss
 
 ### Next steps
   - @Wu prepare TAP to MAZ and TAP to LOTMAZ 
@@ -21,9 +21,9 @@
 
 ### Governance discussion
   - Please comment on Joe's governance memo by mid-next week
-  - @Joe to eventually update wiki [Governance](https://github.com/UDST/activitysim/wiki/Governance)
+  - @Joe to eventually update wiki [Governance](https://github.com/activitysim/activitysim/wiki/Governance)
   - A few thoughts from the discussion:
-    - maybe we should create an ActivitySim Github organization instead of UDST?
+    - maybe we should create an ActivitySim Github organization instead of activitysim?
     - Other new modeling software organizations include [TLUMIP](https://github.com/tlumip), [VisionEval](https://github.com/gregorbj/VisionEval) coming soon, and [matsim](https://github.com/matsim)
     - There are two types of owners to better define: the project owners (such as the agency partners) and the implementation owners (such as RSG) 
     - maybe [Zephyr](http://zephyrtransport.org/) will be the project owner eventually?

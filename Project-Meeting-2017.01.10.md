@@ -1,9 +1,9 @@
-# [Task 1 Project Management](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-1-project-management)
-  - Drafted [Phase 3 scope of work](https://github.com/UDST/activitysim/wiki/Phase-3-Scope-of-Work) for discussion
+# [Task 1 Project Management](https://github.com/activitysim/activitysim/wiki/Phase-2-Scope-of-Work#task-1-project-management)
+  - Drafted [Phase 3 scope of work](https://github.com/activitysim/activitysim/wiki/Phase-3-Scope-of-Work) for discussion
   - Experimented with [multiprocessing](https://docs.python.org/2/library/multiprocessing.html) for scoping
 
-# [Task 10 Full Model Run](https://github.com/UDST/activitysim/wiki/Phase-2-Scope-of-Work#task-10-additional-revisions-to-phase-1-implementation)
-  - Updated [Getting Started Guide](https://udst.github.io/activitysim/gettingstarted.html) based on comments from Elizabeth
+# [Task 10 Full Model Run](https://github.com/activitysim/activitysim/wiki/Phase-2-Scope-of-Work#task-10-additional-revisions-to-phase-1-implementation)
+  - Updated [Getting Started Guide](https://activitysim.github.io/activitysim/gettingstarted.html) based on comments from Elizabeth
   - Posted updated [package](https://pypi.python.org/pypi/activitysim) on PyPi
 
 # Phase 3 Scoping Discussion
@@ -20,4 +20,4 @@
     - We're pretty confident multi-processing will work for how we are proceeding with chunking and vectorization so as long as we keep this in mind, we can drop this task this year
     - We want to come back to TRB in 2018 with something that we can better share with others
     - We agreed to try to double development and funding in 2017 to speed up the project   
-  - @Ben to revise [Phase 3 scope of work](https://github.com/UDST/activitysim/wiki/Phase-3-Scope-of-Work) and setup a meeting to discuss in a couple weeks
+  - @Ben to revise [Phase 3 scope of work](https://github.com/activitysim/activitysim/wiki/Phase-3-Scope-of-Work) and setup a meeting to discuss in a couple weeks

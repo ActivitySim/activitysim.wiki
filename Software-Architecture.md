@@ -4,7 +4,7 @@ The overall architecture for the platform is influenced heavily by the design of
 
 The architecture follows the UrbanSim architecture. The architecture for the ABM platform shares considerable core functionality with UrbanSim, such as Multinomial Logit Models, Nested Logit Models, Regression Models, and other models such as Cross-Classification, as needed.
 
-For task 1b of the contract with AMPORF, in addition to the software architecture of UrbanSim [documented here](http://udst.github.io/urbansim), four deliverable items were requested:
+For task 1b of the contract with AMPORF, in addition to the software architecture of UrbanSim [documented here](http://activitysim.github.io/urbansim), four deliverable items were requested:
 
 * Overview of the necessary framework changes needed to address any foreseen use cases that cannot be adequately addressed with the existing UrbanSim framework and architecture.
 
@@ -12,7 +12,7 @@ _The main changes needed to support the implementation of activitysim are the ad
 
 * Explicit description of the methods (and location of those methods) Synthicity plans to use to streamline the existing ABM frameworks to improve stability and performance.
 
-_Vectorization of for loops is a core methodology used, and this is woven into the models throughout.  In addition, the use of Synthicity's accessibility engine  - [pandanas](https://github.com/UDST/pandana) - using contraction heirarchies (in C, with a Python interface), will add substantial speedups to the computation of routes and accessibilities on networks, as well as more general localized accessibility and 'walkscore' types of calculations used to create variables._
+_Vectorization of for loops is a core methodology used, and this is woven into the models throughout.  In addition, the use of Synthicity's accessibility engine  - [pandanas](https://github.com/activitysim/pandana) - using contraction heirarchies (in C, with a Python interface), will add substantial speedups to the computation of routes and accessibilities on networks, as well as more general localized accessibility and 'walkscore' types of calculations used to create variables._
 
 * Description of the types of methods in the existing travel models that need to be reformulated to meet the goals of this contract.
 
@@ -24,4 +24,4 @@ _These are in the [[Roadmap]] page on this project wiki._
 
 # More Information
 
-Additional information about the ActivitySim software architecture, including a detailed illustration of the included example is on our [website](http://udst.github.io/activitysim/).
+Additional information about the ActivitySim software architecture, including a detailed illustration of the included example is on our [website](http://activitysim.github.io/activitysim/).

@@ -15,7 +15,7 @@
  - RSG will manage converting discussion and action items into github issues
 
 ### Git Repository
- - @DavidOry to discuss repo plan with UDST
+ - @DavidOry to discuss repo plan with activitysim
  - Maybe move to osplanning
  - If not able to move repository, fork to osplannning
 

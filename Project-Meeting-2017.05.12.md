@@ -12,5 +12,5 @@
   - @Joe and @Clint updated the plan
   - Everyone is ok with PMC membership being those whose contribute to the AMPO development fund for the time being
   - This can be revised later if there is a compelling reason; just talk to the PMC
-  - @PMC vote for a chair, see issue [#184](https://github.com/UDST/activitysim/issues/184)
-  - @Joe will finalize governance plan and post on the [Governance Plan](https://github.com/UDST/activitysim/wiki/Governance) page
+  - @PMC vote for a chair, see issue [#184](https://github.com/activitysim/activitysim/issues/184)
+  - @Joe will finalize governance plan and post on the [Governance Plan](https://github.com/activitysim/activitysim/wiki/Governance) page

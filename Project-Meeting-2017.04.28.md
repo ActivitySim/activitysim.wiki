@@ -1,6 +1,6 @@
 ## Separating core from model (mtctm1)
   - We forked the repo and significantly cleaned up the package organization
-  - Draft pull request to discuss - https://github.com/UDST/activitysim/pull/180
+  - Draft pull request to discuss - https://github.com/activitysim/activitysim/pull/180
   - We now have:
     - activitysim.core - logit, pipeline, expressions, tracing, etc
     - activitysim.mtctm1 - example sub-models
@@ -29,7 +29,7 @@
   - Will soon start on task 4, logsums
 
 ## SANDAG multiple zone systems
-  - We have NTP on the extension to integrate and speed-up the prototype [#167](https://github.com/UDST/activitysim/issues/167)
+  - We have NTP on the extension to integrate and speed-up the prototype [#167](https://github.com/activitysim/activitysim/issues/167)
   - Will add networkLOS engine to core and update abm.models to use it as well
   - The example models will still use TAZ to TAZ network LOS since they are TAZ-level models
 

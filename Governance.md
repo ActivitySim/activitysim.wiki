@@ -155,7 +155,7 @@ Private discussions are discouraged.
 
 ## Code Management
 
-This section of the governance document provides the overarching philosophy of coding in the ActivitySim project. This document is not intended to be a technical guide for coding standard or technique. The ActivitySim [development documentation](https://udst.github.io/activitysim/development.html) covers the specific details of the contributing to the ActivitySim project.
+This section of the governance document provides the overarching philosophy of coding in the ActivitySim project. This document is not intended to be a technical guide for coding standard or technique. The ActivitySim [development documentation](https://activitysim.github.io/activitysim/development.html) covers the specific details of the contributing to the ActivitySim project.
 
 ### Software Philosophy
 

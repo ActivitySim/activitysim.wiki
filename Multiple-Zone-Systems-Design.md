@@ -88,7 +88,7 @@ grouped['totalcost'].idxmin()
 Another option for implementation is to build a small network of the path combinations and solve the problem using a shortest path algorithm.  This may need to be implemented in Cython for performance reasons, since the operation is not easily vectorized.  
 
 ## SANDAG Specific File Conversions
-The SANDAG input files are converted via [this Python script](https://github.com/UDST/activitysim/blob/multi-zone/example_multi/import_data.py) into the formats expected by NetworkLOS as follows:
+The SANDAG input files are converted via [this Python script](https://github.com/activitysim/activitysim/blob/multi-zone/example_multi/import_data.py) into the formats expected by NetworkLOS as follows:
   - NetworkData.HDF5:
     - bikeMgraLogsum.csv (bike logsums for OD pairs < 2mi) -> MAZtoMAZ 
     - walkMgraTapEquivMinutes.csv -> MAZtoTAP

@@ -2,11 +2,11 @@
   1. UrbanLabs (@e-lo) under contract
   2. Still waiting on OSG - Ben (@bstabler) to email OSG
   3. GitHub repo
- - RSG and the MPO team are now all UDST owners
+ - RSG and the MPO team are now all activitysim owners
  - All activitysim team members are members and have admin on the activitysim repo
  - Ben and Jeff can now take ownership of the repo, the webhooks, etc.
- - Will write protect the master branch and require automated testing [Issue #64](/UDST/activitysim/issues/64)
- - Dave (@DaveOry) working on a governance plan for UDST
+ - Will write protect the master branch and require automated testing [Issue #64](/activitysim/activitysim/issues/64)
+ - Dave (@DaveOry) working on a governance plan for activitysim
  - Will manage the project pretty much entirely on GitHub
  - Ben and Jeff out week of 3/21; Ben still have meeting 3/25
 
@@ -18,14 +18,14 @@ Jeff (@toliwaga) and Ben talked with Fletcher (@fscotfoti)
  - Ben will setup another call in a couple weeks since we didn't discuss a lot of technical stuff yet
 
 # Updates on Current Milestones - Task 2
-  1. [Getting Started Tutorial](/UDST/activitysim/issues/60)
+  1. [Getting Started Tutorial](/activitysim/activitysim/issues/60)
     - We will start with Fletcher's website material (in the docs folder) and use the same github pages solution
     - Ben was interested in using the linked project wiki since it is more accessible/convenient, but this will be for project admin
     - Will focus on a model user and will use the included example
     - Will not require the user to modify stuff in activitysim
     - A second "developer" tutorial will be a deeper dive into modifications for new modules, etc.
 
-  2. [Large Scale Performance Test](/UDST/activitysim/issues/61)
+  2. [Large Scale Performance Test](/activitysim/activitysim/issues/61)
      - Dave will post all the MTC TM1 matrices for RSG; Ben will convert to OMX
      - We will start with un-commenting out a couple of Fletcher's skims API edits to use just one matrix
      - Will run tour mode choice and see what performance looks like
@@ -41,7 +41,7 @@ Jeff (@toliwaga) and Ben talked with Fletcher (@fscotfoti)
          6. etc.
      - Dave started on an accessibilities calculator for travel model one that is housed on his github page; this will be useful to review
  
-  3. [Coveralls Testing via Continuous Integration System](/UDST/activitysim/issues/62)
+  3. [Coveralls Testing via Continuous Integration System](/activitysim/activitysim/issues/62)
      - Now that RSG has admin on the repo, we will take ownership of the Travis integration and make sure everything is working
 
 # Anticipated Progress for March 25, 2016

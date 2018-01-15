@@ -4,8 +4,8 @@
   - The order of trace output files is written to a master trace file
   - Tests will be implemented by Friday
   - Also fixed a bug so small sample sizes can now be run
-  - Add to [issue](https://github.com/UDST/activitysim/issues/92) some ideas for improvements
-  - Fix a couple small items that will be added to the [issue](https://github.com/UDST/activitysim/issues/92) as well
+  - Add to [issue](https://github.com/activitysim/activitysim/issues/92) some ideas for improvements
+  - Fix a couple small items that will be added to the [issue](https://github.com/activitysim/activitysim/issues/92) as well
 
 ## Next Steps
   - Update all documentation for previous commits + logging and tracing

@@ -1,7 +1,7 @@
 ## Logging and Tracing
   - Tests implemented
   - Updated documentation to include logging and tracing, and any previous commit that was not yet documented
-  - Still working on a couple items identified in the [issue](https://github.com/UDST/activitysim/issues/92) such as the model design file for interact simulate
+  - Still working on a couple items identified in the [issue](https://github.com/activitysim/activitysim/issues/92) such as the model design file for interact simulate
   - Should have a new release early next week
 
 ## Project Admin
