@@ -8,5 +8,5 @@
     - Want to add some more information on goals and how to get involved, join the consortium, etc.
     - Add Bill's contact info for agencies interested in getting involved
   - @Everyone review affiliated packages [page](https://github.com/ActivitySim/activitysim/wiki/Affiliated-Packages)
-  - @Ben share with Bill all the consortium artifacts - web address, github login, pypi login, etc.
+  - AMPO will keep the consortium artifacts - web address, github login, pypi login, etc. - @Ben to send to Bill
 
