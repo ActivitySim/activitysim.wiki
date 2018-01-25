@@ -3,7 +3,7 @@ An affiliated package is an activity-based modeling related Python package that 
 | Package Name  | Description           | Status         | Maintainer                       | PyPI | 
 | ------------- | --------------------- | -------------- | -------------------------------- | ---- |
 | [PopulationSim](http://www.github.com/RSGInc/populationsim) | Population Synthesis  | In-Development | [Ben Stabler](https://github.com/bstabler) |      |
-| [buffering](https://github.com/stefancoe/activitysim)       | Buffering Measures | In-Development | [Stefan Coe](https://github.com/stefancoe)|      |
+| [netbuffer](https://github.com/psrc/netbuffer)       | Network Buffering Measures | In-Development | [Stefan Coe](https://github.com/stefancoe)|      |
 | [bca4abm](http://www.github.com/RSGInc/bca4abm)       | Benefit Cost Analysis | In-Development | [Ben Stabler](https://github.com/bstabler)|      |
 
 
