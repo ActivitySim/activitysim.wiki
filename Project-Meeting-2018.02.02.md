@@ -1,5 +1,5 @@
 # Pipeling improvements
-  - improvements to memory management to get the full model run to complete
+  - working on improvements to memory management to get the full model run to complete
     - allow for tables to be optionally saved to the pipeline
     - improve chunk size prediction
     - improve logging
