@@ -7,3 +7,5 @@
 # Project management
   - 2018 contract signed by RSG
   - waiting on signature from AMPO
+  - @Joe - updates to the ActivitySim site
+  - update on conversation with interested partners
