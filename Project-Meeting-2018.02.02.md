@@ -4,7 +4,7 @@
     - now pipeline tables can be optionally saved to the disk and flushed from memory when done if desired
     - improved chunk size prediction and reporting
     - improved logging related to memory usage
-    - will now run the improved code on the full model run to see what's going on
+    - now testing the improved code on the full model run to see what's going on
 
 # Project management
   - 2018 contract executed and will start on scope after pipeline improvements task
