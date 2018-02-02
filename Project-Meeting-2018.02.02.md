@@ -7,7 +7,6 @@
     - will now run the improved code on the full model run to see what's going on
 
 # Project management
-  - 2018 contract signed by RSG
-    - waiting on signature from AMPO
-  - @Joe - updates to the ActivitySim site
+  - 2018 contract executed
+  - Joe updated the ActivitySim site
   - update on conversation with interested partners
