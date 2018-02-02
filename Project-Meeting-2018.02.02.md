@@ -7,6 +7,6 @@
     - will now run the improved code on the full model run to see what's going on
 
 # Project management
-  - 2018 contract executed and will start on scope after pipeline improvements
+  - 2018 contract executed and will start on scope after pipeline improvements task
   - Joe updated the [ActivitySim](https://activitysim.github.io/) site
   - update on conversation with interested partners
