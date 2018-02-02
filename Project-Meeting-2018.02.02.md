@@ -8,5 +8,5 @@
 
 # Project management
   - 2018 contract executed
-  - Joe updated the ActivitySim site
+  - Joe updated the [ActivitySim](https://activitysim.github.io/) site
   - update on conversation with interested partners
