@@ -1,5 +1,5 @@
 # Pipeling improvements
-  - working on improvements to memory management to get the full model run to complete [#208](https://github.com/ActivitySim/activitysim/issues/208)
+  - working on memory management improvements to get the full model run to complete [#208](https://github.com/ActivitySim/activitysim/issues/208)
     - remember the pipeline is in-memory and persisted to disk
     - now pipeline tables can be optionally saved to the disk and flushed from memory when done if desired
     - improved chunk size prediction and reporting
