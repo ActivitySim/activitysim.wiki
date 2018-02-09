@@ -7,4 +7,4 @@
 
 # Affiliated Projects
   - ODOT would like to share [PopulationSim](https://rsginc.github.io/populationsim/) with the PMC
-  - I was thinking we could have the project team present it on an upcoming call?
+  - How about we have the project team present it on an upcoming call?
