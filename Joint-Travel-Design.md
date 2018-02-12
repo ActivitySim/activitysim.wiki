@@ -64,6 +64,8 @@ The new sub-models are:
 
 ## Joint tour mode choice
   - For each joint tour
-  - MNL model that uses the existing expressions file - tour_mode_choice.csv (see `is_joint` and `number_of_participants` for example)
+  - MNL model that uses the existing expressions file - tour_mode_choice.csv 
   - Alternatives: tour_departure_and_duration_alternatives.csv (same as the other purposes)
-  - Notes: Use the Joint tour frequency model purpose to lookup the relevant destination choice model by purpose
+  - Notes:
+    - Use the Joint tour frequency model purpose to lookup the relevant destination choice model by purpose
+    - Makes use of some new expressions, such as `is_joint` and `number_of_participants` for example
