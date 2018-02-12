@@ -1,4 +1,3 @@
-## Joint Travel
 In the current example model, joint travel for non-mandatory activities is modeled explicitly in the form of fully joint tours (where all members of the travel party travel together from the very beginning to the end and participate in the same activities along the way). This accounts for more than 50% of joint travel. Other types of joint travel like carpooling of workers and escorting children are not explicitly considered currently, though they are handled implicitly through shared ride alternatives in mode choice.  Some later versions of CT-RAMP implemented in specific regions better model joint travel, but for now, the example follows the MTC TM1 design.
 
 The new sub-models are:
