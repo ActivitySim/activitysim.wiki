@@ -63,5 +63,7 @@ The new sub-models are:
     - Once the tour departure/arrival time combination is chosen, it is applied to all participants on the tour.
 
 ## Joint tour mode choice
-The joint tour mode model uses the existing tour mode choice model.
-
+  - For each joint tour
+  - MNL model that uses the existing expressions file - tour_mode_choice.csv (see `is_joint` and `number_of_participants` for example)
+  - Alternatives: tour_departure_and_duration_alternatives.csv (same as the other purposes)
+  - Notes: Use the Joint tour frequency model purpose to lookup the relevant destination choice model by purpose
