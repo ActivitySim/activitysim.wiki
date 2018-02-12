@@ -29,7 +29,7 @@ The new sub-models are:
   - MNL model
   - Alternatives: 2 (Participate in joint tour or does not participate in joint tour)
   - Notes:
-    - Persons whose CDAP type is home are excluded
+    - Persons with CDAP=Home are excluded
     - Requires the calculation of available person time windows
     - The Java model loops through household persons until a valid tour party is formed. Within the valid tour party loop, a switch statement based on the party composition sets up and solves the relevant expression file for a) adults only, b) children only, or c) mixed, adults and children. After solving the relevant model, it checks for a valid party and if not, it then repeats the participation choice with new random numbers.
     - Vectorizing the model requires re-structuring the problem into a series of pandas tables with rows being joint tours and columns being explanatory variables, including those for each person potentially being added to the joint tour. This is a switch from a for loop within each tour to a for loop that operates on each potential joint tour party.  
