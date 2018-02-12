@@ -15,7 +15,9 @@ The new sub-models are:
   - For each household
   - MNL model with new expression file - joint_frequency.csv
   - Alternatives: 21 (No Tours, 1 Tour segmented by purpose, 2 tours segmented by purpose combination)
-  - Notes: Includes the presence and size of overlapping time-windows, which represent the availability of household members to travel together after mandatory tours have been generated and scheduled.
+  - Notes:
+    - Includes the presence and size of overlapping time-windows, which represent the availability of household members to travel together after mandatory tours have been generated and scheduled.
+    - This model needs to create a joint tours table as well (or add to the existing tours table with a joint=T attribute)
 
 ## Joint tour party composition
   - For each joint tour
@@ -30,8 +32,17 @@ The new sub-models are:
   - Notes:
     - Persons with CDAP=Home are excluded
     - Requires the calculation of available person time windows
-    - The Java model loops through household persons until a valid tour party is formed. Within the valid tour party loop, a switch statement based on the party composition sets up and solves the relevant expression file for a) adults only, b) children only, or c) mixed, adults and children. After solving the relevant model, it checks for a valid party and if not, it then repeats the participation choice with new random numbers.
-    - Vectorizing the model requires re-structuring the problem into a series of pandas tables with rows being joint tours and columns being explanatory variables, including those for each person potentially being added to the joint tour. This is a switch from a for loop within each tour to a for loop that operates on each potential joint tour party.  
+    - The existing Java code loops for each joint tour and household person until a valid tour party is formed.  Within the valid tour party loop, each person in the household is evaluated to participate in the tour by a) checking if the person type is inconsistent with tour composition (adults only, children only, or mixed, adults and children), b) solving the participation expressions for the person and tour composition, c) adding the person to the tour if they decide to participate (i.e. choose participate), and d) after processing all persons, checking for a valid party and if not, repeating the participation choices with new random numbers.
+    - In vectorized form, this model looks as follows:
+      - Create a table for all joint tours with a row for each joint tour and columns for each tour attribute (type, number of adults required, number of children required, purpose, etc.)
+      - Add all relevant attributes for the first person in each household to the table, solve the participation model, and set an attribute such as PERSON_1_PARTICIPATE = True or False.
+      - If person participates, then set additional estimated attributes such as number of participating adults and number of participating children.  
+      - Repeat for the second person in the household for each joint tour.
+      - Repeat for the third person in the household for each joint tour.
+      - Repeat for the Nth person in the household for each joint tour.
+      - Check for valid tours for each joint tour.
+      - Restart the process for all invalid tours.
+      - Repeat until all tours valid.
 
 ## Joint tour primary destination choice sample
   - For each joint tour 
@@ -42,7 +53,7 @@ The new sub-models are:
 ## Joint tour primary destination choice sample logsums
   - For each joint tour 
   - Calculate X mode choice logsums using the same [recipe](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as work/school logsums for the sample
-  - Alternatives: Zones
+  - Alternatives: Sample of alternative zones
   - Notes: 
     - `@odt_skims` - home taz, alternative taz, time period = Midday (MD)
     - `@dot_skims` - alternative taz, home taz, time period = Midday (MD)
@@ -51,7 +62,7 @@ The new sub-models are:
 ## Joint tour primary destination final choice
   - For each joint tour 
   - Select a final destination zone using the same [recipe](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as work/school logsums for the final choice
-  - Alternatives: Zones
+  - Alternatives: Sample of alternative zones
   - Notes: Use the Joint tour frequency model purpose to lookup the relevant destination choice model by purpose
 
 ## Joint tour time-of-day choice
@@ -65,7 +76,7 @@ The new sub-models are:
 ## Joint tour mode choice
   - For each joint tour
   - MNL model that uses the existing expressions file - tour_mode_choice.csv 
-  - Alternatives: tour_departure_and_duration_alternatives.csv (same as the other purposes)
+  - Alternatives: Same as the other purposes
   - Notes:
-    - Use the Joint tour frequency model purpose to lookup the relevant destination choice model by purpose
+    - Use the Joint tour frequency model purpose to lookup the relevant mode choice model by purpose
     - Makes use of some new expressions, such as `is_joint` and `number_of_participants` for example
