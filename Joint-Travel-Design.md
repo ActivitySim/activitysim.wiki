@@ -56,7 +56,7 @@ The new sub-models are:
 
 ## Joint tour time-of-day choice (i.e. scheduling)
   - For each joint tour
-  - MNL model withe a new expressions file - tour_departure_and_duration_joint.csv
+  - MNL model with new expressions file - tour_departure_and_duration_joint.csv
   - Alternatives: tour_departure_and_duration_alternatives.csv (same as the other purposes)
   - Notes:
     - Tour departure and arrival period combinations are restricted to only those available for each participant on the tour, after scheduling mandatory activities
