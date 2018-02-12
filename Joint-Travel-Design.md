@@ -47,14 +47,15 @@ The new sub-models are:
   - For each joint tour 
   - Calculate X mode choice logsums using the same [recipe](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as work/school logsums for the sample
   - Alternatives: Zones
-  - Notes: `@odt_skims - home taz, alternative taz, time period = Midday (MD)` and `@dot_skims - alternative taz, home taz, time period = Midday (MD)`
+  - Notes: 
+    - `@odt_skims - home taz, alternative taz, time period = Midday (MD)` and `@dot_skims - alternative taz, home taz, time period = Midday (MD)`
+    - Use the Joint tour frequency model purpose to lookup the relevant destination choice model by purpose
 
 ## Joint tour primary destination final choice
   - For each joint tour 
   - Select a final destination zone using the same [recipe](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as work/school logsums for the final choice
   - Alternatives: Zones
-
-The joint tour primary destination choice model uses the existing tour non-mandatory destination choice model.
+  - Notes: Use the Joint tour frequency model purpose to lookup the relevant destination choice model by purpose
 
 ## Joint tour time-of-day choice (i.e. scheduling)
 The joint tour scheduling model is similar to the existing other partially implemented scheduling models. It requires time windows and logsums.
