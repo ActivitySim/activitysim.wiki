@@ -59,7 +59,13 @@ The new sub-models are:
   - Notes: Use the Joint tour frequency model purpose to lookup the relevant destination choice model by purpose
 
 ## Joint tour time-of-day choice (i.e. scheduling)
-The joint tour scheduling model is similar to the existing other partially implemented scheduling models. It requires time windows and logsums.
+  - For each joint tour
+  - MNL model
+  - Alternatives: tour_departure_and_duration_alternatives.csv (same as the other purposes)
+  - Notes:
+    - Uses a new expressions file - tour_departure_and_duration_joint.csv
+    - Tour departure and arrival period combinations are restricted to only those available for each participant on the tour, after scheduling mandatory activities
+    - Once the tour departure/arrival time combination is chosen, it is applied to all participants on the tour.
 
 ## Joint tour mode choice
 The joint tour mode model uses the existing tour mode choice model.
