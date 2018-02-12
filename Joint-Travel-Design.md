@@ -17,7 +17,6 @@ The new sub-models are:
   - Alternatives: 21 (No Tours, 1 Tour segmented by purpose, 2 tours segmented by purpose combination)
   - Notes:
     - Includes the presence and size of overlapping time-windows, which represent the availability of household members to travel together after mandatory tours have been generated and scheduled.
-    - Relatively straightforward model and should be easily vectorized.
 
 ## Joint tour party composition
   - For each joint tour
@@ -25,7 +24,6 @@ The new sub-models are:
   - Alternatives: 3 (Adults-only, Children-only, Adults + Children)
   - Notes:
     - Include the maximum time window overlaps across adults, children and adults or children after mandatory tours have been scheduled.
-    - The joint tour party composition model is relatively straightforward and should be easily vectorized.
 
 ## Joint tour person participation
   - For each joint tour and person
