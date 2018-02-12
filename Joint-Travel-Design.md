@@ -34,9 +34,21 @@ The new sub-models are:
     - The Java model loops through household persons until a valid tour party is formed. Within the valid tour party loop, a switch statement based on the party composition sets up and solves the relevant expression file for a) adults only, b) children only, or c) mixed, adults and children. After solving the relevant model, it checks for a valid party and if not, it then repeats the participation choice with new random numbers.
     - Vectorizing the model requires re-structuring the problem into a series of pandas tables with rows being joint tours and columns being explanatory variables, including those for each person potentially being added to the joint tour. This is a switch from a for loop within each tour to a for loop that operates on each potential joint tour party.  
 
-## Joint tour primary destination choice
+## Joint tour primary destination choice sample
   - For each joint tour 
-  - MNL model
+  - Select X alternatives using the same [recipe](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as work/school location sampling
+  - Alternatives: Zones
+  - Notes: Use the Joint tour frequency model purpose to lookup the relevant destination choice model by purpose
+
+## Joint tour primary destination choice sample logsums
+  - For each joint tour 
+  - Calculate X mode choice logsums using the same [recipe](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as work/school logsums for the sample
+  - Alternatives: Zones
+  - Notes: `@odt_skims - home taz, alternative taz, time period = Midday (MD)` and `@dot_skims - alternative taz, home taz, time period = Midday (MD)`
+
+## Joint tour primary destination final choice
+  - For each joint tour 
+  - Select a final destination zone using the same [recipe](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as work/school logsums for the final choice
   - Alternatives: Zones
 
 The joint tour primary destination choice model uses the existing tour non-mandatory destination choice model.
