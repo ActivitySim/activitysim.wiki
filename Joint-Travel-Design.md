@@ -8,7 +8,7 @@ The new sub-models are:
     - [Joint tour primary destination choice sample](#joint-tour-primary-destination-choice-sample)
     - [Joint tour primary destination choice sample logsums](#joint-tour-primary-destination-choice-sample-logsums)
     - [Joint tour primary destination final choice](#joint-tour-primary-destination-final-choice)
-  - [Joint tour time-of-day choice (i.e. scheduling)](#joint-tour-time-of-day-choice)
+  - [Joint tour time-of-day choice](#joint-tour-time-of-day-choice)
   - [Joint tour mode choice](#joint-tour-mode-choice)
 
 ## Joint tour frequency
@@ -54,7 +54,7 @@ The new sub-models are:
   - Alternatives: Zones
   - Notes: Use the Joint tour frequency model purpose to lookup the relevant destination choice model by purpose
 
-## Joint tour time-of-day choice (i.e. scheduling)
+## Joint tour time-of-day choice
   - For each joint tour
   - MNL model with new expressions file - tour_departure_and_duration_joint.csv
   - Alternatives: tour_departure_and_duration_alternatives.csv (same as the other purposes)
