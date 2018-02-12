@@ -5,6 +5,9 @@ The new sub-models are:
   - Joint tour party composition
   - Joint tour person participation
   - Joint tour primary destination choice
+    - Joint tour primary destination choice sample
+    - Joint tour primary destination choice sample logsums
+    - Joint tour primary destination final choice
   - Joint tour time-of-day choice (i.e. scheduling)
   - Joint tour mode choice
 
