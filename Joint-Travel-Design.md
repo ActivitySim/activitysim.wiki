@@ -37,12 +37,11 @@ The new sub-models are:
       - Create a table for all joint tours with a row for each joint tour and columns for each tour attribute (type, number of adults required, number of children required, purpose, etc.)
       - Add all relevant attributes for the first person in each household to the table, solve the participation model, and set an attribute such as PERSON_1_PARTICIPATE = True or False.
       - If person participates, then set additional estimated attributes such as number of participating adults and number of participating children.  
-      - Repeat for the second person in the household for each joint tour.
-      - Repeat for the third person in the household for each joint tour.
-      - Repeat for the Nth person in the household for each joint tour.
-      - Check for valid tours for each joint tour.
-      - Restart the process for all invalid tours, but use different random numbers in the participation model.
-      - Repeat until all tours valid.
+      - Repeat for the 2nd person in the household for each joint tour.
+      - Repeat for the 3rd, 4th, 5th, ... Nth person in the household for each joint tour.
+      - Check all tours are valid.
+      - Restart the process for all remaining invalid tours, but use different random numbers in the participation model.
+      - Repeat until all remaining tours valid.
 
 ## Joint tour primary destination choice sample
   - For each joint tour 
