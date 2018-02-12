@@ -13,19 +13,19 @@ The new sub-models are:
 
 ## Joint tour frequency
   - For each household
-  - MNL model
+  - MNL model with new expression file - joint_frequency.csv
   - Alternatives: 21 (No Tours, 1 Tour segmented by purpose, 2 tours segmented by purpose combination)
   - Notes: Includes the presence and size of overlapping time-windows, which represent the availability of household members to travel together after mandatory tours have been generated and scheduled.
 
 ## Joint tour party composition
   - For each joint tour
-  - MNL model
+  - MNL model with new expression file - joint_party_composition.csv
   - Alternatives: 3 (Adults-only, Children-only, Adults + Children)
   - Notes: Include the maximum time window overlaps across adults, children and adults or children after mandatory tours have been scheduled.
 
 ## Joint tour person participation
   - For each joint tour and person
-  - MNL model
+  - MNL model with new expression file - joint_tour_person_participation.csv
   - Alternatives: 2 (Participate in joint tour or does not participate in joint tour)
   - Notes:
     - Persons with CDAP=Home are excluded
@@ -56,10 +56,9 @@ The new sub-models are:
 
 ## Joint tour time-of-day choice (i.e. scheduling)
   - For each joint tour
-  - MNL model
+  - MNL model withe a new expressions file - tour_departure_and_duration_joint.csv
   - Alternatives: tour_departure_and_duration_alternatives.csv (same as the other purposes)
   - Notes:
-    - Uses a new expressions file - tour_departure_and_duration_joint.csv
     - Tour departure and arrival period combinations are restricted to only those available for each participant on the tour, after scheduling mandatory activities
     - Once the tour departure/arrival time combination is chosen, it is applied to all participants on the tour.
 
