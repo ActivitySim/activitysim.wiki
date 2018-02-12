@@ -41,7 +41,7 @@ The new sub-models are:
       - Repeat for the third person in the household for each joint tour.
       - Repeat for the Nth person in the household for each joint tour.
       - Check for valid tours for each joint tour.
-      - Restart the process for all invalid tours.
+      - Restart the process for all invalid tours, but use different random numbers in the participation model.
       - Repeat until all tours valid.
 
 ## Joint tour primary destination choice sample
