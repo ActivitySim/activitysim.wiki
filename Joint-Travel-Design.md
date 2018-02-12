@@ -48,7 +48,8 @@ The new sub-models are:
   - Calculate X mode choice logsums using the same [recipe](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as work/school logsums for the sample
   - Alternatives: Zones
   - Notes: 
-    - `@odt_skims - home taz, alternative taz, time period = Midday (MD)` and `@dot_skims - alternative taz, home taz, time period = Midday (MD)`
+    - `@odt_skims` - home taz, alternative taz, time period = Midday (MD)
+    - `@dot_skims` - alternative taz, home taz, time period = Midday (MD)
     - Use the Joint tour frequency model purpose to lookup the relevant destination choice model by purpose
 
 ## Joint tour primary destination final choice
