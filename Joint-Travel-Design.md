@@ -1,6 +1,6 @@
 In the current example model, joint travel for non-mandatory activities is modeled explicitly in the form of fully joint tours (where all members of the travel party travel together from the very beginning to the end and participate in the same activities along the way). This accounts for more than 50% of joint travel. Other types of joint travel like carpooling of workers and escorting children are not explicitly considered currently, though they are handled implicitly through shared ride alternatives in mode choice.  Some later revisions to CT-RAMP in specific regions more completely model joint travel.  For now, the example follows the MTC TM1 design.
 
-The new sub-models are:
+The new sub-models, which are inserted after `mandatory_tour_scheduling`, are:
   - [Joint tour frequency](#joint-tour-frequency)
   - [Joint tour party composition](#joint-tour-party-composition)
   - [Joint tour person participation](#joint-tour-person-participation)
