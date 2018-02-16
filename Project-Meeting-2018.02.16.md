@@ -5,6 +5,7 @@
 
 # Joint Travel
   - Started on [joint travel models](https://github.com/ActivitySim/activitysim/wiki/Joint-Travel-Design)
+  - Joint tour frequency implemented, including the multiple person time window overlaps
 
 # Affiliated Projects
   - ODOT would like to share [PopulationSim](https://rsginc.github.io/populationsim/) with the PMC
