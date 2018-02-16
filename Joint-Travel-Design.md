@@ -26,7 +26,7 @@ The new sub-models, which are inserted after `mandatory_tour_scheduling`, are:
   - Notes: Include the maximum time window overlaps across adults, children and adults or children after mandatory tours have been scheduled.
 
 ## Joint tour person participation
-  - For each joint tour and person
+  - For each joint tour and person in the household
   - MNL model with new expression file - joint_tour_person_participation.csv
   - Alternatives: 2 (Participate in joint tour or does not participate in joint tour)
   - Notes:
