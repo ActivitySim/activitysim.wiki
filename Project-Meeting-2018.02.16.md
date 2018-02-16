@@ -1,5 +1,5 @@
 # Pipelining Improvements
-  - Smarter chunking implemented 
+  - Smarter chunking implemented and better logging related to memory usage now
   - Full model run completed in 16 hours [#194](https://github.com/ActivitySim/activitysim/issues/194)
   - Need to update docs, merge to master, and post to pypi
 
