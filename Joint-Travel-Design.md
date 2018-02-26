@@ -33,7 +33,7 @@ The new sub-models, which are inserted after `mandatory_tour_scheduling`, are:
     - Persons with CDAP=Home are excluded
     - Requires the calculation of available person time windows
     - The existing Java code loops for each joint tour and household person until a valid tour party is formed.  Within the valid tour party loop, each person in the household is evaluated to participate in the tour by a) checking if the person type is inconsistent with tour composition (adults only, children only, or mixed (adults and children)), b) solving the participation expressions for the person and tour composition, c) adding the person to the tour if they decide to participate (i.e. choose participate), and d) after processing all persons, checking for a valid party and if not, repeating the participation choices with new random numbers.
-    - In vectorized form, this model looks as follows:
+    - In vectorized form, this model is as follows:
       - Handle each tour composition separately
       - Create a joint_tours_persons_candidates table joining persons with joint_tours with one row for each person eligible for the tour (e.g. adult persons only for adult only tours) 
       - Annotate with persons time_window_overlap with other eligible household members (i.e. with other children, adults, or everyone, depending on tour_composition)
