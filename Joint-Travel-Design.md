@@ -32,16 +32,15 @@ The new sub-models, which are inserted after `mandatory_tour_scheduling`, are:
   - Notes:
     - Persons with CDAP=Home are excluded
     - Requires the calculation of available person time windows
-    - The existing Java code loops for each joint tour and household person until a valid tour party is formed.  Within the valid tour party loop, each person in the household is evaluated to participate in the tour by a) checking if the person type is inconsistent with tour composition (adults only, children only, or mixed, adults and children), b) solving the participation expressions for the person and tour composition, c) adding the person to the tour if they decide to participate (i.e. choose participate), and d) after processing all persons, checking for a valid party and if not, repeating the participation choices with new random numbers.
+    - The existing Java code loops for each joint tour and household person until a valid tour party is formed.  Within the valid tour party loop, each person in the household is evaluated to participate in the tour by a) checking if the person type is inconsistent with tour composition (adults only, children only, or mixed (adults and children)), b) solving the participation expressions for the person and tour composition, c) adding the person to the tour if they decide to participate (i.e. choose participate), and d) after processing all persons, checking for a valid party and if not, repeating the participation choices with new random numbers.
     - In vectorized form, this model looks as follows:
-      - Create a table for all joint tours with a row for each joint tour and columns for each tour attribute (type, number of adults required, number of children required, purpose, etc.)
-      - Add all relevant attributes for the first person in each household to the table, solve the participation model, and set an attribute such as PERSON_1_PARTICIPATE = True or False.
-      - If person participates, then set additional estimated attributes such as number of participating adults and number of participating children.  
-      - Repeat for the 2nd person in the household for each joint tour.
-      - Repeat for the 3rd, 4th, 5th, ... Nth person in the household for each joint tour.
-      - Check all tours are valid.
-      - Restart the process for all remaining invalid tours, but use different random numbers in the participation model.
-      - Repeat until all remaining tours valid.
+      - Handle each tour composition separately
+      - Create a joint_tours_persons_candidates table joining persons with joint_tours with one row for each person eligible for the tour (e.g. adult persons only for adult only tours) 
+      - Annotate with persons time_window_overlap with other eligible household members (i.e. with other children, adults, or everyone, depending on tour_composition)
+      - Run simple simulation on entire tours _persons table and get a participation choice for each person
+      - Determine which tours are satisfied. (list of satisfied_joint_tours ) and add all satisfied participants to a joint_tours_persons result table.
+      - Remove all rows (both participating and not) for the satisfied tours from the joint_tours_persons_candidates.
+      - Repeat process until joint_tours_persons_candidates table is empty. (All tours satisfied.)  Note that there is no need to repeat the utility calculations, only the choice selection, though we need to customize simple_simulate to insert the logic into the appropriate point in the existing simple_simulate code. (e.g. return the utilities along with the choices and create a method to choose_by_utility) 
 
 ## Joint tour primary destination choice sample
   - For each joint tour 
