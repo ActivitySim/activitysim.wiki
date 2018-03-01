@@ -6,4 +6,4 @@
   - Will update end-user documentation once all models have been implemented and tested
 
 # Updated Release
-  - Version 0.5.2 released to PyPi and includes all performance, logging, and documentation updates to date.
+  - Last week posted to [PyPi](https://pypi.python.org/pypi/activitysim) version 0.5.2, and includes all performance, logging, and documentation updates to date.
