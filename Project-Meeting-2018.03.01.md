@@ -1,6 +1,7 @@
 # Joint Travel
   - Joint tour frequency, party composition, and person participation implemented. 
  See the [design](https://github.com/ActivitySim/activitysim/wiki/Joint-Travel-Design) for more info.
+  - Corrected what appear to be a couple small bugs in the time windowing calculations
   - Also better separating calculated fields that are used for multiple sub-models from fields used just for specific sub-models.
   - Joint tour primary destination choice, time-of-day choice, and tour mode choice are next and are similar to what has been previously implemented
   - Will update end-user documentation once all models have been implemented and tested
