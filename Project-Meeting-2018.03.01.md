@@ -5,6 +5,8 @@
   - Better separated some calculated fields that are used for multiple sub-models from fields used just for specific sub-models.
   - Joint tour primary destination choice, time-of-day choice, and tour mode choice are next and are similar to what has been previously implemented.
   - Will update end-user documentation once all models have been implemented and tested.
+  - The person timetable is in the pipeline so all the availability, windowing, overlap stuff will be easier to debug in the future
+  - Planning to finish this task around end of the month
 
 # Updated Release
   - Last week posted to [PyPi](https://pypi.python.org/pypi/activitysim) version 0.5.2, which includes all performance, logging, and documentation updates to date.  
