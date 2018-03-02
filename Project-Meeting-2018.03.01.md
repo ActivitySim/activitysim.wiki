@@ -7,4 +7,4 @@
   - Will update end-user documentation once all models have been implemented and tested.
 
 # Updated Release
-  - Last week posted to [PyPi](https://pypi.python.org/pypi/activitysim) version 0.5.2, which includes all performance, logging, and documentation updates to date.  This was successfully run on the full working example.
+  - Last week posted to [PyPi](https://pypi.python.org/pypi/activitysim) version 0.5.2, which includes all performance, logging, and documentation updates to date.  This was successfully run on the all households and skims for all implemented submodels example.
