@@ -10,7 +10,7 @@
   - Last week posted to [PyPi](https://pypi.python.org/pypi/activitysim) version 0.5.2, which includes all performance, logging, and documentation updates to date.  
   - This was successfully run on the full-size example (all households and all skims for all implemented sub-models).
 
-# Project Schedule and Future Work
+# Project Planning
   - An additional partner will be joining very soon
   - We're targeting to get joint travel and stop models done by June 30th
   - Assuming we stay on schedule, let's plan to discuss a scope, schedule, and budget for the 2nd half of 2018
