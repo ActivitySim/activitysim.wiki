@@ -13,4 +13,4 @@
 # Project Planning
   - An additional partner will be joining very soon
   - We're targeting to get joint travel and stop models done by June 30th
-  - Assuming we stay on schedule, let's plan to discuss a scope, schedule, and budget for the 2nd half of 2018
+  - Assuming we stay on schedule, let's plan to discuss a scope, schedule, and budget for the 2nd half of 2018 in a couple months
