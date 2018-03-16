@@ -3,7 +3,7 @@
   - Added SEMCOG to the PMC and made Jilan an organization owner
 
 # Joint travel
-  - [joint travel models](https://github.com/ActivitySim/activitysim/wiki/Joint-Travel-Design) implemented:
+  - [joint travel models](https://github.com/ActivitySim/activitysim/wiki/Joint-Travel-Design) implemented to-date:
     - Joint tour frequency
     - Joint tour party composition
     - Joint tour person participation
