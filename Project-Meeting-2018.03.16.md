@@ -15,7 +15,7 @@
   - See [joint-tours](https://github.com/ActivitySim/activitysim/tree/joint-tours) branch
 
 # Step Pre-processors
-  - Moving away from ORCA dynamic table columns to sub-model pre-processors
+  - Moving away from ORCA dynamic table columns to sub-model data input tables pre-processors
   - See table annotations by sub-model files, [annotate_*](https://github.com/ActivitySim/activitysim/tree/master/example/configs)
 
 
