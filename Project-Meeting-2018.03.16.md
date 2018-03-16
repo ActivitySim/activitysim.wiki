@@ -12,7 +12,8 @@
       - Joint tour primary destination choice sample logsums
       - Joint tour primary destination final choice
   - Still remaining
-    - Joint tour time-of-day choice and Joint tour mode choice
+    - Joint tour time-of-day choice
+    - Joint tour mode choice
     - Should be done in a few weeks
   - See [joint-tours](https://github.com/ActivitySim/activitysim/tree/joint-tours) branch and [examples](https://github.com/ActivitySim/activitysim/tree/joint-tours/example/configs)
 
