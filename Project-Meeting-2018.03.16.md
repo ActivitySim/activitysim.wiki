@@ -1,3 +1,7 @@
+# Project management
+  - Welcome Jilan and SEMCOG
+  - Added SEMCOG to the PMC and made Jilan an organization owner
+
 # Joint Travel
   - [joint travel models](https://github.com/ActivitySim/activitysim/wiki/Joint-Travel-Design) implemented:
     - Joint tour frequency
@@ -12,7 +16,5 @@
   - Moving away from ORCA dynamic table columns to sub-model pre-processors
   - See table annotations by sub-model files, [annotate_*](https://github.com/ActivitySim/activitysim/tree/master/example/configs)
 
-# Project management
-  - Welcome Jilan and SEMCOG
-  - I added SEMCOG to ActivitySim.org, the PMC, and made Jilan an organization owner
+
   
