@@ -16,7 +16,7 @@
 
 # Step Pre-processors
   - Moving away from ORCA dynamic table columns to sub-model data input tables pre-processors since it improves data management and makes auditing/tracing/debugging easier
-  - See table annotations by sub-model files, [annotate_*](https://github.com/ActivitySim/activitysim/tree/master/example/configs)
+  - See table annotations by sub-model files in the joint-tours branch, [annotate_*](https://github.com/ActivitySim/activitysim/tree/joint-tours/example/configs)
 
 
   
