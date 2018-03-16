@@ -14,7 +14,7 @@
   - Still remaining
     - Joint tour time-of-day choice
     - Joint tour mode choice
-    - Should be done in a few weeks
+    - Should be done in a few weeks with the coding
   - See [joint-tours](https://github.com/ActivitySim/activitysim/tree/joint-tours) branch and [examples](https://github.com/ActivitySim/activitysim/tree/joint-tours/example/configs)
 
 # Step Pre-processors
