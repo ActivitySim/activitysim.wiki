@@ -10,7 +10,7 @@
   - Still remaining: Joint tour time-of-day choice and Joint tour mode choice
   - See [joint-tours](https://github.com/ActivitySim/activitysim/tree/joint-tours) branch
   - Moving away from ORCA dynamic table columns to sub-model pre-processors
-  - See table annotations by sub-model, see [annotate_*](https://github.com/ActivitySim/activitysim/tree/master/example/configs) files
+  - See table annotations by sub-model files, [annotate_*](https://github.com/ActivitySim/activitysim/tree/master/example/configs)
 
 # Project management
   - Welcome Jilan and SEMCOG
