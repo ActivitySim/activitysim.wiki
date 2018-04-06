@@ -58,7 +58,7 @@ The stop destination sampling model is similar to the tour destination sampling 
 - Updated Documentation and Tests
 
 **Comments**
- - ( JEF ) There are problems with the current CT-RAMP implementation in stop frequency\purpose that result in simulation errors (dead-ends) under certain circumstances that we need to fix in these models. ( Ben ) We're plan to implement fixes as best we can once we have the basic implementation up and running.
+ - ( JEF ) There are problems with the current CT-RAMP implementation in stop frequency\purpose that result in simulation errors (dead-ends) under certain circumstances that we need to fix in these models. ( Ben ) We're planning to implement fixes as best we can once we have the basic implementation up and running.
 
 [top](#table-of-contents)
 
