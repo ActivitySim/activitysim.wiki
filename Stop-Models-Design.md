@@ -28,7 +28,7 @@ The existing `create_simple_trips` sub-model will be deleted since it was a simp
 departure or arrival time period.
 
 ## Trip destination choice sample
-  - For each trip without a destination
+  - For each trip without a destination (i.e. intermediate stops on tours)
   - Select X alternatives using a similar [recipe](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as before except for two major revisions:
     - Condition the set of available alternatives by tour mode (for example, only alternatives that are within walking distance if the tour mode is walk-transit)
     - Sequentially process the trips from tour origin to destination when outbound and then tour destination to origin when inbound. When doing so, the model calculates out-of-direction distance for the stop location in two-parts: origin to alternative destination location + alternative destination location to next destination.
