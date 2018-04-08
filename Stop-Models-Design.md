@@ -28,42 +28,41 @@ The existing `create_simple_trips` sub-model will be deleted since it was a simp
 departure or arrival time period.
 
 ## Trip destination choice sample
-  - For each trip
+  - For each trip without a destination
   - Select X alternatives using a similar [recipe](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as before except for two major revisions:
     - Condition the set of available alternatives by tour mode (for example, only alternatives that are within walking distance if the tour mode is walk-transit)
     - Sequentially process the trips from tour origin to destination when outbound and then tour destination to origin when inbound. When doing so, the model calculates out-of-direction distance for the stop location in two-parts: origin to alternative destination location + alternative destination location to next destination.
     - A new skim lookup key is required for this model.  The existing `@odt,@dot` keys represent origin, destination, and time period.  The `@dpt` key could be used to represent destination to primary destination for t, and `@dht` key could be used to represent destination to home for t.  As a result, the out-of-direction distance trip destination choice would be `@odt + @dpt` for outbound and `@odt + @dht` for inbound.  ?????
   - Alternatives: Zones
 
-## Joint tour primary destination choice sample logsums
-  - For each joint tour 
-  - Calculate X mode choice logsums using the same [recipe](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as work/school logsums for the sample
+## Trip destination choice sample logsums
+  - For each trip without a destination
+  - Calculate X mode choice logsums using the same [recipe](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as before, but do it twice for each alternative since we need out-of-direction logsum (i.e . `@odt + @dpt` for outbound or `@odt + @dht` for inbound)
   - Alternatives: Sample of alternative zones
-  - Notes: 
-    - `@odt_skims` - home taz, alternative taz, time period = Midday (MD)
-    - `@dot_skims` - alternative taz, home taz, time period = Midday (MD)
-    - Use the Joint tour frequency model purpose to lookup the relevant destination choice model by purpose
 
-## Joint tour primary destination final choice
-  - For each joint tour 
-  - Select a final destination zone using the same [recipe](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as work/school logsums for the final choice
+## Trip destination final choice
+  - For each trip without a destination
+  - Select a final destination zone using the same [recipe](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as before
   - Alternatives: Sample of alternative zones
-  - Notes: Use the Joint tour frequency model purpose to lookup the relevant destination choice model by purpose
 
-## Joint tour time-of-day choice
-  - For each joint tour
-  - MNL model with new expressions file - tour_departure_and_duration_joint.csv
-  - Alternatives: tour_departure_and_duration_alternatives.csv (same as the other purposes)
-  - Notes:
-    - Tour departure and arrival period combinations are restricted to only those available for each participant on the tour, after scheduling mandatory activities
-    - Once the tour departure/arrival time combination is chosen, it is applied to all participants on the tour.
+## Trip timing
+  - For each trip
+  - Assign a departure hour based on an input lookup table of percents by tour purpose, direction (inbound/outbound), tour hour, and trip index
+    - The tour hour is the tour start hour for outbound trips and the tour end hour for inbound trips
+    - The trip index is the trip sequence on the tour, with up to four trips per half tour
+    - Each depart hour must be greater than or equal to the previously selected depart hour
+    - The inbound trips are then assigned depart hours, starting with the first trip from the primary destination and finishing with the last trip on the tour (which is assigned the tour end hour).
+    - Outbound trips on at-work subtours are assigned the tour depart hour and inbound trips on at-work subtours are assigned the tour end hour.
+  - Alternatives: Time periods
 
-## Joint tour mode choice
-  - For each joint tour
-  - MNL model that uses the existing expressions file - tour_mode_choice.csv 
-  - Alternatives: Same as the other purposes
+## Trip mode choice
+  - For each trip
+  - Nested logit model that uses the existing expressions file (which probably needs some clean-up as well) - trip_mode_choice.csv 
+  - Alternatives: modes
   - Notes:
-    - The next step in this task is to complete the partially implemented trip mode choice sub-model by adding walk and bike alternatives, support for all purposes, using the correct OD pairs and time periods, using actual trips instead of tours, etc. 
+    - Trip mode choice is constrained by tour mode
+    - Need to turn on walk and bike alternatives and support for all purposes
+    - Need to use the correct OD pairs and time periods
 
 
 
