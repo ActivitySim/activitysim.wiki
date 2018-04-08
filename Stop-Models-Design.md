@@ -57,8 +57,7 @@ departure or arrival time period.
 
 ## Trip mode choice
   - For each trip
-  - Nested logit model that uses the existing expressions file (which probably needs some clean-up as well) - trip_mode_choice.csv 
-  - Alternatives: modes
+  - Nested logit model that uses the existing expressions file - trip_mode_choice.csv 
   - Notes:
     - Trip mode choice is constrained by tour mode
     - Need to turn on walk and bike alternatives and support for all purposes
