@@ -22,7 +22,7 @@ The existing `create_simple_trips` sub-model will be deleted since it was a simp
 
 ## Trip Purpose
   - For each intermediate stop on a tour (i.e. trip other than the last trip outbound or inbound)
-  - Each stop is assigned a purpose based on an observed frequency distribution
+  - Each trip is assigned a purpose based on an observed frequency distribution
   - Notes: 
     - The distribution is segmented by tour purpose, tour direction and person type. Work tours are also segmented by
 departure or arrival time period.
