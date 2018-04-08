@@ -21,7 +21,7 @@ The existing `create_simple_trips` sub-model will be deleted since it was a simp
     - This model should create a trip table for the subsequent sub-models with the following fields: household id, person id(s), tour id, and stop/trip tour sequence identifiers such as first_trip_on_tour_inbound, intermediate_trip_on_tour_inbound, last_trip_on_tour_inbound, etc. since these are required for subsequent model expressions and for a vectorized implementation.  An inbound trip for a tour with no inbound stops would have first_trip_on_tour_inbound=true, intermediate_trip_on_tour_inbound=false, and last_trip_on_tour_inbound=true.  
 
 ## Trip Purpose
-  - For each intermediate stop on a tour (i.e. trip other than the last trip outbound to the tour primary destination or return home for the last trip inbound)
+  - For each intermediate stop on a tour (i.e. trip other than the last trip outbound or inbound)
   - Each stop is assigned a purpose based on an observed frequency distribution
   - Notes: 
     - The distribution is segmented by tour purpose, tour direction and person type. Work tours are also segmented by
