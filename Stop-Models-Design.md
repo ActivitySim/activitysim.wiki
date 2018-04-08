@@ -62,6 +62,4 @@ departure or arrival time period.
     - Trip mode choice is constrained by tour mode
     - Need to turn on walk and bike alternatives and support for all purposes
     - Need to use the correct OD pairs and time periods
-
-
-
+    - Need to clean-up the expression file as it makes sense
