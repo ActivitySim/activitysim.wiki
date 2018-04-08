@@ -18,7 +18,7 @@ The existing `create_simple_trips` sub-model will be deleted since it was a simp
   - Alternatives: 16 (0 to 3 stops outbound + 0 to 3 stops inbound)
   - Notes:
     - This model should attribute each tour with a number of intermediate inbound stops and outbound stops
-    - This model should create a trip table for the subsequent sub-models with the following fields: household id, person id(s), tour id, and stop/trip tour sequence identifiers such as first_trip_on_tour, intermediate_trip_on_tour, last_trip_on_tour, etc. since these are required for subsequent model expressions and for a vectorized implementation.
+    - This model should create a trip table for the subsequent sub-models with the following fields: household id, person id(s), tour id, and stop/trip tour sequence identifiers such as first_trip_on_tour_inbound, intermediate_trip_on_tour_inbound, last_trip_on_tour_inbound, etc. since these are required for subsequent model expressions and for a vectorized implementation.  An inbound trip for a tour with no inbound stops would have first_trip_on_tour_inbound=true, intermediate_trip_on_tour_inbound=false, and last_trip_on_tour_inbound=true.  
 
 ## Trip Purpose
   - For each intermediate stop on a tour (i.e. trip other than the last trip outbound to the tour primary destination or return home for the last trip inbound)
@@ -32,7 +32,7 @@ departure or arrival time period.
   - Select X alternatives using a similar [recipe](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as before except for two major revisions:
     - Condition the set of available alternatives by tour mode (for example, only alternatives that are within walking distance if the tour mode is walk-transit)
     - Sequentially process the trips from tour origin to destination when outbound and then tour destination to origin when inbound. When doing so, the model calculates out-of-direction distance for the stop location in two-parts: origin to alternative destination location + alternative destination location to next destination.
-    - A new skim lookup key is required for this model.  The existing `@odt,@dot` keys represent origin, destination, and time period.  The `@dnt` key could be used to represent destination to next location for the time period.  As a result, the out-of-direction distance for trip destination choice would be `@odt + @dnt`.
+    - A new skim lookup key is required for this model.  The existing `@odt,@dot` keys represent origin, destination, and time period.  The `@dpt` key could be used to represent destination to primary destination for t, and `@dht` key could be used to represent destination to home for t.  As a result, the out-of-direction distance for outbound trip destination choice would be `@odt + @dpt` and `@odt + @dht` for inbound.  ?????
   - Alternatives: Zones
 
 ## Joint tour primary destination choice sample logsums
