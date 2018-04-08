@@ -32,7 +32,7 @@ departure or arrival time period.
   - Select X alternatives using a similar [recipe](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as before except for two major revisions:
     - Condition the set of available alternatives by tour mode (for example, only alternatives that are within walking distance if the tour mode is walk-transit)
     - Sequentially process the trips from tour origin to destination when outbound and then tour destination to origin when inbound. When doing so, the model calculates out-of-direction distance for the stop location in two-parts: origin to alternative destination location + alternative destination location to next destination.
-    - A new skim lookup key is required for this model.  The existing `@odt,@dot` keys represent origin, destination, and time period.  The `@dnt` could be used to represent destination to next location for the time period).  The out-of-direction distance for the trip destination choice is therefore `@odt + @dnt`.
+    - A new skim lookup key is required for this model.  The existing `@odt,@dot` keys represent origin, destination, and time period.  The `@dnt` key could be used to represent destination to next location for the time period.  As a result, the out-of-direction distance for trip destination choice would be `@odt + @dnt`.
   - Alternatives: Zones
 
 ## Joint tour primary destination choice sample logsums
