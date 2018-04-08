@@ -1,7 +1,7 @@
 The ActivitySim example model follows the TM1 design for modeling immediate stops on tours (i.e. trips).  In TM1, tours are first attributed with an intermediate stop frequency and then a series of sub-models are run to convert the tours + number of stops to trips.  After creating a skeleton pandas data frame of all trips based on the tours and stop frequency, various additional fields are added to the table in order to subset and filter records as needed for the vectorized trip sub-models. 
 
 The new sub-models, which are inserted after `atwork_subtour_mode_choice`, are:
-  - [Intermediate Stop frequency](#intermediate-stop-frequency)
+  - [Intermediate stop frequency](#intermediate-stop-frequency)
   - [Trip purpose](#trip-purpose)
   - [Trip destination choice](#trip-destination-choice-sample)
     - [Trip destination choice sample](#trip-destination-choice-sample)
@@ -12,7 +12,7 @@ The new sub-models, which are inserted after `atwork_subtour_mode_choice`, are:
 
 The existing `create_simple_trips` sub-model will be deleted since it was a simple placeholder for trips.  The existing `trip_mode_choice_simulate` sub-model will be upgraded.
 
-## Intermediate Stop frequency
+## Intermediate stop frequency
   - For each tour
   - MNL model by each purpose
   - Alternatives: 16 (0 to 3 stops outbound + 0 to 3 stops inbound)
