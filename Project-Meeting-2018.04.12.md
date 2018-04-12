@@ -1,7 +1,7 @@
 # Joint Travel 
   - implementation complete, see [PR232](https://github.com/ActivitySim/activitysim/pull/232)
   - runtimes are reasonable, see [PR232](https://github.com/ActivitySim/activitysim/pull/232) comment
-  - need to update documentation and then will pull to master
+  - need to update documentation and then pull to master
 
 # Stop Models
   - drafted stop model [design](https://github.com/ActivitySim/activitysim/wiki/Stop-Models-Design) based on MTC TM1 design
