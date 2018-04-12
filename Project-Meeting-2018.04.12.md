@@ -1,4 +1,4 @@
-# Joint Travel 
+# Joint Travel Models
   - implementation complete, see [PR232](https://github.com/ActivitySim/activitysim/pull/232)
   - runtimes are reasonable, see [PR232](https://github.com/ActivitySim/activitysim/pull/232) comment
   - need to update documentation and then pull to master
