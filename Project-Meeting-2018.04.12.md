@@ -1,7 +1,7 @@
 # Joint Travel Models
   - implementation complete, see [design](https://github.com/ActivitySim/activitysim/wiki/Joint-Travel-Design) and [PR232](https://github.com/ActivitySim/activitysim/pull/232)
   - runtimes are reasonable, see [PR232](https://github.com/ActivitySim/activitysim/pull/232) comment
-  - continue to implement sub-model table annotation pre-processors to clean-up the setup
+  - continue to implement sub-model table annotation pre-processors
   - need to update documentation and then pull to master
 
 # Stop Models
