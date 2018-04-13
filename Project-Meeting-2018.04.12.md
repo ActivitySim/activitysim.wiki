@@ -10,7 +10,7 @@
   - a key change from TM1 implementation is to switch from looping through Tour and Stop objects, to vectorized calculations on tour and trip DataFrames
   - plan to work on stop models for the next couple of months
     - Jeff will be on vacation a bit here and there as well
-  - we need to keep track of [Design Issues](Design-Issues) for when we begin to finalize/implement the example model 
+  - we need to keep track of [Design Issues](Design-Issues) to address for when we begin to finalize/implement the example model 
 
 # Project Management
   - SEMCOG reviewing [MOU](https://github.com/ActivitySim/activitysim/wiki/Agreements#agreement-among-partner-agencies) for signature
