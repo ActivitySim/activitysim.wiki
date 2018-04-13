@@ -1,4 +1,4 @@
-The current implementation plan is to faithfully re-implement the MTC TM1 model design.  However, there are issues with the design that we want to eventually address.  The purpose of this page is to keep track of these issues, questions, etc.
+The current plan is to faithfully re-implement the MTC TM1 model design.  However, there are issues with the design that we want to eventually address.  The purpose of this page is to keep track of these issues, questions, etc.
 
 ## Issues
   - arbitrary identification of the person attributes to use for joint tour models
