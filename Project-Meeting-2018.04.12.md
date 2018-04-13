@@ -10,5 +10,6 @@
   - plan to work on stop models for the next couple of months
     - Jeff will be on vacation a bit here and there as well
 
-#Project Management
-  - GFE for DBE participation is in the [proposal](https://mtcdrive.app.box.com/v/activitysim/file/56690502830), page 30
+# Project Management
+  - SEMCOG reviewing [MOU](https://github.com/ActivitySim/activitysim/wiki/Agreements#agreement-among-partner-agencies) for signature
+  - GFE for DBE participation is in the [proposal](https://github.com/ActivitySim/activitysim/wiki/Agreements#agreement-with-rsg), page 30
