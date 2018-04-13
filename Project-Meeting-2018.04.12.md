@@ -9,3 +9,6 @@
   - a key change from TM1 implementation is to switch from looping through Tour and Stop objects, to vectorized calculations on tour and trip DataFrames
   - plan to work on stop models for the next couple of months
     - Jeff will be on vacation a bit here and there as well
+
+#Project Management
+  - GFE for DBE participation is in the [proposal](https://mtcdrive.app.box.com/v/activitysim/file/56690502830), page 30
