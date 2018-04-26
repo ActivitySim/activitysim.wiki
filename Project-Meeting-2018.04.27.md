@@ -7,7 +7,7 @@
   - Now testing it against the full scale example
   - Plan to start on the next model - [trip purpose](Stop-Models-Design#trip-purpose) - next week
 
-# Project Management
+# Documentation
   - Discussed getting started with SEMCOG and @Ben will make some improvements to the documentation as a result
     - better separate information for users versus developers
     - add a flow chart of example sub-models
