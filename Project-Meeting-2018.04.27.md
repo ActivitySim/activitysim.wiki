@@ -3,7 +3,7 @@
   - There are a number of updates since we're tidying up some as well
 
 # Stop Models
-  - @Jeff is done with the initial implementation of intermediate stop frequency
+  - @Jeff is done with the initial implementation of [intermediate stop frequency](Stop-Models-Design#intermediate-stop-frequency)
   - Now testing it against the full scale example
   - Plan to start on the next model - [trip purpose](Stop-Models-Design#trip-purpose) - next week
 
