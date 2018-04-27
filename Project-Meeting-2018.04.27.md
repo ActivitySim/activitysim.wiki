@@ -4,7 +4,7 @@
 
 # Stop Models
   - @Jeff is done with the initial implementation of [intermediate stop frequency](Stop-Models-Design#intermediate-stop-frequency)
-  - Now testing it against the full scale example
+  - Now testing it against the full scale example to ensure it works for all households and sufficiently manages memory
   - Plan to start on the next model - [trip purpose](Stop-Models-Design#trip-purpose) - next week
 
 # Documentation
