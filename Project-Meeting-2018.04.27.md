@@ -12,3 +12,4 @@
     - better separate information for users versus developers
     - add a flow chart of example sub-models
     - integrate [MTC TM1 model design documentation](https://github.com/BayAreaMetro/modeling-website/wiki/Development) to better introduce the example model to the user
+  - Will do as part of the joint travel models documentation update
