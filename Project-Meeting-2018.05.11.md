@@ -7,7 +7,7 @@
     - The three steps have to be combined into one and chunked as a trio, since we need to compute the trip dests in trip_num order, updating the orig of next trip based on the dest of the prior trip
 
 # Documentation / release
-  - I still need to update the documentation and do a release soon for joint models + the stop models implemented so far
+  - I still need to update the documentation and do a release for joint models + the stop models implemented so far
 
 # Project admin
   - We've spent over 2/3rd of the current amendment budget; $50k remaining
