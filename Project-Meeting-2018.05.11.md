@@ -12,7 +12,7 @@
 # Project admin
   - We've spent 2/3rd of the current amendment budget so about $50k remains
   - We'll likely run out of funds in late June/early July
-  - I suggest we start working on the next amendment
+  - I suggest we start drafting the next amendment
     - Here is the draft [phase 4 amendment](https://github.com/ActivitySim/activitysim/wiki/Phase-4-Scope-of-Work), which is around $200k of work
     - I think we're ready to tackle [multi-processing](https://github.com/ActivitySim/activitysim/wiki/Phase-4-Scope-of-Work#task-4-multi-processing) now that the core model components are implemented.  Multi-processing is the final significant task and everyone is interested in it.
   - How much budget can we plan for starting July 1st?  
