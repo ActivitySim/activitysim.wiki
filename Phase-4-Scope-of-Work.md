@@ -1,5 +1,5 @@
 ### Overview
-Phase IV in the second half of 2018 will focus on verification of model results, multi-processing, and integration of multiple zone system support.
+Phase IV in the second half of 2018 will focus on verification of model results and remaining fixes, multi-processing, shadow pricing, integration of multiple zone system support, and parking models.
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
@@ -26,7 +26,7 @@ Phase IV in the second half of 2018 will focus on verification of model results,
 [top](#table-of-contents)
 
 ### Task 2: Verification and Remaining Fixes
-The goal of this task is to continue to verify, and correct as needed, all implemented sub-models.  Consultant will work through the sub-models in order and fix as many unresolved issues, such as implementing missing utility variables, logsums information, time windows, additional time periods, etc., as budget allows.  Unresolved issues are noted in the [Progress Report](https://github.com/activitysim/activitysim/wiki/Progress-Report-Phase-3) or the [Issues](https://github.com/activitysim/activitysim/issues).  Consultant will also re-factor/organize the file/folder setup in order to improve the separation of concerns as budget permits and as the PMC desires.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
+The goal of this task is to continue to verify, and correct as needed, all implemented sub-models.  Consultant will work through the sub-models by comparing high level results to existing MTC TM1 calibration/validation summaries and fixing any issues.  Consultant will also re-factor/organize the file/folder setup in order to improve the separation of concerns as budget permits and as the PMC desires.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
 
 **Deliverable(s):** *(Due XXXX weeks from NTP)* 
  - Full Scale Example Model Run (All Zones, Skims, and Households) of All Implemented Sub-Models 
@@ -50,14 +50,14 @@ Instead of iterating through the chunks, ActivitySim will concurrently operate o
   - Updated Documentation and Tests
 
 **Comments**
- - JEF: Multi-threading should have been built into the design of the framework from the start, but since it wasn't, this task will be the most challenging activity out of anything else in this scope of work. It will require investigation, implementation, testing, refactoring of data structures, and significant loss of hair. I suggest phasing this task first, as it could affect the data pipeline task, calculation of logsums, shadow prices, etc. - and devote of a significant portion of the overall budget to this.
+ - ***
 
 [top](#table-of-contents)
 
 ### Task 4: Shadow Pricing
 The goal of this task is to develop a shadow pricing module for the mandatory destination choice models.  Shadow pricing is an iterative mechanism that works to match estimated workers and students in each zone to input employment and enrollment totals.  The calculated shadow prices are part of the destination choice model utilities and also output to a file so they can seed subsequent model runs in order to reduce run time.  Shadow pricing in MTC travel model one is done by destination choice size variable segment (work low income, work medium income, work high income, work very high income, university, school grade, school high), zone, and walk transit sub-zone market (no walk %, short walk %, long walk %). 
 
-The ActivitySim Shadow Pricing module will operate on the user defined set of destination choice size terms by zone and purpose only.  It will not include walk transit sub-zone markets since these are currently not in ActivitySim.  It will also not include income segmentation for now.  The procedure will be implemented before multi-threading/processing is added to ActivitySim since shadow pricing requires summing data across threads/processes (assuming threads/processes process batches of households for example).  Due to the iterative nature of the shadow pricing calculation, it will be implemented efficiently as possible. The module will include the ability to save results for input to subsequent model runs. We will revise the existing ActivitySim mandatory destination choice sub-models to use the new shadow pricing code.  The new procedures will be described in the online documentation.
+The ActivitySim Shadow Pricing module will operate on the user defined set of destination choice size terms by zone and purpose only.  It will not include walk transit sub-zone markets since these are currently not in ActivitySim.  It will also not include income segmentation for now.  The procedure will be implemented after multi-threading/processing is added to ActivitySim since shadow pricing requires summing data across threads/processes (assuming threads/processes process batches of households for example).  Due to the iterative nature of the shadow pricing calculation, it will be implemented efficiently as possible. The module will include the ability to save results for input to subsequent model runs. We will revise the existing ActivitySim mandatory destination choice sub-models to use the new shadow pricing code.  The new procedures will be described in the online documentation.
    
 **Deliverable(s):** *(Due XXXX weeks from NTP)*
 - Shadow Pricing Calculation Procedure and Interface
@@ -65,7 +65,7 @@ The ActivitySim Shadow Pricing module will operate on the user defined set of de
 - Updated Documentation and Tests
 
 **Comments**
- - ( JEF ) It always sort of bugged me that the shadow prices in CT-RAMP 1 were segmented by income and walk market. I am not sure why the code was designed this way but it seems like overkill, and could result in some very different prices for each segment, which isn't intuitively obvious. So I would suggest that you start simply, by calculating prices across zones. If there are convergence problems one can always add the segmentation later. ( Ben ) We'll just do prices by purpose and zone for now, as noted above.
+ - ( JEF ) It always sort of bugged me that the shadow prices in CT-RAMP 1 were segmented by income and walk market. I am not sure why the code was designed this way but it seems like overkill, and could result in some very different prices for each segment, which isn't intuitively obvious. So I would suggest that you start simply, by calculating prices across zones. If there are convergence problems one can always add the segmentation later. ( Ben ) We'll do prices by purpose and zone for now, as noted above.
  - ( Joe ) What does transit subzones not being implemented mean for overall model system implementation? ( Ben ) It means we won't be segmenting zone demand into three submarkets - percent with short walk to transit, long walk to transit, and no walk to transit.  This means the initial version of the example will probably not forecast transit travel as well at the zone level.  We've decided to not implement this since it makes the code a mess and the multiple zone system approach used by MTC TM2, SANDAG, PSRC, and others is a better approach.
  - ( Joe ) Due to the iterative nature of shadow price calculation, I think it would be good to ensure that process is implemented efficiently. ( Ben ) Yes, as noted above.  
 
