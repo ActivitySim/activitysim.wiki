@@ -11,10 +11,10 @@
   - I still need to update the documentation and do a release with joint models + stop models implemented to date
 
 # Project admin
-  - We've spent 2/3rd of the current amendment budget so about $50k remains
-  - We'll likely run out of funds in late June/early July
+  - Spent 2/3rd of the current amendment budget so about $50k remains
+  - Likely run out of funds in late June/early July
   - I suggest we start drafting the next amendment
-  - @Partners to discuss next scope and budget
+  - @Partners to discuss the next amendment
   - I'll revise the draft [phase 4 amendment](https://github.com/ActivitySim/activitysim/wiki/Phase-4-Scope-of-Work) to aid the discussion
     - Add a task for verification/validation against TM1 results + fixes as a result
     - Move up multi-processing
