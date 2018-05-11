@@ -16,6 +16,6 @@
   - I suggest we start drafting the next amendment
   - @Partners to discuss next scope and budget
   - I'll revise the draft [phase 4 amendment](https://github.com/ActivitySim/activitysim/wiki/Phase-4-Scope-of-Work) to aid the discussion
-    - Let's add a task for verification/validation against TM1 results + fixes as a result
-    - Let's move multi-processing up
-    - We will target around $150k - $200k again
+    - Add a task for verification/validation against TM1 results + fixes as a result
+    - Move up multi-processing
+    - Budget likely to be $150k - $200k
