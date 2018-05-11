@@ -4,11 +4,10 @@ Phase IV in the second half of 2018 will focus on verification of model results 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
 [Task 2: Verification and Remaining Fixes](#task-2-verification-and-remaining-fixes)  
-[Task 3: Completing Implementation](#task-3-completing-implementation)  
-[Task 4: Multi-Processing](#task-4-multi-processing)  
-[Task 5: Shadow Pricing](#task-5-shadow-pricing)  
-[Task 7: Multiple Zones Systems](#task-7-multiple-zone-systems)  
-[Task 8: Parking Models](#task-8-parking-models)  
+[Task 3: Multi-Processing](#task-3-multi-processing)  
+[Task 4: Shadow Pricing](#task-4-shadow-pricing)  
+[Task 5: Multiple Zones Systems](#task-5-multiple-zone-systems)  
+[Task 6: Parking Models](#task-6-parking-models)  
 
 ### Task 1: Project Management
   The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, and coordination with the AMPO agency partners.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.  UrbanLabs will twice review project progress and QA/QC select project deliverables, as identified by the AMPO partners.
