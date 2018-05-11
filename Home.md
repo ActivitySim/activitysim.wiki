@@ -52,12 +52,12 @@ The Phase III Amendment of ActivitySim development will begin in 2018 and will f
 See the [[Phase 3 Amendment Scope of Work]] for more information.  
 
 ### Phase IV
-Phase IV in the second half of 2018 will focus on:
- * shadow pricing
- * parking models
+Phase IV in the second half of 2018 is expected to focus on:
+ * verification of model results and remaining fixes
  * multi-processing
+ * shadow pricing
  * integration of multiple zone system support
- * completion of any remaining work.  
+ * parking models
 
 See the draft [[Phase 4 Scope of Work]] for more information.  
 
