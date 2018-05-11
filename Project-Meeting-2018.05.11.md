@@ -3,6 +3,7 @@
   - Timing for full run on SD modeling server:
     - stop_frequency : 531.37 seconds (8.9 minutes)
     - trip_purpose : 99.178 seconds (1.7 minutes)
+  - Results look reasonable, but will check against MTC calibration/validation report
   - Starting on [trip destination choice](https://github.com/ActivitySim/activitysim/wiki/Stop-Models-Design#trip-destination-choice-sample)
     - The three steps have to be combined into one and chunked as a trio, since we need to compute the trip dests in trip_num order, updating the orig of next trip based on the dest of the prior trip
 
