@@ -49,7 +49,7 @@ Instead of iterating through the chunks, ActivitySim will concurrently operate o
   - Updated Documentation and Tests
 
 **Comments**
- - ***
+ - (Wu) Is this only a prototype or the whole system will be multi-threaded after the partners approve the prototype?
 
 [top](#table-of-contents)
 
