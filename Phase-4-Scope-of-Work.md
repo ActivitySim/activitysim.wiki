@@ -93,5 +93,6 @@ MTC TM1 has two parking models: free parking eligibility at the person level and
 
 **Comments**
  - ( Joe ) Are the parking models to be implemented? ( Ben ) Yes, they are now in the scope.
+ - (Wu) Does MTC Model 1 consider the walking distance from parking lot to final destination?  How is this task related to Task 5?
 
 [top](#table-of-contents)
