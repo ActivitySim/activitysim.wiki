@@ -79,7 +79,7 @@ Integration of the [multiple zone system design](Multiple-Zone-Systems-Design).
   - Updated Documentation and Tests
 
 **Comments**
- - ***
+ - (Wu) Is this based on MTC Model 1?  If so, how does it work, considering MTC Model 1 doesn't have micro zones?
 
 [top](#table-of-contents)
 
