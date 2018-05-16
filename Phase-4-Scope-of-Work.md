@@ -83,7 +83,7 @@ The goal of this task is to integrate support for multiple zone systems network 
 
 **Comments**
  - (Wu) Is this based on MTC Model 1?  If so, how does it work, considering MTC Model 1 doesn't have micro zones?
- - (Ben) We will convert the existing TM1 skims to microzone, TAZ, and TAP level skims for testing the updates.  We will not create any new Cube network procedures since this is beyond the scope of this effort.  
+ - (Ben) We will convert, as best we can, the existing TM1 skims to microzone, TAZ, and TAP level skims for testing the updates.  We will not create any new Cube network procedures since this is beyond the scope of this effort.  
 
 [top](#table-of-contents)
 
