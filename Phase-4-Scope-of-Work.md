@@ -44,12 +44,13 @@ Instead of iterating through the chunks, ActivitySim will concurrently operate o
 
 **Deliverable(s):** *(Due XXXX weeks from NTP)*
   - Prototype Multi-Threaded/Process Sub-Model
-  - Integration of Multi-Threading/Processing into ActivitySim
+  - Integration of Multi-Threading/Processing into the entire ActivitySim example
   - Updated Example
   - Updated Documentation and Tests
 
 **Comments**
  - (Wu) Is this only a prototype or the whole system will be multi-threaded after the partners approve the prototype?
+ - (Ben) Yes, this will be the whole system
 
 [top](#table-of-contents)
 
@@ -94,5 +95,6 @@ MTC TM1 has two parking models: free parking eligibility at the person level and
 **Comments**
  - ( Joe ) Are the parking models to be implemented? ( Ben ) Yes, they are now in the scope.
  - (Wu) Does MTC Model 1 consider the walking distance from parking lot to final destination?  How is this task related to Task 5?
+ - (Ben) TM1 operates at the TAZ level and uses TAZ-to-TAZ walk distance when calculating the impedance from the trip's final destination TAZ to each alternative parking TAZ being considered.  Given this design, which we can reconsider if desired, this task is unrelated to Task 5 since only TAZ level information is required.
 
 [top](#table-of-contents)
