@@ -72,7 +72,7 @@ The ActivitySim Shadow Pricing module will operate on the user defined set of de
 [top](#table-of-contents)
 
 ### Task 5: Multiple Zone Systems
-Integration of the [multiple zone system design](Multiple-Zone-Systems-Design).
+The goal of this task is to integrate support for multiple zone systems network level-of-service into the ActivitySim framework.  Under a separate contract, support for multiple zone systems was [prototyped](Multiple-Zone-Systems-Design) using the SANDAG ABM model inputs.  The current ActivitySim example model, MTC TM1, operates entirely with one zone system, and therefore does not require this functionality.  In order to add this functionality to ActivitySim, the following would be completed under this task: 1) relabel TAZs as microzones, aggregate these microzones to create a set of synthetic TAZs for aggregating TAZ level skims, and create a set of transit access points (TAPs) from the TAZs in order to create a set of TAP level transit skims.  From this, a complete set of microzone, TAZ, and TAP level network LOS information will be synthesized in order to test improvements to ActivitySim.  No updates will be made to any of the MTC TM1 Cube/network procedures.  2) revised all ActivitySim models to make use of the multiple zone systems network level-of-service information, including the simplified transit virtual path building implemented in the prototype.  The complete example will be updated, tested, and documented.
 
 **Deliverable(s):** *(Due XXXX weeks from NTP)*
   - Integration of Support for Multiple Zone Systems into ActivitySim
@@ -81,6 +81,7 @@ Integration of the [multiple zone system design](Multiple-Zone-Systems-Design).
 
 **Comments**
  - (Wu) Is this based on MTC Model 1?  If so, how does it work, considering MTC Model 1 doesn't have micro zones?
+ - (Ben) We will convert the existing TM1 skims to microzone, TAZ, and TAP level skims for testing the updates.  We will not create any new Cube network procedures since this is beyond the scope of this effort.  
 
 [top](#table-of-contents)
 
