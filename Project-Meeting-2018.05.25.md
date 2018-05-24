@@ -3,7 +3,7 @@
     - Ran into the problem where a work tour with walk mode has a university stop, but there are no universities located within walking distance and so the model crashes
     - Reworked code to handle missing trip types (atwork, subtour, school, work, etc.) for small samples, such as just one household
     - Fixed the destination fail - mark failed trips and skip them, setting subsequent trip’s origin to previous trips dest (version 0)
-    - Fxied the destination fail - retry failed trips (and their leg-mate cohorts) rerunning both trip_purpose and trip_dest on failed trips with new random numbers (version 1).  If any trips still failing after MAX_ITERATIONS, then fall back to version 0
+    - Fixed the destination fail - retry failed trips (and their leg-mate cohorts) rerunning both trip_purpose and trip_dest on failed trips with new random numbers (version 1).  If any trips still failing after MAX_ITERATIONS, then fall back to version 0
   - Will start on trip timing and mode choice next week
 
 # Documentation / release
