@@ -8,7 +8,7 @@
 
 # Documentation / release
   - Still working on updated documentation 
-  - Added a flow chart of the example TM1 sub-models and an image map with links to model configuration files
+  - Added a flow chart of the example TM1 sub-models and an image map with links to sub-model configuration files
   - Should be done soon
 
 # Project admin
