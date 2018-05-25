@@ -15,5 +15,5 @@
   - Should be done soon
 
 # Project admin
-  - I revised the draft [phase 4 amendment](https://github.com/ActivitySim/activitysim/wiki/Phase-4-Scope-of-Work) based on our last discussion
+  - Revised draft [phase 4 amendment](https://github.com/ActivitySim/activitysim/wiki/Phase-4-Scope-of-Work) based on our last discussion
   - @Partners to discuss next amendment scope, budget, timing
