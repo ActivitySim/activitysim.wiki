@@ -16,4 +16,4 @@
 
 # Project admin
   - Revised draft [phase 4 amendment](https://github.com/ActivitySim/activitysim/wiki/Phase-4-Scope-of-Work) based on our last discussion
-  - @Partners to discuss next amendment scope, budget, timing
+  - @Joe to setup @partner discussion about next amendment scope, budget, timing
