@@ -6,6 +6,7 @@
     - Fixed the destination fail - mark failed trips and skip them, setting subsequent trip’s origin to previous trips dest (version 0)
     - Fixed the destination fail - retry failed trips (and their leg-mate cohorts) rerunning both trip_purpose and trip_dest on failed trips with new random numbers (version 1).  If any trips still failing after MAX_ITERATIONS, then fall back to version 0
   - Tracking failure by iteration so we can see the impact; let's share the numbers from the full run
+  - Can now run just a select list of households through the models as a result
   - Will start implementing trip timing and mode choice next week
 
 # Documentation / release
