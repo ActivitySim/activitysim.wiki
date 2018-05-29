@@ -50,11 +50,12 @@ departure or arrival time period.
   - Assign a departure hour based on an input lookup table of percents by tour purpose, direction (inbound/outbound), tour hour, and trip index
     - The tour hour is the tour start hour for outbound trips and the tour end hour for inbound trips
     - The trip index is the trip sequence on the tour, with up to four trips per half tour
-    - Each depart hour must be greater than or equal to the previously selected depart hour
-    - The inbound trips are then assigned depart hours, starting with the first trip from the primary destination and finishing with the last trip on the tour (which is assigned the tour end hour).
+    - For outbound trips, the trip depart hour must be greater than or equal to the previously selected trip depart hour
+    - For inbound trips, trips are assigned depart hours, starting with the first trip from the primary destination and finishing with the last trip on the tour (which is assigned the tour end hour).
     - Outbound trips on at-work subtours are assigned the tour depart hour and inbound trips on at-work subtours are assigned the tour end hour.
-  - Alternatives: Time periods
-  - The old code for this model [here](https://github.com/CMAP-REPOS/cmap_abm/blob/master/ctrampIf/src/java/com/pb/models/ctrampIf/jppf/StopLocationModeChoiceModel.java#L1126)
+  - The assignment of trip depart time is run iteratively up to a max number of iterations (1000) since it's possible that a time period selected for an earlier trip in a half-tour makes selection of a later trip time period impossible (or low probability).  Thus, the sampling is re-run until a feasible set of trip time periods is found.
+  - Alternatives: Available time periods in the tour window (i.e. tour start and end period).  When processing stops on work tours, the available time periods need to be constrained by the at-work subtour start and end period as well.
+  - The code for this model is also in the [CMAP ABM](https://github.com/CMAP-REPOS/cmap_abm/blob/master/ctrampIf/src/java/com/pb/models/ctrampIf/jppf/StopLocationModeChoiceModel.java#L1126)
 
 ## Trip mode choice
   - For each trip
