@@ -53,7 +53,7 @@ departure or arrival time period.
     - For outbound trips, the trip depart hour must be greater than or equal to the previously selected trip depart hour
     - For inbound trips, trips are assigned depart hours, starting with the first trip from the primary destination and finishing with the last trip on the tour (which is assigned the tour end hour).
     - Outbound trips on at-work subtours are assigned the tour depart hour and inbound trips on at-work subtours are assigned the tour end hour.
-  - The assignment of trip depart time is run iteratively up to a max number of iterations (1000) since it's possible that a time period selected for an earlier trip in a half-tour makes selection of a later trip time period impossible (or low probability).  Thus, the sampling is re-run until a feasible set of trip time periods is found.
+  - The assignment of trip depart time is run iteratively up to a max number of iterations (1000) since it's possible that the time period selected for an earlier trip in a half-tour makes selection of a later trip time period impossible (or low probability).  Thus, the sampling is re-run until a feasible set of trip time periods is found.  Only the current trip is re-run, but maybe all the trips on the tour should be re-run?
   - Alternatives: Available time periods in the tour window (i.e. tour start and end period).  When processing stops on work tours, the available time periods need to be constrained by the at-work subtour start and end period as well.
   - The code for this model is also in the [CMAP ABM](https://github.com/CMAP-REPOS/cmap_abm/blob/master/ctrampIf/src/java/com/pb/models/ctrampIf/jppf/StopLocationModeChoiceModel.java#L1126)
 
