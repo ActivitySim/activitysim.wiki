@@ -55,7 +55,7 @@ departure or arrival time period.
     - Outbound trips on at-work subtours are assigned the tour depart hour and inbound trips on at-work subtours are assigned the tour end hour.
   - The assignment of trip depart time is run iteratively up to a max number of iterations (1000) since it's possible that the time period selected for an earlier trip in a half-tour makes selection of a later trip time period impossible (or low probability).  Thus, the sampling is re-run until a feasible set of trip time periods is found.  Only the current trip is re-run, but maybe all the trips on the tour should be re-run?
   - Alternatives: Available time periods in the tour window (i.e. tour start and end period).  When processing stops on work tours, the available time periods need to be constrained by the at-work subtour start and end period as well.
-  - This simple model is also in the [CMAP ABM](https://github.com/CMAP-REPOS/cmap_abm/blob/master/ctrampIf/src/java/com/pb/models/ctrampIf/jppf/StopLocationModeChoiceModel.java#L1126), but was replaced by a smarter model for ARC.
+  - This simple model was also implemented for [CMAP](https://github.com/CMAP-REPOS/cmap_abm/blob/master/ctrampIf/src/java/com/pb/models/ctrampIf/jppf/StopLocationModeChoiceModel.java#L1126), but was replaced by an improved model for ARC.
 
 ## Trip mode choice
   - For each trip
