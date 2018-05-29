@@ -54,6 +54,7 @@ departure or arrival time period.
     - The inbound trips are then assigned depart hours, starting with the first trip from the primary destination and finishing with the last trip on the tour (which is assigned the tour end hour).
     - Outbound trips on at-work subtours are assigned the tour depart hour and inbound trips on at-work subtours are assigned the tour end hour.
   - Alternatives: Time periods
+  - The old code for this model [here](https://github.com/CMAP-REPOS/cmap_abm/blob/master/ctrampIf/src/java/com/pb/models/ctrampIf/jppf/StopLocationModeChoiceModel.java#L1126)
 
 ## Trip mode choice
   - For each trip
