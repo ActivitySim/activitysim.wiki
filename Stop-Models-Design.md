@@ -52,7 +52,7 @@ departure or arrival time period.
     - The tour hour is the tour start hour for outbound trips and the tour end hour for inbound trips
     - The trip index is the trip sequence on the tour, with up to four trips per half tour
     - For outbound trips, the trip depart hour must be greater than or equal to the previously selected trip depart hour
-    - For inbound trips, trips are assigned depart hours, starting with the first trip from the primary destination and finishing with the last trip on the tour (which is assigned the tour end hour).
+    - For inbound trips, trips are handled in reverse order from the next-to-last trip in the leg back to the first so the tour end hour can serve as the starting point for the exercise.
     - Outbound trips on at-work subtours are assigned the tour depart hour and inbound trips on at-work subtours are assigned the tour end hour.
   - The assignment of trip depart time is run iteratively up to a max number of iterations (1000) since it's possible that the time period selected for an earlier trip in a half-tour makes selection of a later trip time period impossible (or low probability).  Thus, the sampling is re-run until a feasible set of trip time periods is found.  Only the current trip is re-run, but maybe all the trips on the tour should be re-run?
   - Alternatives: Available time periods in the tour window (i.e. tour start and end period).  When processing stops on work tours, the available time periods need to be constrained by the at-work subtour start and end period as well.
