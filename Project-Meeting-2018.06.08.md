@@ -1,0 +1,8 @@
+# Stop Models
+  - Update from @Jeff on trip timing model results
+  - Likely started on trip mode choice model implementation by now
+  - I'm still working on the documentation updates
+
+# Project Management
+  - Update from @Joe on the amendment for the next phase of work
+  - We expect to complete the current scope and expend all funds by around the end of June
