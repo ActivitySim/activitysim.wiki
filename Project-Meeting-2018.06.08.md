@@ -1,6 +1,6 @@
 # Stop Models
-  - Update from @Jeff on trip timing model results since this model is now implemented
-  - Likely started on trip mode choice model implementation by now
+  - Update from @Jeff on [trip timing model](https://github.com/ActivitySim/activitysim/wiki/Stop-Models-Design#trip-timing) results since this model is now implemented
+  - Likely started on [trip mode choice model](https://github.com/ActivitySim/activitysim/wiki/Stop-Models-Design#trip-mode-choice) implementation by now
   - I'm still working on the documentation updates
 
 # Project Management
