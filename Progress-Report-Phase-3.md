@@ -18,7 +18,8 @@ This page maintains the percent complete for each MTC TM1 sub-model in the examp
 | Mandatory Tour Time Of Day                    | Tour      | 90%        | 75%        | 75%         | Missing mode choice logsums, all time periods                                                                                                                   |
 | Joint Tour Frequency                          | Household | 90%           | 75%           | 75%            |                                                                                                                                                                   |
 | Joint Tour Composition                        | Tour      | 90%           | 75%           | 75%            |                                                                                                                                                                   |
-| Joint Tour Participation                      | Tour      | 90%           | 75%           | 75%            |       
+| Joint Tour Participation                      | Tour      | 90%           | 75%           | 75%            |      
+| 
 | Joint Tour Location Sample                    | Tour      | 90%           | 75%           | 75%            |                                                                                                                                                                  |
 | Joint Tour Location                           | Tour      | 90%           | 75%           | 75%            |                                                                                                                                                                       |
 | Joint Tour Mode                               | Tour      | 90%           | 75%           | 75%            |                                                                                                                                                                      |
