@@ -1,7 +1,7 @@
 # Stop Models
   - Update from @Jeff on [trip purpose + destination model](https://github.com/ActivitySim/activitysim/wiki/Stop-Models-Design) full model run results
   - Update from @Jeff on [trip timing model](https://github.com/ActivitySim/activitysim/wiki/Stop-Models-Design#trip-timing) full model run results
-  - It's important to remember that we don't have all the upstream model expressions implemented, so these are results for a somewhat funky set of trips.  Since TM1 has been successfully run many times, we expect the remaining failed trips to largely go away once we finalize the upstream models.  Plus, we added functionality to re-run these models with new random numbers in order to resolve problem trips.
+  - It's important to remember that we don't have all the upstream model expressions implemented, so the results below are for a somewhat funky set of trips.  Since TM1 has been successfully run many times, we expect the remaining failed trips to largely go away once we finalize the upstream models.  Plus, we added functionality beyond MT1 to re-run these models with new random numbers in order to resolve problem trips.
 
 ```
 activitysim.core.pipeline - load_checkpoint table trips: 22,550,374 total trips
