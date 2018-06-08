@@ -11,7 +11,7 @@ results since this model is now implemented
   - Updated data schema and built auto-documentation tool based on our data pipelining technology 
   - Updated getting started steps
   - Lots of little clean-up in the docstrings and existing documentation
-  - Plan to commit and release in a couple days
+  - Plan to commit and release by end of day Friday
 
 # Project Management
   - Updated [Progress Report](https://github.com/ActivitySim/activitysim/wiki/Progress-Report-Phase-3)
