@@ -1,7 +1,8 @@
 # Stop Models
   - Update from @Jeff on [trip purpose + destination model](https://github.com/ActivitySim/activitysim/wiki/Stop-Models-Design) full model run results
-  - Update from @Jeff on [trip timing model](https://github.com/ActivitySim/activitysim/wiki/Stop-Models-Design#trip-timing) full model run results
-  - It's important to remember that we don't have all the upstream model expressions implemented, so the results below are for a somewhat funky set of trips.  Since TM1 has been successfully run many times, we expect the remaining failed trips to largely go away once we finalize the upstream models.  Plus, we added functionality beyond MT1 to re-run these models with new random numbers in order to resolve problem trips.
+  - Models implemented and documentation about done
+  - Runtimes for the trip destination model are inline with the other (sampling + logsums for the sample) models
+  - Some trips are failing, which is most likely due to incomplete expressions in the upstream models.  We've noted these and will return to them when it makes sense.
 
 ```
 activitysim.core.pipeline - load_checkpoint table trips: 22,550,374 total trips
@@ -9,7 +10,6 @@ activitysim.core.pipeline - load_checkpoint table trips: 22,550,374 total trips
 Time to execute trip_purpose : 103.635 seconds (1.7 minutes)
 Time to execute trip_destination : 22703.613 seconds (378.4 minutes)
 Time to execute trip_purpose_and_destination : 545.526 seconds (9.1 minutes)
-Time to execute trip_scheduling : 4158.853 seconds (69.3 minutes)
 
 ### trip_destination 
 
@@ -26,6 +26,19 @@ trip_purpose_and_destination.i2   2            795
 trip_purpose_and_destination.i3   3            792    
 trip_purpose_and_destination.i4   4            791    
 trip_purpose_and_destination.i5   5            791    
+```
+
+  - Update from @Jeff on [trip timing model](https://github.com/ActivitySim/activitysim/wiki/Stop-Models-Design#trip-timing) full model run results
+  - Models implemented and documentation about done
+  - Some trips are failing, which is most likely due to incomplete expressions in the upstream models.  We've noted these and will return to them when it makes sense.
+  - Remember:
+    - The trip timing model is using the input [trip timing probabilities file](https://github.com/ActivitySim/activitysim/blob/trip-scheduling/example/configs/trip_purpose_probs.csv) used for TM1, which was created from sparse survey data and adjusted to work with the full sample of households when run through the existing TM1 implementation.  This file has cells with 0 percent, which can lead to trips that cannot be scheduled.  
+    - We don't have all the upstream model expressions implemented, so the results below are for a somewhat funky set of trips.  Since TM1 has been successfully run many times, we expect the remaining failed trips to largely go away once we finalize the upstream models.  Plus, we added functionality beyond MT1 to re-run these models with new random numbers in order to resolve problem trips, and fixed the model to consider at-work subtour time constraints.
+
+```
+activitysim.core.pipeline - load_checkpoint table trips: 22,550,374 total trips
+
+Time to execute trip_scheduling : 4158.853 seconds (69.3 minutes)
 
 ### trip_scheduling
 
@@ -56,6 +69,8 @@ iter        failed
 400          41874
 499          41769
 ```
+
+  - As we start to move from implementing modeling software infrastructure to implementing actual models with these components, the question arises about how we should resolve inconsistencies, and other design issues, in the architecture?  The team generally agrees that a handful of fails can be dealt with using a simple patch/hack/etc, but if there are a large number of fails, then a more thoughtful solution needs to be implemented.  
   - Plan to start working on [trip mode choice model](https://github.com/ActivitySim/activitysim/wiki/Stop-Models-Design#trip-mode-choice) next week
 
 # Documentation / release
