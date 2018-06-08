@@ -17,7 +17,7 @@ activitysim.abm.models.trip_purpose - 9140321 last outbound trips
 activitysim.abm.models.trip_purpose - 9140321 last inbound trips
 activitysim.abm.models.trip_purpose - 4269732 intermediate trips
 
-running trip_destination for 4269732 intermediate trips
+running trip_destination for 4,269,732 intermediate trips
 
 model                           iter        failed
 trip_destination                  0           1507    
@@ -29,7 +29,7 @@ trip_purpose_and_destination.i5   5            791
 
 ### trip_scheduling
 
-trip_scheduling scheduling 22549583 trips
+trip_scheduling scheduling 22,549,583 trips
 
 iter        failed
   1         362365
