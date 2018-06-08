@@ -81,7 +81,7 @@ iter        failed
   - Updated getting started steps
   - Lots of little clean-up in the docstrings and existing documentation
   - Plan to commit and release by end of day Friday
-  - We will discuss on next call since we ran out of time this time
+  - Discussion postponed to next call
 
 # Project Management
   - Updated [Progress Report](https://github.com/ActivitySim/activitysim/wiki/Progress-Report-Phase-3) through trip scheduling
