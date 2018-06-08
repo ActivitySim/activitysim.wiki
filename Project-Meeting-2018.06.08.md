@@ -1,6 +1,6 @@
 # Stop Models
   - Update from @Jeff on [trip purpose + destination model](https://github.com/ActivitySim/activitysim/wiki/Stop-Models-Design) full model run results
-  - Update from @Jeff on [trip timing model](https://github.com/ActivitySim/activitysim/wiki/Stop-Models-Design#trip-timing) 
+  - Update from @Jeff on [trip timing model](https://github.com/ActivitySim/activitysim/wiki/Stop-Models-Design#trip-timing) full model run results
   - It's important to remember that we don't have all the upstream model expressions implemented, so these are results for a somewhat funky set of trips.  These models are implemented correctly, have improvements over the TM1 version, and should work fine in practice.
 
 ```
