@@ -72,7 +72,7 @@ iter        failed
 
   - As we start to move from implementing modeling software infrastructure to implementing actual models with these components, the question arises about how we should resolve inconsistencies, and other design issues, in the architecture?  The team generally agrees that a handful of fails can be dealt with using a simple patch/hack/etc, but if there are a large number of fails, then a more thoughtful solution needs to be implemented.  
   - Plan to start working on [trip mode choice model](https://github.com/ActivitySim/activitysim/wiki/Stop-Models-Design#trip-mode-choice) next week
-  - Will use any remaining funds for going back through and cleaning up significant gaps in the expressions
+  - Will use any remaining funds to go back through and clean up significant gaps in the expressions
   - @Ben to draft list of significant expression gaps based on issues, progress report, and code review
 
 # Documentation / release
