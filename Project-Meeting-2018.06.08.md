@@ -27,7 +27,6 @@ trip_purpose_and_destination.i3   3            792
 trip_purpose_and_destination.i4   4            791    
 trip_purpose_and_destination.i5   5            791    
 
-
 ### trip_scheduling
 
 trip_scheduling scheduling 22549583 trips
@@ -42,22 +41,21 @@ iter        failed
   7          68802
   8          63844
   9          60215
-10          57403
-20          47974
-30          45640
-40          44628
-50          43959
-60          43626
-70          43339
-80          43110
-90          42993
+ 10          57403
+ 20          47974
+ 30          45640
+ 40          44628
+ 50          43959
+ 60          43626
+ 70          43339
+ 80          43110
+ 90          42993
 100          42787
 200          42133
 300          41945
 400          41874
 499          41769
 ```
-
   - Plan to start working on [trip mode choice model](https://github.com/ActivitySim/activitysim/wiki/Stop-Models-Design#trip-mode-choice) next week
 
 # Documentation / release
