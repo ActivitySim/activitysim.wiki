@@ -2,6 +2,62 @@
   - Update from @Jeff on [trip purpose + destination model](https://github.com/ActivitySim/activitysim/wiki/Stop-Models-Design) full model run results
   - Update from @Jeff on [trip timing model](https://github.com/ActivitySim/activitysim/wiki/Stop-Models-Design#trip-timing) 
 results since this model is now implemented
+
+```
+activitysim.core.pipeline - load_checkpoint table trips: 22,550,374 total trips
+
+Time to execute trip_purpose : 103.635 seconds (1.7 minutes)
+Time to execute trip_destination : 22703.613 seconds (378.4 minutes)
+Time to execute trip_purpose_and_destination : 545.526 seconds (9.1 minutes)
+Time to execute trip_scheduling : 4158.853 seconds (69.3 minutes)
+
+### trip_destination 
+
+activitysim.abm.models.trip_purpose - 9140321 last outbound trips
+activitysim.abm.models.trip_purpose - 9140321 last inbound trips
+activitysim.abm.models.trip_purpose - 4269732 intermediate trips
+
+running trip_destination for 4269732 intermediate trips
+
+model                           iter        failed
+trip_destination                  0           1507    
+trip_purpose_and_destination.i1   1            850    
+trip_purpose_and_destination.i2   2            795    
+trip_purpose_and_destination.i3   3            792    
+trip_purpose_and_destination.i4   4            791    
+trip_purpose_and_destination.i5   5            791    
+
+
+### trip_scheduling
+
+trip_scheduling scheduling 22549583 trips
+
+iter        failed
+  1         362365
+  2         207968
+  3         140671
+  4         106904
+  5          87788
+  6          76289
+  7          68802
+  8          63844
+  9          60215
+10          57403
+20          47974
+30          45640
+40          44628
+50          43959
+60          43626
+70          43339
+80          43110
+90          42993
+100          42787
+200          42133
+300          41945
+400          41874
+499          41769
+```
+
   - Plan to start working on [trip mode choice model](https://github.com/ActivitySim/activitysim/wiki/Stop-Models-Design#trip-mode-choice) next week
 
 # Documentation / release
