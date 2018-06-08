@@ -81,8 +81,10 @@ iter        failed
   - Updated getting started steps
   - Lots of little clean-up in the docstrings and existing documentation
   - Plan to commit and release by end of day Friday
+  - We will discuss on next call since we ran out of time this time
 
 # Project Management
   - Updated [Progress Report](https://github.com/ActivitySim/activitysim/wiki/Progress-Report-Phase-3) through trip scheduling
   - PMC met to discuss scope and @Joe to revise amendment for the [next phase of work](https://github.com/ActivitySim/activitysim/wiki/Phase-4-Scope-of-Work)
-  - We expect to complete the current scope and expend all funds by around the end of June
+  - We expect to complete the current scope and expend all funds by end of June
+  - Likely to execute next amendment in September
