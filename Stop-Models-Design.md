@@ -29,7 +29,7 @@ departure or arrival time period.
 
 ## Trip destination choice sample
   - For each trip without a destination (i.e. intermediate stops on tours)
-  - Select X alternatives using a similar [recipe](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as before except for two major revisions:
+  - Select X alternatives using a similar [approach](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as before except for two major revisions:
     - Condition the set of available alternatives by tour mode (for example, only alternatives that are within walking distance if the tour mode is walk-transit)
     - Sequentially process the trips from tour origin to destination when outbound and then tour destination to origin when inbound. When doing so, the model calculates out-of-direction distance for the stop location in two-parts: origin to alternative destination location + alternative destination location to next destination.
     - A new skim lookup key is required for this model.  The existing `@odt,@dot` keys represent origin, destination, and time period.  The `@dpt` key could be used to represent destination to primary destination for time period t, and `@dht` key could be used to represent destination to home for time period t.  As a result, the out-of-direction distance lookup could be `@odt + @dpt` for outbound and `@odt + @dht` for inbound.
@@ -37,12 +37,12 @@ departure or arrival time period.
 
 ## Trip destination choice sample logsums
   - For each trip without a destination
-  - Calculate X mode choice logsums using the same [recipe](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as before, but do it twice for each alternative since we need out-of-direction logsum (i.e . `@odt + @dpt` for outbound or `@odt + @dht` for inbound)
+  - Calculate X mode choice logsums using the same [approach](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as before, but do it twice for each alternative since we need out-of-direction logsum (i.e . `@odt + @dpt` for outbound or `@odt + @dht` for inbound)
   - Alternatives: Sample of alternative zones
 
 ## Trip destination final choice
   - For each trip without a destination
-  - Select a final destination zone using the same [approach](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as before but for just trip origin to destination, not origin to destination and return
+  - Select a final destination zone using the same [approach](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as before
   - Alternatives: Sample of alternative zones
   - If trip destination fails since there are no alternatives available, trip purpose + trip destination is re-run with new random numbers.  The number of re-runs is logged for understanding the statistical impact.
 
