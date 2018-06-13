@@ -42,7 +42,7 @@ departure or arrival time period.
 
 ## Trip destination final choice
   - For each trip without a destination
-  - Select a final destination zone using the same [recipe](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as before
+  - Select a final destination zone using the same [approach](https://github.com/ActivitySim/activitysim/wiki/Adding-Logsums) as before but for just trip origin to destination, not origin to destination and return
   - Alternatives: Sample of alternative zones
   - If trip destination fails since there are no alternatives available, trip purpose + trip destination is re-run with new random numbers.  The number of re-runs is logged for understanding the statistical impact.
 
