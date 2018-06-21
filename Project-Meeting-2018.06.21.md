@@ -4,7 +4,7 @@
   - Needed to clean-up / revise existing approach to mode choice utility specifications to be easier to use / finalize
   - @Jeff working on the full scale example run now
     - A few trips failing with all zero_probs, and still investigating
-    - Issue in tour_mode_choice caused by the fact that some WALKDIST and BIKEDIST skims are asymmetrical  (O->D vs. D->O) so tour_mode_choice would allow outbound walk (< 3 miles) but the return was > 3 miles, so they couldn’t get back
+    - Issue in tour_mode_choice caused by the fact that some WALKDIST and BIKEDIST skims are asymmetrical  (O->D vs. D->O) so tour_mode_choice would allow outbound walk (<3mi) but the return was >3mi, so they couldn’t get back
   - Once complete, we'll do a pull request and then update documentation and re-release
  
 # Documentation / release
