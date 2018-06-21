@@ -3,11 +3,11 @@ Phase IV will be performed during FY1819, ending in June 2019, and will focus on
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
-[Task 2: Multi-Processing](#task-3-multi-processing)  
-[Task 3: Shadow Pricing](#task-4-shadow-pricing)  
-[Task 4: Parking Models](#task-6-parking-models) 
-[Task 5: Verification and Remaining Fixes](#task-2-verification-and-remaining-fixes)  
-[Task 6: Multiple Zones Systems](#task-5-multiple-zone-systems)  
+[Task 2: Multi-Processing](#task-2-multi-processing)  
+[Task 3: Shadow Pricing](#task-3-shadow-pricing)  
+[Task 4: Parking Models](#task-4-parking-models) 
+[Task 5: Verification and Remaining Fixes](#task-5-verification-and-remaining-fixes)  
+[Task 6: Multiple Zones Systems](#task-6-multiple-zone-systems)  
  
 
 ### Task 1: Project Management
