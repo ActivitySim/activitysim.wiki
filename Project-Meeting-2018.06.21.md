@@ -19,5 +19,5 @@
 
 # Project management
   - Updated [Progress Report](Progress-Report-Phase-3)
-  - Current scope will be completed by Friday and all funds expended
+  - Current scope will be completed in a few days and all funds will be expended by then
   - Any updates on executing the next amendment?
