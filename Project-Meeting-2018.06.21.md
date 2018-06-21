@@ -1,1 +1,23 @@
-test
+# Stop Models
+  - [Trip mode choice](Stop-Models-Design#trip-mode-choice) implemented in branch [trip-mode](https://github.com/ActivitySim/activitysim/tree/trip-mode)
+  - Updated [trip destination choice](Stop-Models-Design#trip-destination-choice-sample) to use trip mode choice logsums
+  - Needed to clean-up existing mode choice utility specifications to be easier to use
+  - Working on a full scale example run now
+    - A few trips failing with all zero_probs
+    - Issue in tour_mode_choice caused by the fact that some WALKDIST and BIKEDIST skims are asymmetrical (different values O->D and D->O) so tour_mode_choice would allow outbound walk (< 3 miles) but the return was > 3 miles, so they couldn’t get back
+  - Need to update documentation and re-release
+ 
+# Documentation / release
+  - Example model design and sub-model designs updated
+  - Sub-models hyperlinked flow chart integrated
+  - Updated listing of all sub-model input files
+  - Updated data schema and built auto-documentation tool based on our data pipelining technology 
+  - Updated getting started steps
+  - Lots of little clean-up in the docstrings and existing documentation
+  - Released Friday June 8th
+  - Need to update for trip mode choice updates
+
+# Project Management
+  - Updated [Progress Report](Progress-Report-Phase-3)
+  - Current scope will be completed by Friday and all funds expended
+  - Any updates on executing the next amendment?
