@@ -1,6 +1,6 @@
 # Stop Models
   - [Trip mode choice](Stop-Models-Design#trip-mode-choice) implemented in branch [trip-mode](https://github.com/ActivitySim/activitysim/tree/trip-mode)
-  - Updated [trip destination choice](Stop-Models-Design#trip-destination-choice-sample) to use trip mode choice logsums
+  - Updated [trip destination choice](Stop-Models-Design#trip-destination-choice-sample) to use trip mode choice logsums now as well
   - Needed to clean-up / revise existing approach to mode choice utility specifications to be easier to use / finalize
   - @Jeff working on the full scale example run now
     - A few trips failing with all zero_probs, and still investigating
