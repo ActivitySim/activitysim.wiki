@@ -18,6 +18,7 @@
   - @Ben will update and re-release for trip mode choice updates
 
 # Project management
-  - Updated [Progress Report](Progress-Report-Phase-3)
+  - Updated [Progress Report](Progress-Report-Phase-3) through trip mode choice
   - Current scope will be completed in a few days and all funds will be expended by then
   - Any updates on executing the next amendment?
+  - See you Monday night in Atlanta
