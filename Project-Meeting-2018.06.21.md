@@ -5,6 +5,7 @@
   - @Jeff working on the full scale example run now
     - A few trips failing with all zero_probs, and still investigating
     - Issue in tour_mode_choice caused by the fact that some WALKDIST and BIKEDIST skims are asymmetrical  (O->D vs. D->O) so tour_mode_choice would allow outbound walk (<3mi) but the return was >3mi, so they couldn’t get back
+    - Remember transit subzones were not implemented in this version 
   - Once complete, we'll do a pull request and then update documentation and re-release
  
 # Documentation and release
