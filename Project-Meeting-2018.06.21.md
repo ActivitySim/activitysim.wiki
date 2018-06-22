@@ -10,7 +10,7 @@
  
 # Documentation and release
   - Example model design and sub-model designs updated
-  - Sub-models hyperlinked flow chart integrated
+  - [Sub-models hyperlinked flow chart integrated](https://activitysim.github.io/activitysim/abmexample.html#sub-models)
   - Updated listing of all sub-model input files
   - Updated data schema and built auto-documentation tool based on our data pipelining technology 
   - Updated getting started steps
