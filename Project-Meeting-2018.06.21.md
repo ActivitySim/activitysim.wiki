@@ -44,6 +44,6 @@
 | MTC TM2|           |                     |  X                                  | does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building)            |
 | SANDAG |           |                     |  X                                  | does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building)           |
 | SEMCOG |    X      |                     |                                     | current trip-based model            |
-| ARC    |    X      | X                   |                                     |             |
+| ARC    |    X      |                     |                                     |             |
 
 
