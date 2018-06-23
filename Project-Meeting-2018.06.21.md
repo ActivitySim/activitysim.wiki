@@ -28,7 +28,7 @@
     - Moved multiple zone systems to the end and suggested we test with either MTC TM2 or SANDAG instead of TM1 + fake data
   - Discussed how best to implement support for multiple zones systems since it is not required for every partner
     - No one wants to create fake data for the TM1 example
-    - @Lisa and @Wu to think about setting up MTC and SANDAG 
+    - @Lisa and @Wu to think about setting up MTC TM2 and SANDAG as the test example for this feature
     - @Ben to break out task into sub-tasks
       - Setup example/test to implement new features for
       - Implement support for multiple zone systems
