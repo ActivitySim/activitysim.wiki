@@ -46,6 +46,6 @@
 | MTC TM1|    X      |                     |                                     |             |
 | MTC TM2|           |                     |  X                                  | does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building)            |
 | SANDAG |           |                     |  X                                  | does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building)           |
-| SEMCOG |    X      |                     |                                     | trip-based model uses TAZs          |
+| SEMCOG |    ?      |        ?             |            ?                         | trip-based model uses TAZs          |
 | ARC    |    X      |                     |                                     |             |
 
