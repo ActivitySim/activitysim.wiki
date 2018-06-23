@@ -30,9 +30,9 @@
     - No one wants to create fake data for the TM1 example
     - @Lisa and @Wu to think about setting up MTC TM2 and SANDAG as the test example for this feature
     - @Ben to break out task into sub-tasks
-      - Setup example/test to implement new features for
-      - Implement support for multiple zone systems
-      - Implement transit virtual path building
+      - Setup example/test to implement new features for, including creating all required inputs
+      - Implement support for multiple zone systems, including updating expressions in all relevant sub-models
+      - Implement transit virtual path building, including maybe a simple version first and then the more advanced version for TM2 and SANDAG
     - See table below for zone systems in use by region
     - Should we do something else in the Phase 4 SOW instead of multiple zone systems?
     - It might helpful to review the [multiple zone system design](Multiple-Zone-Systems-Design#transit-virtual-path-building)
