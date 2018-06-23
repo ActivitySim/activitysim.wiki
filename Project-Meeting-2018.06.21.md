@@ -26,7 +26,7 @@
     - Updated shadow pricing design to be flexible for use in all regions - allow for specifying classifiers for types of persons, land use, and geographies in the form of expression files for example
     - Moved continued verification and clean-up to the end since it's an ongoing part of the overall effort
     - Moved multiple zone systems to the end and suggested we test with either MTC TM2 or SANDAG instead of TM1 + fake data
-  - Lots of discussion about how best to implement support for multiple zones systems
+  - Discussed how best to implement support for multiple zones systems since it is not required for every partner
     - No one wants to create fake data for the TM1 example
     - @Lisa and @Wu to think about setting up MTC and SANDAG 
     - @Ben to break out task into sub-tasks
