@@ -1,4 +1,4 @@
-# Stop models
+## Stop models
   - [Trip mode choice](Stop-Models-Design#trip-mode-choice) implemented in branch [trip-mode](https://github.com/ActivitySim/activitysim/tree/trip-mode)
   - Updated [trip destination choice](Stop-Models-Design#trip-destination-choice-sample) to use trip mode choice logsums now as well
   - Needed to revise and clean-up mode choice utility specifications to be easier to use / finalize
@@ -8,7 +8,7 @@
     - Remember transit subzones were not implemented in this version 
   - Once complete, we'll do a pull request and then update documentation and re-release
  
-# Documentation and release
+## Documentation and release
   - Example model design and sub-model designs updated
   - [Sub-models hyperlinked flow chart integrated](https://activitysim.github.io/activitysim/abmexample.html#sub-models)
   - Updated listing of all sub-model input files
@@ -18,7 +18,7 @@
   - Released Friday June 8th
   - @Ben will update and re-release for trip mode choice updates
 
-# Project management
+## Project management
   - Updated [Progress Report](Progress-Report-Phase-3) through trip mode choice
   - Current scope will be completed in a few days and all funds will be expended by then
   - Updated [Phase 4 Scope of Work](Phase-4-Scope-of-Work) posted for comment
@@ -39,7 +39,8 @@
     - We want to make sure to keep, and test against, both examples - TM1 and the multiple zone system model example
   - See you Monday night in Atlanta
 
-| Region | TAZs      | TAZs + MAZs/parcels | TAZs + MAZs/parcels + transit stops | Notes                        |
+## Zone Systems in Use
+| Region | TAZs  (1)    | TAZs + MAZs/parcels (2) | TAZs + MAZs/parcels + transit stops (3) | Notes                        |
 |--------|-----------|---------------------|-------------------------------------|------------------------------|
 | PSRC   |           | X                   |                                     | gets transit access/egress times from nearest stop in the buffered MAZ/parcel file            |
 | SFCTA  |           | X                   |                                     | gets transit access/egress times from nearest stop in the buffered MAZ/parcel file            |
