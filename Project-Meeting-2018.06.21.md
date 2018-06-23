@@ -42,11 +42,11 @@
 ## Zone Systems in Use
 | Region | TAZs  (1)    | TAZs + MAZs/parcels (2) | TAZs + MAZs/parcels + transit stops (3) | Notes                        |
 |--------|-----------|---------------------|-------------------------------------|------------------------------|
-| PSRC   |           | X                   |                                     | gets transit access/egress times from nearest stop in the buffered MAZ/parcel file            |
-| SFCTA  |           | X                   |                                     | gets transit access/egress times from nearest stop in the buffered MAZ/parcel file            |
+| PSRC   |           | X                   |                                     | Transit IVT from TAZ-to-TAZ skims.  Transit access/egress times from nearest stop in the buffered MAZ/parcel file.            |
+| SFCTA  |           | X                   |                                     | Transit IVT from TAZ-to-TAZ skims.  Transit access/egress times from nearest stop in the buffered MAZ/parcel file.            |
 | MTC TM1|    X      |                     |                                     |             |
-| MTC TM2|           |                     |  X                                  | does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building)            |
-| SANDAG |           |                     |  X                                  | does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building)           |
-| SEMCOG |    ?      |        ?             |            ?                         | trip-based model uses TAZs          |
+| MTC TM2|           |                     |  X                                  | Does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a model run to build MAZ to MAZ impedance through the best transit access and egress stops          |
+| SANDAG |           |                     |  X                                  | Does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a model run to build MAZ to MAZ impedance through the best transit access and egress stops           |
+| SEMCOG |    ?      |        ?             |            ?                         | Trip-based model uses TAZs          |
 | ARC    |    X      |                     |                                     |             |
 
