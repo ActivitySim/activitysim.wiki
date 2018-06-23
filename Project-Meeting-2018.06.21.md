@@ -33,7 +33,7 @@
       - Setup example to implement new features for
       - Add support for multiple zone systems
       - Implement transit virtual path building
-    - See table below for multiple zone systems in use by region
+    - See table below for zone systems in use by region
   - See you Monday night in Atlanta
 
 | Region | TAZs      | TAZs + MAZs/parcels | TAZs + MAZs/parcels + transit stops | Notes                        |
