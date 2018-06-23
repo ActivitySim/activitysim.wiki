@@ -23,7 +23,7 @@
   - Current scope will be completed in a few days and all funds will be expended by then
   - Updated [Phase 4 Scope of Work](Phase-4-Scope-of-Work) posted for comment
     - Moved multiprocessing to the top since it is the next important step
-    - Updated shadow pricing design to be flexible for use in all regions - allow for specifying classifiers for types of persons, land use, and geographies in the form of expression files for example
+    - Updated shadow pricing design to be flexible for use in all regions - allow for specifying classifiers for combinations of persons, land use, and geographies in the form of expression files for example
     - Moved continued verification and clean-up to the end since it's an ongoing part of the overall effort
     - Moved multiple zone systems to the end and suggested we test with either MTC TM2 or SANDAG instead of TM1 + fake data
   - Discussed how best to implement support for multiple zones systems since it is not required for every partner
