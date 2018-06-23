@@ -21,5 +21,29 @@
 # Project management
   - Updated [Progress Report](Progress-Report-Phase-3) through trip mode choice
   - Current scope will be completed in a few days and all funds will be expended by then
-  - Any updates on executing the next amendment?
+  - Updated [Phase 4 Scope of Work](Phase-4-Scope-of-Work) posted for comment
+    - Moved multiprocessing to the top since it is the next important step
+    - Updated shadow pricing design to be flexible for use in all regions - allow for specifying classifiers for types of persons, land use, and geographies in the form of expression files for example
+    - Moved continued verification and clean-up to the end since it's an ongoing part of the overall effort
+    - Moved multiple zone systems to the end and suggested we test with either MTC TM2 or SANDAG instead of TM1 + fake data
+  - Lots of discussion about how best to implement support for multiple zones systems
+    - No one wants to create fake data for the TM1 example
+    - @Lisa and @Wu to think about setting up MTC and SANDAG 
+    - @Ben to break out task into sub-tasks
+      - Setup example to implement new features for
+      - Add support for multiple zone systems
+      - Implement transit virtual path building
+    - See table below for multiple zone systems in use by region
   - See you Monday night in Atlanta
+
+| Region | TAZs      | TAZs + MAZs/parcels | TAZs + MAZs/parcels + transit stops | Notes                        |
+|--------|-----------|---------------------|-------------------------------------|------------------------------|
+| PSRC   |           | X                   |                                     | gets transit access/egress times from nearest stop in the buffered MAZ/parcel file            |
+| SFCTA  |           | X                   |                                     | gets transit access/egress times from nearest stop in the buffered MAZ/parcel file            |
+| MTC TM1|    X      |                     |                                     |             |
+| MTC TM2|           |                     |  X                                  | does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building)            |
+| SANDAG |           |                     |  X                                  | does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building)           |
+| SEMCOG |    X      |                     |                                     | current trip-based model            |
+| ARC    |    X      | X                   |                                     |             |
+
+
