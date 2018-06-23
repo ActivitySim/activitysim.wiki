@@ -30,8 +30,8 @@
     - No one wants to create fake data for the TM1 example
     - @Lisa and @Wu to think about setting up MTC and SANDAG 
     - @Ben to break out task into sub-tasks
-      - Setup example to implement new features for
-      - Add support for multiple zone systems
+      - Setup example/test to implement new features for
+      - Implement support for multiple zone systems
       - Implement transit virtual path building
     - See table below for zone systems in use by region
   - See you Monday night in Atlanta
@@ -45,5 +45,4 @@
 | SANDAG |           |                     |  X                                  | does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building)           |
 | SEMCOG |    X      |                     |                                     | trip-based model uses TAZs          |
 | ARC    |    X      |                     |                                     |             |
-
 
