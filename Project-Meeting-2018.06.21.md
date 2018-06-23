@@ -34,6 +34,9 @@
       - Implement support for multiple zone systems
       - Implement transit virtual path building
     - See table below for zone systems in use by region
+    - Should we do something else in the Phase 4 SOW instead of multiple zone systems?
+    - It might helpful to review the [multiple zone system design](Multiple-Zone-Systems-Design#transit-virtual-path-building)
+    - We want to make sure to keep, and test against, both examples - TM1 and the multiple zone system model example
   - See you Monday night in Atlanta
 
 | Region | TAZs      | TAZs + MAZs/parcels | TAZs + MAZs/parcels + transit stops | Notes                        |
