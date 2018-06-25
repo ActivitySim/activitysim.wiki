@@ -50,3 +50,5 @@
 | SEMCOG |    ?      |        ?             |            ?                         | Trip-based model uses TAZs          |
 | ARC    |    X      |                     |                                     |             |
 
+**Comments**
+ - ( Joe ) It would be helpful to have estimates of level of effort (hours/dollars) by task (and possibly subtask, for multiple zone system task) as we try to refine scopes and prioritize.
