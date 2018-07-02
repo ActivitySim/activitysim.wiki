@@ -1,5 +1,5 @@
 ## Trip mode
-  - coding complete
+  - coding and testing complete
 
 ## Documentation / release
   - need to update and release
