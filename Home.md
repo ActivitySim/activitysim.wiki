@@ -54,7 +54,7 @@ See the [[Phase 3 Amendment Scope of Work]] for more information.
 
 ### Phase IV
 Phase IV in the second half of 2018 is expected to focus on:
- * multi-processing
+ * multi-processing (parallelization)
  * shadow pricing
  * integration of two-zone zone system support
  * support for initial implementation in two regions
