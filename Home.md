@@ -56,14 +56,14 @@ See the [[Phase 3 Amendment Scope of Work]] for more information.
 Phase IV in the second half of 2018 is expected to focus on:
  * multi-processing (parallelization)
  * shadow pricing
- * integration of two-zone zone system support
+ * integration of two zone system support
  * support for initial implementation in two regions
 
 See the draft [[Phase 4 Scope of Work]] for more information.  
 
 ### Phase V
 Phase V in 2019 is expected to focus on:
- * integration of three-zone zone system support
+ * integration of three zone system support
  * transit virtual path building 
  * parking models
  * support for initial implementation in two additional regions
