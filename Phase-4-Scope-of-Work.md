@@ -1,14 +1,13 @@
 ### Overview
-Phase IV will be performed during FY1819, ending in June 2019, and will focus on verification of model results and remaining fixes, multi-processing, shadow pricing, integration of multiple zone system support, and parking models.
+Phase IV will be performed during FY1819, ending in June 2019, and will focus on multi-processing, shadow pricing, integration of two zone system support, support for initial implementation in two regions, and verification of model results and remaining fixes.
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
 [Task 2: Multi-Processing](#task-2-multi-processing)  
 [Task 3: Shadow Pricing](#task-3-shadow-pricing)  
-[Task 4: Parking Models](#task-4-parking-models)  
-[Task 5: Verification and Remaining Fixes](#task-5-verification-and-remaining-fixes)  
-[Task 6: Multiple Zones Systems](#task-6-multiple-zone-systems)  
- 
+[Task 4: Two Zones Systems](#task-4-two-zone-systems)  
+[Task 5: Implementation Support for Two Regions](#task-5-implementation-support-for-two-regions)  
+[Task 6: Verification and Remaining Fixes](#task-6-verification-and-remaining-fixes)  
 
 ### Task 1: Project Management
   The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, and coordination with the AMPO agency partners.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.  UrbanLabs will twice review project progress and QA/QC select project deliverables, as identified by the AMPO partners.
@@ -26,12 +25,18 @@ Phase IV will be performed during FY1819, ending in June 2019, and will focus on
 [top](#table-of-contents)
 
 ### Task 2: Multi-Processing
-The goal of this task is to revise ActivitySim to make use of multiple machine threads in order to reduce model run times. Currently, all ActivitySim procedures run in a single thread. Within each sub-model, operations are chunked into reasonably sized chunks (for instance 5000 tours for choosing tour mode) in order to avoid creating data structures that are too big for the available memory. ActivitySim iterates through these chunks in a single thread and accumulates the results as needed.
+The goal of this task is to revise ActivitySim to make use of multiple machine processors in order to reduce model run times. Currently, all ActivitySim procedures run in a single process. Within each sub-model, operations are chunked into reasonably sized chunks (for instance 5000 tours for choosing tour mode) in order to avoid creating data structures that are too big for the available memory. ActivitySim iterates through these chunks in a single process and accumulates the results.
 
-Instead of iterating through the chunks, ActivitySim will concurrently operate on the chunks via multi-threading/processing. This means creating thread/process-safe shared data structures, dispatching chunks of choosers to different threads/processes, accumulating the results in a thread/process-safe manner, and waiting for all the threads/processes to complete before moving on. We will begin this task by researching promising relevant libraries such as Dask, a parallel computing library written on top of numpy and pandas and Python's built-in multiprocessing library. Threading within process is an unlikely solution given Python's Global Interpreter Lock (GIL). We will then prototype multi-threading/processing for one sub-model,  selected based on benchmarking of individual sub-model runtimes, and share our findings with the AMPO partners. Upon selection of an approach, we will revise the example to use the new framework, and the updated software will be described in the online documentation.
+In addition to iterating through the chunks, ActivitySim will concurrently operate on the chunks via multi-processing.  Python [multiprocessing](https://docs.python.org/2/library/multiprocessing.html) is likely to be used, as opposed to threading within a single process due to Python's Global Interpreter Lock (GIL).  To multi-process an ActivitySim model run requires the following basic steps:
+  - Randomly assign households into process groups
+  - Create shared data structures across processes for read only data - skims, zone data, etc
+  - Start concurrent model runs for each of the household process groups
+  - Merge the results at the end into one data pipeline
+
+We will then prototype multi-threading/processing for one sub-model,  selected based on benchmarking of individual sub-model runtimes, and share our findings with the AMPO partners. Upon selection of an approach, we will revise the example to use the new framework, and the updated software will be described in the online documentation.
 
 **Deliverable(s):** *(Due 12 weeks from NTP)*
-  - Prototype Multi-Threaded/Process Sub-Model
+  - Prototype Multi-Process Sub-Model
   - Integration of Multi-Threading/Processing into the entire ActivitySim example
   - Updated Example
   - Updated Documentation and Tests
@@ -59,36 +64,20 @@ The ActivitySim Shadow Pricing module will provide the user with the optional ab
 
 [top](#table-of-contents)
 
-### Task 4: Parking Models
-MTC TM1 has two parking models: free parking eligibility at the person level and CBD parking location choice at the stop/trip level.  The free parking eligibility model uses household and person level information (including work location choice) to identify if the person has free parking at work.  The CBD parking location model is segmented by mandatory free, mandatory paid, and non-mandatory and is only run if the stop destination choice is the user specified CBD (as coded as a TAZ attribute).  The model requires a distance skim and parking cost by TAZ.  Unlike other parking location models, the TM1 CBD parking location model is not shadow priced (i.e. iterated based on capacity).  The new procedures will be described in the online documentation.
+### Task 4: Two Zone Systems
+The goal of this task is to integrate support for two zone system network level-of-service (see table below) into the ActivitySim framework. Under a separate contract, support for three zone system was prototyped using the SANDAG ABM model inputs. This task will involve completing the prototype implementation of the current Activitysim model system for the SANDAG region, and then using this to complete the implementation of the multiple zone system functionality.  Alternatively, MTC Travel Model 2 information, which is also available for multiple zone systems could be use to implement Activitysim.  It would then be necessary to revise all ActivitySim core components and example sub-models to make use of the multiple zone systems network level-of-service information, including the simplified transit virtual path building implemented in the prototype. The complete example will be branched and updated, tested, and documented since the results may be significantly different from the validated results in Task 2.
 
-**Deliverable(s):** *(Due 20 weeks from NTP)*
-- Parking Models
-- Updated Example, including Expression and Config Files
-- Updated Documentation and Tests
+## Zone Systems in Use
+| Region | TAZs  (1)    | TAZs + MAZs/parcels (2) | TAZs + MAZs/parcels + transit stops (3) | Notes                        |
+|--------|-----------|---------------------|-------------------------------------|------------------------------|
+| PSRC   |           | X                   |                                     | Transit IVT, etc from TAZ-to-TAZ skims.  Transit access/egress times looked up by sub-mode in the buffered MAZ/parcel file and represent time to nearest stop.            |
+| SFCTA  |           | X                   |                                     | Transit IVT, etc from TAZ-to-TAZ skims.  Transit access/egress times looked up by sub-mode in the buffered MAZ/parcel file and represent time to nearest stop.           |
+| MTC TM1|    X      |                     |                                     |             |
+| MTC TM2|           |                     |  X                                  | Does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a model run to build MAZ to MAZ impedance through the best transit access and egress stops          |
+| SANDAG |           |                     |  X                                  | Does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a model run to build MAZ to MAZ impedance through the best transit access and egress stops           |
+| SEMCOG |    ?      |        ?             |            ?                         | Trip-based model uses TAZs          |
+| ARC    |    X      |                     |                                     |             |
 
-**Comments**
- - ( Joe ) Are the parking models to be implemented? ( Ben ) Yes, they are now in the scope.
- - (Wu) Does MTC Model 1 consider the walking distance from parking lot to final destination?  How is this task related to Task 5?
- - (Ben) TM1 operates at the TAZ level and uses TAZ-to-TAZ walk distance when calculating the impedance from the trip's final destination TAZ to each alternative parking TAZ being considered.  Given this design, which we can reconsider if desired, this task is unrelated to Task 5 since only TAZ level information is required.
-
-[top](#table-of-contents)
-
-### Task 5: Verification and Remaining Fixes
-The goal of this task is to continue to verify, and correct as needed, all implemented sub-models.  Consultant will work through the sub-models by comparing high level results to existing MTC TM1 calibration/validation summaries and fixing any issues.  Consultant will also re-factor/organize the file/folder setup in order to improve the separation of concerns as budget permits and as the PMC desires.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
-
-**Deliverable(s):** *(Due XXXX weeks from NTP)* 
- - Full Scale Example Model Run (All Zones, Skims, and Households) of All Implemented Sub-Models 
- - Informal Comparisons of Model Results to Expected Results
- - Updated Source Code, Configuration Files, Documentation, and Tests
-
-**Comments**
- - xxxx
-
-[top](#table-of-contents)
-
-### Task 6: Multiple Zone Systems
-The goal of this task is to integrate support for multiple zone systems network level-of-service into the ActivitySim framework. Under a separate contract, support for multiple zone systems was prototyped using the SANDAG ABM model inputs. This task will involve completing the prototype implementation of the current Activitysim model system for the SANDAG region, and then using this to complete the implementation of the multiple zone system functionality.  Alternatively, MTC Travel Model 2 information, which is also available for multiple zone systems could be use to implement Activitysim.  It would then be necessary to revise all ActivitySim core components and example sub-models to make use of the multiple zone systems network level-of-service information, including the simplified transit virtual path building implemented in the prototype. The complete example will be branched and updated, tested, and documented since the results may be significantly different from the validated results in Task 2.
 
 **Deliverable(s):** *(Due 52 weeks from NTP)*
   - Integration of Support for Multiple Zone Systems into ActivitySim
@@ -102,3 +91,28 @@ The goal of this task is to integrate support for multiple zone systems network 
 
 [top](#table-of-contents)
 
+### Task 5: Implementation Support for Two Regions
+The goal of this task is to setup two regions as test examples in order to begin the transition from the existing models to ActivitySim-based models.  Consultant will assist the agency partners in preparing all the input data and revising sub-model expression files as required.  The level of implementation at this point assumes the existing sub-models will be used, but key structural components such as available modes will be revised.  Consultant will also re-factor/organize the file/folder setup as needed in order to improve the separation of concerns as budget permits and as the PMC desires.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
+
+**Deliverable(s):** *(Due XXXX weeks from NTP)* 
+ - Full Scale Example Model Run (All Zones, Skims, and Households) of All Implemented Sub-Models for the Two Additional Regions
+ - Informal Comparisons of Model Results to Expected Results
+ - Updated Source Code, Configuration Files, Documentation, and Tests
+
+**Comments**
+ - xxxx
+
+[top](#table-of-contents)
+
+### Task 6: Verification and Remaining Fixes
+The goal of this task is to continue to verify, and correct as needed, all implemented sub-models.  Consultant will work through the sub-models by comparing high level results to existing MTC TM1 calibration/validation summaries and fixing any issues.  Consultant will also re-factor/organize the file/folder setup in order to improve the separation of concerns as budget permits and as the PMC desires.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
+
+**Deliverable(s):** *(Due XXXX weeks from NTP)* 
+ - Full Scale Example Model Run (All Zones, Skims, and Households) of All Implemented Sub-Models 
+ - Informal Comparisons of Model Results to Expected Results
+ - Updated Source Code, Configuration Files, Documentation, and Tests
+
+**Comments**
+ - xxxx
+
+[top](#table-of-contents)
