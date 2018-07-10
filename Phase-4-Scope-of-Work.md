@@ -42,7 +42,7 @@ We will begin by prototyping multi-processing for one sub-model, benchmarking th
   - Updated Documentation and Tests
 
 **Comments**
- - *** 
+ - ****
 
 [top](#table-of-contents)
 
