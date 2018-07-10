@@ -84,9 +84,7 @@ The goal of this task is to integrate support for two zone system network level-
   - Updated Documentation and Tests
 
 **Comments**
- - (Wu) Is this based on MTC Model 1?  If so, how does it work, considering MTC Model 1 doesn't have micro zones?
- - (Ben) We will convert, as best we can, the existing TM1 skims to microzone, TAZ, and TAP level skims for testing the updates.  We will not create any new Cube network procedures since this is beyond the scope of this effort.  
- - (Joe) This task as previously written didn't seem to make sense to me.  Rather than spending a bunch of time trying to generate a fake multi-zone dataset we’ll never use again, I think we should only do this extend / build upon the prototyping work on SANDAG data, or implement using MTC TM2 data (which I think uses multiple zones).
+ - ***
 
 [top](#table-of-contents)
 
