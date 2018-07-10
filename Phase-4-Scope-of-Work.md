@@ -33,17 +33,16 @@ In addition to iterating through the chunks, ActivitySim will concurrently opera
   - Start concurrent model runs for each of the household process groups
   - Merge the results at the end into one data pipeline
 
-We will then prototype multi-threading/processing for one sub-model,  selected based on benchmarking of individual sub-model runtimes, and share our findings with the AMPO partners. Upon selection of an approach, we will revise the example to use the new framework, and the updated software will be described in the online documentation.
+We will begin by prototyping multi-processing for one sub-model, benchmarking the sub-model runtimes against the full run, and discussing our findings with the AMPO partners.  We will then revise the full example to use the new framework, and the updated software will be described in the online documentation.
 
 **Deliverable(s):** *(Due 12 weeks from NTP)*
   - Prototype Multi-Process Sub-Model
-  - Integration of Multi-Threading/Processing into the entire ActivitySim example
+  - Integration of Multi-Processing into the entire ActivitySim example
   - Updated Example
   - Updated Documentation and Tests
 
 **Comments**
- - (Wu) Is this only a prototype or the whole system will be multi-threaded after the partners approve the prototype?
- - (Ben) Yes, this will be the whole system
+ - *** 
 
 [top](#table-of-contents)
 
@@ -65,7 +64,7 @@ The ActivitySim Shadow Pricing module will provide the user with the optional ab
 [top](#table-of-contents)
 
 ### Task 4: Two Zone Systems
-The goal of this task is to integrate support for two zone system network level-of-service (see table below) into the ActivitySim framework. Under a separate contract, support for three zone system was prototyped using the SANDAG ABM model inputs. This task will involve completing the prototype implementation of the current Activitysim model system for the SANDAG region, and then using this to complete the implementation of the multiple zone system functionality.  Alternatively, MTC Travel Model 2 information, which is also available for multiple zone systems could be use to implement Activitysim.  It would then be necessary to revise all ActivitySim core components and example sub-models to make use of the multiple zone systems network level-of-service information, including the simplified transit virtual path building implemented in the prototype. The complete example will be branched and updated, tested, and documented since the results may be significantly different from the validated results in Task 2.
+The goal of this task is to integrate support for two zone system network level-of-service (see table below) into the ActivitySim framework. Under a separate contract, support for three zone system was prototyped using the SANDAG ABM model inputs. This task will involve completing the prototype implementation of the current Activitysim model system for a two zone model region (PSRC or SFCTA), and then using this to complete the implementation of two zone system functionality.  Support for three zone systems (which adds transit stop-to-stop skims) will be done in a later phase of work, and will likely include a task for transit virtual path building as implemented in the prototype.  The complete new example model will be tested and documented.
 
 ## Zone Systems in Use
 | Region | TAZs  (1)    | TAZs + MAZs/parcels (2) | TAZs + MAZs/parcels + transit stops (3) | Notes                        |
@@ -80,8 +79,8 @@ The goal of this task is to integrate support for two zone system network level-
 
 
 **Deliverable(s):** *(Due 52 weeks from NTP)*
-  - Integration of Support for Multiple Zone Systems into ActivitySim
-  - Updated Example
+  - Integration of Support for Two Zone System Models into ActivitySim
+  - Additional Example
   - Updated Documentation and Tests
 
 **Comments**
