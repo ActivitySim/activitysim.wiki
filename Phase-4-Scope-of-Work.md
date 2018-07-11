@@ -20,7 +20,7 @@ Phase IV will be performed during FY1819, ending in June 2019, and will focus on
 - QA/QC of Select Deliverables
 
 **Comments**
- - ****
+ - xxxx
 
 [top](#table-of-contents)
 
@@ -42,7 +42,7 @@ We will begin by prototyping multi-processing for one sub-model, benchmarking th
   - Updated Documentation and Tests
 
 **Comments**
- - ****
+ - xxxx
 
 [top](#table-of-contents)
 
@@ -84,7 +84,7 @@ The goal of this task is to integrate support for two zone system network level-
   - Updated Documentation and Tests
 
 **Comments**
- - ***
+ - xxxx
 
 [top](#table-of-contents)
 
