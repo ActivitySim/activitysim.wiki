@@ -7,8 +7,8 @@
   - plan to release by end of week
 
 ## Phase 4 scope of work
-  - updated [SOW](Phase-4-Scope-of-Work/_edit) based on ITM discussion
+  - updated [scope of work](Phase-4-Scope-of-Work) based on ITM discussion
   - are we on track for a September 1 NTP?
-  - which two models should we add as examples for this SOW?
+  - which two models should we add as examples for this scope of work?
     - (PSRC or SFCTA) for testing the two zone system support
     - ARC since similar to MTC TM1
