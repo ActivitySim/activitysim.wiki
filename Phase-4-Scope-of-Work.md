@@ -5,7 +5,7 @@ Phase IV will be performed during FY1819, ending in June 2019, and will focus on
 [Task 1: Project Management](#task-1-project-management)  
 [Task 2: Multi-Processing](#task-2-multi-processing)  
 [Task 3: Shadow Pricing](#task-3-shadow-pricing)  
-[Task 4: Two Zones Systems](#task-4-two-zone-systems)  
+[Task 4: Two Zone Systems](#task-4-two-zone-systems)  
 [Task 5: Implementation Support for Two Regions](#task-5-implementation-support-for-two-regions)  
 [Task 6: Verification and Remaining Fixes](#task-6-verification-and-remaining-fixes)  
 
