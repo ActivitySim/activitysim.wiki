@@ -11,4 +11,4 @@
   - are we on track for a September 1 NTP?
   - which two models should we add as examples for this SOW?
     - (PSRC or SFCTA) for testing the two zone system support
-    - ARC since similar to MTC TM1 and needs to show results
+    - ARC since similar to MTC TM1
