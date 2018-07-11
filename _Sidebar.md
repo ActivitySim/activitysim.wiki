@@ -41,6 +41,11 @@
 
 ### Phase 5
 - 2019
+- [[Draft Scope of Work | Phase 5 Scope of Work]]
+
+### Phase 6
+- 2020
+- [[Draft Scope of Work | Phase 6 Scope of Work]]
 
 ### Governance
 - [[Governance]]
