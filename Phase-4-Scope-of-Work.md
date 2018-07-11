@@ -66,7 +66,6 @@ The ActivitySim Shadow Pricing module will provide the user with the optional ab
 ### Task 4: Two Zone Systems
 The goal of this task is to integrate support for two zone system network level-of-service (see table below) into the ActivitySim framework. Under a separate contract, support for three zone system was prototyped using the SANDAG ABM model inputs. This task will involve completing the prototype implementation of the current Activitysim model system for a two zone model region (PSRC or SFCTA), and then using this to complete the implementation of two zone system functionality.  Support for three zone systems (which adds transit stop-to-stop skims) will be done in a later phase of work, and will likely include a task for transit virtual path building as implemented in the prototype.  The complete new example model will be tested and documented.
 
-## Zone Systems in Use
 | Region | TAZs  (1)    | TAZs + MAZs/parcels (2) | TAZs + MAZs/parcels + transit stops (3) | Notes                        |
 |--------|-----------|---------------------|-------------------------------------|------------------------------|
 | PSRC   |           | X                   |                                     | Transit IVT, etc from TAZ-to-TAZ skims.  Transit access/egress times looked up by sub-mode in the buffered MAZ/parcel file and represent time to nearest stop.            |
