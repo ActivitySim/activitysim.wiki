@@ -20,7 +20,7 @@ Phase IV will be performed during FY1819, ending in June 2019, and will focus on
 - QA/QC of Select Deliverables
 
 **Comments**
- - xxxx
+ - ****
 
 [top](#table-of-contents)
 
@@ -47,13 +47,13 @@ We will begin by prototyping multi-processing for one sub-model, benchmarking th
 [top](#table-of-contents)
 
 ### Task 3: Shadow Pricing
-The goal of this task is to develop a shadow pricing module for the mandatory destination choice models.  Shadow pricing is an iterative mechanism that works to match estimated workers and students in each zone to input employment and enrollment totals.  The calculated shadow prices are part of the destination choice model utilities and also output to a file so they can seed subsequent model runs in order to reduce run time.  Shadow pricing in MTC travel model one is done by destination choice size variable segment (work low income, work medium income, work high income, work very high income, university, school grade, school high), zone, and walk transit sub-zone market (no walk %, short walk %, long walk %). 
+The goal of this task is to develop a shadow pricing module for the work and school destination choice models.  Shadow pricing is an iterative mechanism that works to match estimated workers and students in each zone to input employment and enrollment totals.  The calculated shadow prices are part of the destination choice model utilities and also output to a file so they can seed subsequent model runs in order to reduce run time.  Shadow pricing in MTC travel model one is done by destination choice size variable segment (work low income, work medium income, work high income, work very high income, university, school grade, school high), zone, and walk transit sub-zone market (no walk %, short walk %, long walk %). 
 
-The ActivitySim Shadow Pricing module will provide the user with the optional ability to flexibly define a set of destination choice size terms by zone, segmented by purpose (eg. work by industry sector, school by school type), worker or student attributes (eg. income, age), and/or other geographies (school district boundaries). It will not include walk transit sub-zone markets since these are currently not in ActivitySim. The procedure will be implemented after multi-threading/processing is added to ActivitySim since shadow pricing requires summing data across threads/processes (assuming threads/processes process batches of households for example). Due to the iterative nature of the shadow pricing calculation, it will be implemented efficiently as possible. The module will include the ability to save results for input to subsequent model runs. The module will also include the ability to set iteration and convergence parameters, such as to iteratively update shadow prices up to a fixed number of times, or until a minimum threshold of destinations zones demonstrate a minimum performance criteria (eg. 95% of zones with more than 100 jobs are within +/- 5% relative to usual workplace destination choices).  We will revise the existing ActivitySim mandatory destination choice sub-models to use the new shadow pricing code. The new procedures will be described in the online documentation.
+The ActivitySim Shadow Pricing module will provide the user with the optional ability to flexibly define a set of destination choice size terms by zone, segmented by purpose (eg. work by industry sector, school by school type), worker or student attributes (eg. income, age), and/or other geographies (school district boundaries). It will not include walk transit sub-zone markets since these are currently not in ActivitySim. The procedure will be implemented after multi-processing is added since shadow pricing requires summing data across processes (assuming processes process batches of households for example). Due to the iterative nature of the shadow pricing calculation, it will be implemented efficiently as possible. The module will include the ability to save results for input to subsequent model runs. The module will also include the ability to set iteration and convergence parameters, such as to iteratively update shadow prices up to a fixed number of times, or until a minimum threshold of destinations zones demonstrate a minimum performance criteria (eg. 95% of zones with more than 100 jobs are within +/- 5% relative to usual workplace destination choices).  We will revise the existing ActivitySim work and school destination choice sub-models to use the new shadow pricing code. The new procedures will be described in the online documentation.
    
 **Deliverable(s):** *(Due 16 weeks from NTP)*
 - Shadow Pricing Calculation Procedure and Interface
-- Updated Mandatory Destination Choice Sub-Models to Use Shadow Pricing Module
+- Updated Work and School Destination Choice Sub-Models to Support Shadow Pricing
 - Updated Documentation and Tests
 
 **Comments**
@@ -89,10 +89,10 @@ The goal of this task is to integrate support for two zone system network level-
 [top](#table-of-contents)
 
 ### Task 5: Implementation Support for Two Regions
-The goal of this task is to setup two regions as test examples in order to begin the transition from the existing models to ActivitySim-based models.  Consultant will assist the agency partners in preparing all the input data and revising sub-model expression files as required.  The level of implementation at this point assumes the existing sub-models will be used, but key structural components such as available modes will be revised.  Consultant will also re-factor/organize the file/folder setup as needed in order to improve the separation of concerns as budget permits and as the PMC desires.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
+The goal of this task is to setup two regions as test examples in order to begin the transition from the existing models to ActivitySim-based models.  Consultant will assist the agency partners in preparing all the input data and revising sub-model expression files as required.  The level of implementation at this point assumes the existing TM1 implemented sub-models will be used, but key structural components such as available modes will be revised.  Consultant will also re-factor the code as needed in order to improve the flexibility for implementation in new regions as budget permits and as the PMC desires.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
 
 **Deliverable(s):** *(Due XXXX weeks from NTP)* 
- - Full Scale Example Model Run (All Zones, Skims, and Households) of All Implemented Sub-Models for the Two Additional Regions
+ - Full Scale Example Model Run of All Implemented Sub-Models for the Two Additional Regions
  - Informal Comparisons of Model Results to Expected Results
  - Updated Source Code, Configuration Files, Documentation, and Tests
 
