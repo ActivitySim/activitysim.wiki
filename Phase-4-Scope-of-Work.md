@@ -34,7 +34,7 @@ In addition to iterating through the chunks, ActivitySim will concurrently opera
   - Merge the results into one data pipeline at two spots in the model run - at the end of work and school location choice and at the end of the overall model
   - Restart process after work and school location choice since [shadow pricing](#task-3-shadow-pricing) requires data across households
 
-We will begin by prototyping multi-processing for one sub-model, benchmarking the sub-model runtimes against the full run, and discussing our findings with the AMPO partners.  We will then revise the full example to use the new framework, and the updated software will be described in the online documentation.
+We will begin by prototyping multi-processing for one sub-model, benchmarking the sub-model runtimes against the existing run, and discussing our findings with the AMPO partners.  We will then revise the full example to use the new framework, and the updated software will be described in the online documentation.
 
 **Deliverable(s):** *(Due 12 weeks from NTP)*
   - Prototype Multi-Process Sub-Model
