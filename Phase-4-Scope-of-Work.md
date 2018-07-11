@@ -51,7 +51,7 @@ The goal of this task is to develop a shadow pricing module for the work and sch
 
 The ActivitySim Shadow Pricing module will provide the user with the optional ability to flexibly define a set of destination choice size terms by zone, segmented by purpose (eg. work by industry sector, school by school type), worker or student attributes (eg. income, age), and/or other geographies (school district boundaries). It will not include walk transit sub-zone markets since these are currently not in ActivitySim. The procedure will be implemented after multi-processing is added since shadow pricing requires summing data across processes (assuming processes process batches of households for example). Due to the iterative nature of the shadow pricing calculation, it will be implemented efficiently as possible. The module will include the ability to save results for input to subsequent model runs. The module will also include the ability to set iteration and convergence parameters, such as to iteratively update shadow prices up to a fixed number of times, or until a minimum threshold of destinations zones demonstrate a minimum performance criteria (eg. 95% of zones with more than 100 jobs are within +/- 5% relative to usual workplace destination choices).  We will revise the existing ActivitySim work and school destination choice sub-models to use the new shadow pricing code. The new procedures will be described in the online documentation.
    
-**Deliverable(s):** *(Due 16 weeks from NTP)*
+**Deliverable(s):** *(Due 20 weeks from NTP)*
 - Shadow Pricing Calculation Procedure and Interface
 - Updated Work and School Destination Choice Sub-Models to Support Shadow Pricing
 - Updated Documentation and Tests
@@ -77,7 +77,7 @@ The goal of this task is to integrate support for two zone system network level-
 | ARC    |    X      |                     |                                     |             |
 
 
-**Deliverable(s):** *(Due 52 weeks from NTP)*
+**Deliverable(s):** *(Due 28 weeks from NTP)*
   - Integration of Support for Two Zone System Models into ActivitySim
   - Additional Example
   - Updated Documentation and Tests
@@ -90,7 +90,7 @@ The goal of this task is to integrate support for two zone system network level-
 ### Task 5: Implementation Support for Two Regions
 The goal of this task is to setup two regions as test examples in order to begin the transition from the existing models to ActivitySim-based models.  Consultant will assist the agency partners in preparing all the input data and revising sub-model expression files as required.  The level of implementation at this point assumes the existing TM1 implemented sub-models will be used, but key structural components such as available modes will be revised.  Consultant will also re-factor the code as needed in order to improve the flexibility for implementation in new regions as budget permits and as the PMC desires.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
 
-**Deliverable(s):** *(Due XXXX weeks from NTP)* 
+**Deliverable(s):** *(Due 28 weeks from NTP)* 
  - Full Scale Example Model Run of All Implemented Sub-Models for the Two Additional Regions
  - Informal Comparisons of Model Results to Expected Results
  - Updated Source Code, Configuration Files, Documentation, and Tests
@@ -103,7 +103,7 @@ The goal of this task is to setup two regions as test examples in order to begin
 ### Task 6: Verification and Remaining Fixes
 The goal of this task is to continue to verify, and correct as needed, all implemented sub-models.  Consultant will work through the sub-models by comparing high level results to existing MTC TM1 calibration/validation summaries and fixing any issues.  Consultant will also re-factor/organize the file/folder setup in order to improve the separation of concerns as budget permits and as the PMC desires.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
 
-**Deliverable(s):** *(Due XXXX weeks from NTP)* 
+**Deliverable(s):** *(Due 36 weeks from NTP)* 
  - Full Scale Example Model Run (All Zones, Skims, and Households) of All Implemented Sub-Models 
  - Informal Comparisons of Model Results to Expected Results
  - Updated Source Code, Configuration Files, Documentation, and Tests
