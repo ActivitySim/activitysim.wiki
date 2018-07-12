@@ -1,6 +1,7 @@
-## Trip mode
+## Trip mode choice
   - coding and testing complete
   - currently fixing a few remaining expression issues in trip mode choice for the full scale model run
+  - overall model runtimes at around 17 hours single threaded
 
 ## Documentation / release
   - in the process of updating the documentation 
