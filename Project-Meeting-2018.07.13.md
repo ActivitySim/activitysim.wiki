@@ -1,6 +1,6 @@
 ## Trip mode
   - coding and testing complete
-  - currently fixing an expression issue for trip mode choice for atwork subtours for the full scale model run
+  - currently fixing a few remaining expression issues in trip mode choice for the full scale model run
 
 ## Documentation / release
   - in the process of updating the documentation 
