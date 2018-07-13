@@ -9,7 +9,7 @@
 
 ## Phase 4 scope of work
   - updated [scope of work](Phase-4-Scope-of-Work) based on ITM discussion
-  - we are still hopefully on track for a September 1 NTP
+  - we are still on track for a September 1 NTP
   - group decided to go with ARC and SANDAG as the two additional regions for this scope of work, why?
     - ARC is similar to MTC TM1 so effort is easiest
     - SANDAG has time to support effort, we can use the multiple zone pilot project data, and we're going to use it to test two zone system support  
