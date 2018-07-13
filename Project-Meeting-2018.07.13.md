@@ -13,5 +13,5 @@
   - group decided to go with ARC and SANDAG as the two additional regions for this scope of work, why?
     - ARC is similar to MTC TM1 so effort is easiest
     - SANDAG has time to support effort, we can use the multiple zone pilot project data, and we're going to use it to test two zone system support  
-    - we'll need to figure out how to go from SANDAG's three zone systems to something a bit simpler and based on the two-zone approach.  We'll probably add to the maz input data, a best stop area by transit (line-haul mode | skim set) and use that for building transit paths.
+    - we'll need to figure out how to go from SANDAG's three zone systems to something a bit simpler and based on the two-zone approach.  We'll probably add to the maz input data, a best stop area by transit (line-haul mode | skim set) and use that for calculating transit path level-of-service.
   - @Ben to revise scope of work 
