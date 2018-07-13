@@ -65,7 +65,13 @@ The ActivitySim Shadow Pricing module will provide the user with the optional ab
 [top](#table-of-contents)
 
 ### Task 4: Two Zone Systems
-The goal of this task is to integrate support for two zone system network level-of-service (see table below) into the ActivitySim framework. Under a separate contract, support for three zone system was prototyped using the SANDAG ABM model inputs. This task will involve completing the prototype implementation of the current Activitysim model system for the two zone model region (PSRC or SFCTA) as decided upon under [task 5](#task-5-implementation-support-for-two-regions).  Support for three zone systems (which adds transit stop-to-stop skims) will be done in a later phase of work, and will likely include a task for transit virtual path building as implemented in the prototype.  The complete new example model will be tested and documented.
+The goal of this task is to integrate support for two zone system network level-of-service (see table below) into the ActivitySim framework. Under a separate contract, support for three zone system was prototyped using the SANDAG ABM model inputs. This task will involve integrating the prototype multiple zone system implementation into a new official ActivitySim example model for SANDAG (see [Task 5](Phase-4-Scope-of-Work#task-5-implementation-support-for-two-regions)). 
+
+In two zone system models, i.e. PSRC and SFCTA via DaySim, trips are modeled from maz/parcel to maz/parcel, but network level-of-service varies by mode:
+  - auto - taz-to-taz skims
+  - walk/bike/near auto - maz-to-maz for nearby zone pairs using an allstreets network
+  - transit - taz-to-taz skims except for access/egress time, which comes from the maz/parcel file, which includes access distance by transit line-haul for each maz
+In three zone system models, i.e. SANDAG and MTC TM2, transit stop-to-stop skims + a set of nearby stops for each maz are used to do [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a model run to build maz to maz impedance through the best transit access and egress stops.  See [Task 5](Phase-4-Scope-of-Work#task-5-implementation-support-for-two-regions) for how SANDAG's data will be slightly revised for the two zone system approach. In order to use SANDAG's three zone system data as input for the two zone approach,  .  Full support for three zone systems (which adds transit virtual path building) will be done in a later phase of work.  The complete new example model will be tested and documented.
 
 | Region | TAZs  (1)    | TAZs + MAZs/parcels (2) | TAZs + MAZs/parcels + transit stops (3) | Notes                        |
 |--------|-----------|---------------------|-------------------------------------|------------------------------|
