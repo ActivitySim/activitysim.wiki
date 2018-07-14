@@ -71,6 +71,7 @@ In two zone system models, i.e. PSRC and SFCTA via DaySim, trips are modeled fro
   - auto - taz-to-taz skims
   - walk/bike/near auto - maz-to-maz for nearby zone pairs using an allstreets network
   - transit - taz-to-taz skims except for access/egress time, which comes from the maz/parcel file, which includes access distance by transit line-haul for each maz
+
 In three zone system models, i.e. SANDAG and MTC TM2, transit stop-to-stop skims + a set of nearby stops for each maz are used to do [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a model run to build maz to maz impedance through the best transit access and egress stops.  See [Task 5](Phase-4-Scope-of-Work#task-5-implementation-support-for-two-regions) for how SANDAG's data will be slightly revised for the two zone system approach. In order to use SANDAG's three zone system data as input for the two zone approach,  .  Full support for three zone systems (which adds transit virtual path building) will be done in a later phase of work.  The complete new example model will be tested and documented.
 
 | Region | TAZs  (1)    | TAZs + MAZs/parcels (2) | TAZs + MAZs/parcels + transit stops (3) | Notes                        |
