@@ -1,7 +1,10 @@
 ## Trip mode choice
   - coding complete, see pull request [#243](https://github.com/ActivitySim/activitysim/pull/243)
   - currently fixing a few remaining expression issues in trip mode choice for the full scale run using our great tracing and debugging data pipelining tools 
-  - overall model runtimes at around XXX hours single threaded
+  - complete start to finish full scale example:
+    - runs in 19.5 hours single threaded
+    - produces a 40 GB pipeline
+    - produces 680 trace CSV files
 
 ## Documentation / release
   - in the process of updating the documentation 
