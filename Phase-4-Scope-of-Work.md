@@ -70,7 +70,7 @@ Under a separate contract, support for three zone system was prototyped using th
 
 **Deliverable(s):** *(Due 28 weeks from NTP)*
   - Integration of Support for Two Zone System Models into ActivitySim
-  - Additional Example
+  - Additional Full Scale Example
   - Updated Documentation and Tests
 
 [top](#table-of-contents)
