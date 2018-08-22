@@ -65,7 +65,7 @@ The ActivitySim Shadow Pricing module will provide the user with the optional ab
 [top](#table-of-contents)
 
 ### Task 4: Two Zone Systems
-The goal of this task is to integrate support for two zone system network level-of-service (see (partner zone system)[#partner-zone-systems]) into the ActivitySim framework.  In two zone system models, i.e. the DaySim-based PSRC and SFCTA models, trips are modeled from maz/parcel to maz/parcel, but network level-of-service varies by mode:
+The goal of this task is to integrate support for two zone system network level-of-service (see [partner zone systems](#partner-zone-systems)) into the ActivitySim framework.  In two zone system models, i.e. the DaySim-based PSRC and SFCTA models, trips are modeled from maz/parcel to maz/parcel, but network level-of-service varies by mode:
   - auto - taz-to-taz skims
   - walk/bike/near auto - maz-to-maz for nearby zone pairs using path costs from an allstreets network
   - transit - taz-to-taz skims except for access/egress time, which comes from the maz/parcel file, which includes access distance by transit line-haul for each maz
