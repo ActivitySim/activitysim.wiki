@@ -65,24 +65,13 @@ The ActivitySim Shadow Pricing module will provide the user with the optional ab
 [top](#table-of-contents)
 
 ### Task 4: Two Zone Systems
-The goal of this task is to integrate support for two zone system network level-of-service (see table below) into the ActivitySim framework.  In two zone system models, i.e. the DaySim-based PSRC and SFCTA models, trips are modeled from maz/parcel to maz/parcel, but network level-of-service varies by mode:
+The goal of this task is to integrate support for two zone system network level-of-service (see (partner zone system)[#partner-zone-systems]) into the ActivitySim framework.  In two zone system models, i.e. the DaySim-based PSRC and SFCTA models, trips are modeled from maz/parcel to maz/parcel, but network level-of-service varies by mode:
   - auto - taz-to-taz skims
   - walk/bike/near auto - maz-to-maz for nearby zone pairs using path costs from an allstreets network
   - transit - taz-to-taz skims except for access/egress time, which comes from the maz/parcel file, which includes access distance by transit line-haul for each maz
 In three zone system models, i.e. SANDAG and MTC TM2, transit stop-to-stop skims + a set of nearby stops for each maz are used to do [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a model run to build maz to maz impedance through the best transit access and egress stops.
 
 Under a separate contract, support for three zone system was prototyped using the SANDAG ABM model inputs. This task will involve integrating the prototype three zone system implementation into a new two zone system ActivitySim example model for SANDAG (see [Task 5](Phase-4-Scope-of-Work#task-5-implementation-support-for-two-regions)).  See [Task 5](Phase-4-Scope-of-Work#task-5-implementation-support-for-two-regions) for how SANDAG's data will be slightly revised for the two zone system approach.  Full support for three zone systems (which adds transit virtual path building) will be done in a later phase of work.  The complete new example model will be tested and documented.
-
-| Region | TAZs  (1)    | TAZs + MAZs/parcels (2) | TAZs + MAZs/parcels + transit stops (3) | Notes                        |
-|--------|-----------|---------------------|-------------------------------------|------------------------------|
-| PSRC   |           | X                   |                                     | Transit IVT, etc from TAZ-to-TAZ skims.  Transit access/egress times looked up by sub-mode in the buffered MAZ/parcel file and represent time to nearest stop.            |
-| SFCTA  |           | X                   |                                     | Transit IVT, etc from TAZ-to-TAZ skims.  Transit access/egress times looked up by sub-mode in the buffered MAZ/parcel file and represent time to nearest stop.           |
-| MTC TM1|    X      |                     |                                     |             |
-| MTC TM2|           |                     |  X                                  | Does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a model run to build MAZ to MAZ impedance through the best transit access and egress stops          |
-| SANDAG |           |                     |  X                                  | Does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a model run to build MAZ to MAZ impedance through the best transit access and egress stops           |
-| SEMCOG |    ?      |        ?             |            ?                         | Trip-based model uses TAZs          |
-| ARC    |    X      |                     |                                     |             |
-
 
 **Deliverable(s):** *(Due 28 weeks from NTP)*
   - Integration of Support for Two Zone System Models into ActivitySim
@@ -119,5 +108,18 @@ The goal of this task is to continue to verify, and correct as needed, all imple
 
 **Comments**
  - xxxx
+
+[top](#table-of-contents)
+
+### Partner Zone Systems
+| Region | TAZs  (1)    | TAZs + MAZs/parcels (2) | TAZs + MAZs/parcels + transit stops (3) | Notes                        |
+|--------|-----------|---------------------|-------------------------------------|------------------------------|
+| PSRC   |           | X                   |                                     | Transit IVT, etc from TAZ-to-TAZ skims.  Transit access/egress times looked up by sub-mode in the buffered MAZ/parcel file and represent time to nearest stop.            |
+| SFCTA  |           | X                   |                                     | Transit IVT, etc from TAZ-to-TAZ skims.  Transit access/egress times looked up by sub-mode in the buffered MAZ/parcel file and represent time to nearest stop.           |
+| MTC TM1|    X      |                     |                                     |             |
+| MTC TM2|           |                     |  X                                  | Does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a model run to build MAZ to MAZ impedance through the best transit access and egress stops          |
+| SANDAG |           |                     |  X                                  | Does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a model run to build MAZ to MAZ impedance through the best transit access and egress stops           |
+| SEMCOG |    ?      |        ?             |            ?                         | Trip-based model uses TAZs          |
+| ARC    |    X      |                     |                                     |             |
 
 [top](#table-of-contents)
