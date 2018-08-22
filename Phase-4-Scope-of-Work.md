@@ -19,9 +19,6 @@ Phase IV will be performed during FY1819, ending in June 2019, and will focus on
 - Client Coordination
 - QA/QC of Select Deliverables
 
-**Comments**
- - xxxx
-
 [top](#table-of-contents)
 
 ### Task 2: Multi-Processing
@@ -41,9 +38,6 @@ We will begin by prototyping multi-processing for one sub-model, benchmarking th
   - Integration of Multi-Processing into the entire ActivitySim example
   - Updated Example
   - Updated Documentation and Tests
-
-**Comments**
- - xxxx
 
 [top](#table-of-contents)
 
@@ -79,9 +73,6 @@ Under a separate contract, support for three zone system was prototyped using th
   - Additional Example
   - Updated Documentation and Tests
 
-**Comments**
- - xxxx
-
 [top](#table-of-contents)
 
 ### Task 5: Implementation Support for Two Regions
@@ -94,9 +85,6 @@ For SANDAG, Consultant will assist SANDAG with developing procedures to code bes
  - Informal Comparisons of Model Results to Expected Results
  - Updated Source Code, Configuration Files, Documentation, and Tests
 
-**Comments**
- - xxxx
-
 [top](#table-of-contents)
 
 ### Task 6: Verification and Remaining Fixes
@@ -106,9 +94,6 @@ The goal of this task is to continue to verify, and correct as needed, all imple
  - Full Scale Example Model Run (All Zones, Skims, and Households) of All Implemented Sub-Models 
  - Informal Comparisons of Model Results to Expected Results
  - Updated Source Code, Configuration Files, Documentation, and Tests
-
-**Comments**
- - xxxx
 
 [top](#table-of-contents)
 
