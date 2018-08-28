@@ -1,13 +1,13 @@
 ### Overview
-Phase IV will be performed during FY1819, ending in June 2019, and will focus on multi-processing, shadow pricing, integration of two zone system support, support for initial implementation in two regions, and verification of model results and remaining fixes.
+Phase IV will be performed during FY1819, ending in June 2019, and will focus on multi-processing, shadow pricing, verification of model results and release of the initial version, support for two zone systems, and implementation support in two additional regions.
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
 [Task 2: Multi-Processing](#task-2-multi-processing)  
 [Task 3: Shadow Pricing](#task-3-shadow-pricing)  
-[Task 4: Two Zone Systems](#task-4-two-zone-systems)  
-[Task 5: Implementation Support for Two Regions](#task-5-implementation-support-for-two-regions)  
-[Task 6: Verification and Remaining Fixes](#task-6-verification-and-remaining-fixes)  
+[Task 4: Verification and Release](#task-4-verification-and-release)  
+[Task 5: Support for Two Zone Systems](#task-5-support-for-two-zone-systems)  
+[Task 6: Implementation Support for Two Regions](#task-6-implementation-support-for-two-regions)  
 
 ### Task 1: Project Management
   The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, and coordination with the AMPO agency partners.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.  UrbanLabs will twice review project progress and QA/QC select project deliverables, as identified by the AMPO partners.
@@ -59,7 +59,17 @@ The ActivitySim Shadow Pricing module will provide the user with the optional ab
 
 [top](#table-of-contents)
 
-### Task 4: Two Zone Systems
+### Task 4: Verification and Release
+The goal of this task is to continue to verify, and correct as needed, all implemented sub-models.  Consultant will work through the sub-models by comparing high level results to existing MTC TM1 calibration/validation summaries and fixing any issues.  Consultant will also re-factor/organize the file/folder setup in order to improve the separation of concerns as budget permits and as the PMC desires.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
+
+**Deliverable(s):** *(Due 36 weeks from NTP)* 
+ - Full Scale Example Model Run (All Zones, Skims, and Households) of All Implemented Sub-Models 
+ - Informal Comparisons of Model Results to Expected Results
+ - Updated Source Code, Configuration Files, Documentation, and Tests
+
+[top](#table-of-contents)
+
+### Task 5: Support for Two Zone Systems
 The goal of this task is to integrate support for two zone system network level-of-service (see [partner zone systems](#partner-zone-systems)) into the ActivitySim framework.  In two zone system models, i.e. the DaySim-based PSRC and SFCTA models, trips are modeled from maz/parcel to maz/parcel, but network level-of-service varies by mode:
   - auto - taz-to-taz skims
   - walk/bike/near auto - maz-to-maz for nearby zone pairs using path costs from an allstreets network
@@ -76,7 +86,7 @@ Under a separate contract, support for three zone system was prototyped using th
 
 [top](#table-of-contents)
 
-### Task 5: Implementation Support for Two Regions
+### Task 6: Implementation Support for Two Regions
 The goal of this task is to initially setup two additional regions (ARC and SANDAG) as full-scale test examples in order to begin the transition from the existing models to ActivitySim-based models.  Consultant will assist the agency partners in preparing the input data and revising sub-model expression files as required.  The level of implementation at this point assumes the new regional models will use all the existing TM1 implemented sub-models, but key structural components such as modes and times-of-day will be localized.  Consultant will also re-factor the code in order to improve the flexibility for implementation in new regions as budget permits and as the PMC desires.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
 
 For SANDAG, Consultant will assist SANDAG with developing procedures to code best transit stop by maz for each transit (line haul mode | skim set) in order to use the two zone system approach implemented in [Task 4](Phase-4-Scope-of-Work#task-4-two-zone-systems) .  The planned approach is to add to the input maz input table, a best access and egress stop by transit path type and use that for calculating transit path level-of-service. DaySim's maz input file (as used by PSRC and SFCTA) has attributes for distance to nearest transit stop by path type (line-haul mode), but the new ActivitySim file for the SANDAG example will have a stop ID, and the distances will be looked up from additional input files + used to query the stop-to-stop transit skims.  See the SANDAG [Multiple Zone Systems Design](Multiple-Zone-Systems-Design) for more info.
@@ -88,15 +98,7 @@ For SANDAG, Consultant will assist SANDAG with developing procedures to code bes
 
 [top](#table-of-contents)
 
-### Task 6: Verification and Remaining Fixes
-The goal of this task is to continue to verify, and correct as needed, all implemented sub-models.  Consultant will work through the sub-models by comparing high level results to existing MTC TM1 calibration/validation summaries and fixing any issues.  Consultant will also re-factor/organize the file/folder setup in order to improve the separation of concerns as budget permits and as the PMC desires.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
 
-**Deliverable(s):** *(Due 36 weeks from NTP)* 
- - Full Scale Example Model Run (All Zones, Skims, and Households) of All Implemented Sub-Models 
- - Informal Comparisons of Model Results to Expected Results
- - Updated Source Code, Configuration Files, Documentation, and Tests
-
-[top](#table-of-contents)
 
 ### Partner Zone Systems
 | Region | TAZs  (1)    | TAZs + MAZs/parcels (2) | TAZs + MAZs/parcels + transit stops (3) | Notes                        |
