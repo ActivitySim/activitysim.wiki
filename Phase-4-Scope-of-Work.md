@@ -96,7 +96,7 @@ The goal of this task is to initially setup two additional regions (ARC and SAND
 For SANDAG, Consultant will assist SANDAG with developing procedures to code best transit stop by maz for each transit (line haul mode | skim set) in order to use the two zone system approach implemented in [Task 4](Phase-4-Scope-of-Work#task-4-two-zone-systems).  The planned approach is to add a best access/egress stop by transit path type to the input maz table, which will then be used for calculating transit path level-of-service. DaySim's maz input file (as used by PSRC and SFCTA) has attributes for distance to the nearest transit stop by path type (line-haul mode), but the new ActivitySim file for the SANDAG example will have a stop ID, and the distances will be looked up from additional input files + used to query the stop-to-stop transit skims.  See the SANDAG [Multiple Zone Systems Design](Multiple-Zone-Systems-Design) for more info.
 
 **Deliverable(s):** *(Due 10 months from NTP)* 
- - Full Scale Example Model Run for the Two Additional Regions
+ - Assistance with Preparing Full Scale Example Model Runs for the Two Additional Regions
  - Informal Comparisons of Model Results to Expected Results
  - Updated Source Code, Configuration Files, Documentation, and Tests
 
