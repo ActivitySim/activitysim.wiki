@@ -12,7 +12,7 @@ Phase IV will be performed during FY1819, ending in June 2019, and will focus on
 ### Task 1: Project Management
   The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, and coordination with the AMPO agency partners.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.  UrbanLabs will twice review project progress and QA/QC select project deliverables, as identified by the AMPO partners.
   
-**Deliverable(s):** *(Due 52 weeks from NTP)*
+**Deliverable(s):** *(Due 10 months from NTP)*
 - Management of Bi-Weekly Meetings
 - Pre- and Post-Meeting Notes
 - Invoicing and Progress Reports
@@ -34,7 +34,7 @@ In addition to iterating through the chunks, ActivitySim will concurrently opera
 
 We will begin by prototyping multi-processing for one sub-model, benchmarking the sub-model runtimes against the existing run, and discussing our findings with the AMPO partners.  We will then revise the full example to use the new framework, and the updated software will be described in the online documentation.
 
-**Deliverable(s):** *(Due 12 weeks from NTP)*
+**Deliverable(s):** *(Due 2 months from NTP)*
   - Prototype Multi-Process Sub-Model
   - Integration of Multi-Processing into the entire ActivitySim example
   - Updated Example
@@ -47,7 +47,7 @@ The goal of this task is to develop a shadow pricing module for the work and sch
 
 The ActivitySim Shadow Pricing module will provide the user with the optional ability to flexibly define a set of destination choice size terms by zone, segmented by purpose (eg. work by industry sector, school by school type), worker or student attributes (eg. income, age), and/or other geographies (school district boundaries). It will not include walk transit sub-zone markets since these are currently not in ActivitySim. The procedure will be implemented after multi-processing is added since shadow pricing requires summing data across processes (assuming processes process batches of households for example). Due to the iterative nature of the shadow pricing calculation, it will be implemented efficiently as possible. The module will include the ability to save results for input to subsequent model runs. The module will also include the ability to set iteration and convergence parameters, such as to iteratively update shadow prices up to a fixed number of times, or until a minimum threshold of destinations zones demonstrate a minimum performance criteria (eg. 95% of zones with more than 100 jobs are within +/- 5% relative to usual workplace destination choices).  We will revise the existing ActivitySim work and school destination choice sub-models to use the new shadow pricing code. The new procedures will be described in the online documentation.
    
-**Deliverable(s):** *(Due 20 weeks from NTP)*
+**Deliverable(s):** *(Due 3 months from NTP)*
 - Shadow Pricing Calculation Procedure and Interface
 - Updated Work and School Destination Choice Sub-Models to Support Shadow Pricing
 - Updated Documentation and Tests
@@ -60,44 +60,47 @@ The ActivitySim Shadow Pricing module will provide the user with the optional ab
 [top](#table-of-contents)
 
 ### Task 4: Verification and Release
-The goal of this task is to continue to verify, and correct as needed, all implemented sub-models.  Consultant will work through the sub-models by comparing high level results to existing MTC TM1 calibration/validation summaries and fixing any issues.  Consultant will also re-factor/organize the file/folder setup in order to improve the separation of concerns as budget permits and as the PMC desires.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
+The goal of this task is to continue to verify, and correct as needed, all implemented sub-models.  Consultant will work through the sub-models by comparing high level results to existing MTC TM1 calibration/validation summaries and will address significant issues in consultation with the PMC.  Consultant will update the source code, documentation, and tests as a result of any revisions.
 
-**Deliverable(s):** *(Due 36 weeks from NTP)* 
+**Deliverable(s):** *(Due 4 months from NTP)* 
  - Full Scale Example Model Run (All Zones, Skims, and Households) of All Implemented Sub-Models 
- - Informal Comparisons of Model Results to Expected Results
+ - Tabular Comparisons of Model Results to Expected Results
  - Updated Source Code, Configuration Files, Documentation, and Tests
+ - Tagged Initial Release
 
 [top](#table-of-contents)
 
 ### Task 5: Support for Two Zone Systems
-The goal of this task is to integrate support for two zone system network level-of-service (see [partner zone systems](#partner-zone-systems)) into the ActivitySim framework.  In two zone system models, i.e. the DaySim-based PSRC and SFCTA models, trips are modeled from maz/parcel to maz/parcel, but network level-of-service varies by mode:
+The goal of this task is to integrate comprehensive support for two zone system network level-of-service (see [partner zone systems](#partner-zone-systems)) into the ActivitySim framework.  In two zone system models, for example the PSRC and SFCTA models, trips are modeled from maz/parcel-to-maz/parcel and the network level-of-service zone system varies by mode:
   - auto - taz-to-taz skims
   - walk/bike/near auto - maz-to-maz for nearby zone pairs using path costs from an allstreets network
   - transit - taz-to-taz skims except for access/egress time, which comes from the maz/parcel file, which includes access distance by transit line-haul for each maz
 
-In three zone system models, i.e. SANDAG and MTC TM2, transit stop-to-stop skims + a set of nearby stops for each maz are used to do [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a model run to build maz to maz impedance through the best transit access and egress stops.
+In three zone system models, for example the SANDAG and MTC TM2 models, transit stop-to-stop skims + a set of nearby stops for each maz are used to do [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a demand model run in order to build maz-to-maz transit impedance through the best access and egress stops. 
+ Under a separate contract, support for three zone systems (minus transit virtual path building) was prototyped using the SANDAG ABM model inputs. 
 
-Under a separate contract, support for three zone system was prototyped using the SANDAG ABM model inputs. This task will involve integrating the prototype three zone system implementation into a new two zone system ActivitySim example model for SANDAG.  See [Task 5](Phase-4-Scope-of-Work#task-5-implementation-support-for-two-regions) for how SANDAG's data will be slightly revised for the two zone system approach.  Full support for three zone systems (which adds transit virtual path building) will be done in a later phase of work.  The complete new example model will be tested and documented.
+The scope of this task is to integrate the prototyped three zone system implementation into a new one-or-two zone system example model for SANDAG.  This will include switching from the one-zone skims classes to the multi-zone NetworkLOS classes, updating logging, updating tracing, updating all expression files with spatial data, including logsums, updating tests, updating expected test results, and updating the documentation.  
 
-**Deliverable(s):** *(Due 28 weeks from NTP)*
-  - Integration of Support for Two Zone System Models into ActivitySim
+See [Task 5](Phase-4-Scope-of-Work#task-5-implementation-support-for-two-regions) for how the SANDAG data will be slightly revised for the two zone system approach.  Full support for three zone systems (which adds transit virtual path building) may be done in a later phase of work.  The complete new example model will be tested and documented.
+
+**Deliverable(s):** *(Due 6 months from NTP)*
+  - Integration of Support for One or Two Zone System Models
   - Additional Full Scale Example
   - Updated Documentation and Tests
 
 [top](#table-of-contents)
 
 ### Task 6: Implementation Support for Two Regions
-The goal of this task is to initially setup two additional regions (ARC and SANDAG) as full-scale test examples in order to begin the transition from the existing models to ActivitySim-based models.  Consultant will assist the agency partners in preparing the input data and revising sub-model expression files as required.  The level of implementation at this point assumes the new regional models will use all the existing TM1 implemented sub-models, but key structural components such as modes and times-of-day will be localized.  Consultant will also re-factor the code in order to improve the flexibility for implementation in new regions as budget permits and as the PMC desires.  Consultant will update the source code, documentation, and tests as a result of any revisions to the framework.
+The goal of this task is to initially setup two additional regions (ARC and SANDAG) as full-scale test examples in order to begin the transition from the existing models to ActivitySim-based models.  Consultant will assist the agency partners in preparing the input data and revising sub-model expression files as required.  The level of implementation at this point assumes the new regional models will use all the existing TM1 implemented sub-models, but key structural components such as modes and times-of-day will be localized.  Consultant will also re-factor the code in order to improve the flexibility for implementation in new regions as budget permits and as the PMC desires.  Consultant will update the source code, documentation, and tests as a result of any revisions.
 
-For SANDAG, Consultant will assist SANDAG with developing procedures to code best transit stop by maz for each transit (line haul mode | skim set) in order to use the two zone system approach implemented in [Task 4](Phase-4-Scope-of-Work#task-4-two-zone-systems) .  The planned approach is to add to the input maz input table, a best access and egress stop by transit path type and use that for calculating transit path level-of-service. DaySim's maz input file (as used by PSRC and SFCTA) has attributes for distance to nearest transit stop by path type (line-haul mode), but the new ActivitySim file for the SANDAG example will have a stop ID, and the distances will be looked up from additional input files + used to query the stop-to-stop transit skims.  See the SANDAG [Multiple Zone Systems Design](Multiple-Zone-Systems-Design) for more info.
+For SANDAG, Consultant will assist SANDAG with developing procedures to code best transit stop by maz for each transit (line haul mode | skim set) in order to use the two zone system approach implemented in [Task 4](Phase-4-Scope-of-Work#task-4-two-zone-systems).  The planned approach is to add a best access/egress stop by transit path type to the input maz table, which will then be used for calculating transit path level-of-service. DaySim's maz input file (as used by PSRC and SFCTA) has attributes for distance to the nearest transit stop by path type (line-haul mode), but the new ActivitySim file for the SANDAG example will have a stop ID, and the distances will be looked up from additional input files + used to query the stop-to-stop transit skims.  See the SANDAG [Multiple Zone Systems Design](Multiple-Zone-Systems-Design) for more info.
 
-**Deliverable(s):** *(Due 28 weeks from NTP)* 
- - Full Scale Example Model Run of All Implemented Sub-Models for the Two Additional Regions
+**Deliverable(s):** *(Due 10 months from NTP)* 
+ - Full Scale Example Model Run for the Two Additional Regions
  - Informal Comparisons of Model Results to Expected Results
  - Updated Source Code, Configuration Files, Documentation, and Tests
 
 [top](#table-of-contents)
-
 
 
 ### Partner Zone Systems
