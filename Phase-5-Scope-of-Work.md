@@ -1,5 +1,5 @@
 ### Overview
-Phase V will be performed during FY1920, ending in June 2020, and will focus on integration of three zone system support (TAZ, MAZ/parcels, transit stops), transit virtual path building, parking models, support for initial implementation in two regions, and verification of model results and remaining fixes.
+Phase V will be performed during FY1920, ending in June 2020, and is likely to focus on integration of three zone system support (TAZ, MAZ/parcels, transit stops), transit virtual path building, parking models, support for initial implementation in two regions, and verification of model results and remaining fixes.
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
