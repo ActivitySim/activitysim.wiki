@@ -6,9 +6,9 @@ Phase IV will be performed during FY1819, ending in June 2019, and will focus on
 [Task 2: Multi-Processing](#task-2-multi-processing)  
 [Task 3: Shadow Pricing](#task-3-shadow-pricing)  
 [Task 4: Verification and Release](#task-4-verification-and-release)  
-[Task 5: Implementation Support for SANDAG](#task-5-implementation-support-for-SANDAG)  
+[Task 5: Implementation Support for SANDAG](#task-5-implementation-support-for-sandag)  
 [Task 6: Support for Two Zone Systems](#task-6-support-for-two-zone-systems)  
-[Task 7: Implementation Support for ARC](#task-7-implementation-support-for-ARC)  
+[Task 7: Implementation Support for ARC](#task-7-implementation-support-for-arc)  
 
 ### Task 1: Project Management
   The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, and coordination with the AMPO agency partners.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.  UrbanLabs will twice review project progress and QA/QC select project deliverables, as identified by the AMPO partners.
