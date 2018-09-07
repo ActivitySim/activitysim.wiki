@@ -74,7 +74,7 @@ The goal of this task is to create a new test setup of the ActivitySim models th
  - Assistance with Preparing Full Scale Example Model Run for ARC
  - Informal Comparisons of Model Results to Expected Results
  - Additional Test Setup
- - List of potential areas of improvement for easier implementation in additional regions
+ - List of potential improvementa for easier implementation in additional regions
 
 [top](#table-of-contents)
 
@@ -107,7 +107,7 @@ Consultant will also assist SANDAG with developing procedures to code transit ac
  - Assistance with Preparing Full Scale Example Model Run for SANDAG
  - Informal Comparisons of Model Results to Expected Results
  - Additional Test Setup
- - List of potential areas of improvement for easier implementation in additional regions
+ - List of potential improvements for easier implementation in additional regions
 
 [top](#table-of-contents)
 
