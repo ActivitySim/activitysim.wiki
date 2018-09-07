@@ -72,7 +72,7 @@ The goal of this task is to create a new test setup of the ActivitySim models th
 Consultant will also assist SANDAG with developing procedures to code transit access/egress distance by MAZ for each transit line-haul mode or skim set.  DaySim's MAZ input file, as used by PSRC and SFCTA, has attributes for distance to the nearest transit stop by path type (line-haul mode).  For the SANDAG example, a best stop for each MAZ will be identified and then the distance will be looked up from the transit access/egress distance file.  Each MAZ will also be attributed with the best stop by path type in order to lookup the line-haul skim data such as in-vehicle time from the stop-to-stop skims.  See the SANDAG [Multiple Zone Systems Design](Multiple-Zone-Systems-Design) for more info.
 
 **Deliverable(s):** *(Due 6 months from NTP)* 
- - Assistance with Preparing Full Scale Example Model Runs for SANDAG
+ - Assistance with Preparing Full Scale Example Model Run for SANDAG
  - Informal Comparisons of Model Results to Expected Results
  - Additional Test Setup
 
@@ -100,7 +100,7 @@ The scope of this task is to integrate the prototyped three zone system implemen
 The goal of this task is to create a new test setup of the ActivitySim models that works with ARC model inputs.  Consultant will assist ARC in preparing the input data and revising sub-model expression files.  The level of implementation at this point assumes the setup will use all the existing TM1 implemented sub-models, and key structural components such as land use data, modes and skims, and times-of-day will be localized as budget permits.
 
 **Deliverable(s):** *(Due 10 months from NTP)* 
- - Assistance with Preparing Full Scale Example Model Runs for ARC
+ - Assistance with Preparing Full Scale Example Model Run for ARC
  - Informal Comparisons of Model Results to Expected Results
  - Additional Test Setup
 
