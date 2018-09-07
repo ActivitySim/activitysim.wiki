@@ -7,8 +7,9 @@ Phase IV will be performed during FY1819, ending in June 2019, and will focus on
 [Task 3: Shadow Pricing](#task-3-shadow-pricing)  
 [Task 4: Verification and Release](#task-4-verification-and-release)  
 [Task 5: Implementation Support for ARC](#task-5-implementation-support-for-arc)  
-[Task 6: Implementation Support for SANDAG](#task-6-implementation-support-for-sandag)  
-[Task 7: Support for Two Zone Systems](#task-7-support-for-two-zone-systems)  
+[Task 6: Support for Two Zone Systems](#task-6-support-for-two-zone-systems)  
+[Task 7: Implementation Support for SANDAG](#task-7-implementation-support-for-sandag)  
+
 
 ### Task 1: Project Management
   The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, and coordination with the AMPO agency partners.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.  UrbanLabs will twice review project progress and QA/QC select project deliverables, as identified by the AMPO partners.
@@ -76,19 +77,7 @@ The goal of this task is to create a new test setup of the ActivitySim models th
 
 [top](#table-of-contents)
 
-### Task 6: Implementation Support for SANDAG
-The goal of this task is to create a new test setup of the ActivitySim models that works with SANDAG model inputs in order to test the two zone system approach implemented in [Task 7](Phase-4-Scope-of-Work#task-7-support-for-two-zone-systems).  Consultant will assist SANDAG in preparing the input data and revising sub-model expression files.  The setup will use all the existing TM1 implemented sub-models, with the addition of the Task 4 work, and key structural components such as land use data, modes and skims, and times-of-day will be localized as budget permits.  
-
-Consultant will also assist SANDAG with developing procedures to code transit access/egress distance by MAZ for each transit line-haul mode or skim set.  DaySim's MAZ input file, as used by PSRC and SFCTA, has attributes for distance to the nearest transit stop by path type (line-haul mode).  For the SANDAG example, a best stop for each MAZ will be identified and then the distance will be looked up from the transit access/egress distance file.  Each MAZ will also be attributed with the best stop by path type in order to lookup the line-haul skim data such as in-vehicle time from the stop-to-stop skims.  See the SANDAG [Multiple Zone Systems Design](Multiple-Zone-Systems-Design) for more info.
-
-**Deliverable(s):** *(Due 8 months from NTP)* 
- - Assistance with Preparing Full Scale Example Model Run for SANDAG
- - Informal Comparisons of Model Results to Expected Results
- - Additional Test Setup
-
-[top](#table-of-contents)
-
-### Task 7: Support for Two Zone Systems
+### Task 6: Support for Two Zone Systems
 The goal of this task is to integrate comprehensive support for two zone system network level-of-service (see [partner zone systems](#partner-zone-systems)) into the ActivitySim framework.  In two zone system models, for example the PSRC and SFCTA models, trips are modeled from MAZ/parcel-to-MAZ/parcel and the network level-of-service zone system varies by mode:
   - Auto - TAZ-to-TAZ skims
   - Walk/bike/near auto - MAZ-to-MAZ for nearby zone pairs using path costs from an allstreets network
@@ -97,12 +86,24 @@ The goal of this task is to integrate comprehensive support for two zone system 
 In three zone system models, for example the SANDAG and MTC TM2 models, transit stop-to-stop skims + a set of nearby stops for each MAZ are used to do [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a demand model run in order to build MAZ-to-MAZ transit impedance through the best access and egress stops. 
  Under a separate contract, support for three zone systems (minus transit virtual path building) was prototyped using the SANDAG ABM model inputs. 
 
-The scope of this task is to integrate the prototyped three zone system implementation into a new two zone system example model for SANDAG.  This will include switching from the one-zone skims classes to the multi-zone NetworkLOS classes, updating logging, updating tracing, updating all expression files with spatial data, including logsums, updating tests, updating expected test results, and updating the documentation.  The model system will operate at the "zone" level, which could be either MAZs or TAZs, and it will be possible to index into skims using the zone IDs or other zone attributes (such as TAZ if zones are MAZs).  See [Task 6](Phase-4-Scope-of-Work#task-6-implementation-support-for-sandag) for how the SANDAG data will be slightly revised for the two zone system approach.  Full support for three zone systems (which adds transit virtual path building) may be done in a later phase of work.  The complete new example model will be tested and documented.
+The scope of this task is to integrate the prototyped three zone system implementation into a new two zone system example model for SANDAG.  This will include switching from the one-zone skims classes to the multi-zone NetworkLOS classes, updating logging, updating tracing, updating all expression files with spatial data, including logsums, updating tests, updating expected test results, and updating the documentation.  The model system will operate at the "zone" level, which could be either MAZs or TAZs, and it will be possible to index into skims using the zone IDs or other zone attributes (such as TAZ if zones are MAZs).  See [Task 7](Phase-4-Scope-of-Work#task-7-implementation-support-for-sandag) for how the SANDAG data will be slightly revised for the two zone system approach.  Full support for three zone systems (which adds transit virtual path building) may be done in a later phase of work.  The complete new example model will be tested and documented.
 
-**Deliverable(s):** *(Due 10 months from NTP)*
+**Deliverable(s):** *(Due 8 months from NTP)*
   - Integration of Support for both One and Two Zone System Models
   - Additional Full Scale Example
   - Updated Documentation and Tests
+
+[top](#table-of-contents)
+
+### Task 7: Implementation Support for SANDAG
+The goal of this task is to create a new test setup of the ActivitySim models that works with SANDAG model inputs in order to test the two zone system approach implemented in [Task 6](Phase-4-Scope-of-Work#task-6-support-for-two-zone-systems).  Consultant will assist SANDAG in preparing the input data and revising sub-model expression files.  The setup will use all the existing TM1 implemented sub-models, with the addition of the Task 4 work, and key structural components such as land use data, modes and skims, and times-of-day will be localized as budget permits.  
+
+Consultant will also assist SANDAG with developing procedures to code transit access/egress distance by MAZ for each transit line-haul mode or skim set.  DaySim's MAZ input file, as used by PSRC and SFCTA, has attributes for distance to the nearest transit stop by path type (line-haul mode).  For the SANDAG example, a best stop for each MAZ will be identified and then the distance will be looked up from the transit access/egress distance file.  Each MAZ will also be attributed with the best stop by path type in order to lookup the line-haul skim data such as in-vehicle time from the stop-to-stop skims.  See the SANDAG [Multiple Zone Systems Design](Multiple-Zone-Systems-Design) for more info.
+
+**Deliverable(s):** *(Due 10 months from NTP)* 
+ - Assistance with Preparing Full Scale Example Model Run for SANDAG
+ - Informal Comparisons of Model Results to Expected Results
+ - Additional Test Setup
 
 [top](#table-of-contents)
 
