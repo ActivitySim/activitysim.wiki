@@ -74,6 +74,7 @@ The goal of this task is to create a new test setup of the ActivitySim models th
  - Assistance with Preparing Full Scale Example Model Run for ARC
  - Informal Comparisons of Model Results to Expected Results
  - Additional Test Setup
+ - List of potential areas of improvement for easier implementation in additional regions
 
 [top](#table-of-contents)
 
@@ -86,7 +87,9 @@ The goal of this task is to integrate comprehensive support for two zone system 
 In three zone system models, for example the SANDAG and MTC TM2 models, transit stop-to-stop skims + a set of nearby stops for each MAZ are used to do [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a demand model run in order to build MAZ-to-MAZ transit impedance through the best access and egress stops. 
  Under a separate contract, support for three zone systems (minus transit virtual path building) was prototyped using the SANDAG ABM model inputs. 
 
-The scope of this task is to integrate the prototyped three zone system implementation into a new two zone system example model for SANDAG.  This will include switching from the one-zone skims classes to the multi-zone NetworkLOS classes, updating logging, updating tracing, updating all expression files with spatial data, including logsums, updating tests, updating expected test results, and updating the documentation.  The model system will operate at the "zone" level, which could be either MAZs or TAZs, and it will be possible to index into skims using the zone IDs or other zone attributes (such as TAZ if zones are MAZs).  See [Task 7](Phase-4-Scope-of-Work#task-7-implementation-support-for-sandag) for how the SANDAG data will be slightly revised for the two zone system approach.  Full support for three zone systems (which adds transit virtual path building) may be done in a later phase of work.  The complete new example model will be tested and documented.
+The scope of this task is to integrate the prototyped three zone system implementation into a new two zone system example model for the MTC TM1 example.  This will include switching from the one-zone skims classes to the multi-zone NetworkLOS classes, updating logging, updating tracing, updating all expression files with spatial data, including logsums, updating tests, updating expected test results, and updating the documentation.  Full support for three zone systems (which adds transit virtual path building) may be done in a later phase of work.
+
+The model system will operate at the "zone" level, which could be either MAZs or TAZs, and it will be possible to index into skims using the zone IDs or other zone attributes (such as TAZ if zones are MAZs for example).  For testing, the MTC TM1 TAZ data will be copied to MAZs as if there is a one-to-one correspondence.  In order to better test the relationships between the different data structures, a couple of MAZs will be re-assigned to different TAZs.  The complete new example model will be tested and documented.
 
 **Deliverable(s):** *(Due 8 months from NTP)*
   - Integration of Support for both One and Two Zone System Models
@@ -104,6 +107,7 @@ Consultant will also assist SANDAG with developing procedures to code transit ac
  - Assistance with Preparing Full Scale Example Model Run for SANDAG
  - Informal Comparisons of Model Results to Expected Results
  - Additional Test Setup
+ - List of potential areas of improvement for easier implementation in additional regions
 
 [top](#table-of-contents)
 
