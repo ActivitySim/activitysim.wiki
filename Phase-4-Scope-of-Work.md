@@ -67,7 +67,7 @@ The goal of this task is to continue to verify, and correct as needed, all imple
 [top](#table-of-contents)
 
 ### Task 5: Implementation Support for SANDAG
-The goal of this task is to create a new test setup of the ActivitySim models that work with SANDAG model inputs in order to test the two zone system approach implemented in [Task 4](Phase-4-Scope-of-Work#task-6-two-zone-systems).  Consultant will assist SANDAG in preparing the input data and revising sub-model expression files.  The setup will use all the existing TM1 implemented sub-models, with the addition of the Task 4 work, and key structural components such as land use data, modes and skims, and times-of-day will be localized as budget permits.  
+The goal of this task is to create a new test setup of the ActivitySim models that works with SANDAG model inputs in order to test the two zone system approach implemented in [Task 4](Phase-4-Scope-of-Work#task-6-two-zone-systems).  Consultant will assist SANDAG in preparing the input data and revising sub-model expression files.  The setup will use all the existing TM1 implemented sub-models, with the addition of the Task 4 work, and key structural components such as land use data, modes and skims, and times-of-day will be localized as budget permits.  
 
 Consultant will also assist SANDAG with developing procedures to code transit access/egress distance by MAZ for each transit line-haul mode or skim set.  DaySim's MAZ input file, as used by PSRC and SFCTA, has attributes for distance to the nearest transit stop by path type (line-haul mode).  For the SANDAG example, a best stop for each MAZ will be identified and then the distance will be looked up from the transit access/egress distance file.  Each MAZ will also be attributed with the best stop by path type in order to lookup the line-haul skim data such as in-vehicle time from the stop-to-stop skims.  See the SANDAG [Multiple Zone Systems Design](Multiple-Zone-Systems-Design) for more info.
 
@@ -97,7 +97,7 @@ The scope of this task is to integrate the prototyped three zone system implemen
 [top](#table-of-contents)
 
 ### Task 7: Implementation Support for ARC
-The goal of this task is to create a new test setup of the ActivitySim models that work with ARC model inputs.  Consultant will assist ARC in preparing the input data and revising sub-model expression files.  The level of implementation at this point assumes the setup will use all the existing TM1 implemented sub-models, and key structural components such as land use data, modes and skims, and times-of-day will be localized as budget permits.
+The goal of this task is to create a new test setup of the ActivitySim models that works with ARC model inputs.  Consultant will assist ARC in preparing the input data and revising sub-model expression files.  The level of implementation at this point assumes the setup will use all the existing TM1 implemented sub-models, and key structural components such as land use data, modes and skims, and times-of-day will be localized as budget permits.
 
 **Deliverable(s):** *(Due 10 months from NTP)* 
  - Assistance with Preparing Full Scale Example Model Runs for ARC
