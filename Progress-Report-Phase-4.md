@@ -31,7 +31,7 @@ This page maintains the level of completion for each MTC TM1 sub-model in the ex
 | AtWork Subtour Location Sample                | Tour      | x           |                                                                                                                                                       |
 | AtWork Subtour Location                       | Tour      | x           |                                                                                                                                               |
 | AtWork Subtour Mode                           | Tour      | x           |               |
-| AtWork Subtour Departure Time And Duration    | Tour      |             |  Missing skims and most expressions, including time windowing       |                            
+| AtWork Subtour Departure Time And Duration    | Tour      |             |  Missing logsums       |                            
 | Stop Frequency                                | Tour      | x           |                                                                                                                                                                 |
 | Trip Purpose                                  | Trip      | x           |                                     |
 | Trip Location Sample                          | Trip      | x           |                                                                                                                                                                   |
