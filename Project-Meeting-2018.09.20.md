@@ -1,5 +1,5 @@
 ## Getting started on Phase 4
-  - NTP issued so getting started on [task 2 - Multi-Processing](Phase-4-Scope-of-Work#task-2-multi-processing)
+  - NTP issued so getting started on [Task 2 - Multi-Processing](Phase-4-Scope-of-Work#task-2-multi-processing)
   - Multi-processing research going well and approach appears promising
   - @Ben/Jeff to draft approach - [[Multi-Processing]]
 
