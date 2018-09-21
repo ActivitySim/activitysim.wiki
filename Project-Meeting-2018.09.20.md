@@ -10,11 +10,11 @@
 
 ## TRB Planning Applications Abstract
 
-Abstract Title: ActivitySim 1.0 Tutorial: An Open-Source Activity-Based Travel Demand Model System
+### Abstract Title: ActivitySim 1.0 Tutorial: An Open-Source Activity-Based Travel Demand Model System
 
-Topic: Travel Demand Modeling Validation, Application, and Analysis
+**Topic: Travel Demand Modeling Validation, Application, and Analysis**
 
-Description of Session
+**Description of Session**
 
 The proposed tutorial will provide an introduction to ActivitySim 1.0, the first release of an advanced, open-source, activity-based travel behavior modeling software based on best software development practices, and available for distribution at no charge to public agencies, and to the public at large. 
 
@@ -22,7 +22,7 @@ The ActivitySim project is led by a consortium of Metropolitan Planning Organiza
 
 Participants will be introduced to the overall ActivitySim 1.0 model components, inputs, outputs, and sensitivities.  Participants will review data requirements, including network performance data, and will run sensitivity tests on an example data set.  By the end of the tutorial, participants will understand ActivitySim capabilities and requirements for local implementation.  
 
-List of Proposed Participants
+**List of Proposed Participants**
 
 Joe Castiglione, San Francisco County Transportation Authority
 Ben Stabler, Resource Systems Group
@@ -34,6 +34,6 @@ Lisa Zorn, Metropolitan Transportation Commission
 Stefan Coe, Puget Sound Regional Council
 Jilan Chen, South Eastern Michigan Council of Governments
 
-Target Audience
+**Target Audience**
 
 Anyone who uses travel demand forecast models.
