@@ -24,7 +24,7 @@ Participants will be introduced to the overall ActivitySim 1.0 model components,
 
 **List of Proposed Participants**
 
-Joe Castiglione, San Francisco County Transportation Authority
+Joe Castiglione, San Francisco County Transportation Authority``
 Ben Stabler, Resource Systems Group
 Bill Keyrouze, Association of Metropolitan Planning Organizations`
 Jeff Doyle, Resource Systems Group
