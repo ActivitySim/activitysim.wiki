@@ -3,12 +3,11 @@
   - Multi-processing research going well and approach appears promising
   - @Ben/Jeff to draft approach - [[Multi-Processing]]
 
-## Other
-  - TRB Planning Applications abstracts?
-  - TMIP peer review?
-  - TRB get together?
-
-## TRB Planning Applications Abstract
+## Outreach
+  - TRB Planning Applications abstracts below
+  - No more TMIP peer reviews, but FHWA will look into ideas for an ActivitySim peer exchange
+  - We will plan on annual TRB meeting at AMPO's office
+  - AMPO technical conference in early May in Minneapolis may be a good venue for some additional outreach 
 
 ### ActivitySim 1.0 Tutorial: An Open-Source Activity-Based Travel Demand Model System
 
