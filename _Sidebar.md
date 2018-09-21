@@ -9,38 +9,37 @@
 
 ### Phase 2
 - [[Scope of Work | Phase 2 Scope of Work]]
-- [[Progress Report Phase 2]]
 - [[Meeting Notes]]
+- [[Progress Report Phase 2]]
 
 ### Phase 3
 - [[Scope of Work | Phase 3 Scope of Work]]
-- [[Progress Report Phase 3]]
+- [[Meeting Notes]]
 - [[Data Pipelining & Random Number Sequencing Design | Data-Pipelining-and-Random-Number-Sequencing-Design]]
 - [[Max Random Numbers|Max-Random-Numbers]]
 - [[Adding Logsums|Adding-Logsums]]
 - [[At-Work Models|At-Work-Subtour-Models]]
-- [[Meeting Notes]]
+- [[Progress Report Phase 3]]
 
 ### Multiple Zone Systems
 - [[Scope of Work | Multiple Zone Systems Scope of Work]]
-- [[Design | Multiple Zone Systems Design]]
 - [[Meeting Notes]]
+- [[Design | Multiple Zone Systems Design]]
 - [[Multiple Zone Systems Tests]]
 - [[Revised Tests Results|Revised-Multiple-Zone-Systems-Tests]]
 
 ### Phase 3 Amendment 
 - [[Amendment Scope of Work | Phase 3 Amendment Scope of Work]]
-- [[Progress Report Phase 3]]
+- [[Meeting Notes]]
 - [[Joint Travel Design | Joint-Travel-Design]]
 - [[Stop Models Design | Stop-Models-Design]]
-- [[Meeting Notes]]
+- [[Progress Report Phase 3]]
 
 ### Phase 4
-- Fall 2018
 - [[Scope of Work | Phase 4 Scope of Work]]
+- [[Meeting Notes]]
 - [[Multi-Processing]]
 - [[Progress Report Phase 4]]
-
 
 ### Phase 5
 - Summer 2019
