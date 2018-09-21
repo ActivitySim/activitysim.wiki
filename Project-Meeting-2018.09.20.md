@@ -5,6 +5,7 @@
 
 ## Outreach
   - TRB Planning Applications abstracts below
+  - RSG submitted an abstract on parallelization as well 
   - No more TMIP peer reviews, but FHWA will look into ideas for an ActivitySim peer exchange
   - We will plan on an annual TRB meeting at AMPO's office
   - AMPO technical conference in early May in Minneapolis may be a good venue for some additional outreach 
