@@ -11,7 +11,7 @@
 ## TRB Planning Applications Abstract
 
 ### Abstract Title: 
-ActivitySim 1.0 Tutorial: An Open-Source Activity-Based Travel Demand Model System
+### ActivitySim 1.0 Tutorial: An Open-Source Activity-Based Travel Demand Model System
 
 **Topic: Travel Demand Modeling Validation, Application, and Analysis**
 
