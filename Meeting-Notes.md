@@ -1,4 +1,5 @@
 ### Meeting Notes
+- [[September 20, 2018|Project Meeting 2018.09.20]]
 - [[July 13, 2018|Project Meeting 2018.07.13]]
 - [[June 21, 2018|Project Meeting 2018.06.21]]
 - [[June 8, 2018|Project Meeting 2018.06.08]]
