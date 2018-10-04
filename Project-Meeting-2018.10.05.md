@@ -1,5 +1,5 @@
 ## Multiprocessing
-  - Plan to discuss the configuration example on the [[Multi-Processing]] design page with the group
+  - Configuration example on the [[Multi-Processing]] design page
   - Rough prototype ActivitySim multiprocessing (asim mp) is running 
     - Running on Windows as long as skims don’t exceed 2GB due to limitation of RawArray size in Python 2.7 on Windows due to sys.maxint
     - The runtime gains from single to mp are dependent on the number of HHs, chunk size, and amount of machine RAM to leave for other processes.  We will test and document a number of configuration scenarios as we work on this.
