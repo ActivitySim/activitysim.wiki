@@ -1,0 +1,22 @@
+## Multiprocessing
+  - Plan to discuss the configuration example on the [[Multi-Processing]] design page with the group
+  - Rough prototype ActivitySim multiprocessing (asim mp) is running 
+    - Running on Windows as long as skims don’t exceed 2GB due to limitation of RawArray size in Python 2.7 on Windows due to sys.maxint
+    - The runtime gains from single to mp are dependent on the number of HHs, chunk size, and amount of machine RAM to leave for other processes.  We will test and document a number of configuration scenarios as we work on this.
+    - Running the entire example dataset (797,674 persons with 190 zones) on the SD modeling server took:
+```
+windows single process:
+INFO - activitysim.core.tracing - Time to execute mp_simulation : 4383.497 seconds (73.1 minutes)
+
+windows with 3 processes:
+INFO - activitysim.core.tracing - Time to execute mp_simulation : 2693.601 seconds (44.9 minutes)
+```
+ - Migrating to Python 3?
+    - Tests show no limitation to size of RawArray in Python 3
+    - Python 2 will not be maintained past 2020 - https://pythonclock.org/
+    - Tests show that variable number of shared RawArraw objects can be passed to subprocess for implementation in 2.7.
+    - Started looking into porting to Python 3. It looks like we could have a code base that runs on both.
+    - There are 3 modules that don’t have python3 distributions: orca, omx, and zbox
+      - We should probably move orca into activitysim and strip out everything we don’t need
+      - We need to port omx
+      - zbox already works with python3 so it probably just needs a setup tweak
