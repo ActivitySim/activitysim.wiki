@@ -1,4 +1,9 @@
+
+
 ## Configuration Example
+The draft mp configuration looks something like:
+
+TODO ADD NOTES ON EACH ITEM 
 
 ```
 chunk_size: 4000000000
