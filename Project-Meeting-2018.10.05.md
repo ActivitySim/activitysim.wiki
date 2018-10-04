@@ -16,7 +16,7 @@ INFO - activitysim.core.tracing - Time to execute mp_simulation : 2693.601 sec (
     - Python 2 will not be maintained past 2020 - https://pythonclock.org/
     - Tests show that variable number of shared RawArraw objects can be passed to subprocess for implementation in 2.7.
     - Started looking into porting to Python 3. It looks like we could have a code base that runs on both.
-    - There are 3 modules that don’t have python3 distributions: orca, omx, and zbox
-      - We should probably move orca into activitysim and strip out everything we don’t need
-      - We need to port omx
-      - zbox already works with python3 so it probably just needs a setup tweak
+    - There are 3 modules that don’t have python3 distributions
+      - We should probably move **orca** into activitysim and strip out everything we don’t need
+      - We need to port **omx**
+      - **zbox** already works with python3 so it probably just needs a setup tweak
