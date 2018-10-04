@@ -6,10 +6,10 @@
     - Running the entire example dataset (797,674 persons with 190 zones) on the SD modeling server took:
 ```
 windows single process:
-INFO - activitysim.core.tracing - Time to execute mp_simulation : 4383.497 seconds (73.1 minutes)
+INFO - activitysim.core.tracing - Time to execute mp_simulation : 4383.497 seconds (73.1 min)
 
 windows with 3 processes:
-INFO - activitysim.core.tracing - Time to execute mp_simulation : 2693.601 seconds (44.9 minutes)
+INFO - activitysim.core.tracing - Time to execute mp_simulation : 2693.601 seconds (44.9 min)
 ```
  - Migrating to Python 3?
     - Tests show no limitation to size of RawArray in Python 3
