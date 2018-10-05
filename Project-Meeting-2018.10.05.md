@@ -11,7 +11,7 @@ INFO - activitysim.core.tracing - Time to execute mp_simulation : 4383.497 sec (
 windows with 3 processes:
 INFO - activitysim.core.tracing - Time to execute mp_simulation : 2693.601 sec (44.9 min)
 ```
- - Migrating to Python 3?
+ - Supporting both Python 2.7 and Python 3?
     - Tests show no limitation to size of RawArray in Python 3
     - Tests show that variable number of shared RawArraw objects can be passed to subprocess for implementation in 2.7.
     - Python 2 will not be maintained past 2020 - https://pythonclock.org
