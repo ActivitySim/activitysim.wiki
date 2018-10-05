@@ -18,7 +18,7 @@ INFO - activitysim.core.tracing - Time to execute mp_simulation : 2693.601 sec (
     - Started looking into porting to Python 3. It looks like we could have a code base that runs on both Python 2 and 3.
     - There are 3 modules that don’t have python3 distributions
       - We should probably move **orca** into activitysim and strip out everything we don’t need
-      - We need to port **omx**
+      - Someone needs to port **omx**
       - **zbox** already works with python3 so it probably just needs a setup tweak
 
 ## Outreach
