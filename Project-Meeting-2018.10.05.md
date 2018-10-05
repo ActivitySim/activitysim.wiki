@@ -22,4 +22,5 @@ INFO - activitysim.core.tracing - Time to execute mp_simulation : 2693.601 sec (
       - **zbox** already works with python3 so it probably just needs a setup tweak
 
 ## Outreach
-  -  Florida Model Task Force invite 
+  - Florida Model Task Force invite to share the ActivitySim project
+  - Guy and Ben to present hopefully
