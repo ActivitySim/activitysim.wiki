@@ -28,5 +28,5 @@ INFO - activitysim.core.tracing - Time to execute mp_simulation : 2693.601 sec (
     - We will gradually update asim to work under 2.7 and 3 by the end of this phase of work
 
 ## Outreach
-  - The Florida Model Task Force has invited us to share the ActivitySim project
+  - The Florida Model Task Force has invited us to share the ActivitySim effort
   - Guy and Ben to hopefully present
