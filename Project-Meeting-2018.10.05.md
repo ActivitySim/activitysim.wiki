@@ -12,7 +12,7 @@ INFO - activitysim.core.tracing - Time to execute mp_simulation : 4383.497 sec (
 windows with 3 processes:
 INFO - activitysim.core.tracing - Time to execute mp_simulation : 2693.601 sec (44.9 min)
 ```
- - Supporting both Python 2.7 and Python 3?
+ - Supporting both Python 2.7 and Python 3? [#206](https://github.com/ActivitySim/activitysim/issues/206)
     - Tests show no limitation to size of RawArray in Python 3
     - Tests show that variable number of shared RawArraw objects can be passed to subprocess for implementation in 2.7.
     - Python 2 will not be maintained past 2020 - https://pythonclock.org
@@ -21,6 +21,7 @@ INFO - activitysim.core.tracing - Time to execute mp_simulation : 2693.601 sec (
       - We should probably move **orca** into activitysim and strip out everything we don’t need
       - Someone needs to port **omx**
       - It appears **zbox** may already work with 3
+    - Supporting 3 includes updating print statements, imports, iterators, etc.
   - We decided to support both Python 2.7 and 3 and to roll the parts of orca we use into activitysim
     - We'll look into getting omx and zbox? updated to 3 outside of this project
     - This additional work will be done under the existing budget
