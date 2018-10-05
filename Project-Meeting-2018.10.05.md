@@ -21,7 +21,7 @@ INFO - activitysim.core.tracing - Time to execute mp_simulation : 2693.601 sec (
       - We should probably move **orca** into activitysim and strip out everything we don’t need
       - Someone needs to port **omx**
       - It appears **zbox** may already work with 3
-    - Supporting 3 includes updating print statements, imports, iterators, etc.
+    - Supporting 3 includes updating [these things](http://python-future.org/compatible_idioms.html)
   - We decided to support both Python 2.7 and 3 and to roll the parts of orca we use into activitysim
     - We'll look into getting omx and zbox? updated to 3 outside of this project
     - This additional work will be done under the existing budget
