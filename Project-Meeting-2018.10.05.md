@@ -20,3 +20,6 @@ INFO - activitysim.core.tracing - Time to execute mp_simulation : 2693.601 sec (
       - We should probably move **orca** into activitysim and strip out everything we don’t need
       - We need to port **omx**
       - **zbox** already works with python3 so it probably just needs a setup tweak
+
+## Outreach
+  -  Florida Model Task Force invite 
