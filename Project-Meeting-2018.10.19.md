@@ -1,6 +1,6 @@
 # Multi-processing
   - Multi-processing (mp) version and automated tests now running on Travis
-  - For both Python 2.7 and 3.5
+  - For both Python 2.7 and 3.5!
   - Used orca functionality now part of asim
   - One small update required to OMX in order to run on Windows, should be working by tomorrow
   - Plan to run the 100% sample again on the San Diego modeling server to confirm everything works ok
