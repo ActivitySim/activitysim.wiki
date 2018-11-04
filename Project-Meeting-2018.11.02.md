@@ -5,4 +5,4 @@
   - Adding more logging / features related to tracking memory / CPU usage
   - Plan to kickoff another full scale run on a server with lots of processors and memory next week
   - A future improvement to significantly reduce memory usage would be to replace strings with factors (codes) in order to trim memory requirements for tables
-  - Going to wrap up task next week, including code documentation
+  - Plan to wrap up task next week, including code documentation
