@@ -4,4 +4,5 @@
   - Basically can run distributed now as well
   - Working on running a few big cloud-based runs using our Azure DevOps account
   - Working toward a deployment recommendations memo based on our findings
+  - @Jeff to share some more specifics, like runtimes, on the call
   - Plan to wrap up the task by the end of next week
