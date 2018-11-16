@@ -5,7 +5,7 @@
   - Run 1/5th once with mp runs in 52 minutes, and uses 1/5th of the CPUs and 1/5th of the RAM
   - Doesn't scale since two strides at once, 72 minutes
   - But could run 5 simultaneous for a complete run in 52 minutes (but would need to write a distributed management setup) 
-  - Maybe try open blas instead of MKL, issue is probably in some low level C shared code
+  - Maybe try different low level C shared code like open blas instead of MKL
   - Working on running a few big cloud-based runs using our Azure DevOps account
   - Next try two strides at once on Linux since may behave differently
   - Best run is 130 minutes with 20 processors on Azure
