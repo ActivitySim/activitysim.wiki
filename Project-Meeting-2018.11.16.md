@@ -5,9 +5,8 @@
     - New stride run option to run partitions - for example, slice households into 5 samples and run the first
     - Run 1/5th once with mp runs in 52 minutes, and uses 1/5th of the CPUs and 1/5th of the RAM
     - Doesn't scale since two strides at once, 72 minutes
-    - But could run 5 simultaneous for a complete run in 52 minutes (but would need to write a distributed management
+    - But could run 5 simultaneous for a complete run in 52 minutes (but would need to write a distributed management setup and runner, which is not scoped currently) 
     - Good [article](http://wesmckinney.com/blog/apache-arrow-pandas-internals/) about pandas memory usage 
- setup and runner, which is not scoped currently) 
   - Next steps
     -  Maybe try different low level C shared code like open blas instead of MKL
     - numpy is doing some memory management outside of Python garbage collection which is suspicious
