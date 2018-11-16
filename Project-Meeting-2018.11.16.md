@@ -8,6 +8,8 @@
   - Maybe try different low level C shared code like open blas instead of MKL
   - Working on running a few big cloud-based runs using our Azure DevOps account
   - Next try two strides at once on Linux since may behave differently
-  - Best run is 130 minutes with 20 processors on Azure
+  - Best 100% sample run is 130 minutes with 20 processors
+  - Existing TM1 runs at MTC are ~4 to 5 hours for a 50% sample
   - Working toward a deployment recommendations memo based on our findings
   - Plan to wrap up the task by the end of next week
+  - Good [article](http://wesmckinney.com/blog/apache-arrow-pandas-internals/) about pandas memory usage 
