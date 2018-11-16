@@ -1,7 +1,7 @@
 # Multiprocessing
   - Lots of improvements for debugging/tracing/logging/etc. while we continue to optimize/understand runtime performance 
   - Can now run in separate instances (on separate machines if desired) and coalesce into one pipeline file
-  - New stride run option - slice households into 5 samples and run the first for example 
+  - New stride run option to run partitions - for example, slice households into 5 samples and run the first
   - Run 1/5th once with mp runs in 52 minutes, and uses 1/5th of the CPUs and 1/5th of the RAM
   - Doesn't scale since two strides at once, 72 minutes
   - But could run 5 simultaneous for a complete run in 52 minutes (but would need to write a distributed management setup) 
