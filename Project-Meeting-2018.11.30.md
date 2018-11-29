@@ -1,6 +1,6 @@
 ## Multi-processing 
   - Ran 100% full scale example in 59 minutes on one Azure machine with 64 processors and 432GB RAM
-  - Cost was $5! and max RAM usage was 234GB
+  - Cost was $5 and max RAM usage was 234GB
   - Coding largely complete, just inline docs and some settings clean-up required
   - Added three new example configurations, see [dev](https://github.com/ActivitySim/activitysim/tree/dev):
     - mp - multi-processing setup
