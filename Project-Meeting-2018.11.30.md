@@ -10,5 +10,5 @@
   - Need to work on user documentation next, and then do a pull request (and release)
 
 ## Shadow pricing
-  - Started reviewing existing code and draft plan
+  - Started reviewing existing code and draft plan, see [Task 3](https://github.com/ActivitySim/activitysim/wiki/Phase-4-Scope-of-Work#task-3-shadow-pricing)
   - Drafted a rough prototype this week
