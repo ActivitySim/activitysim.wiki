@@ -4,8 +4,8 @@
   - Coding largely complete, just inline docs and some settings clean-up required
   - Added three new example configurations, see [dev](https://github.com/ActivitySim/activitysim/tree/dev):
     - mp - multi-processing setup
-    - stride - run on separate machines but not really useful because incomplete 
-    - azure - Azure cloud based automatic setup and run files
+    - azure - Azure cloud based setup
+    - stride - separate machines setup (but not really ready for use since incomplete)
   - Before TRB, will run on the 128 processor 2TB RAM setup as well
   - Need to work on user documentation next, and then do a pull request (and release)
 
