@@ -6,7 +6,7 @@
     - mp - multi-processing setup
     - stride - run on separate machines but not really useful because incomplete 
     - azure - Azure cloud based automatic setup and run files
-  - Before TRB, will run on the 128 processor 
+  - Before TRB, will run on the 128 processor 2TB RAM setup
   - Need to work on user documentation next, and then do a pull request (and release)
 
 ## Shadow pricing
