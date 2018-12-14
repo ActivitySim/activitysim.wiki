@@ -3,7 +3,7 @@
   - 90 minutes for the Window 64 processor run 
   - Ran into a bug in CDAP on Windows and Linux for the 128 processor setup
   - Maybe a slicing / chunking off-by-one indexing issue? Currently debugging
-  - Should add production quality data typing to the work program in order to reduce memory needs and improve performance
+  - Should add production quality data typing to the future work program in order to reduce memory needs and improve performance
 
 # Shadow pricing
   - Now testing the shadowing pricing additions with 64 processors
