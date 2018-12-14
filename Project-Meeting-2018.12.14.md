@@ -8,7 +8,7 @@
 # Shadow pricing
   - Now testing the shadowing pricing additions with 64 processors
   - Five iterations adds ~40 minutes of runtime currently
-  - Will save the shadow prices from each iteration to the data store
+  - Saves the shadow prices from each iteration to the data store and can resume (i.e. warm start)
 
 # Planning apps papers
   - Discuss workshop 
