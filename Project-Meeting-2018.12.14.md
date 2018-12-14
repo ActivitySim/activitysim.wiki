@@ -1,5 +1,5 @@
 # Parallelization
-  - Complete optimization tweaks for Windows setup
+  - Completed optimization tweaks for Windows setup
   - 90 minutes for the Window 64 processor run 
   - Ran into a bug in CDAP on Windows and Linux for the 128 processor setup
   - Maybe a slicing / chunking off-by-one indexing issue? Currently debugging
