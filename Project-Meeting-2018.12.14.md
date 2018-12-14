@@ -24,3 +24,4 @@
   - Workshop will be an introduction to the initiative and the software
   - Maybe 2 to 3 hours in length, maybe some hands-on
   - Goals - demonstrate the real powerful tool and excite potential new team members
+  - Would be good to add reporting/analysis tools as well for demonstration purposes
