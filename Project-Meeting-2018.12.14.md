@@ -14,11 +14,12 @@
   - There are lot of ideas around improved methods so this may be a good future work task
 
 # Verification / validation next task
-  - We want to setup and run TM1 on our server so we can compare results, @Lisa send 2013 setup
-  - We plan to work through the existing TM1 calibration/validation document 
+  - We want to setup and run TM1 on our server so we can compare results, @Lisa send 2013 RTP inputs and setup
+  - We plan to work through the existing TM1 calibration/validation document high level submodel summaries
   - We're going to code up individual values-of-times now, before validation, since this was not done initially and will be important for validation
   - Will be done through annotate hhs and persons expressions
   - Maybe implement as a [Jupyter notebook](https://jupyter.org/) example/tutorial
+  - Visualization of results with [ActivityViz](https://github.com/RSGInc/ActivityViz) would be helpful
 
 # Planning apps papers
   - Both the tutorial/workshop and parallelization papers were accepted
@@ -27,3 +28,4 @@
   - Goals - demonstrate the real powerful tool and excite potential new team members
   - Would be good to add reporting/analysis tools as well for demonstration purposes
   - Let's revisit in a few months, probably after verification
+
