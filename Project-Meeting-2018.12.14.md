@@ -20,5 +20,7 @@
   - Will be done through annotate hhs and persons expressions
 
 # Planning apps papers
-  - Discuss workshop 
-  - Discuss parallelization presentation
+  - Both the tutorial/workshop and parallelization papers were accepted
+  - Workshop will be an introduction to the initiative and the software
+  - Maybe 2 to 3 hours in length, maybe some hands-on
+  - Goals - demonstrate the real powerful tool and excite potential new team members
