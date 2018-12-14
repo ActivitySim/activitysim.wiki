@@ -10,6 +10,7 @@
   - Five iterations adds ~40 minutes of runtime currently
   - Saves the shadow prices from each iteration to the data store and can resume (i.e. warm start)
   - Working on verifying convergence, including spatially 
+  - Would be good to setup a place to share everyone's experience with shadow pricing configurations/use cases
 
 # Planning apps papers
   - Discuss workshop 
