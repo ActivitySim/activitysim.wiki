@@ -9,7 +9,7 @@
   - Now testing the shadowing pricing additions with 64 processors
   - Five iterations adds ~40 minutes of runtime currently
   - Saves the shadow prices from each iteration to the data store and can resume (i.e. warm start)
-  - Working on verifying convergence, including mapping
+  - Working on verifying convergence, including spatially 
 
 # Planning apps papers
   - Discuss workshop 
