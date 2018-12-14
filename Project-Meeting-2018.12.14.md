@@ -16,7 +16,7 @@
 # Verification / validation next task
   - We want to setup and run TM1 on our server so we can compare results, @Lisa send 2013 setup
   - We plan to work through the existing TM1 calibration/validation document 
-  - We're going to code up individual values-of-times now since this was not done initially
+  - We're going to code up individual values-of-times now, before validation, since this was not done initially and will be important for validation
   - Will be done through annotate hhs and persons expressions
 
 # Planning apps papers
