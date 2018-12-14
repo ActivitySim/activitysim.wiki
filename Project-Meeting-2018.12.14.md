@@ -18,6 +18,7 @@
   - We plan to work through the existing TM1 calibration/validation document 
   - We're going to code up individual values-of-times now, before validation, since this was not done initially and will be important for validation
   - Will be done through annotate hhs and persons expressions
+  - Maybe implement as a [Jupyter notebook](https://jupyter.org/) example/tutorial
 
 # Planning apps papers
   - Both the tutorial/workshop and parallelization papers were accepted
