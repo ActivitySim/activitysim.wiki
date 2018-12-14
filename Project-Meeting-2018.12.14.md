@@ -1,0 +1,21 @@
+# Parallelization
+  - Complete optimization tweaks for Windows setup
+  - 90 minutes for the Window 64 processor run 
+  - Ran into a bug in CDAP on Windows and Linux for the 128 processor setup
+  - Maybe a slicing / chunking off-by-one indexing issue? Currently debugging
+  - Should add production quality data typing to the work program in order to reduce memory needs and improve performance
+
+# Shadow pricing
+  - Now testing the shadowing pricing additions with 64 processors
+  - Five iterations adds ~30 minutes of runtime currently
+  - Will save the shadow prices from each iteration to the data store
+
+# Planning apps papers
+  - Discuss workshop 
+  - Discuss parallelization presentation
+
+# Verification / validation next task
+  - We want to setup and run TM1 on our server so we can compare results
+  - We plan to work through the existing TM1 calibration/validation document 
+  - We're going to code up individual values-of-times now since was not done initially
+  - Will be done through annotate hhs and persons expressions
