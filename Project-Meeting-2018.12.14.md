@@ -13,12 +13,12 @@
   - Would be good to setup a place to share everyone's experience with shadow pricing configurations/use cases
   - There are lot of ideas around improved methods so this may be a good future work task
 
-# Planning apps papers
-  - Discuss workshop 
-  - Discuss parallelization presentation
-
 # Verification / validation next task
   - We want to setup and run TM1 on our server so we can compare results
   - We plan to work through the existing TM1 calibration/validation document 
   - We're going to code up individual values-of-times now since this was not done initially
   - Will be done through annotate hhs and persons expressions
+
+# Planning apps papers
+  - Discuss workshop 
+  - Discuss parallelization presentation
