@@ -17,5 +17,5 @@
 # Verification / validation next task
   - We want to setup and run TM1 on our server so we can compare results
   - We plan to work through the existing TM1 calibration/validation document 
-  - We're going to code up individual values-of-times now since was not done initially
+  - We're going to code up individual values-of-times now since this was not done initially
   - Will be done through annotate hhs and persons expressions
