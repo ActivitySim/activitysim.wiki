@@ -1,6 +1,6 @@
 # Parallelization
   - Completed optimization tweaks for Windows setup
-  - 90 minutes for the Window 64 processor run 
+  - 90 min for the Windows 64 processor run (vs 60 min on Linux)
   - Ran into a bug in CDAP on Windows and Linux for the 128 processor setup
   - Maybe a slicing / chunking off-by-one indexing issue? Currently debugging
   - Should add production quality data typing to the future work program in order to reduce memory needs and improve performance
