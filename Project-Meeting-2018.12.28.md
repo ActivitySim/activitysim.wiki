@@ -12,6 +12,7 @@ workplace_location : 2038.713 seconds (34.0 minutes)
   - Still need to update documentation
 
 # Individual value of time
-
+  - 
+  
 # Verification
-  - still waiting on example from MT
+  - still waiting on full TM1 example setup and code from @Lisa
