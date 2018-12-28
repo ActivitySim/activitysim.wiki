@@ -3,7 +3,8 @@ This page maintains the level of completion for each MTC TM1 sub-model in the ex
 | **Sub-Model**                                 | **Table** | **Complete**| **Notes**                                                                                                                                                                            |
 |-----------------------------------------------|-----------|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Accessibilities                               | Zone      | x           |                                                                                                                                       |
-| Values-of-Time                                | Person    | x            |  **Not yet implemented**                                                                                                                       |
+| Values-of-Time                                | Person    | x            |  
+|
 | Usual Work Location                           | Person    | x            |                                                                                                                        |
 | Usual School Location                         | Person    | x            |                                                                                         |
 | Shadow Pricing                                | Zone      | x            |                                                                                         |
@@ -12,7 +13,7 @@ This page maintains the level of completion for each MTC TM1 sub-model in the ex
 | Coordinated Daily Activity Pattern (CDAP)     | Household | x           | Missing usual work and school location and work at home variables                                                                                                |
 | CDAP Household Persons 6+                     | Person    | x           |                                                                                                                                                                        |
 | Mandatory Tour Freq                           | Person    | x           |                                                                                    |
-| Mandatory Tour Mode                           | Tour      |             | Missing individual value of time                                                                         |
+| Mandatory Tour Mode                           | Tour      |             |                                                                          |
 | Mandatory Tour Departure Time And Duration    | Tour      |             | Missing mode choice logsums                                                                                                                 |
 | Joint Tour Frequency                          | Household | x           |                                                                                                                                                                   |
 | Joint Tour Composition                        | Tour      | x           |                                                                                                                                                                   |
