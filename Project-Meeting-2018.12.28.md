@@ -18,4 +18,4 @@ workplace_location : 2038.713 seconds (34.0 minutes)
   - Still need to update documentation   
 
 # Verification
-  - still waiting on full TM1 example setup and code from @Lisa
+  - Still waiting on full TM1 example setup and code from @Lisa
