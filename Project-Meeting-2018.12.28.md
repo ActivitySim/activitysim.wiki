@@ -1,5 +1,5 @@
 # Shadow pricing
-  - Includes both CT-RAMP (multiplier) and DaySim (additive) calculation method
+  - Includes both CT-RAMP (multiplicative) and DaySim (additive) calculation method
   - See code [here](https://github.com/ActivitySim/activitysim/blob/shadow/activitysim/abm/tables/shadow_pricing.py#L261) and example [config file](https://github.com/ActivitySim/activitysim/blob/shadow/example/configs/shadow_pricing.yaml)
   - Runtimes for 10 iterations:
 
