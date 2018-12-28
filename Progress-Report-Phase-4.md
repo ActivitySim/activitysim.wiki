@@ -4,7 +4,7 @@ This page maintains the level of completion for each MTC TM1 sub-model in the ex
 |-----------------------------------------------|-----------|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Accessibilities                               | Zone      | x           |                                                                                                                                       |
 | Values-of-Time                                | Person    | x            |  
-|
+| |
 | Usual Work Location                           | Person    | x            |                                                                                                                        |
 | Usual School Location                         | Person    | x            |                                                                                         |
 | Shadow Pricing                                | Zone      | x            |                                                                                         |
