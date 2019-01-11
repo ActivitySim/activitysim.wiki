@@ -9,6 +9,7 @@
 # TRB 
   - Consortium meeting is Tuesday 10 am at AMPO, a few folks will be a little late
   - Informal get together is Tuesday 9 pm (maybe 9:30 pm) at Yard House (as part of the Modelers Night)
+  - Let's discuss our plan for each meeting
 
 # Shadow Pricing Images
 
