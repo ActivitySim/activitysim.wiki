@@ -1,6 +1,6 @@
 # Shadow Pricing
   - Shadow price maps by iteration for work and school for DaySim method (d) and CT-RAMP method (c) [below](#shadow-pricing-images)
-  - Results appear to be converging 
+  - Results are tending toward convergence
 
 # Tidying up
   - Jeff working on docstrings for multi processing, shadow pricing, and value of time
