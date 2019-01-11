@@ -1,18 +1,27 @@
 # Shadow Pricing
   - Shadow price maps by iteration for work and school for DaySim method (d) and CT-RAMP method (c) [below](#shadow-pricing-images)
-  - Results are tending toward convergence
+  - Spatial results are tending toward convergence
+  - Still need to generate aggregate convergence statistic by method
 
 # Tidying up
   - Jeff working on docstrings for multi processing, shadow pricing, and value of time
   - Ben to update user documentation and make a release
 
+# Verification task
+  - Plan to start on verification task after TRB
+  - Lisa posted TM1 setup for download and side-by-side comparison to asim
+  - Plan to work 
+
 # TRB 
-  - Consortium meeting is Tuesday 10 am at AMPO
+  - Consortium meeting is Tuesday 10 am at AMPO Room 233
     - 444 North Capitol St NW # 345, Washington, DC 20001
     - A few folks will be a little late
+    - Agenda:
+      - Streamlining both the contract and the MOA under the assumption that new partners will join
+      - Marketing / recruitment plan
+      - Draft work plan for Phase 5, Fall 2019 to Summer 2020
   - Informal get together is Tuesday 9 pm (maybe 9:30 pm) at Yard House 
     - 812 7th St NW, Washington, DC 20001 (as part of the Modelers Night)
-  - Let's discuss our plan for each meeting
 
 # Shadow Pricing Images
 
