@@ -10,7 +10,7 @@
 # Verification task
   - Plan to start on verification task after TRB
   - Lisa posted TM1 setup for download and side-by-side comparison to asim
-  - Plan to work 
+  - Plan to work through important high level (reality check) summaries first and then details afterwards
 
 # TRB 
   - Consortium meeting is Tuesday 10 am at AMPO Room 233
