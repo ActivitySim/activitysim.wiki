@@ -1,7 +1,7 @@
 # Shadow Pricing
   - Shadow price maps by iteration for work and school for DaySim method (d) and CT-RAMP method (c) [below](#shadow-pricing-images)
   - Spatial results are tending toward convergence
-  - Still need to generate aggregate convergence statistic by method
+  - Still need to generate aggregate convergence statistics by method
 
 # Tidying up
   - Jeff working on docstrings for multi processing, shadow pricing, and value of time
