@@ -1,5 +1,5 @@
 # Shadow Pricing
-  - Shadow price maps by iteration for work and school for DaySim method (d) and CT-RAMP method (c) below
+  - Shadow price maps by iteration for work and school for DaySim method (d) and CT-RAMP method (c) [below](#shadow-pricing-images)
   - Results appear to be converging 
 
 # Tidying up
