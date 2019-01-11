@@ -1,13 +1,14 @@
 # Shadow Pricing
-  - Shadow price by iteration for work and school for DaySim method (d) and CT-RAMP method (c) below
+  - Shadow price maps by iteration for work and school for DaySim method (d) and CT-RAMP method (c) below
+  - Results appear to be converging 
 
 # Tidying up
-  - Jeff working on docstrings
-  - Ben to update user documentation
+  - Jeff working on docstrings for multi processing, shadow pricing, and value of time
+  - Ben to update user documentation and make a release
 
 # TRB 
   - Consortium meeting is Tuesday 10 am at AMPO, a few folks will be a little late
-  - Informal get together is Tuesday night, 9, 9:30 at Yard House
+  - Informal get together is Tuesday 9 pm (maybe 9:30 pm) at Yard House (as part of the Modelers Night)
 
 # Shadow Pricing Images
 
