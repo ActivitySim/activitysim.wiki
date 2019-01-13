@@ -5,6 +5,7 @@
   - ![sp-ctramp.JPG](images/sp-ctramp.JPG)
   - Maps by iteration [below](#shadow-pricing-images)
   - Spatial results are tending toward convergence
+  - More iterations is needed (which we can revisit during the verification task)
 
 # Tidying up
   - Jeff working on docstrings for multi processing, shadow pricing, and value of time
