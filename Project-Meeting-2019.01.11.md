@@ -1,7 +1,10 @@
 # Shadow Pricing
-  - Shadow price maps by iteration for work and school for DaySim method (d) and CT-RAMP method (c) [below](#shadow-pricing-images)
+  - Aggregate convergence statistics by work and school for DaySim method (d) and CT-RAMP method (c) below
+  - Percent of zones over 100 size (employees or students) +/- 95% of target
+  - ![sp-daysim.JPG](images/sp-daysim.JPG)
+  - ![sp-ctramp.JPG](images/sp-ctramp.JPG)
+  - Maps by iteration [below](#shadow-pricing-images)
   - Spatial results are tending toward convergence
-  - Still need to generate aggregate convergence statistics by method
 
 # Tidying up
   - Jeff working on docstrings for multi processing, shadow pricing, and value of time
