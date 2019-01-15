@@ -1,12 +1,12 @@
-## Administration
+### Administration
   - Streamlining the contract and MOA under the assumption that new partners will join
 
-## Marketing / Recruitment
+### Marketing / Recruitment
   - Marketing / recruitment plan
     - Relationship to Zephyr?
   - Informal get together tonight at Yard House (as part of the Modelers Night)
 
-## Work Plan
+### Work Plan
   - Existing amendment through June 2019
     - Verification
     - Two zone systems
