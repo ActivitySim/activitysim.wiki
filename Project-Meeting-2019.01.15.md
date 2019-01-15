@@ -6,4 +6,4 @@
     - New mobility options?
     - Transit virtual path building?
     - Training materials / simplified example, teaching model?
-  - Informal get together is Tuesday 9 pm (maybe 9:30 pm) at Yard House (as part of the Modelers Night)
+  - Informal get together at Yard House tonight (as part of the Modelers Night)
