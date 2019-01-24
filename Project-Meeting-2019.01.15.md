@@ -19,6 +19,7 @@
     - @Bill to look into accepting international payment
     - @Sarah to talk with MetCouncil 
     - @Bill to follow-up with WashCOG and MAG
+    - Ohio DOT interested as well
   - Other 
     - There is some interest for a smaller / simpler ABM, but let's get the current TM1 example done first
     - There is also some interest in research/teaching with ActivitySim, for example with FHWA and Univ Kentucky
