@@ -32,7 +32,7 @@
     - Two zone systems
     - ARC/SANDAG assistance
   - Verification is now very important, especially for the upcoming TRB PA workshop, so that's the highest priority and may require reallocating funds from other tasks depending on how it goes
-  - @Lisa to send latest complete TM1 example so we can run and compare results to asim.  
+  - @Lisa to send latest complete TM1 example so we can run and compare results to asim 
   - We will recreate asim inputs with Lisa's example so we're using the same data
   - We will review UECs as well, compare each submodel results, and trace results for a HH as well
 
