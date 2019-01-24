@@ -13,20 +13,29 @@
   - @Ben/Bill/Joe? add language to the [Governance](https://github.com/ActivitySim/activitysim/wiki/Governance) page once finalized
 
 ### Marketing / Recruitment
-  - Marketing / recruitment plan
-    - Relationship to Zephyr?
-  - Informal get together tonight at Yard House (as part of the Modelers Night)
+  - Potential new agency partners
+    - We plan to soft market to new members now, including as part of the TRB Planning Applications workshop
+    - @Joe to talk with interested Oregon partners
+    - @Bill to look into accepting international payment
+    - @Sarah to talk with MetCouncil 
+    - @Bill to follow-up with WashCOG and MAG
+  - Other 
+    - There is some interest for a smaller / simpler ABM, but let's get the current TM1 example done first
+    - There is also some interest in research/teaching with ActivitySim, for example with FHWA and Univ Kentucky
+  - We believe [Zephyr](https://zephyrtransport.org/) has a complementary mission and there is no need to formalize a relationship at this point.  We will likely seek a Zephyr software quality badge once that program gets off the ground.
+  - @Bill to work on a glossy card / leave-behind for marketing at the May AMPO event and June TRB PA
 
-### Work Plan
-  - Existing amendment through June 2019
+### Verification
+  - Existing work order through June 2019 has the following tasks:
     - Verification
     - Two zone systems
     - ARC/SANDAG assistance
-  - TRB Planning Applications June 2019
-    - First release
-    - Workshop
-    - Performance tuning presentation
-  - Draft work plan for Phase 5, Fall 2019 to Summer 2020
-    - New mobility options?
-    - Transit virtual path building?
-    - Training materials / simplified example, teaching model?
+  - Verification is very important, especially for the upcoming TRB PA workshop so that highest priority
+  - @Lisa to send latest complete TM1 example so we can run and compare results to asim.  
+  - We will recreate asim inputs with Lisa's example so we're using the same data
+  - We will review UECs as well, compare each submodel results, and trace results for a HH as well
+
+### TRB PA Workshop
+  - We should spend more time on the user's guide, especially for the TRB PA workshop
+  - @Joe to talk with Bhargava about helping
+  - @Stefan to help with testing as well
