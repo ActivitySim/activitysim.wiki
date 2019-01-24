@@ -4,7 +4,7 @@
     - Current MOU through 2021
     - @RSG to write an updated good faith effort related to DBE
     - @Bill to see if we can amend the MOU so only new members need to sign when adding a new member?
-    - @Bill to see if Planning Directors can sign instead of Agency of Directors?
+    - @Bill to see if Planning Directors can sign instead of Agency Directors?
   - Work orders
     - Agreed to standardize on 12 month work orders from June to June
     - By April, we set the work order amount based on the number of partners that have joined
