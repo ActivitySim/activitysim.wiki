@@ -7,8 +7,8 @@
     - @Bill to see if Planning Directors can sign instead of Agency Directors?
   - Work orders
     - Agreed to standardize on 12 month work orders from June to June
-    - By April, we set the work order amount based on the number of partners that have joined
-    - If a partner joins after April, that's fine, but the funds go in the bank for next year's work order
+    - In April, we set the upcoming work order amount based on the funds in the bank
+    - If a partner joins (or funds) after April, then the funds go in the bank for next year's work order
     - We'll establish a bit of a funding buffer so agency payment schedule is not so closely tied to work order execution
   - Add language to the [Governance](https://github.com/ActivitySim/activitysim/wiki/Governance) page once finalized
 
