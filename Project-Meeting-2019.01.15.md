@@ -24,7 +24,7 @@
     - There is some interest for a smaller / simpler ABM, but let's get the current TM1 example done first
     - There is also some interest in research/teaching with ActivitySim, for example with FHWA and Univ Kentucky
   - We believe [Zephyr](https://zephyrtransport.org/) has a complementary mission and there is no need to formalize a relationship at this point.  We will likely seek a Zephyr software quality badge once that program gets off the ground.
-  - @Bill to work on a glossy card / leave-behind for marketing at the May AMPO event and June TRB PA
+  - @Bill to work on a glossy card / leave-behind for marketing at the May AMPO event and June TRB PA workshop
 
 ### Verification
   - Existing work order through June 2019 has the following tasks:
