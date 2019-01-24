@@ -10,7 +10,7 @@
     - In April, we set the upcoming work order amount based on the funds in the bank
     - If a partner joins (or funds) after April, then the funds go in the bank for next year's work order
     - We'll establish a bit of a funding buffer so agency payment schedule is not so closely tied to work order execution
-  - @Ben/Bill/Joe? add language to the [Governance](https://github.com/ActivitySim/activitysim/wiki/Governance) page once finalized
+  - @Ben/Bill/Joe add language to the [Governance](https://github.com/ActivitySim/activitysim/wiki/Governance) page once finalized
 
 ### Marketing / Recruitment
   - Potential new agency partners
