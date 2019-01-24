@@ -2,7 +2,7 @@
   - MOU
     - We need to streamline the process of adding new members
     - Current MOU through 2021
-    - @RSG to write an updated good faith effort to add a DBE
+    - @RSG to write an updated good faith effort related to DBE
     - @Bill to see if we can amend the MOU so only new members need to sign when adding a new member?
     - @Bill to see if Planning Directors can sign instead of Agency of Directors?
   - Work orders
