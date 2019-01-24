@@ -34,7 +34,7 @@
   - Verification is now very important, especially for the upcoming TRB PA workshop, so that's the highest priority and may require reallocating funds from other tasks depending on how it goes
   - @Lisa to send latest complete TM1 example so we can run and compare results to asim 
   - We will recreate asim inputs with Lisa's example so we're using the same data
-  - We will review UECs as well, compare each submodel results, and trace results for a HH as well
+  - We will review UECs/expressions, compare each submodel results, and trace results for a HH as well
 
 ### TRB PA Workshop
   - We should spend more time on the user's guide, especially for the TRB PA workshop
