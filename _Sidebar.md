@@ -39,6 +39,7 @@
 - [[Scope of Work | Phase 4 Scope of Work]]
 - [[Meeting Notes]]
 - [[Multi-Processing]]
+- [[Verification]]
 - [[Progress Report Phase 4]]
 
 ### Phase 5
