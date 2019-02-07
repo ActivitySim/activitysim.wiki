@@ -11,3 +11,4 @@ https://github.com/bstabler/travel-model-one/tree/master/utilities/calibration)
   - Update on various friend agency outreach 
   - I'll share some outreach related to linking ActivitySim with [matsim](https://www.matsim.org/) for a complete open source cloud-based model system 
   - Update from AMPO on administrative issues such as accepting international payments
+  - [AMPO Planning & Tools Symposium](http://www.ampo.org/news-events/2019-ampo-planning-tools-training-symposium/)  (Minneapolis, MN – May 7 -9) submission?
