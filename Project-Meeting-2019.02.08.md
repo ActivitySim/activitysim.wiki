@@ -4,8 +4,8 @@
   - We ran asim with the same 10% sample of hhs above (using a new feature to specify the sample of hh ids)
   - We confirmed [accessibility](https://github.com/ActivitySim/activitysim/blob/master/activitysim/abm/models/accessibility.py) produces the same answers
   - It gets a lot more complicated with work/school location since it uses logsums
-  - We're going to start by producing and reviewing the same high level summaries as TM1's calibration, see MTC's [calibration](
-https://github.com/bstabler/travel-model-one/tree/master/utilities/calibration)
+  - Next we're going to produce and review the same high level summaries as TM1's calibration, see MTC's [calibration](
+https://github.com/bstabler/travel-model-one/tree/master/utilities/calibration) to look for big issues
 
 # Outreach
   - Update on various friend agency outreach 
