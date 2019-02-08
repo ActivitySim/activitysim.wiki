@@ -6,9 +6,11 @@
   - It gets a lot more complicated with work/school location since it uses logsums
   - Next we're going to produce and review the same high level summaries as TM1's calibration to look for big issues.  See MTC's [calibration scripts](
 https://github.com/bstabler/travel-model-one/tree/master/utilities/calibration) 
+  - Still need to review workplace location model
 
 # Outreach
-  - Update on various friend agency outreach 
-  - I'll share some outreach related to linking ActivitySim with [matsim](https://www.matsim.org/) for a complete open source cloud-based model system 
-  - Update from AMPO on administrative issues such as accepting international payments
+  - Update on various TRB outreach items
+  - Update from AMPO on administrative issues
+  - Apps conference workshop scoping
   - [AMPO Planning & Tools Symposium](http://www.ampo.org/news-events/2019-ampo-planning-tools-training-symposium/)  (Minneapolis, MN – May 7 -9) submission?
+  - I'll share some outreach related to linking ActivitySim with [matsim](https://www.matsim.org/) for a complete open source cloud-based model system 
