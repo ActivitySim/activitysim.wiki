@@ -6,7 +6,7 @@
   - It gets a lot more complicated with work/school location since it uses logsums
   - Next we're going to produce and review the same high level summaries as TM1's calibration to look for big issues.  See MTC's [calibration scripts](
 https://github.com/bstabler/travel-model-one/tree/master/utilities/calibration) 
-  - Then review workplace / school location shadow pricing 
+  - Then review work / school location shadow pricing 
 
 # Outreach
   - Update on various TRB outreach items
