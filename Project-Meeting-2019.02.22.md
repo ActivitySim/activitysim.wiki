@@ -1,3 +1,5 @@
+## Verification
+
 ## Outreach
   - @Bill talk with MWCOG and MAG
   - @Joe and @Stefan discuss Apps conference workshop planning
