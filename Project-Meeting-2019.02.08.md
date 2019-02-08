@@ -6,7 +6,7 @@
   - It gets a lot more complicated with work/school location since it uses logsums and the random number sequence begins to matter
   - Next we're going to produce and review the same high level summaries as TM1's calibration to look for big issues.  See MTC's [calibration scripts](
 https://github.com/bstabler/travel-model-one/tree/master/utilities/calibration) 
-  - Then review work / school location shadow pricing using the validation charts Joe and Guy shared
+  - Also plan to review work / school location shadow pricing using the validation charts Joe and Guy shared and talk with Mark and Joel
 
 # Outreach
   - Update on various TRB outreach items
