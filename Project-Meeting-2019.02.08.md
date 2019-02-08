@@ -18,13 +18,13 @@ https://github.com/bstabler/travel-model-one/tree/master/utilities/calibration):
 # Outreach
   - Update on various TRB outreach items
      - @Joe talking with Metro and ODOT
-     - SEMCOG talked with MetCouncil and they are very interested.  SEMCOG to share MOU.
+     - SEMCOG talked with MetCouncil and they are very interested.  @SEMCOG to share MOU.
   - Update from AMPO on administrative issues
      - International payments - ok
      - MOU only needs to be signed by new partners - ok
      - Agency discretion if Executive Director or someone else can sign - ok 
      - Next work order payments by April 30th, work order period July 1 to June 30 - ok 
-       - @Stefan to check on PSRC paying by deadline, and if not, next work order budget will be reduced
+       - @Stefan to check on PSRC paying by deadline, and if not, next work order budget will be reduced and funds banked
        - SEMCOG should be able to pay by deadline
-       - @Bill plan to send out invoices soon
-     - Ben draft updated DBE GFE
+       - @Bill plan to send out invoices soon for next work order
+     - @Ben draft updated DBE GFE
