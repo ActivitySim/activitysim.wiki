@@ -11,7 +11,7 @@
 
 ## Scatter Plots
   - Still investigating since not quite working correctly
-  - (c=ct-ramp, d=daysim)
+  - c=ct-ramp multiplicative method, d=daysim additive method
   - ![gradeschool_c_sch_.gif](images/spscatter/gradeschool_c_sch_.gif)
   - ![gradeschool_d_sch_.gif](images/spscatter/gradeschool_d_sch_.gif)
   - ![highschool_c_sch_.gif](images/spscatter/highschool_c_sch_.gif)
