@@ -9,7 +9,7 @@
   - I'll share some outreach related to linking ActivitySim with [matsim](https://www.matsim.org/) for a complete open source cloud-based model system 
   - We should update the [Governance](Governance) page with the revised contract management and funding plan
 
-## Scatter Plots
+## Shadow pricing by iteration scatter plots 
   - Still investigating since not quite working correctly
   - c=ct-ramp multiplicative method, d=daysim additive method
   - ![gradeschool_c_sch_.gif](images/spscatter/gradeschool_c_sch_.gif)
