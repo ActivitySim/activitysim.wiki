@@ -9,7 +9,8 @@
   - I'll share some outreach related to linking ActivitySim with [matsim](https://www.matsim.org/) for a complete open source cloud-based model system 
   - We should update the [Governance](Governance) page with the revised contract management and funding plan
 
-## Scatter Plots
+## Scatter Plots (c=ct-ramp, d=daysim)
+  - Still investigating since not quite working correctly
   - ![gradeschool_c_sch_.gif](images/spscatter/gradeschool_c_sch_.gif)
   - ![gradeschool_d_sch_.gif](images/spscatter/gradeschool_d_sch_.gif)
   - ![highschool_c_sch_.gif](images/spscatter/highschool_c_sch_.gif)
