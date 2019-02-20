@@ -1,4 +1,5 @@
 ## Verification
+  - Shadow pricing scatter plots below
 
 ## Outreach
   - @Bill talk with MWCOG and MAG
@@ -7,3 +8,19 @@
   - [AMPO Planning & Tools Symposium](http://www.ampo.org/news-events/2019-ampo-planning-tools-training-symposium/)  (Minneapolis, MN – May 7 -9) submission?
   - I'll share some outreach related to linking ActivitySim with [matsim](https://www.matsim.org/) for a complete open source cloud-based model system 
   - We should update the [Governance](Governance) page with the revised contract management and funding plan
+
+## Scatter Plots
+  - ![gradeschool_c_sch_.gif](images/spscatter/gradeschool_c_sch_.gif)
+  - ![gradeschool_d_sch_.gif](images/spscatter/gradeschool_d_sch_.gif)
+  - ![highschool_c_sch_.gif](images/spscatter/highschool_c_sch_.gif)
+  - ![highschool_d_sch_.gif](images/spscatter/highschool_d_sch_.gif)
+  - ![university_c_sch_.gif](images/spscatter/university_c_sch_.gif)
+  - ![university_d_sch_.gif](images/spscatter/university_d_sch_.gif)
+  - ![work_low_c_wrk_.gif](images/spscatter/work_low_c_wrk_.gif)
+  - ![work_low_d_wrk_.gif](images/spscatter/work_low_d_wrk_.gif)
+  - ![work_med_c_wrk_.gif](images/spscatter/work_med_c_wrk_.gif)
+  - ![work_med_d_wrk_.gif](images/spscatter/work_med_d_wrk_.gif)
+  - ![work_high_c_wrk_.gif](images/spscatter/work_high_c_wrk_.gif)
+  - ![work_high_d_wrk_.gif](images/spscatter/work_high_d_wrk_.gif)
+  - ![work_veryhigh_c_wrk_.gif](images/spscatter/work_veryhigh_c_wrk_.gif)
+  - ![work_veryhigh_d_wrk_.gif](images/spscatter/work_veryhigh_d_wrk_.gif)
