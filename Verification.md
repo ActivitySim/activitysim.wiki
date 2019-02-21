@@ -12,17 +12,18 @@ The first step under [Task 4 Verification and Release](Phase-4-Scope-of-Work#tas
 
 ## Verification Progress
 
-This page maintains the percent complete for each MTC TM1 sub-model in the example.  There are separate percent completes for the code (including the completeness of the model specification/expressions), the documentation, and the tests.
+The following table tracks verification progress and todos by sub-module.
 
-| **Sub-Model**                                 | **Notes** | 
-|-----------------------------------------------|-----------|
-| Accessibilities                               | Zone      |         
-| Usual Work Location Sample                    | Zone      | 
-| Usual Work Location                           | Person    | 
-| Usual School Location Sample                  | Person    | 
-| Usual School Location                         | Person    |  
-| Auto Ownership                                | Household |                                                                                                                                                                                                              
-| Coordinated Daily Activity Pattern (CDAP)     | Household | 
-| Mandatory Tour Freq                           | Person    | 
-| Mandatory Tour Mode                           | Tour      | 
-| Mandatory Tour Departure Time And Duration    | Tour      | 
+| **Sub-Model**                                 | **Status** |  **Issues** | 
+|-----------------------------------------------|------------|-------------| 
+| Accessibilities                               | Verified   |             | 
+| Usual Work Location Sample                    | Reviewed   | Everything looks fine except: 
+1) size variables needs to be scaled in expressions, 2) location_choice.py skim lookup is not correct since it is using (TAZ, alt_dest) but should be (TAZ_r,alt_dest) | 
+| Usual Work Location                           | Reviewed   |   Person    | 
+| Usual School Location Sample                  | Reviewed   |   Person    | 
+| Usual School Location                         | Reviewed   |   Person    | 
+| Auto Ownership                                | Reviewed   |   Household | 
+| Coordinated Daily Activity Pattern (CDAP)     | Reviewed   |   Household | 
+| Mandatory Tour Freq                           |            |   Person    | 
+| Mandatory Tour Mode                           |            |   Tour      | 
+| Mandatory Tour Departure Time And Duration    |            |   Tour      | 
