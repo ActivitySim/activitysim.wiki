@@ -9,3 +9,20 @@ The first step under [Task 4 Verification and Release](Phase-4-Scope-of-Work#tas
 ## Target outputs, log files, and HH trace for a 10% sample
   - [0 shadow pricing iterations results](https://resourcesystemsgroupinc-my.sharepoint.com/:f:/g/personal/ben_stabler_rsginc_com1/Ep7ZvXmHgk5DlihrhIig4AEB0R_Gr5dzdB0I_nsT1NgYqg?e=6gecav) (tm1_0_sp_results.zip)
   - [3 shadow pricing iterations results](https://resourcesystemsgroupinc-my.sharepoint.com/:f:/g/personal/ben_stabler_rsginc_com1/Ep7ZvXmHgk5DlihrhIig4AEB0R_Gr5dzdB0I_nsT1NgYqg?e=6gecav) (tm1_3_sp_results.zip)
+
+## Verification Progress
+
+This page maintains the percent complete for each MTC TM1 sub-model in the example.  There are separate percent completes for the code (including the completeness of the model specification/expressions), the documentation, and the tests.
+
+| **Sub-Model**                                 | **Notes** | 
+|-----------------------------------------------|-----------|
+| Accessibilities                               | Zone      |         
+| Usual Work Location Sample                    | Zone      | 
+| Usual Work Location                           | Person    | 
+| Usual School Location Sample                  | Person    | 
+| Usual School Location                         | Person    |  
+| Auto Ownership                                | Household |                                                                                                                                                                                                              
+| Coordinated Daily Activity Pattern (CDAP)     | Household | 
+| Mandatory Tour Freq                           | Person    | 
+| Mandatory Tour Mode                           | Tour      | 
+| Mandatory Tour Departure Time And Duration    | Tour      | 
