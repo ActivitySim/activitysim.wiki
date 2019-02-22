@@ -17,7 +17,7 @@ The following table tracks verification progress and todos by sub-module.  Sub-m
 | **Sub-Model**                                 | **Status** |  **Issues** | 
 |-----------------------------------------------|------------|-------------| 
 | Accessibilities                               | Verified   | Everything looks fine.  Results match between tm1 and asim.             | 
-| Usual Work Location Sample                    | Reviewed   | Everything looks fine except 1) size variables needs to be scaled in expressions, 2) location_choice.py skim lookup is not correct since it is using (TAZ, alt_dest) but should be (TAZ_r,alt_dest).   |  
+| Usual Work Location Sample                    | Reviewed   | Everything looks fine except 1) size variables needs to be scaled in expressions, 2) location_choice.py skim lookup is not correct since it is using (TAZ, alt_dest) but should be (TAZ_r,alt_dest).  The current version is always intrazonal.   |  
 | Usual Work Location                           | Reviewed   | Same as UWL sample.  Mode choice logsum values in tm1 and asim are is the same range for the sample set.  Sample correction factor in tm1 and asim are is the same range for the sample set.             | 
 | Usual School Location Sample                  | Reviewed   | Same as UWL sample            | 
 | Usual School Location                         | Reviewed   | Same as UWL     | 
