@@ -12,18 +12,17 @@ The first step under [Task 4 Verification and Release](Phase-4-Scope-of-Work#tas
 
 ## Verification Progress
 
-The following table tracks verification progress and todos by sub-module.
+The following table tracks verification progress and todos by sub-module.  Sub-modules (except for Accessibilities) were reviewed and verified by tracing the expression results for the same trace household in tm1 and asim.  Accessibilities is an aggregate model.
 
 | **Sub-Model**                                 | **Status** |  **Issues** | 
 |-----------------------------------------------|------------|-------------| 
-| Accessibilities                               | Verified   |             | 
-| Usual Work Location Sample                    | Reviewed   | Everything looks fine except: 
-1) size variables needs to be scaled in expressions, 2) location_choice.py skim lookup is not correct since it is using (TAZ, alt_dest) but should be (TAZ_r,alt_dest) | 
-| Usual Work Location                           | Reviewed   |   Person    | 
-| Usual School Location Sample                  | Reviewed   |   Person    | 
-| Usual School Location                         | Reviewed   |   Person    | 
-| Auto Ownership                                | Reviewed   |   Household | 
-| Coordinated Daily Activity Pattern (CDAP)     | Reviewed   |   Household | 
-| Mandatory Tour Freq                           |            |   Person    | 
-| Mandatory Tour Mode                           |            |   Tour      | 
-| Mandatory Tour Departure Time And Duration    |            |   Tour      | 
+| Accessibilities                               | Verified   | Everything looks fine            | 
+| Usual Work Location Sample                    | Reviewed   | Everything looks fine except 1) size variables needs to be scaled in expressions, 2) location_choice.py skim lookup is not correct since it is using (TAZ, alt_dest) but should be (TAZ_r,alt_dest).   |  
+| Usual Work Location                           | Reviewed   | Same as UWL sample.  Mode choice logsum values in tm1 and asim are is the same range for the sample set.  Sample correction factor in tm1 and asim are is the same range for the sample set.             | 
+| Usual School Location Sample                  | Reviewed   | Same as UWL sample            | 
+| Usual School Location                         | Reviewed   | Same as UWL     | 
+| Auto Ownership                                | Reviewed   | Everything looks fine except 1) no indiv eval trace file produced, 2) annotate_landuse needs to use RESACRE+CIACRE instead of TOTACRE, 3) workTourAutoTimeSavings not fully implemented.  Need to calculate the transit and walk UEC pages and then calculate the ratio measure.  See jppf\HouseholdAutoOwnershipModel.java.            | 
+| Coordinated Daily Activity Pattern (CDAP)     | Reviewed   |             | 
+| Mandatory Tour Freq                           |            |             | 
+| Mandatory Tour Mode                           |            |             | 
+| Mandatory Tour Departure Time And Duration    |            |             | 
