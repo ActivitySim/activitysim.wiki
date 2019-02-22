@@ -1,6 +1,7 @@
 ## Verification
-  - Updated shadow pricing scatter plots below
+  - Updated shadow pricing scatter plots below, still investigating since not quite working correctly
   - Tracking verification progress in this [table]( https://github.com/ActivitySim/activitysim/wiki/Verification#verification-progress), which includes the list of code and expression clean-up todos
+  - Destination choice has two significant clean-ups, which will change the shadow pricing results.  Plan to fix and then re-run and re-generate plots.  
 
 ## Outreach
   - @Bill talk with MWCOG and MAG
@@ -11,7 +12,6 @@
   - We should update the [Governance](Governance) page with the revised contract management and funding plan
 
 ## Shadow pricing by iteration scatter plots 
-  - Still investigating since not quite working correctly
   - c=ct-ramp multiplicative method, d=daysim additive method
   - ![gradeschool_c_sch_.gif](images/spscatter/gradeschool_c_sch_.gif)
   - ![gradeschool_d_sch_.gif](images/spscatter/gradeschool_d_sch_.gif)
