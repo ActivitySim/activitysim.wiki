@@ -23,5 +23,5 @@ The following table tracks verification progress and clean-up todos by sub-modul
 | Usual School Location                         | Reviewed   | Same as UWL     | 
 | Auto Ownership                                | Reviewed   | Everything looks fine except 1) no individual hh eval trace file produced which is needed for easier debugging, 2) annotate_landuse needs to use RESACRE+CIACRE instead of TOTACRE, 3) workTourAutoTimeSavings not fully implemented.  Need to calculate the transit and walk UEC pages and then calculate the ratio measure.  See jppf\HouseholdAutoOwnershipModel.java.            | 
 | Coordinated Daily Activity Pattern (CDAP)     | Reviewed   | Everything looks fine.  Alternative utilities in tm1 and asim match.  Need to turn on usualWorkLocationIsHome and noUsualWorkLocation and set to 0 (like tm1, which also doesn't use these expressions, as opposed to comment them out, which makes it looks like they still need to be implemented)         | 
-| Mandatory Tour Freq                           |            |             | 
+| Mandatory Tour Freq                           | Reviewd    | Everything looks fine except 1) no individual hh eval trace file produced which is needed for easier debugging.   Alternative utilities in tm1 and asim match.           | 
 | Mandatory Tour Departure Time And Duration    |            |             | 
