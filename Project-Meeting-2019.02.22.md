@@ -1,5 +1,6 @@
 ## Verification
   - Shadow pricing scatter plots below
+  - https://github.com/ActivitySim/activitysim/wiki/Verification#verification-progress
 
 ## Outreach
   - @Bill talk with MWCOG and MAG
