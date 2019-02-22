@@ -1,5 +1,5 @@
 ## Verification
-  - Updated shadow pricing scatter plots below, which show it is not quite working correctly
+  - Updated shadow pricing scatterplots below, which show it is not quite working correctly
   - Started working on OD-pair worker and student flow scatterplots, but spot checking a few origins showed that the results looks bad, so switched to individual household tracing of expressions
   - As noted in this new [table](Verification#verification-progress), destination choice has two significant clean-ups, which will change the shadow pricing results.  Plan to fix and then re-run and re-generate plots.  
   - Now tracking verification progress in this [table](Verification#verification-progress), which includes the list of code and expression clean-up todos
