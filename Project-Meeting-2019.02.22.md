@@ -7,13 +7,14 @@
   - Plan to work through all sub models, clean-up/fix, and then produce aggregate summaries comparing tm1 results to asim
 
 ## Outreach
-  - @Bill talk with MWCOG and MAG
-  - @Joe and @Stefan discuss Apps conference workshop planning
+  - SFCTA and PSRC have started discussing planning for the Apps conference workshop
+  - @Bhargava to get familiar with the setup and run the example
   - Ohio DOT planning to join in summer 2020 for Toledo (to go along with SEMCOG)
   - Oregon DOT / Metro quite interested in joining, possibly this year
   - [AMPO Planning & Tools Symposium](http://www.ampo.org/news-events/2019-ampo-planning-tools-training-symposium/)  (Minneapolis, MN – May 7 -9) submission?
   - I'll share some outreach related to linking ActivitySim with [matsim](https://www.matsim.org/) for a complete open source cloud-based model system 
   - We should update the [Governance](Governance) page with the revised contract management and funding plan
+  - @Bill talk with MWCOG and MAG
 
 ## Shadow pricing by iteration scatter plots 
   - c=ct-ramp multiplicative method, d=daysim additive method
