@@ -12,7 +12,7 @@ The first step under [Task 4 Verification and Release](Phase-4-Scope-of-Work#tas
 
 ## Verification Progress
 
-The following table tracks verification progress and todos by sub-module.  Sub-modules (except for Accessibilities) were reviewed and verified by tracing the expression results for the same trace household in tm1 and asim.  Accessibilities is an aggregate model.
+The following table tracks verification progress and clean-up todos by sub-module.  Sub-modules (except for Accessibilities) were reviewed and verified by tracing the expression results for the same trace household in tm1 and asim.  Accessibilities is an aggregate model.
 
 | **Sub-Model**                                 | **Status** |  **Issues** | 
 |-----------------------------------------------|------------|-------------| 
