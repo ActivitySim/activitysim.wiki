@@ -7,7 +7,7 @@ This page maintains the level of completion for each MTC TM1 sub-model in the ex
 | Usual Work Location                           | Person    | x            |                                                                                                                        |
 | Usual School Location                         | Person    | x            |                                                                                         |
 | Shadow Pricing                                | Zone      | x            |                                                                                         |
-| Auto Ownership                                | Household | x           | Missing auto time savings complex variable                                                                                                                                           |
+| Auto Ownership                                | Household | x           |                                                                                                                                            |
 | Free Parking                                  | Household |             | **Not yet implemented**                                                                                                                                                            |
 | Coordinated Daily Activity Pattern (CDAP)     | Household | x           |                                                                                                 |
 | CDAP Household Persons 6+                     | Person    | x           |                                                                                                                                                                        |
