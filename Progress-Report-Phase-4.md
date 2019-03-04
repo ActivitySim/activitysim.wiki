@@ -12,11 +12,11 @@ This page maintains the level of completion for each MTC TM1 sub-model in the ex
 | Coordinated Daily Activity Pattern (CDAP)     | Household | x           |                                                                                                 |
 | CDAP Household Persons 6+                     | Person    | x           |                                                                                                                                                                        |
 | Mandatory Tour Freq                           | Person    | x           |                                                                                    |
-| Mandatory Tour Mode                           | Tour      |             |                                                                          |
+| Mandatory Tour Mode                           | Tour      | x           |                                                                          |
 | Mandatory Tour Departure Time And Duration    | Tour      |             | Missing mode choice logsums                                                                                                                 |
 | Joint Tour Frequency                          | Household | x           |                                                                                                                                                                   |
 | Joint Tour Composition                        | Tour      | x           |                                                                                                                                                                   |
-| Joint Tour Participation                      | Tour      | x           |      |
+| Joint Tour Participation                      | Tour      | x           |                                    |
 | Joint Tour Location Sample                    | Tour      | x           |                                                                                                                                                                  |
 | Joint Tour Location                           | Tour      | x           |                                                                                                                                                                       |
 | Joint Tour Mode                               | Tour      | x           |                                                                                                                                                                      |
@@ -25,13 +25,13 @@ This page maintains the level of completion for each MTC TM1 sub-model in the ex
 | Indiv NonMan Tour Frequency Extension         | Person    |             | **Not yet implemented**                                                                                                                                                                  |
 | Indiv NonMan Tour Location Sample             | Tour      |             | **Not yet implemented**                                                                                                                                                                  |
 | Indiv NonMan Tour Location                    | Tour      |             | Missing escort tours |
-| Indiv NonMan Tour Departure Time And Duration | Tour      |             | Missing subsequent tour must start after previous tour ends variable                                         |
+| Indiv NonMan Tour Departure Time And Duration | Tour      | x           |                                           |
 | Indiv NonMan Tour Mode                        | Tour      | x           |                                                   |
 | AtWork Subtour Frequency                      | Person    |             | Missing a few person, tour, taz variables                                                                                                                                    |
 | AtWork Subtour Location Sample                | Tour      | x           |                                                                                                                                                       |
 | AtWork Subtour Location                       | Tour      | x           |                                                                                                                                               |
-| AtWork Subtour Mode                           | Tour      | x           |               |
-| AtWork Subtour Departure Time And Duration    | Tour      |             |  Missing logsums       |                            
+| AtWork Subtour Mode                           | Tour      | x           |                                 |
+| AtWork Subtour Departure Time And Duration    | Tour      | x           |                          |                            
 | Stop Frequency                                | Tour      | x           |                                                                                                                                                                 |
 | Trip Purpose                                  | Trip      | x           |                                     |
 | Trip Location Sample                          | Trip      | x           |                                                                                                                                                                   |
