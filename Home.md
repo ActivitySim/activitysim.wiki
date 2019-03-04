@@ -56,6 +56,7 @@ See the [[Phase 3 Amendment Scope of Work]] for more information.
 Phase IV in the second half of 2018 is expected to focus on:
  * multi-processing (parallelization)
  * shadow pricing
+ * verification 
  * integration of two zone system support (TAZ and MAZs/parcels)
  * support for initial implementation in two regions
 
