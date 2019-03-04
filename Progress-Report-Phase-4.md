@@ -13,7 +13,7 @@ This page maintains the level of completion for each MTC TM1 sub-model in the ex
 | CDAP Household Persons 6+                     | Person    | x           |                                                                                                                                                                        |
 | Mandatory Tour Freq                           | Person    | x           |                                                                                    |
 | Mandatory Tour Mode                           | Tour      | x           |                                                                          |
-| Mandatory Tour Departure Time And Duration    | Tour      |             | Missing mode choice logsums                                                                                                                 |
+| Mandatory Tour Departure Time And Duration    | Tour      | x            |                                                                                                                  |
 | Joint Tour Frequency                          | Household | x           |                                                                                                                                                                   |
 | Joint Tour Composition                        | Tour      | x           |                                                                                                                                                                   |
 | Joint Tour Participation                      | Tour      | x           |                                    |
