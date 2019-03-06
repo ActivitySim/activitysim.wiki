@@ -8,7 +8,7 @@
   - Next steps
     - Now comparing shadow pricing results for 3 iterations
     - Need to review tour departure and duration logsum results
-    - Then move on to next submodels
+    - Verify subsequent submodels
 
 ## Shadow pricing by iteration scatter plots 
   - c=ct-ramp multiplicative method, d=daysim additive method
