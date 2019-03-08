@@ -41,7 +41,7 @@
   - ![work_veryhigh_d_wrk_.gif](images/spscatter_update/work_veryhigh_d_wrk_.gif)
 
 ## Project admin
-  - We've spent about $145k of the $210k budget to date
+  - We've spent about $145k of the $210k budget to date, ~$65k remaining
   - Our [progress report](https://github.com/ActivitySim/activitysim/wiki/Progress-Report-Phase-4) is really starting to look complete
   - As we discussed at TRB, we prioritized verification over support for two zone system and assistance to ARC/SANDAG.  These tasks were budgeted at $80k total so we're now into those budgets.  Should we continue with verification or switch?  I think we should continue with verification since it's really useful. 
   - The updated DBE GFE looked good to AMPO
