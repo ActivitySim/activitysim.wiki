@@ -1,8 +1,7 @@
 ## Verification
   - We fixed all the [verification table](Verification#verification-progress) issues and re-traced a HH to confirm the fixes
-  - TM1 style shadow pricing looking better, see plots below, but still not converging as fast as TM1, why?
+  - TM1 style shadow pricing looking better, see plots below, but still not converging as fast as TM1 so we're still investigating
   - Daysim style shadow pricing needed some fixing as well (after reviewing the code and discussing with Mark), which we are still working on, see [#250](https://github.com/ActivitySim/activitysim/issues/250). We also updated the expression file as a result.
-  - Updated the example to use ctramp method and more efficient damping factor of 0.7
   - Size term by iteration for zone 1 work low income segment below
 
 |  zone 1, work_low, sp iteration  |  ctramp |  daysim | 
@@ -19,6 +18,7 @@
 | 9 | 3249 | 0 | 
 | 10| 3346 | 0 | 
 
+  - Updated the example to use ctramp method and more efficient damping factor
   - Implemented mode choice logsums for mandatory tour time-of-day choice as part of the verification/clean-up
   - Now working on a 10% sample run of the subsequent submodels, but ran into tour mode choice sampling and logsums not being implemented for escort tours.  Should we go ahead and implement? 
   - We plan to continue to trace calculations expression-by-expression to ctramp and to add expressions to force choices for the trace household to match TM1 so we can compare utilities
