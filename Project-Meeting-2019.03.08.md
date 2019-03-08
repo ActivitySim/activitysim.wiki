@@ -19,8 +19,8 @@
 | 9 | 3249 | 0 | 
 | 10| 3346 | 0 | 
 
-    - Implemented logsums for mandatory tour time-of-day choice
-    - Trying to get a 10% sample run of the subsequent submodels done, but ran into a couple small bugs we're fixing
+  - Implemented mode choice logsums for mandatory tour time-of-day choice as part of the verification/clean-up
+  - Now working on a 10% sample run of the subsequent submodels, but ran into a couple small bugs we're fixing
 
 ## Shadow pricing by iteration scatter plots 
   - c=ct-ramp multiplicative method, d=daysim additive method
