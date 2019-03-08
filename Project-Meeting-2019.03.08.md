@@ -1,14 +1,26 @@
 ## Verification
-  - Jeff fixed all the [verification table](Verification#verification-progress) issues
-  - I re-traced our trace HH and confirmed the fixes
+  - We fixed all the [verification table](Verification#verification-progress) issues and re-traced a HH to confirm the fixes
   - TM1 style shadow pricing looking much better, see plots below
-  - Daysim style shadow pricing still has issues
-  - Discussed Daysim approach with Mark and need to make a couple small fixes, see [#250](https://github.com/ActivitySim/activitysim/issues/250)
-  - Need to update the example to use ctramp method and more efficient damping factor
-  - Next steps
-    - Now comparing shadow pricing results for 3 iterations
-    - Need to review tour departure and duration logsum results
-    - Verify subsequent submodels
+  - Daysim style shadow pricing needed some fixes as well (after reviewing the code and discussing with Mark), which we have completed, see [#250](https://github.com/ActivitySim/activitysim/issues/250)
+  - Updated the example to use ctramp method and more efficient damping factor - 0.7
+  - Shadow pricing convergence by iteration for work_low zone 1 below
+
+|  zone 1, work_low, sp iteration  |  ctramp |  daysim | 
+| --- | --- | --- |
+| target | 3657 | 3657 | 
+| 1 | 2490 | 0 | 
+| 2| 2625 | 0 | 
+| 3| 2824 | 0 | 
+| 4| 2860 | 0 | 
+| 5| 3069 | 0 | 
+| 6| 3132 | 0 | 
+| 7 | 3123 | 0 | 
+| 8| 3188 | 0 | 
+| 9 | 3249 | 0 | 
+| 10| 3346 | 0 | 
+
+    - Implemented logsums for mandatory tour time-of-day choice
+    - Trying to get a 10% sample run of the subsequent submodels done, but ran into a couple small bugs we're fixing
 
 ## Shadow pricing by iteration scatter plots 
   - c=ct-ramp multiplicative method, d=daysim additive method
@@ -26,3 +38,9 @@
   - ![work_high_d_wrk_.gif](images/spscatter_update/work_high_d_wrk_.gif)
   - ![work_veryhigh_c_wrk_.gif](images/spscatter_update/work_veryhigh_c_wrk_.gif)
   - ![work_veryhigh_d_wrk_.gif](images/spscatter_update/work_veryhigh_d_wrk_.gif)
+
+## Project admin
+  - We've spent about $145k of the $210k budget to date
+  - Our [progress report]((https://github.com/ActivitySim/activitysim/wiki/Progress-Report-Phase-4) is really starting to look complete
+  - As we discussed at TRB, we prioritized verification over support for two zone system and assistance to ARC/SANDAG.  These tasks were budgeted at $80k total so we're now into those budgets.  Should we continue with verification or switch?  I think we should continue with verification since it's really useful. 
+  - The updated DBE GFE looked good to AMPO
