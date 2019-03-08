@@ -3,7 +3,7 @@
   - TM1 style shadow pricing looking much better, see plots below
   - Daysim style shadow pricing needed some fixes as well (after reviewing the code and discussing with Mark), which we have just about completed, see [#250](https://github.com/ActivitySim/activitysim/issues/250). We also updated the expression file as a result.
   - Updated the example to use ctramp method and more efficient damping factor of 0.7
-  - Shadow pricing convergence by iteration for zone 1 work low income segment below
+  - Size term by iteration for zone 1 work low income segment below
 
 |  zone 1, work_low, sp iteration  |  ctramp |  daysim | 
 | --- | --- | --- |
