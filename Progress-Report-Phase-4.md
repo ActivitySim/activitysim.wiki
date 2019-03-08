@@ -24,7 +24,7 @@ This page maintains the level of completion for each MTC TM1 sub-model in the ex
 | Indiv NonMan Tour Frequency                   | Person    |             | Missing residual window variables, joint tours variables                                                                                                                             |
 | Indiv NonMan Tour Frequency Extension         | Person    |             | **Not yet implemented**                                                                                                                                                                  |
 | Indiv NonMan Tour Location Sample             | Tour      |             | **Not yet implemented**                                                                                                                                                                  |
-| Indiv NonMan Tour Location                    | Tour      |             | Missing escort tours |
+| Indiv NonMan Tour Location                    | Tour      |             | Needs sampling and logsums, missing escort tours |
 | Indiv NonMan Tour Departure Time And Duration | Tour      | x           |                                           |
 | Indiv NonMan Tour Mode                        | Tour      | x           |                                                   |
 | AtWork Subtour Frequency                      | Person    |             | Missing a few person, tour, taz variables                                                                                                                                    |
