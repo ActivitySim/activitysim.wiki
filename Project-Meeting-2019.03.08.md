@@ -1,7 +1,7 @@
 ## Verification
   - We fixed all the [verification table](Verification#verification-progress) issues and re-traced a HH to confirm the fixes
   - TM1 style shadow pricing looking better, see plots below, but still not converging as fast as TM1 so we're still investigating
-  - Daysim style shadow pricing needed some fixing as well (after reviewing the code and discussing with Mark), which we are still working on, see [#250](https://github.com/ActivitySim/activitysim/issues/250). We also updated the expression file as a result.
+  - Daysim style shadow pricing needs some fixing as well (after reviewing the code and discussing with Mark), which we are still working on, see [#250](https://github.com/ActivitySim/activitysim/issues/250). We also updated the expression file as a result.
   - Size term by iteration for zone 1 work low income segment below
 
 |  zone 1, work_low, sp iteration  |  ctramp |  daysim | 
