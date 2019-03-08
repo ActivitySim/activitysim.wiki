@@ -1,7 +1,7 @@
 ## Verification
   - We fixed all the [verification table](Verification#verification-progress) issues and re-traced a HH to confirm the fixes
   - TM1 style shadow pricing looking much better, see plots below
-  - Daysim style shadow pricing needed some fixes as well (after reviewing the code and discussing with Mark), which we have completed, see [#250](https://github.com/ActivitySim/activitysim/issues/250)
+  - Daysim style shadow pricing needed some fixes as well (after reviewing the code and discussing with Mark), which we have completed, see [#250](https://github.com/ActivitySim/activitysim/issues/250). We also updated the expression file as a result.
   - Updated the example to use ctramp method and more efficient damping factor - 0.7
   - Shadow pricing convergence by iteration for zone 1 work low income segment below
 
@@ -21,6 +21,7 @@
 
   - Implemented mode choice logsums for mandatory tour time-of-day choice as part of the verification/clean-up
   - Now working on a 10% sample run of the subsequent submodels, but ran into a couple small bugs we're fixing
+  - We're going to trace calculations expression-by-expression to ctramp and plan to add an expression to 
 
 ## Shadow pricing by iteration scatter plots 
   - c=ct-ramp multiplicative method, d=daysim additive method
