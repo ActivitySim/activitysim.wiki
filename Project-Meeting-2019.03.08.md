@@ -20,7 +20,7 @@
 | 10| 3346 | 0 | 
 
   - Implemented mode choice logsums for mandatory tour time-of-day choice as part of the verification/clean-up
-  - Now working on a 10% sample run of the subsequent submodels, but ran into a bug related to tour mode choice for escort (which is likely not implemented correctly) that we're looking into
+  - Now working on a 10% sample run of the subsequent submodels, but ran into tour mode choice sampling and logsums not being implemented for escort tours.  Should we go ahead and implement? 
   - We plan to continue to trace calculations expression-by-expression to ctramp and to add expressions to force choices for the trace household to match TM1 so we can compare utilities
 
 ## Shadow pricing by iteration scatter plots 
