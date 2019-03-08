@@ -21,7 +21,7 @@
 
   - Implemented mode choice logsums for mandatory tour time-of-day choice as part of the verification/clean-up
   - Now working on a 10% sample run of the subsequent submodels, but ran into a couple small bugs we're fixing
-  - We're going to trace calculations expression-by-expression to ctramp and plan to add an expression to 
+  - We plan to continue to trace calculations expression-by-expression to ctramp and to add expressions to force choices for the trace household to match TM1 so we can compare utilities
 
 ## Shadow pricing by iteration scatter plots 
   - c=ct-ramp multiplicative method, d=daysim additive method
