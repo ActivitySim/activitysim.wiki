@@ -29,6 +29,18 @@
   - @Jeff to implement logsums and sampling for non-mandatory tour destination choice
   - Fixing the daysim approach to shadow pricing isn't important so we'll either fix it soon or drop it
 
+## Project admin
+  - We've spent about $145k of the $210k budget to date, ~$65k remaining
+  - Our [progress report](https://github.com/ActivitySim/activitysim/wiki/Progress-Report-Phase-4) is really starting to look complete
+  - As we discussed at TRB, we prioritized verification over support for two zone system and assistance to ARC/SANDAG.  These tasks were budgeted at $80k total so we're now into those budgets.  
+  - We decided:
+     - @Ben/Jeff to estimate cost to implement remaining agreed upon features in our [progress report](https://github.com/ActivitySim/activitysim/wiki/Progress-Report-Phase-4)
+     - We will push the two zone system task to the next phase
+     - We will push the ARC/SANDAG support tasks to the next phase
+     - We will implement the TM1 free parking parking
+     - Remaining budget will be used for implementing missing features and verification since our summer release is top priority
+  - The updated DBE GFE looked good to AMPO
+
 ## Shadow pricing by iteration scatter plots 
   - c=ct-ramp multiplicative method, d=daysim additive method
   - ![gradeschool_c_sch_.gif](images/spscatter_update/gradeschool_c_sch_.gif)
@@ -45,15 +57,3 @@
   - ![work_high_d_wrk_.gif](images/spscatter_update/work_high_d_wrk_.gif)
   - ![work_veryhigh_c_wrk_.gif](images/spscatter_update/work_veryhigh_c_wrk_.gif)
   - ![work_veryhigh_d_wrk_.gif](images/spscatter_update/work_veryhigh_d_wrk_.gif)
-
-## Project admin
-  - We've spent about $145k of the $210k budget to date, ~$65k remaining
-  - Our [progress report](https://github.com/ActivitySim/activitysim/wiki/Progress-Report-Phase-4) is really starting to look complete
-  - As we discussed at TRB, we prioritized verification over support for two zone system and assistance to ARC/SANDAG.  These tasks were budgeted at $80k total so we're now into those budgets.  
-  - We decided:
-     - @Ben/Jeff to estimate cost to implement remaining agreed upon features in our [progress report](https://github.com/ActivitySim/activitysim/wiki/Progress-Report-Phase-4)
-     - We will push the two zone system task to the next phase
-     - We will push the ARC/SANDAG support tasks to the next phase
-     - We will implement the TM1 free parking parking
-     - Remaining budget will be used for implementing missing features and verification since our summer release is top priority
-  - The updated DBE GFE looked good to AMPO
