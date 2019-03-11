@@ -20,13 +20,14 @@
   - Daysim style shadow pricing needs some fixing as well (after reviewing the code and discussing with Mark), which we are still working on, see [#250](https://github.com/ActivitySim/activitysim/issues/250). We also updated the expression file as a result.
   - Updated the example to use ctramp method and more efficient damping factor
   - Implemented mode choice logsums for mandatory tour time-of-day choice as part of the verification/clean-up
-  - Now working on a 10% sample run of the subsequent submodels, but ran into tour mode choice sampling and logsums not being implemented for escort tours.  Should we go ahead and implement? 
+  - Now working on a 10% sample run of the subsequent submodels, but ran into tour mode choice sampling and logsums not being implemented for escort tours.
+    - We agreed to go ahead and implement missing agreed upon features such as this
+    - This will slow down the model so its important we complete it before talking about runtimes
   - We plan to continue to trace calculations expression-by-expression to ctramp and to add expressions to force choices for the trace household to match TM1 so we can compare utilities
-  - @Ben to create total workers by taz target versus modeled plot like ARC 
+  - @Ben to create shadow pricing total workers by taz target versus modeled plot like ARC 
   - @Ben to continue debugging shadow pricing calculations
   - @Jeff to implement logsums and sampling for non-mandatory tour destination choice
-    - this will slow down the model so its important we complete it before talking about runtimes
-  - Fixing the daysim approach to shadow pricing isn't important so we'll either fix soon or drop it
+  - Fixing the daysim approach to shadow pricing isn't important so we'll either fix it soon or drop it
 
 ## Shadow pricing by iteration scatter plots 
   - c=ct-ramp multiplicative method, d=daysim additive method
