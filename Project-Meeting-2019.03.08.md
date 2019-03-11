@@ -4,7 +4,7 @@
   - Daysim style shadow pricing needs some fixing as well (after reviewing the code and discussing with Mark), which we are still working on, see [#250](https://github.com/ActivitySim/activitysim/issues/250). We also updated the expression file as a result.
   - Size term by iteration for zone 1 work low income segment below
 
-|  zone 1, work_low, sp iteration  |  ctramp | 
+|  zone 1, work_low, sp iteration  |  ctramp style | 
 | --- | --- |
 | target | 3657 |
 | 1 | 2490 |  
