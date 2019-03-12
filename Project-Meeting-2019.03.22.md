@@ -1,3 +1,9 @@
+## Verification
+  - xxxx
+
+## Project admin
+  - xxxx
+
 ## Shadow pricing by iteration scatter plots 
   - c=ct-ramp multiplicative method, d=daysim additive method
   - ![gradeschool_c_sch_.gif](images/spscatter_verification/gradeschool_c_sch_.gif)
