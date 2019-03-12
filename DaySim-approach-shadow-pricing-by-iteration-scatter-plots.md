@@ -1,4 +1,3 @@
-## DaySim approach shadow pricing by iteration scatter plots 
   - ![gradeschool_d_sch_.gif](images/spscatter_verification/gradeschool_d_sch_.gif)
   - ![highschool_d_sch_.gif](images/spscatter_verification/highschool_d_sch_.gif)
   - ![university_d_sch_.gif](images/spscatter_verification/university_d_sch_.gif)
