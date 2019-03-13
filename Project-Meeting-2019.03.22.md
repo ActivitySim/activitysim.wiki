@@ -12,4 +12,4 @@
   - ![work_med_c_wrk_.gif](images/spscatter_verification/work_med_c_wrk_.gif)
   - ![work_high_c_wrk_.gif](images/spscatter_verification/work_high_c_wrk_.gif)
   - ![work_veryhigh_c_wrk_.gif](images/spscatter_verification/work_veryhigh_c_wrk_.gif)
-  - [Daysim style](https://github.com/ActivitySim/activitysim/wiki/DaySim-approach-shadow-pricing-by-iteration-scatter-plots) looks quite similar
+  - [Daysim style](https://github.com/ActivitySim/activitysim/wiki/DaySim-approach-shadow-pricing-by-iteration-scatter-plots) shadow pricing results look similar 
