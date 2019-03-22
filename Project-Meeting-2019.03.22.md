@@ -1,16 +1,24 @@
-## Verification
+## Verification summaries 
   - See [verification](Verification) table for details
   - Value of time distribution is similar
   - Work county to county flows are similar 
   - Auto ownership by taz is similar
   - CDAP results are similar except for preschool kids
   - Indiv mandatory tour freq is similar except for preschool kids (see below)
-  - TM1 does model mandatory travel for children too young for school.  The documentation is inconsistent, as well as the size terms.  I think we'll turn it on to be consistent.  We probably want to add an additional school segment - "preschool" like TM2 to make things clearer for the next developer/user
-  - Currently tracing calculations for indiv non-mandatory tour freq since something isn't right
+  - Indiv mandatory tour departure and duration match pretty well except for some differences in early versus late times for work
+  - Joint tour freq matches pretty well, except we have less tours.  This may be related to the preschool kids issue.
+  - Joint tour composition matches pretty well, except we have less tours.  This may be related to the preschool kids issue.
+  - Joint tour distribution matches pretty well, except we have less tours and less short distance tours.  This may be related to the preschool kids issue.
+  - Non-mandatory tour freq does not match well (see below)
+  - Tour mode choice matches reasonably ok, but there are too many tours because of the issue above
+
+## Verification issues
+  - TM1 does model mandatory travel for children too young for school.  The documentation and size terms suggest otherwise, but there are mandatory tours for preschool kids.  I plan to turn it back on to be consistent.  We probably want to add an additional school segment - preschool - to make things clearer for the next developer/user.  This is what TM2 does.  
   - I reviewed all ASIM expressions against TM1 UECs and identified three differences:
     - parking costs need to be turned
     - all zones assumed to have short walk access to transit since we decided long ago to not implement transit subzones since multiple-zones is a superior approach.  This will causes differences in the verification exercise.  
     - free parking is not implemented, including downstream expressions 
+  - Currently tracing calculations for indiv non-mandatory tour freq since something isn't right
 
 ## Project admin
   - Welcome Oregon DOT to the consortium!  
