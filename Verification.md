@@ -19,7 +19,7 @@ The following table tracks verification progress and clean-up todos by sub-modul
 | Accessibilities                               | Verified   | Everything looks fine.  Results match between tm1 and asim.             | Done | 
 | Usual Work Location Sample                    | Reviewed   | Everything looks fine except 1) size variables needs to be scaled in expressions (like tm1, but maybe not DaySim?), 2) location_choice.py skim lookup is not correct since it is using (TAZ, alt_dest) but should be (TAZ_r,alt_dest).  The current version is always intrazonal.   |  Fixed |
 | Usual Work Location                           | Reviewed   | Same as UWL sample.  Mode choice logsum values in tm1 and asim are is the same range for the sample set.  Sample correction factor in tm1 and asim are is the same range for the sample set.  Will review mode choice logsum expressions in more detail as part of the mode choice review.             | Fixed | 
-| Usual School Location Sample                  | Reviewed   | Same as UWL sample            | Fixed |
+| Usual School Location Sample                  | Reviewed   | Need to enable preschool kids            |  |
 | Usual School Location                         | Reviewed   | Same as UWL     | Fixed |
 | Auto Ownership                                | Reviewed   | Everything looks fine except 1) no individual hh eval trace file produced which is needed for easier debugging, 2) annotate_landuse needs to use RESACRE+CIACRE instead of TOTACRE, 3) workTourAutoTimeSavings not fully implemented.  Need to calculate the transit and walk UEC pages and then calculate the ratio measure.  See jppf\HouseholdAutoOwnershipModel.java.            | Fixed |
 | Coordinated Daily Activity Pattern (CDAP)     | Reviewed   | Everything looks fine.  Alternative utilities in tm1 and asim match.  Need to better comment that usualWorkLocationIsHome and noUsualWorkLocation were never used in the original model and therefore are either commented out, set to 0, or just removed entirely         | Fixed |
@@ -39,8 +39,8 @@ The following table tracks aggregate summaries by sub-module.
 | School | Reviewed | Need to enable school choice for preschool kids |   |
 | Shadow pricing| Reviewed | convergence looks good | Done |
 | Auto ownership | Reviewed | Looks good | Done |
-| CDAP  | Reviewed  | similar except for preschool kids | Done |
-| Indiv mandatory tour freq | Reviewed | similar except for preschool kids| Done |
+| CDAP  | Reviewed  | similar except for preschool kids | |
+| Indiv mandatory tour freq | Reviewed | similar except for preschool kids| |
 | Indiv mandatory tour departure and duration | Reviewed | match pretty well except for some differences in early versus late times for work |  |
 | Joint tour freq matches | Reviewed | matches pretty well, except we have less tours | |
 | Joint tour composition | Reviewed | matches pretty well, except we have less tours | |
