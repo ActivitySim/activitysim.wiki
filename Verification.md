@@ -25,3 +25,25 @@ The following table tracks verification progress and clean-up todos by sub-modul
 | Coordinated Daily Activity Pattern (CDAP)     | Reviewed   | Everything looks fine.  Alternative utilities in tm1 and asim match.  Need to better comment that usualWorkLocationIsHome and noUsualWorkLocation were never used in the original model and therefore are either commented out, set to 0, or just removed entirely         | Fixed |
 | Mandatory Tour Freq                           | Reviewed    | Everything looks fine except 1) no individual hh eval trace file produced which is needed for easier debugging.   Alternative utilities in tm1 and asim match.           | Fixed |
 | Mandatory Tour Departure Time And Duration    | Reviewed   | Everything looks fine except 1) needs mode choice logsum for tour departure and duration, 2) subsequent tour must start after previous tour expression            | Fixed |
+
+
+## Aggregate Summaries
+
+The following table tracks aggregate summaries by sub-module.
+
+| **Sub-Model**                                 | **Status** |  **Issues** | **Status** |
+|-----------------------------------------------|------------|-------------| -----------| 
+| Accessibilities                               | Reviewed    | Looks good  | Done | 
+| Value-of-time | Reviewed | Looks good            | Done |
+| Work | Reviewed | County to county flows are similar | Done |
+| School | Reviewed | Need to enable school choice for preschool kids |   |
+| Shadow pricing| Reviewed | convergence looks good | Done |
+| Auto ownership | Reviewed | Looks good | Done |
+| CDAP  | Reviewed  | similar except for preschool kids | Done |
+| Indiv mandatory tour freq | Reviewed | similar except for preschool kids| Done |
+| Indiv mandatory tour departure and duration | Reviewed | match pretty well except for some differences in early versus late times for work |  |
+| Joint tour freq matches | Reviewed | matches pretty well, except we have less tours | |
+| Joint tour composition | Reviewed | matches pretty well, except we have less tours | |
+| Joint tour distribution | Reviewed | matches pretty well, except we have less tours and less short distance tours | |
+| Non-mandatory tour freq | Reviewed | does not match well (see below) | |
+| Tour mode choice | Reviewed | matches reasonably ok, but there are too many tours because of the issue above | |
