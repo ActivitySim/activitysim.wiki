@@ -12,7 +12,7 @@
 ## Project admin
   - Welcome Oregon DOT to the consortium!  
   - Jeff added sampling and logsums for non-mandatory travel
-  - Jeff finished implementing the atwork sbutour freq expressions 
+  - Jeff finished implementing the atwork subtour freq expressions 
   - Cost to complete to add parking costs and free parking model is $5k (~ 20 hours of Jeff)
 
 ## Shadow pricing by iteration scatter plots 
