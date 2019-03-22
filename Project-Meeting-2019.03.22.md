@@ -3,8 +3,8 @@
   - Value of time distribution is similar
   - Work county to county flows are similar 
   - Auto ownership by taz is similar
-  - CDAP results are similar except for preschool kids
-  - Indiv mandatory tour freq is similar except for preschool kids (see below)
+  - CDAP results are similar except for preschool kids (see below)
+  - Indiv mandatory tour freq is similar except for preschool kids
   - Indiv mandatory tour departure and duration match pretty well except for some differences in early versus late times for work
   - Joint tour freq matches pretty well, except we have less tours.  This may be related to the preschool kids issue.
   - Joint tour composition matches pretty well, except we have less tours.  This may be related to the preschool kids issue.
