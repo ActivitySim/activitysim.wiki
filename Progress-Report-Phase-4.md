@@ -12,7 +12,7 @@ This page maintains the level of completion for each MTC TM1 sub-model in the ex
 | Coordinated Daily Activity Pattern (CDAP)     | Household | x           |                                                                                                 |
 | CDAP Household Persons 6+                     | Person    | x           |                                                                                                                                                                        |
 | Mandatory Tour Freq                           | Person    | x           |                                                                                    |
-| Mandatory Tour Mode                           | Tour      | x           |  Mode choice models are missing parking costs and assumes all zones have short walk to transit |
+| Mandatory Tour Mode                           | Tour      | x           |  Mode choice models are missing parking costs and assume all zones have short walk to transit |
 | Mandatory Tour Departure Time And Duration    | Tour      | x            |                                                                                                                  |
 | Joint Tour Frequency                          | Household | x           |                                                                                                                                                                   |
 | Joint Tour Composition                        | Tour      | x           |                                                                                                                                                                   |
