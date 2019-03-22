@@ -37,7 +37,7 @@ The following table tracks aggregate summaries by sub-module.
 | Value-of-time | Reviewed | Looks good            | Done |
 | Work location | Reviewed | County to county flows are similar | Done |
 | School location | Reviewed | Need to enable school choice for preschool kids |   |
-| Shadow pricing| Reviewed | convergence looks good | Done |
+| Shadow pricing| Reviewed | convergence and modeled size look good | Done |
 | Auto ownership | Reviewed | Looks good | Done |
 | CDAP  | Reviewed  | similar except for preschool kids | |
 | Indiv mandatory tour freq | Reviewed | similar except for preschool kids| |
