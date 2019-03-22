@@ -1,4 +1,6 @@
-## Verification summaries 
+## Verification
+
+### Summaries 
   - See [verification](Verification) table for details
   - Value of time distribution is similar
   - Work county to county flows are similar 
@@ -12,7 +14,7 @@
   - Non-mandatory tour freq does not match well (see below)
   - Tour mode choice matches reasonably ok, but there are too many tours because of the issue above
 
-## Verification issues
+### Issues / ToDos
   - TM1 does model mandatory travel for children too young for school.  The documentation and size terms suggest otherwise, but there are mandatory tours for preschool kids.  I plan to turn it back on to be consistent.  We probably want to add an additional school segment - preschool - to make things clearer for the next developer/user.  This is what TM2 does.  
   - I reviewed all ASIM expressions against TM1 UECs and identified three differences:
     - parking costs need to be turned
