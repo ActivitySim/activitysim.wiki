@@ -4,6 +4,7 @@
   - See [verification](Verification) table for details
   - Value of time distribution is similar
   - Work county to county flows are similar 
+  - Shadow pricing convergence looks good (see below)
   - Auto ownership by taz is similar
   - CDAP results are similar except for preschool kids (see below)
   - Indiv mandatory tour freq is similar except for preschool kids
