@@ -4,7 +4,8 @@
   - Work county to county flows are similar 
   - Auto ownership by taz is similar
   - CDAP results are similar except for preschool kids
-  - Indiv mandatory tour freq is similar except for preschool kids
+  - Indiv mandatory tour freq is similar except for preschool kids (see below)
+  - TM1 does model mandatory travel for children too young for school.  The documentation is inconsistent, as well as the size terms.  I think we'll turn it on to be consistent.  We probably want to add an additional school segment - "preschool" like TM2 to make things clearer for the next developer/user
   - Currently tracing calculations for indiv non-mandatory tour freq since something isn't right
   - I reviewed all ASIM expressions against TM1 UECs and identified three differences:
     - parking costs need to be turned
