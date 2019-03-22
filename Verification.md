@@ -45,5 +45,5 @@ The following table tracks aggregate summaries by sub-module.
 | Joint tour freq matches | Reviewed | matches pretty well, except we have less tours | |
 | Joint tour composition | Reviewed | matches pretty well, except we have less tours | |
 | Joint tour distribution | Reviewed | matches pretty well, except we have less tours and less short distance tours | |
-| Non-mandatory tour freq | Reviewed | does not match well (see below) | |
+| Non-mandatory tour freq | Reviewed | does not match well | |
 | Tour mode choice | Reviewed | matches reasonably ok, but there are too many tours because of the issue above | |
