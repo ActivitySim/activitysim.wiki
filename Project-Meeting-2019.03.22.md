@@ -18,7 +18,9 @@
     - parking costs need to be turned
     - all zones assumed to have short walk access to transit since we decided long ago to not implement transit subzones since multiple-zones is a superior approach.  This will cause differences in the verification.  
     - free parking is not implemented, including downstream expressions 
-  - Currently tracing calculations for indiv non-mandatory tour freq since something isn't right
+  - @Ben currently tracing calculations for indiv non-mandatory tour freq since something isn't right
+  - @Jeff to implement parking costs and free parking and other fixes as identified
+  - @Ben to continue verifying / tracing
 
 ## Project admin
   - Welcome Oregon DOT to the consortium!  
