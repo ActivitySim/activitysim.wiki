@@ -1,21 +1,5 @@
 ## Verification
-
-### Summaries 
-  - See [verification](Verification) table for details
-  - Value of time distribution is similar
-  - Work county to county flows are similar 
-  - Shadow pricing convergence looks good (see below)
-  - Auto ownership by taz is similar
-  - CDAP results are similar except for preschool kids (see below)
-  - Indiv mandatory tour freq is similar except for preschool kids
-  - Indiv mandatory tour departure and duration match pretty well except for some differences in early versus late times for work
-  - Joint tour freq matches pretty well, except we have less tours.  This may be related to the preschool kids issue.
-  - Joint tour composition matches pretty well, except we have less tours.  This may be related to the preschool kids issue.
-  - Joint tour distribution matches pretty well, except we have less tours and less short distance tours.  This may be related to the preschool kids issue.
-  - Non-mandatory tour freq does not match well (see below)
-  - Tour mode choice matches reasonably ok, but there are too many tours because of the issue above
-
-### Issues / ToDos
+  - See [verification](Verification) page for aggregate summaries status
   - TM1 does model mandatory travel for children too young for school.  The documentation and size terms suggest otherwise, but there are mandatory tours for preschool kids.  I plan to turn it back on to be consistent.  We probably want to add an additional school segment - preschool - to make things clearer for the next developer/user.  This is what TM2 does.  
   - I reviewed all ASIM expressions against TM1 UECs and identified three differences:
     - parking costs need to be turned
