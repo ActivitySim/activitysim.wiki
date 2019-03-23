@@ -19,7 +19,7 @@ The following table displays the verification status for each sub-module.
 | compute_accessibility          |    x      | aggregate model, matches after fixing tm1 transit round trip path is available bug        |  [access.xlsx](verification/access.xlsx)        |
 | value_of_time                |   x       |   | [vot.xlsx](verification/vot.xlsx)          |
 | school_location                |   x       | need to turn on preschool kids | [work-school-location.xlsx](verification/work-school-location.xlsx)          |
-| workplace_location             |    x      | mode choice logsums in the same range for the sample set.  Sample correction factors in the same range for the sample set.  Will review mode choice logsum expressions in more detail as part of the mode choice review.                | [work-school-location.xlsx](verification/work-school-location.xlsx), [work_county_flows.xlsx](verification/work_county_flows.xlsx)          |
+| workplace_location             |    x      | mode choice logsums and sample correction factors in the same range for the sample set.  Will review mode choice logsum expressions in more detail as part of the mode choice review.                | [work-school-location.xlsx](verification/work-school-location.xlsx), [work_county_flows.xlsx](verification/work_county_flows.xlsx)          |
 | auto_ownership_simulate        |    x      |        |  [autos.xlsx](verification/autos.xlsx)       |
 | cdap_simulate                  |    x      | need to turn on preschool kids       |   [cdap.xlsx](verification/cdap.xlsx)       |
 | mandatory_tour_frequency       |    x      | need to turn on preschool kids       | [imf.xlsx](verification/imf.xlsx)        |
