@@ -25,7 +25,7 @@ The following table displays the verification status for each sub-module.
 | mandatory_tour_frequency       |    x      | need to turn on preschool kids       | [imf.xlsx](verification/imf.xlsx)        |
 | mandatory_tour_scheduling      |    x      | need to turn on preschool kids       | [mtdd.xlsx](verification/mtdd.xlsx)        |
 | joint_tour_frequency           |    x      | need to turn on preschool kids       |  [jtf.xlsx](verification/jtf.xlsx)       |
-| joint_tour_composition         |    x      | need to turn on preschool kids       | (verification/jtour_comp.xlsx)         |
+| joint_tour_composition         |    x      | need to turn on preschool kids       | [jtour_comp.xlsx](verification/jtour_comp.xlsx)         |
 | joint_tour_participation       |          |        |         |
 | joint_tour_destination         |     x     |        |  [jtour_dist.xlsx](verification/jtour_dist.xlsx)       |
 | joint_tour_scheduling          |    x      |        |  [joint-tdd.xlsx](verification/joint-tdd.xlsx)       |
