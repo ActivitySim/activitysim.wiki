@@ -14,25 +14,25 @@ The first step under [Task 4 Verification and Release](Phase-4-Scope-of-Work#tas
 
 The following table displays the verification status for each sub-module.
 
-| **sub-module**                 | **reviewed** | **notes** | **summary** |
+| **Sub-module**                 | **Reviewed** | **Notes** | **Summaries** |
 |--------------------------------|----------|--------|---------|
 | compute_accessibility          |    x      | aggregate model, matches after fixing tm1 transit round trip path is available bug        |  [access.xlsx](verification/access.xlsx)        |
 | value_of_time                |   x       |   | [vot.xlsx](verification/vot.xlsx)          |
 | school_location                |   x       | need to turn on preschool kids | [work-school-location.xlsx](verification/work-school-location.xlsx)          |
 | workplace_location             |    x      | mode choice logsums in the same range for the sample set.  Sample correction factors in the same range for the sample set.  Will review mode choice logsum expressions in more detail as part of the mode choice review.                | [work-school-location.xlsx](verification/work-school-location.xlsx), [work_county_flows.xlsx](verification/work_county_flows.xlsx)          |
 | auto_ownership_simulate        |    x      |        |  [autos.xlsx](verification/autos.xlsx)       |
-| cdap_simulate                  |    x      |        |   [cdap.xlsx](verification/cdap.xlsx)       |
-| mandatory_tour_frequency       |    x      |        |         |
-| mandatory_tour_scheduling      |    x      |        |         |
-| joint_tour_frequency           |    x      |        |         |
-| joint_tour_composition         |    x      |        |         |
-| joint_tour_participation       |    x      |        |         |
-| joint_tour_destination         |     x     |        |         |
-| joint_tour_scheduling          |    x      |        |         |
-| non_mandatory_tour_frequency   |    x      |        |         |
-| non_mandatory_tour_destination |    x      |        |         |
-| non_mandatory_tour_scheduling  |   x       |        |         |
-| tour_mode_choice_simulate      |    x      |        |         |
+| cdap_simulate                  |    x      | need to turn on preschool kids       |   [cdap.xlsx](verification/cdap.xlsx)       |
+| mandatory_tour_frequency       |    x      | need to turn on preschool kids       | [imf.xlsx](verification/imf.xlsx)        |
+| mandatory_tour_scheduling      |    x      | need to turn on preschool kids       | [mtdd.xlsx](verification/mtdd.xlsx)        |
+| joint_tour_frequency           |    x      | need to turn on preschool kids       |  [jtf.xlsx](verification/jtf.xlsx)       |
+| joint_tour_composition         |    x      | need to turn on preschool kids       | [jtf.xlsx](verification/jtf.xlsx)(verification/jtour_comp.xlsx)         |
+| joint_tour_participation       |          |        |         |
+| joint_tour_destination         |     x     |        |  [jtour_dist.xlsx](verification/jtour_dist.xlsx)       |
+| joint_tour_scheduling          |    x      |        |  [joint-tdd.xlsx](verification/joint-tdd.xlsx)       |
+| non_mandatory_tour_frequency   |    x      |        |  [nmtf.xlsx](verification/nmtf.xlsx)       |
+| non_mandatory_tour_destination |          |        |         |
+| non_mandatory_tour_scheduling  |          |        |         |
+| tour_mode_choice_simulate      |    x      |        |  [indiv_tour_mode.xlsx](verification/indiv_tour_mode.xlsx)       |
 | atwork_subtour_frequency       |          |        |         |
 | atwork_subtour_destination     |          |        |         |
 | atwork_subtour_scheduling      |          |        |         |
@@ -43,13 +43,3 @@ The following table displays the verification status for each sub-module.
 | trip_purpose_and_destination   |          |        |         |
 | trip_scheduling                |          |        |         |
 | trip_mode_choice               |          |        |         |
-
-
-
-| Indiv mandatory tour freq | Reviewed | similar except for preschool kids| |
-| Indiv mandatory tour departure and duration | Reviewed | match pretty well except for some differences in early versus late times for work |  |
-| Joint tour freq matches | Reviewed | matches pretty well, except we have less tours | |
-| Joint tour composition | Reviewed | matches pretty well, except we have less tours | |
-| Joint tour distribution | Reviewed | matches pretty well, except we have less tours and less short distance tours | |
-| Non-mandatory tour freq | Reviewed | does not match well, investigating | |
-| Tour mode choice | Reviewed | matches reasonably ok, but there are too many tours because of the issue above | |
