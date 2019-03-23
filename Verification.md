@@ -12,34 +12,40 @@ The first step under [Task 4 Verification and Release](Phase-4-Scope-of-Work#tas
 
 ## Verification Progress
 
-The following table tracks verification progress and clean-up todos by sub-module.  Sub-modules (except for accessibilities) were reviewed and verified by tracing the expression results for the same trace household in tm1 and asim.  Accessibilities is an aggregate model and therefore asim results were checked against tm1 results.
+The following table displays the verification status for each sub-module.
 
-| **Sub-Model**                                 | **Status** |  **Issues** | **Status** |
-|-----------------------------------------------|------------|-------------| -----------| 
-| Accessibilities                               | Verified   | Everything looks fine.  Results match between tm1 and asim.             | Done | 
-| Usual Work Location Sample                    | Reviewed   | Everything looks fine except 1) size variables needs to be scaled in expressions (like tm1, but maybe not DaySim?), 2) location_choice.py skim lookup is not correct since it is using (TAZ, alt_dest) but should be (TAZ_r,alt_dest).  The current version is always intrazonal.   |  Fixed |
-| Usual Work Location                           | Reviewed   | Same as UWL sample.  Mode choice logsum values in tm1 and asim are is the same range for the sample set.  Sample correction factor in tm1 and asim are is the same range for the sample set.  Will review mode choice logsum expressions in more detail as part of the mode choice review.             | Fixed | 
-| Usual School Location Sample                  | Reviewed   | Need to enable preschool kids            |  |
-| Usual School Location                         | Reviewed   | Same as UWL     | Fixed |
-| Auto Ownership                                | Reviewed   | Everything looks fine except 1) no individual hh eval trace file produced which is needed for easier debugging, 2) annotate_landuse needs to use RESACRE+CIACRE instead of TOTACRE, 3) workTourAutoTimeSavings not fully implemented.  Need to calculate the transit and walk UEC pages and then calculate the ratio measure.  See jppf\HouseholdAutoOwnershipModel.java.            | Fixed |
-| Coordinated Daily Activity Pattern (CDAP)     | Reviewed   | Everything looks fine.  Alternative utilities in tm1 and asim match.  Need to better comment that usualWorkLocationIsHome and noUsualWorkLocation were never used in the original model and therefore are either commented out, set to 0, or just removed entirely         | Fixed |
-| Mandatory Tour Freq                           | Reviewed    | Everything looks fine except 1) no individual hh eval trace file produced which is needed for easier debugging.   Alternative utilities in tm1 and asim match.           | Fixed |
-| Mandatory Tour Departure Time And Duration    | Reviewed   | Everything looks fine except 1) needs mode choice logsum for tour departure and duration, 2) subsequent tour must start after previous tour expression            | Fixed |
+| **sub-module**                 | **reviewed** | **notes** | **summary** |
+|--------------------------------|----------|--------|---------|
+| compute_accessibility          |    x      | aggregate model, matches after fixing tm1 transit round trip path is available bug        |  [access.xlsx](verification/access.xlsx)        |
+| value_of_time                |   x       |   | [vot.xlsx](verification/vot.xlsx)          |
+| school_location                |   x       | need to turn on preschool kids | [work-school-location.xlsx](verification/work-school-location.xlsx)          |
+| workplace_location             |    x      | mode choice logsums in the same range for the sample set.  Sample correction factors in the same range for the sample set.  Will review mode choice logsum expressions in more detail as part of the mode choice review.                | [work-school-location.xlsx](verification/work-school-location.xlsx), [work_county_flows.xlsx](verification/work_county_flows.xlsx)          |
+| auto_ownership_simulate        |    x      |        |  [autos.xlsx](verification/autos.xlsx)       |
+| cdap_simulate                  |    x      |        |   [cdap.xlsx](verification/cdap.xlsx)       |
+| mandatory_tour_frequency       |    x      |        |         |
+| mandatory_tour_scheduling      |    x      |        |         |
+| joint_tour_frequency           |    x      |        |         |
+| joint_tour_composition         |    x      |        |         |
+| joint_tour_participation       |    x      |        |         |
+| joint_tour_destination         |     x     |        |         |
+| joint_tour_scheduling          |    x      |        |         |
+| non_mandatory_tour_frequency   |    x      |        |         |
+| non_mandatory_tour_destination |    x      |        |         |
+| non_mandatory_tour_scheduling  |   x       |        |         |
+| tour_mode_choice_simulate      |    x      |        |         |
+| atwork_subtour_frequency       |          |        |         |
+| atwork_subtour_destination     |          |        |         |
+| atwork_subtour_scheduling      |          |        |         |
+| atwork_subtour_mode_choice     |          |        |         |
+| stop_frequency                 |          |        |         |
+| trip_purpose                   |          |        |         |
+| trip_destination               |          |        |         |
+| trip_purpose_and_destination   |          |        |         |
+| trip_scheduling                |          |        |         |
+| trip_mode_choice               |          |        |         |
 
 
-## Aggregate Summaries
 
-The following table tracks aggregate summaries by sub-module.
-
-| **Sub-Model**                                 | **Status** |  **Issues** | **Status** |
-|-----------------------------------------------|------------|-------------| -----------| 
-| Accessibilities                               | Reviewed    | Looks good  | Done | 
-| Value-of-time | Reviewed | Looks good            | Done |
-| Work location | Reviewed | County to county flows are similar | Done |
-| School location | Reviewed | Need to enable school choice for preschool kids |   |
-| Shadow pricing| Reviewed | convergence and modeled size look good | Done |
-| Auto ownership | Reviewed | Looks good | Done |
-| CDAP  | Reviewed  | similar except for preschool kids | |
 | Indiv mandatory tour freq | Reviewed | similar except for preschool kids| |
 | Indiv mandatory tour departure and duration | Reviewed | match pretty well except for some differences in early versus late times for work |  |
 | Joint tour freq matches | Reviewed | matches pretty well, except we have less tours | |
