@@ -21,7 +21,7 @@ The following table displays the verification status for each sub-module.
 | school_location                |   x       | need to turn on preschool kids | [work-school-location.xlsx](verification/work-school-location.xlsx)          |
 | workplace_location             |    x      | mode choice logsums and sample correction factors in the same range for the sample set.  Will review mode choice logsum expressions in more detail as part of the mode choice review.                | [work-school-location.xlsx](verification/work-school-location.xlsx), [work_county_flows.xlsx](verification/work_county_flows.xlsx)          |
 | auto_ownership_simulate        |    x      |        |  [autos.xlsx](verification/autos.xlsx)       |
-| cdap_simulate                  |    x      | need to turn on preschool kids       |   [cdap.xlsx](verification/cdap.xlsx)       |
+| cdap_simulate                  |    x      |        |   [cdap.xlsx](verification/cdap.xlsx)       |
 | mandatory_tour_frequency       |    x      |        | [imf.xlsx](verification/imf.xlsx)        |
 | mandatory_tour_scheduling      |    x      |        | [mtdd.xlsx](verification/mtdd.xlsx)        |
 | joint_tour_frequency           |    x      |        |  [jtf.xlsx](verification/jtf.xlsx)       |
