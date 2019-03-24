@@ -22,10 +22,10 @@ The following table displays the verification status for each sub-module.
 | workplace_location             |    x      | mode choice logsums and sample correction factors in the same range for the sample set.  Will review mode choice logsum expressions in more detail as part of the mode choice review.                | [work-school-location.xlsx](verification/work-school-location.xlsx), [work_county_flows.xlsx](verification/work_county_flows.xlsx)          |
 | auto_ownership_simulate        |    x      |        |  [autos.xlsx](verification/autos.xlsx)       |
 | cdap_simulate                  |    x      | need to turn on preschool kids       |   [cdap.xlsx](verification/cdap.xlsx)       |
-| mandatory_tour_frequency       |    x      | need to turn on preschool kids       | [imf.xlsx](verification/imf.xlsx)        |
-| mandatory_tour_scheduling      |    x      | need to turn on preschool kids       | [mtdd.xlsx](verification/mtdd.xlsx)        |
-| joint_tour_frequency           |    x      | need to turn on preschool kids       |  [jtf.xlsx](verification/jtf.xlsx)       |
-| joint_tour_composition         |    x      | need to turn on preschool kids       | [jtour_comp.xlsx](verification/jtour_comp.xlsx)         |
+| mandatory_tour_frequency       |    x      |        | [imf.xlsx](verification/imf.xlsx)        |
+| mandatory_tour_scheduling      |    x      |        | [mtdd.xlsx](verification/mtdd.xlsx)        |
+| joint_tour_frequency           |    x      |        |  [jtf.xlsx](verification/jtf.xlsx)       |
+| joint_tour_composition         |    x      |        | [jtour_comp.xlsx](verification/jtour_comp.xlsx)         |
 | joint_tour_participation       |          |        |         |
 | joint_tour_destination         |     x     |        |  [jtour_dist.xlsx](verification/jtour_dist.xlsx)       |
 | joint_tour_scheduling          |    x      |        |  [joint-tdd.xlsx](verification/joint-tdd.xlsx)       |
