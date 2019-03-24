@@ -12,13 +12,13 @@ The first step under [Task 4 Verification and Release](Phase-4-Scope-of-Work#tas
 
 ## Verification Progress
 
-The following table displays the verification status for each sub-module.
+The following table displays the work-in-progress verification status for each sub-module.  
 
 | **Sub-module**                 | **Reviewed** | **Notes** | **Summaries** |
 |--------------------------------|----------|--------|---------|
 | compute_accessibility          |    x      | aggregate model, matches after fixing tm1 transit round trip path is available bug        |  [access.xlsx](verification/access.xlsx)        |
 | value_of_time                |   x       |   | [vot.xlsx](verification/vot.xlsx)          |
-| school_location                |   x       | need to turn on preschool kids | [work-school-location.xlsx](verification/work-school-location.xlsx)          |
+| school_location                |   x       |  | [work-school-location.xlsx](verification/work-school-location.xlsx)          |
 | workplace_location             |    x      | mode choice logsums and sample correction factors in the same range for the sample set.  Will review mode choice logsum expressions in more detail as part of the mode choice review.                | [work-school-location.xlsx](verification/work-school-location.xlsx), [work_county_flows.xlsx](verification/work_county_flows.xlsx)          |
 | auto_ownership_simulate        |    x      |        |  [autos.xlsx](verification/autos.xlsx)       |
 | cdap_simulate                  |    x      |        |   [cdap.xlsx](verification/cdap.xlsx)       |
