@@ -4,3 +4,6 @@
     - ...
   - We agreed to:
     - ... 
+
+## Project admin
+  - Alex share visualizer and discuss possible future integration?
