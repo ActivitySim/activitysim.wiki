@@ -25,7 +25,7 @@
 ## Project admin
   - Welcome Oregon DOT to the consortium! 
   - @Bill to work on MOU update 
-  - We decided to track issues in the GitHub issues instead of in email so collaboration is easier for everyone
+  - We decided to track issues in the GitHub issues instead of in email so collaboration is easier
 
 ## Shadow pricing by iteration scatter plots 
   - ![gradeschool_c_sch_.gif](images/spscatter_verification/gradeschool_c_sch_.gif)
