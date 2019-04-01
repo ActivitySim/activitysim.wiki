@@ -1,6 +1,5 @@
 ## Verification
-  - We're making good progress on the verification work
-  - See the [verification](Verification) table for the status of each submodule review
+  - We're making good progress on the verification work, see the [verification](Verification) table for the current status
   - Some things we identified/fixed since our last call:
     - Shadow pricing looking good, see below
     - Jeff added sampling and logsums for non-mandatory travel
