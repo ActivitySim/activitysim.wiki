@@ -7,7 +7,7 @@
     - Jeff finished implementing the atwork subtour freq expressions 
     - TM1 does model mandatory travel for children too young for school.  The documentation and size terms suggest otherwise, but there are mandatory tours for preschool kids.  I'll turn this back on.
     - I reviewed all ASIM expression files against TM1 UECs and identified three differences:
-      - parking costs need to be turned
+      - parking costs need to be added
       - all zones assumed to have short walk access to transit since we decided long ago to not implement transit subzones since multiple-zones is a superior approach.  This will cause differences in the verification.  
     - free parking is not implemented, including downstream expressions 
     - Indiv non-mandatory tour freq isn't right, I'm investigating
