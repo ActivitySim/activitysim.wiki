@@ -6,4 +6,4 @@
     - ... 
 
 ## Project admin
-  - Alex share visualizer and discuss possible future integration?
+  - Discuss visualization options and possible future work
