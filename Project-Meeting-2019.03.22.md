@@ -8,7 +8,7 @@
     - I reviewed all ASIM expression files against TM1 UECs and identified three differences:
       - parking costs need to be added
       - all zones assumed to have short walk access to transit since we decided long ago to not implement transit subzones since multiple-zones is a superior approach.  This will cause differences in the verification.  
-    - free parking is not implemented, including downstream expressions 
+      - free parking is not implemented, including downstream expressions 
     - Indiv non-mandatory tour freq isn't right, we're investigating
   - We agreed to:
     - implement the free parking model (~$5k cost to complete)
