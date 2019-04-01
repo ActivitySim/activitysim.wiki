@@ -17,7 +17,10 @@
     - to run TM1 with every zone having short walk to transit so we can get a more consistent run for verification.  We'll be adding multiple zone support so we shouldn't implement the transit subzone stuff now.
   - We discussed that we might want to eventually run TM1 and ASIM multiple times and average the results so we get more stable comparisons
   - @Jeff to implement free parking, parking costs and other fixes as identified
-  - @Ben to continue verifying / tracing additional submodels, but also CDAP since it doesn't fit well
+  - @Ben to continue verifying / tracing:
+    - additional submodels
+    - CDAP since it doesn't match all that well
+    - worker flows by TAZ pair
   - @Ben to clean-up the verification table and Excel summaries so they are easier to understand and better documented.  The verification table will just have the current status - not a history of updates.
 
 ## Project admin
