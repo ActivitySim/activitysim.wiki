@@ -6,4 +6,4 @@
     - ... 
 
 ## Project admin
-  - Discuss visualization options and possible future work
+  - Discuss visualization options and possible future additions to our toolkit
