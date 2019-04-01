@@ -1,0 +1,6 @@
+## Verification
+  - We're making good progress on the verification work, see the [verification](Verification) table for the current status
+  - Some things we identified/fixed since our last call:
+    - ...
+  - We agreed to:
+    - ... 
