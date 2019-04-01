@@ -1,5 +1,5 @@
 ## Verification
-  - We're making good progress on the verification work, see the [verification](Verification) table for the current status
+  - See the [verification](Verification) table for the current status of the work
   - Some things we identified/fixed since our last call:
     - ...
   - We agreed to:
