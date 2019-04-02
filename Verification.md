@@ -26,7 +26,7 @@ The following table displays the work-in-progress verification status for each s
 | mandatory_tour_scheduling      |    x      |        | [mtdd.xlsx](verification/mtdd.xlsx)        |
 | joint_tour_frequency           |    x      |        |  [jtf.xlsx](verification/jtf.xlsx)       |
 | joint_tour_composition         |    x      |        | [jtour_comp.xlsx](verification/jtour_comp.xlsx)         |
-| joint_tour_participation       |          |        |         |
+| joint_tour_participation       |     x     |        | [jtour_comp.xlsx](verification/jtour_comp.xlsx)        |
 | joint_tour_destination         |     x     |        |  [jtour_dist.xlsx](verification/jtour_dist.xlsx)       |
 | joint_tour_scheduling          |    x      |        |  [joint-tdd.xlsx](verification/joint-tdd.xlsx)       |
 | non_mandatory_tour_frequency   |    x      |        |  [nmtf.xlsx](verification/nmtf.xlsx)       |
