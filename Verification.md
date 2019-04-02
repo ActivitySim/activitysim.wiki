@@ -32,7 +32,7 @@ The following table displays the work-in-progress verification status for each s
 | non_mandatory_tour_frequency   |    x      |        |  [nmtf.xlsx](verification/nmtf.xlsx)       |
 | non_mandatory_tour_destination |    x      |        |  [nmtd_dist.xlsx](verification/nmtd_dist.xlsx)       |
 | non_mandatory_tour_scheduling  |   x       |        |  [nm-tdd.xlsx](verification/nm-tdd.xlsx)        |
-| tour_mode_choice_simulate      |    x      |        |  [indiv_tour_mode.xlsx](verification/indiv_tour_mode.xlsx)       |
+| tour_mode_choice_simulate      |    x      |        |  [tour_mode.xlsx](verification/tour_mode.xlsx)       |
 | atwork_subtour_frequency       |          |        |         |
 | atwork_subtour_destination     |          |        |         |
 | atwork_subtour_scheduling      |          |        |         |
