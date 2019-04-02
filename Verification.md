@@ -36,7 +36,7 @@ The following table displays the work-in-progress verification status for each s
 | atwork_subtour_frequency       |          |        |         |
 | atwork_subtour_destination     |          |        |         |
 | atwork_subtour_scheduling      |          |        |         |
-| atwork_subtour_mode_choice     |          |        |         |
+| atwork_subtour_mode_choice     |   x       |        | [tour_mode.xlsx](verification/tour_mode.xlsx)        |
 | stop_frequency                 |          |        |         |
 | trip_purpose                   |          |        |         |
 | trip_destination               |          |        |         |
