@@ -16,7 +16,7 @@ The following table displays the work-in-progress verification status for each s
 
 | **Sub-module**                 | **Reviewed** | **Notes** | **Summaries** |
 |--------------------------------|----------|--------|---------|
-| compute_accessibility          |    x      | aggregate model, matches after fixing tm1 transit round trip path is available bug        |  [access.xlsx](verification/access.xlsx)        |
+| compute_accessibility          |    x      | TM1 transit round trip path is available bug        |  [access.xlsx](verification/access.xlsx)        |
 | value_of_time                |   x       |   | [vot.xlsx](verification/vot.xlsx)          |
 | school_location                |   x       | grade school not shadow priced in TM1 | [work-school-location.xlsx](verification/work-school-location.xlsx)          |
 | workplace_location             |    x      | mode choice logsums and sample correction factors in the same range for the sample set.  Will review mode choice logsum expressions in more detail as part of the mode choice review.                | [work-school-location.xlsx](verification/work-school-location.xlsx), [work_county_flows.xlsx](verification/work_county_flows.xlsx)          |
