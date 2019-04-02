@@ -12,31 +12,31 @@ The first step under [Task 4 Verification and Release](Phase-4-Scope-of-Work#tas
 
 ## Verification Progress
 
-The following table displays the verification status for each sub-module.
+The following table displays the work-in-progress verification status for each sub-module.  
 
 | **Sub-module**                 | **Reviewed** | **Notes** | **Summaries** |
 |--------------------------------|----------|--------|---------|
 | compute_accessibility          |    x      | aggregate model, matches after fixing tm1 transit round trip path is available bug        |  [access.xlsx](verification/access.xlsx)        |
 | value_of_time                |   x       |   | [vot.xlsx](verification/vot.xlsx)          |
-| school_location                |   x       | need to turn on preschool kids | [work-school-location.xlsx](verification/work-school-location.xlsx)          |
-| workplace_location             |    x      | mode choice logsums in the same range for the sample set.  Sample correction factors in the same range for the sample set.  Will review mode choice logsum expressions in more detail as part of the mode choice review.                | [work-school-location.xlsx](verification/work-school-location.xlsx), [work_county_flows.xlsx](verification/work_county_flows.xlsx)          |
+| school_location                |   x       | grade school not shadow priced in TM1 | [work-school-location.xlsx](verification/work-school-location.xlsx)          |
+| workplace_location             |    x      | mode choice logsums and sample correction factors in the same range for the sample set.  Will review mode choice logsum expressions in more detail as part of the mode choice review.                | [work-school-location.xlsx](verification/work-school-location.xlsx), [work_county_flows.xlsx](verification/work_county_flows.xlsx)          |
 | auto_ownership_simulate        |    x      |        |  [autos.xlsx](verification/autos.xlsx)       |
-| cdap_simulate                  |    x      | need to turn on preschool kids       |   [cdap.xlsx](verification/cdap.xlsx)       |
-| mandatory_tour_frequency       |    x      | need to turn on preschool kids       | [imf.xlsx](verification/imf.xlsx)        |
-| mandatory_tour_scheduling      |    x      | need to turn on preschool kids       | [mtdd.xlsx](verification/mtdd.xlsx)        |
-| joint_tour_frequency           |    x      | need to turn on preschool kids       |  [jtf.xlsx](verification/jtf.xlsx)       |
-| joint_tour_composition         |    x      | need to turn on preschool kids       | [jtour_comp.xlsx](verification/jtour_comp.xlsx)         |
-| joint_tour_participation       |          |        |         |
+| cdap_simulate                  |    x | cdap person participation (ranking) function slightly different; TM1 grade school age bug             |   [cdap.xlsx](verification/cdap.xlsx)       |
+| mandatory_tour_frequency       |    x      |        | [imf.xlsx](verification/imf.xlsx)        |
+| mandatory_tour_scheduling      |    x      |        | [mtdd.xlsx](verification/mtdd.xlsx)        |
+| joint_tour_frequency           |    x      |        |  [jtf.xlsx](verification/jtf.xlsx)       |
+| joint_tour_composition         |    x      |        | [jtour_comp.xlsx](verification/jtour_comp.xlsx)         |
+| joint_tour_participation       |     x     |        | [jtour_comp.xlsx](verification/jtour_comp.xlsx)        |
 | joint_tour_destination         |     x     |        |  [jtour_dist.xlsx](verification/jtour_dist.xlsx)       |
 | joint_tour_scheduling          |    x      |        |  [joint-tdd.xlsx](verification/joint-tdd.xlsx)       |
 | non_mandatory_tour_frequency   |    x      |        |  [nmtf.xlsx](verification/nmtf.xlsx)       |
-| non_mandatory_tour_destination |          |        |         |
-| non_mandatory_tour_scheduling  |          |        |         |
-| tour_mode_choice_simulate      |    x      |        |  [indiv_tour_mode.xlsx](verification/indiv_tour_mode.xlsx)       |
+| non_mandatory_tour_destination |    x      |        |  [nmtd_dist.xlsx](verification/nmtd_dist.xlsx)       |
+| non_mandatory_tour_scheduling  |   x       |        |  [nm-tdd.xlsx](verification/nm-tdd.xlsx)        |
+| tour_mode_choice_simulate      |    x      |        |  [tour_mode.xlsx](verification/tour_mode.xlsx)       |
 | atwork_subtour_frequency       |          |        |         |
 | atwork_subtour_destination     |          |        |         |
 | atwork_subtour_scheduling      |          |        |         |
-| atwork_subtour_mode_choice     |          |        |         |
+| atwork_subtour_mode_choice     |   x       |        | [tour_mode.xlsx](verification/tour_mode.xlsx)        |
 | stop_frequency                 |          |        |         |
 | trip_purpose                   |          |        |         |
 | trip_destination               |          |        |         |

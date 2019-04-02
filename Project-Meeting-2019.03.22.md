@@ -1,19 +1,31 @@
 ## Verification
-  - See [verification](Verification) page for aggregate summaries status
-  - TM1 does model mandatory travel for children too young for school.  The documentation and size terms suggest otherwise, but there are mandatory tours for preschool kids.  I plan to turn it back on to be consistent.  We probably want to add an additional school segment - preschool - to make things clearer for the next developer/user.  This is what TM2 does.  
-  - I reviewed all ASIM expressions against TM1 UECs and identified three differences:
-    - parking costs need to be turned
-    - all zones assumed to have short walk access to transit since we decided long ago to not implement transit subzones since multiple-zones is a superior approach.  This will cause differences in the verification.  
-    - free parking is not implemented, including downstream expressions 
-  - @Ben currently tracing calculations for indiv non-mandatory tour freq since something isn't right
-  - @Jeff to implement parking costs and free parking and other fixes as identified
-  - @Ben to continue verifying / tracing
+  - We're making good progress on the verification work, see the [verification](Verification) table for the current status
+  - Some things we identified/fixed since our last call:
+    - Shadow pricing looking good, see below
+    - Jeff added sampling and logsums for non-mandatory travel
+    - Jeff finished implementing the atwork subtour freq expressions 
+    - TM1 does model mandatory travel for children too young for school.  The documentation and size terms suggest otherwise, but there are mandatory tours for preschool kids.  I'll turn this back on.
+    - I reviewed all ASIM expression files against TM1 UECs and identified three differences:
+      - parking costs need to be added
+      - all zones assumed to have short walk access to transit since we decided long ago to not implement transit subzones since multiple-zones is a superior approach.  This will cause differences in the verification.  
+      - free parking is not implemented, including downstream expressions 
+    - Indiv non-mandatory tour freq isn't right, we're investigating
+  - We agreed to:
+    - implement the free parking model (~$5k cost to complete)
+    - implement the parking cost expressions
+    - to run TM1 with every zone having short walk to transit so we can get a more consistent run for verification.  We'll be adding multiple zone support so we shouldn't implement the transit subzone stuff now.
+  - We discussed that we might want to eventually run TM1 and ASIM multiple times and average the results so we get more stable comparisons
+  - @Jeff to implement free parking, parking costs and other fixes as identified
+  - @Ben to continue verifying / tracing:
+    - additional submodels
+    - CDAP since it doesn't match all that well
+    - worker flows by TAZ pair
+  - @Ben to clean-up the verification table and Excel summaries so they are easier to understand and better documented.  The verification table will just have the current status - not a history of updates.
 
 ## Project admin
-  - Welcome Oregon DOT to the consortium!  
-  - Jeff added sampling and logsums for non-mandatory travel
-  - Jeff finished implementing the atwork subtour freq expressions 
-  - Cost to complete to add parking costs and free parking model is $5k (~ 20 hours of Jeff)
+  - Welcome Oregon DOT to the consortium! 
+  - @Bill to work on MOU update 
+  - We decided to track issues in the GitHub issues instead of in email so collaboration is easier
 
 ## Shadow pricing by iteration scatter plots 
   - ![gradeschool_c_sch_.gif](images/spscatter_verification/gradeschool_c_sch_.gif)
