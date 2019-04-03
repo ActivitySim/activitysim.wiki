@@ -22,7 +22,7 @@ The following table displays the work-in-progress verification status for each s
 | workplace_location             |    x      | mode choice logsums and sample correction factors in the same range for the sample set.  Will review mode choice logsum expressions in more detail as part of the mode choice review.                | [work-school-location.xlsx](verification/work-school-location.xlsx), [work_county_flows.xlsx](verification/work_county_flows.xlsx)          |
 | auto_ownership_simulate        |    x      |        |  [autos.xlsx](verification/autos.xlsx)       |
 | cdap_simulate                  |    x | cdap person participation (ranking) function slightly different; TM1 grade school age bug             |   [cdap.xlsx](verification/cdap.xlsx)       |
-| mandatory_tour_frequency       |    x      |        | [imf.xlsx](verification/imf.xlsx)        |
+| mandatory_tour_frequency       |    x      |        | [imtf.xlsx](verification/imtf.xlsx)        |
 | mandatory_tour_scheduling      |    x      |        | [mtdd.xlsx](verification/mtdd.xlsx)        |
 | joint_tour_frequency           |    x      |        |  [jtf.xlsx](verification/jtf.xlsx)       |
 | joint_tour_composition         |    x      |        | [jtour_comp.xlsx](verification/jtour_comp.xlsx)         |
@@ -37,7 +37,7 @@ The following table displays the work-in-progress verification status for each s
 | atwork_subtour_destination     |  x        |        |  [atwork_dist.xlsx](verification/atwork_dist.xlsx)        |
 | atwork_subtour_scheduling      |  x        |        |  [atwork-tdd.xlsx](verification/atwork-tdd.xlsx)       |
 | atwork_subtour_mode_choice     |   x       |        | [tour_mode.xlsx](verification/tour_mode.xlsx)        |
-| stop_frequency                 |          |        |         |
+| stop_frequency                 |    x      |        | [tsf.xlsx](verification/tsf.xlsx)         |
 | trip_purpose                   |          |        |         |
 | trip_destination               |          |        |         |
 | trip_purpose_and_destination   |          |        |         |
