@@ -20,6 +20,7 @@
       - set all zones with short walk transit
       - Turn off indiv non-man tour freq extension
     - Update summaries
+    - Release updated version of the code, docs, etc and post package to pypi
   - We agreed to:
     - ... 
 
