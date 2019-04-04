@@ -43,4 +43,4 @@ The following table displays the work-in-progress verification status for each s
 | trip_destination               |          |        |         |
 | trip_purpose_and_destination   |   x       |        |  [trip_purpose.xlsx](verification/trip_purpose.xlsx)       |
 | trip_scheduling                |          |        |         |
-| trip_mode_choice               |          |        |         |
+| trip_mode_choice               |   x       |        |  [trip_mode.xlsx](verification/trip_mode.xlsx)       |
