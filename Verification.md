@@ -18,10 +18,11 @@ The following table displays the work-in-progress verification status for each s
 |--------------------------------|----------|--------|---------|
 | compute_accessibility          |    x      | TM1 transit round trip path is available bug        |  [access.xlsx](verification/access.xlsx)        |
 | value_of_time                |   x       |   | [vot.xlsx](verification/vot.xlsx)          |
-| school_location                |   x       | grade school not shadow priced in TM1 | [work-school-location.xlsx](verification/work-school-location.xlsx)          |
+| school_location                |   x       | grade school not shadow priced in TM1; all zones assume short walk to transit currently | [work-school-location.xlsx](verification/work-school-location.xlsx)          |
 | workplace_location             |    x      | mode choice logsums and sample correction factors in the same range for the sample set.  Will review mode choice logsum expressions in more detail as part of the mode choice review.                | [work-school-location.xlsx](verification/work-school-location.xlsx), [work_county_flows.xlsx](verification/work_county_flows.xlsx)          |
 | auto_ownership_simulate        |    x      |        |  [autos.xlsx](verification/autos.xlsx)       |
-| cdap_simulate                  |    x | cdap person participation (ranking) function slightly different; TM1 grade school age bug             |   [cdap.xlsx](verification/cdap.xlsx)       |
+| free_parking                   |           |  in development; parking costs also missing in the model, but in development                  |                         |
+| cdap_simulate                  |    x | TM1 cdap person participation (ranking) function to select non-workers and kids up to 5 is random whereas ASIM is not; TM1 grade school age bug added for now             |   [cdap.xlsx](verification/cdap.xlsx)       |
 | mandatory_tour_frequency       |    x      |        | [imtf.xlsx](verification/imtf.xlsx)        |
 | mandatory_tour_scheduling      |    x      |        | [mtdd.xlsx](verification/mtdd.xlsx)        |
 | joint_tour_frequency           |    x      |        |  [jtf.xlsx](verification/jtf.xlsx)       |
