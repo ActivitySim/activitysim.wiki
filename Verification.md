@@ -22,7 +22,7 @@ The following table displays the work-in-progress verification status for each s
 | workplace_location             |    x      | mode choice logsums and sample correction factors in the same range for the sample set.  Will review mode choice logsum expressions in more detail as part of the mode choice review.                | [work-school-location.xlsx](verification/work-school-location.xlsx), [work_county_flows.xlsx](verification/work_county_flows.xlsx)          |
 | auto_ownership_simulate        |    x      |        |  [autos.xlsx](verification/autos.xlsx)       |
 | free_parking                   |           |  in development; parking costs also missing in the model, but in development                  |                         |
-| cdap_simulate                  |    x | TM1 cdap person participation (ranking) function to select non-workers and kids up to 5 is random whereas ASIM is not; TM1 grade school age bug             |   [cdap.xlsx](verification/cdap.xlsx)       |
+| cdap_simulate                  |    x | TM1 cdap person participation (ranking) function to select non-workers and kids up to 5 is random whereas ASIM is not; TM1 grade school age bug added for now             |   [cdap.xlsx](verification/cdap.xlsx)       |
 | mandatory_tour_frequency       |    x      |        | [imtf.xlsx](verification/imtf.xlsx)        |
 | mandatory_tour_scheduling      |    x      |        | [mtdd.xlsx](verification/mtdd.xlsx)        |
 | joint_tour_frequency           |    x      |        |  [jtf.xlsx](verification/jtf.xlsx)       |
