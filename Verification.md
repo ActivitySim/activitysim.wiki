@@ -6,8 +6,8 @@ The first step under [Task 4 Verification and Release](Phase-4-Scope-of-Work#tas
   - [Scripts](https://github.com/ActivitySim/activitysim/tree/shadow/scripts) to convert TM1 data to ActivitySim format
   - [ActivitySim format inputs](https://resourcesystemsgroupinc-my.sharepoint.com/:f:/g/personal/ben_stabler_rsginc_com1/Ep7ZvXmHgk5DlihrhIig4AEB0R_Gr5dzdB0I_nsT1NgYqg?e=6gecav) (mtc_asim.h5, skims.omx)
 
-## Target outputs, log files, and HH trace for a 10% sample
-  - [0 shadow pricing iterations results](https://resourcesystemsgroupinc-my.sharepoint.com/:f:/g/personal/ben_stabler_rsginc_com1/Ep7ZvXmHgk5DlihrhIig4AEB0R_Gr5dzdB0I_nsT1NgYqg?e=6gecav) (tm1_0_sp_results.zip)
+## Target Outputs
+  - [Target outputs, log files, and HH trace for a 10% sample](https://resourcesystemsgroupinc-my.sharepoint.com/:f:/g/personal/ben_stabler_rsginc_com1/Ep7ZvXmHgk5DlihrhIig4AEB0R_Gr5dzdB0I_nsT1NgYqg?e=6gecav) (tm1_0_sp_results.zip)
   - [10 shadow pricing iterations results](https://resourcesystemsgroupinc-my.sharepoint.com/:u:/g/personal/ben_stabler_rsginc_com1/EY9RZbctJ21InPFukNqvsvIB5fsDTdniDiBHr2Gh93c0Yg?e=pzdusX) (tm1_10_sp_results.zip)
 
 ## Verification Progress
