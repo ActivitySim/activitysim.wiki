@@ -1,9 +1,28 @@
 ## Verification
-  - See the [verification](Verification) table for the current status of the work
-  - Some things we identified/fixed since our last call:
-    - ...
+  - See the [verification](Verification) table for the current summaries
+  - Issues we fixed since our last call:
+    - School location, preschool kids now go to school
+    - CDAP, fixed some expression errors (note TM1 has a preschool age UEC error we should fix)
+    - Mand tour freq, preschool kids can only have 1 school tour
+    - Non-mand tour freq, fixed a couple expression errors
+    - Fixed use of tour IN_PERIOD and OUT_PERIOD settings (they were flipped)
+    - Fixed school location default start and end period for logsums
+    - Added worker free parking eligible model
+    - Added parking costs to tour and trip mode choice
+    - Fixed pyyaml dependency update 
+  - Still to do:
+    - Update CDAP person participation selection to be random for remaining persons [#256](https://github.com/ActivitySim/activitysim/issues/256)
+    - Allow for grade school segment to not be shadow priced [#255](https://github.com/ActivitySim/activitysim/issues/255)
+    - Re-run ASIM with TM1 CDAP grade school age bug corrected 
+    - Re-run TM1 with comparable setup:
+      - fix accessibility transit round trip path is available bug 
+      - fix CDAP grade school age bug
+      - set all zones with short walk transit
+      - Turn off indiv non-man tour freq extension
+    - Update summaries
   - We agreed to:
     - ... 
 
 ## Project admin
   - Discuss visualization options and possible future additions to our toolkit
+  - Discuss SFCTA/PSRC getting started on TRB training
