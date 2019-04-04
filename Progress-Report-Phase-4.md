@@ -8,11 +8,11 @@ This page maintains the level of completion for each MTC TM1 sub-model in the ex
 | Usual School Location                         | Person    | x            |                                                                                         |
 | Shadow Pricing                                | Zone      | x            |                                                                                         |
 | Auto Ownership                                | Household | x           |                                                                                                                                            |
-| Free Parking                                  | Household |             | **Not yet implemented**                                                                                                                                                            |
+| Free Parking                                  | Household | x            |                                                                                                                                                             |
 | Coordinated Daily Activity Pattern (CDAP)     | Household | x           |                                                                                                 |
 | CDAP Household Persons 6+                     | Person    | x           |                                                                                                                                                                        |
 | Mandatory Tour Freq                           | Person    | x           |                                                                                    |
-| Mandatory Tour Mode                           | Tour      | x           |  Mode choice models are missing parking costs and assume all zones have short walk to transit |
+| Mandatory Tour Mode                           | Tour      | x           |  All zones have short walk to transit |
 | Mandatory Tour Departure Time And Duration    | Tour      | x            |                                                                                                                  |
 | Joint Tour Frequency                          | Household | x           |                                                                                                                                                                   |
 | Joint Tour Composition                        | Tour      | x           |                                                                                                                                                                   |
