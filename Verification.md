@@ -1,4 +1,4 @@
-## Target setup
+## Target Setup
 The first step under [Task 4 Verification and Release](Phase-4-Scope-of-Work#task-4-verification-and-release) is to setup and run a target MTC TM1 model run for comparison purposes.  The TM1 setup used for verification is below:
   - [Source code](https://github.com/bstabler/travel-model-one/releases/tag/asim) snapshot for TM1 target 
   - [Build instructions](https://github.com/bstabler/travel-model-one/tree/1695e0025e3ea54c4f343feccdb64eb516d303e4/core) for building the mtc.jar CT-RAMP Java program
