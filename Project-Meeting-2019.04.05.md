@@ -1,5 +1,6 @@
 ## Verification
   - See the [verification](Verification) table for the current summaries
+  - All submodels have now been reviewed
   - Issues we fixed since our last call:
     - School location, preschool kids now go to school
     - CDAP, fixed some expression errors (note TM1 has a preschool age UEC error we should fix)
