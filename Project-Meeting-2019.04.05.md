@@ -14,18 +14,16 @@
   - Still to do:
     - Update CDAP person participation selection to be random for remaining persons [#256](https://github.com/ActivitySim/activitysim/issues/256)
     - Allow for grade school segment to not be shadow priced [#255](https://github.com/ActivitySim/activitysim/issues/255)
-    - Re-run ASIM with TM1 CDAP grade school age bug corrected 
+    - Review VOT distribution and nmtf results in more depth
     - Re-run TM1 with comparable setup:
       - fix accessibility transit round trip path is available bug 
-      - fix CDAP grade school age bug
+      - fix CDAP grade school age bug (and fix in ASIM as well)
       - set all zones with short walk transit
       - Turn off indiv non-man tour freq extension
-    - Review VOT distribution and nmtf results in more depth
     - Update summaries
     - Release updated version of the code, docs, etc and post package to pypi
-  - We agreed to:
-    - ... 
 
 ## Project admin
-  - Discuss visualization options and possible future additions to our toolkit
-  - Discuss SFCTA/PSRC getting started on TRB training
+  - Topics pushed to next time
+    - Discuss visualization options and possible future additions to our toolkit
+    - Discuss TRB workshop planning
