@@ -7,7 +7,7 @@
     - Mand tour freq, preschool kids can only have 1 school tour
     - Non-mand tour freq, fixed a couple expression errors
     - Fixed use of tour IN_PERIOD and OUT_PERIOD settings (they were flipped)
-    - Fixed school location default start and end period for logsums
+    - Fixed school location default end period for logsums
     - Added worker free parking eligible model
     - Added parking costs to tour and trip mode choice
     - Fixed pyyaml dependency update 
