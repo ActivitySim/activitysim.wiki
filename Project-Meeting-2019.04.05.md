@@ -20,6 +20,7 @@
       - fix CDAP grade school age bug
       - set all zones with short walk transit
       - Turn off indiv non-man tour freq extension
+    - Review VOT distribution and nmtf results in more depth
     - Update summaries
     - Release updated version of the code, docs, etc and post package to pypi
   - We agreed to:
