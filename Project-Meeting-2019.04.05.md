@@ -20,7 +20,7 @@
       - fix CDAP grade school age bug (and fix in ASIM as well)
       - set all zones with short walk transit
       - Turn off indiv non-man tour freq extension
-    - Update summaries
+    - Update summaries, re-review, repeat
     - Release updated version of the code, docs, etc and post package to pypi
 
 ## Project admin
