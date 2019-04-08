@@ -10,7 +10,7 @@
       - fix accessibility transit round trip path is available bug 
       - fix CDAP grade school age bug (and fix in ASIM as well)
       - set all zones with short walk transit
-      - Turn off indiv non-man tour freq extension
+      - Ensure indiv non-man tour freq extension always returns 0 tours
     - Update summaries, re-review, repeat
     - Release updated version of the code, docs, etc and post package to pypi
 
