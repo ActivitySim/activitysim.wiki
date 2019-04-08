@@ -12,7 +12,7 @@ This page maintains the level of completion for each MTC TM1 sub-model in the ex
 | Coordinated Daily Activity Pattern (CDAP)     | Household | x           |                                                                                                 |
 | CDAP Household Persons 6+                     | Person    | x           |                                                                                                                                                                        |
 | Mandatory Tour Freq                           | Person    | x           |                                                                                    |
-| Mandatory Tour Mode                           | Tour      | x           |  **All zones assumed to have short walk to transit in all submodels** |
+| Mandatory Tour Mode                           | Tour      | x           |  **All zones assumed to have short walk to transit in all submodels since planning to implement support for multiple zone systems instead** |
 | Mandatory Tour Departure Time And Duration    | Tour      | x            |                                                                                                                  |
 | Joint Tour Frequency                          | Household | x           |                                                                                                                                                                   |
 | Joint Tour Composition                        | Tour      | x           |                                                                                                                                                                   |
@@ -21,8 +21,8 @@ This page maintains the level of completion for each MTC TM1 sub-model in the ex
 | Joint Tour Location                           | Tour      | x           |                                                                                                                                                                       |
 | Joint Tour Mode                               | Tour      | x           |                                                                                                                                                                      |
 | Joint Tour Departure Time And Duration        | Tour      | x           |                                                                                                                                                               |
-| Indiv NonMan Tour Frequency                   | Person    | x            |   **Tour frequency extension not planned for implementation**                                                                                                                         |
-| Indiv NonMan Tour Location Sample             | Tour      | x           |              |
+| Indiv NonMan Tour Frequency                   | Person    | x            |                                                                                                                            |
+| Indiv NonMan Tour Frequency  Extension                 | Person    | x            |   **Planned for implementation in a later phase of work**                                                                                                                         || Indiv NonMan Tour Location Sample             | Tour      | x           |              |
 | Indiv NonMan Tour Location                    | Tour      | x           |               |
 | Indiv NonMan Tour Departure Time And Duration | Tour      | x           |                                           |
 | Indiv NonMan Tour Mode                        | Tour      | x           |                                                   |
