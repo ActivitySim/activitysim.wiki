@@ -62,7 +62,7 @@ See the draft [[Phase 4 Scope of Work]] for more information.
 
 ### Phase V
 Phase V starting in summer 2019 is likely to focus on:
- * integration of three zone system support (TAZ, MAZ/parcels, transit stops)
+ * integration of multiple zone system support (TAZ, MAZ/parcels, transit stops)
  * transit virtual path building 
  * parking models
  * support for initial implementation in two regions
