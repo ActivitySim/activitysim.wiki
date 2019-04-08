@@ -21,8 +21,7 @@ This page maintains the level of completion for each MTC TM1 sub-model in the ex
 | Joint Tour Location                           | Tour      | x           |                                                                                                                                                                       |
 | Joint Tour Mode                               | Tour      | x           |                                                                                                                                                                      |
 | Joint Tour Departure Time And Duration        | Tour      | x           |                                                                                                                                                               |
-| Indiv NonMan Tour Frequency                   | Person    | x            |                                                                                                                              |
-| Indiv NonMan Tour Frequency Extension         | Person    |             | **Not planned for implementation**                                                                                                                                                                  |
+| Indiv NonMan Tour Frequency                   | Person    | x            |   **Tour frequency extension not planned for implementation**                                                                                                                         |
 | Indiv NonMan Tour Location Sample             | Tour      | x           |              |
 | Indiv NonMan Tour Location                    | Tour      | x           |               |
 | Indiv NonMan Tour Departure Time And Duration | Tour      | x           |                                           |
