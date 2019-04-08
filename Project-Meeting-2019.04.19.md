@@ -15,5 +15,5 @@
     - Release updated version of the code, docs, etc and post package to pypi
 
 ## Project admin
-    - Discuss visualization options and possible future additions to our toolkit
-    - Discuss TRB workshop planning
+  - Discuss visualization options and possible future additions to our toolkit
+  - Discuss TRB workshop planning
