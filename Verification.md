@@ -17,12 +17,12 @@ The following table displays the work-in-progress verification status for each s
 | **Sub-module**                 | **Reviewed** | **Notes** | **Summaries** |
 |--------------------------------|----------|--------|---------|
 | compute_accessibility          |    x      | TM1 transit round trip path is available bug        |  [access.xlsx](verification/access.xlsx)        |
-| value_of_time                |   x       |   | [vot.xlsx](verification/vot.xlsx)          |
-| school_location                |   x       | grade school not shadow priced in TM1; all zones assume short walk to transit currently | [work-school-location.xlsx](verification/work-school-location.xlsx)          |
-| workplace_location             |    x      |                 | [work-school-location.xlsx](verification/work-school-location.xlsx), [work_county_flows.xlsx](verification/work_county_flows.xlsx)          |
+| value_of_time                  |   x       |   | [vot.xlsx](verification/vot.xlsx)          |
+| school_location                |   x       | Grade school not shadow priced in TM1; All zones assume short walk to transit currently | [work-school-location.xlsx](verification/work-school-location.xlsx)          |
+| workplace_location             |    x      |                 | [work-school-location.xlsx](verification/work-school-location.xlsx), [work_counties.xlsx](verification/work_counties.xlsx)          |
 | auto_ownership_simulate        |    x      |        |  [autos.xlsx](verification/autos.xlsx)       |
-| free_parking                   |    x       |                    |    [fp.xlsx](verification/fp.xlsx)                      |
-| cdap_simulate                  |    x | TM1 cdap person participation (ranking) function to select non-workers and kids up to 5 is random whereas ASIM is not; TM1 grade school age bug added for now             |   [cdap.xlsx](verification/cdap.xlsx)       |
+| free_parking                   |    x      |                    |    [fp.xlsx](verification/fp.xlsx)                      |
+| cdap_simulate                  |    x      | TM1 cdap person participation (ranking) function to select non-workers and kids up to 5 is random whereas ASIM is not; TM1 grade school age bug added for now             |   [cdap.xlsx](verification/cdap.xlsx)       |
 | mandatory_tour_frequency       |    x      |        | [imtf.xlsx](verification/imtf.xlsx)        |
 | mandatory_tour_scheduling      |    x      |        | [mtdd.xlsx](verification/mtdd.xlsx)        |
 | joint_tour_frequency           |    x      |        |  [jtf.xlsx](verification/jtf.xlsx)       |
