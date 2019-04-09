@@ -41,7 +41,7 @@ Phase III of ActivitySim development started in early 2017 and focused on:
 
 Some additional refactoring of the framework was also completed. See the [[Phase 3 Scope of Work]] for more information.  
 
-### Multiple Zone Systems Work Order
+### Multiple Zone Systems
 Under a separate work program, SANDAG sponsored prototyping revisions to support multiple zone systems.  See the [[Scope of Work | Multiple Zone Systems Scope of Work]] and [[Test Results | Revised Multiple Zone Systems Tests]] for more information.
 
 ### Phase III Amendment 
@@ -56,15 +56,13 @@ See the [[Phase 3 Amendment Scope of Work]] for more information.
 Phase IV in the second half of 2018 is expected to focus on:
  * multi-processing (parallelization)
  * shadow pricing
- * verification 
- * integration of two zone system support (TAZ and MAZs/parcels)
- * support for initial implementation in two regions
+ * verification and implementation of remaining features
 
 See the draft [[Phase 4 Scope of Work]] for more information.  
 
 ### Phase V
 Phase V starting in summer 2019 is likely to focus on:
- * integration of three zone system support (TAZ, MAZ/parcels, transit stops)
+ * integration of multiple zone system support (TAZ, MAZ/parcels, transit stops)
  * transit virtual path building 
  * parking models
  * support for initial implementation in two regions
