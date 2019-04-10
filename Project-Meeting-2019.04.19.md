@@ -4,6 +4,7 @@
     - Added missing NMTF filter expressions
     - Used updated TM1 VOT settings
     - Used updated TM1 auto operating cost settings
+    - Fixed work tour stop freq constant expression 
   - Still to do:
     - Update CDAP person participation selection to be random for remaining persons [#256](https://github.com/ActivitySim/activitysim/issues/256)
     - Allow for grade school segment to not be shadow priced [#255](https://github.com/ActivitySim/activitysim/issues/255)
