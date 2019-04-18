@@ -2,8 +2,7 @@
   - See the [verification](Verification) table for the current summaries
   - Issues we fixed since our last call:
     - Added missing NMTF filter expressions
-    - Used updated TM1 VOT settings
-    - Used updated TM1 auto operating cost settings
+    - Used updated TM1 VOT and auto operating cost settings
     - Fixed work tour stop freq constant expression 
   - Updated user documentation for all phase 4 new features, cleaned-up example configurations
   - Plan to publish (release) updated version very soon (see PR [#259](https://github.com/ActivitySim/activitysim/pull/259))
