@@ -5,6 +5,8 @@
     - Used updated TM1 VOT settings
     - Used updated TM1 auto operating cost settings
     - Fixed work tour stop freq constant expression 
+  - Updated user documentation for all phase 4 new features, cleaned-up example configurations
+  - Plan to publish (release) updated version very soon (see PR [#259](https://github.com/ActivitySim/activitysim/pull/259))
   - Still to do:
     - Update CDAP person participation selection to be random for remaining persons [#256](https://github.com/ActivitySim/activitysim/issues/256)
     - Allow for grade school segment to not be shadow priced [#255](https://github.com/ActivitySim/activitysim/issues/255)
@@ -14,7 +16,6 @@
       - Fix CDAP grade school age bug (and fix in ASIM as well)
       - Set all zones with short walk transit
     - Update summaries, re-review, repeat
-    - Release updated version of the code, docs, etc and post package to pypi
 
 ## Project admin
   - Discuss visualization options and possible future additions to our toolkit
