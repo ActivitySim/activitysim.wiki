@@ -15,6 +15,7 @@
       - Fix CDAP grade school age bug (and fix in ASIM as well)
       - Set all zones with short walk transit
     - Update summaries, re-review, repeat and share latest results at our next meeting
+    - Will likely have some budget at the end for additional work items, maybe some ARC stuff?
 
 ## Project admin
   - Discuss visualization options and possible future additions to our toolkit
