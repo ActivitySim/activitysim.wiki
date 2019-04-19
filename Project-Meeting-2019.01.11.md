@@ -1,8 +1,8 @@
 # Shadow Pricing
   - Aggregate convergence statistics by work and school for DaySim method (d) and CT-RAMP method (c) below
   - Percent of zones over 100 size (employees or students) +/- 95% of target
-  - ![sp-daysim.JPG](images/sp-daysim.JPG)
-  - ![sp-ctramp.JPG](images/sp-ctramp.JPG)
+  - ![sp-daysim.JPG](images/spscatter_initial/sp-daysim.JPG)
+  - ![sp-ctramp.JPG](images/spscatter_initial/sp-ctramp.JPG)
   - Maps by iteration [below](#shadow-pricing-images)
   - Spatial results are tending toward convergence
   - More iterations is needed (which we can revisit during the verification task)
@@ -30,17 +30,17 @@
 
 # Shadow Pricing Images
 
-  - ![gradeschool_c_sch_.gif](images/gradeschool_c_sch_.gif)
-  - ![gradeschool_d_sch_.gif](images/gradeschool_d_sch_.gif)
-  - ![highschool_c_sch_.gif](images/highschool_c_sch_.gif)
-  - ![highschool_d_sch_.gif](images/highschool_d_sch_.gif)
-  - ![university_c_sch_.gif](images/university_c_sch_.gif)
-  - ![university_d_sch_.gif](images/university_d_sch_.gif)
-  - ![work_low_c_wrk_.gif](images/work_low_c_wrk_.gif)
-  - ![work_low_d_wrk_.gif](images/work_low_d_wrk_.gif)
-  - ![work_med_c_wrk_.gif](images/work_med_c_wrk_.gif)
-  - ![work_med_d_wrk_.gif](images/work_med_d_wrk_.gif)
-  - ![work_high_c_wrk_.gif](images/work_high_c_wrk_.gif)
-  - ![work_high_d_wrk_.gif](images/work_high_d_wrk_.gif)
-  - ![work_veryhigh_c_wrk_.gif](images/work_veryhigh_c_wrk_.gif)
-  - ![work_veryhigh_d_wrk_.gif](images/work_veryhigh_d_wrk_.gif)
+  - ![gradeschool_c_sch_.gif](images/spscatter_initial/gradeschool_c_sch_.gif)
+  - ![gradeschool_d_sch_.gif](images/spscatter_initial/gradeschool_d_sch_.gif)
+  - ![highschool_c_sch_.gif](images/spscatter_initial/highschool_c_sch_.gif)
+  - ![highschool_d_sch_.gif](images/spscatter_initial/highschool_d_sch_.gif)
+  - ![university_c_sch_.gif](images/spscatter_initial/university_c_sch_.gif)
+  - ![university_d_sch_.gif](images/spscatter_initial/university_d_sch_.gif)
+  - ![work_low_c_wrk_.gif](images/spscatter_initial/work_low_c_wrk_.gif)
+  - ![work_low_d_wrk_.gif](images/spscatter_initial/work_low_d_wrk_.gif)
+  - ![work_med_c_wrk_.gif](images/spscatter_initial/work_med_c_wrk_.gif)
+  - ![work_med_d_wrk_.gif](images/spscatter_initial/work_med_d_wrk_.gif)
+  - ![work_high_c_wrk_.gif](images/spscatter_initial/work_high_c_wrk_.gif)
+  - ![work_high_d_wrk_.gif](images/spscatter_initial/work_high_d_wrk_.gif)
+  - ![work_veryhigh_c_wrk_.gif](images/spscatter_initial/work_veryhigh_c_wrk_.gif)
+  - ![work_veryhigh_d_wrk_.gif](images/spscatter_initial/work_veryhigh_d_wrk_.gif)
