@@ -19,6 +19,8 @@
 
 ## Project admin
   - Discuss visualization options and possible future additions to our toolkit
+    - Continue sharing examples
+    - Potential scope item for next work plan
   - Discuss TRB workshop planning agenda, such as:
     - Purpose of the effort
     - Timeline / work plan
