@@ -14,7 +14,7 @@
       - Fix accessibility transit round trip path is available bug 
       - Fix CDAP grade school age bug (and fix in ASIM as well)
       - Set all zones with short walk transit
-    - Update summaries, re-review, repeat
+    - Update summaries, re-review, repeat and share latest results at our next meeting
 
 ## Project admin
   - Discuss visualization options and possible future additions to our toolkit
