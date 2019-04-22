@@ -19,7 +19,7 @@
 
 ## Project admin
   - Discuss visualization options and possible future additions to our toolkit
-    - Shared ODOT's example - https://github.com/RSGInc/SOABM/tree/master/documentation/*.html
+    - Shared ODOT's example - [https://github.com/RSGInc/SOABM/tree/master/documentation/*.html](https://github.com/RSGInc/SOABM/tree/master/documentation)
     - Continue sharing examples
     - Plan to discuss post conference
     - Potential scope item for next work plan
