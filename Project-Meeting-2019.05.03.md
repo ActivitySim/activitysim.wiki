@@ -7,4 +7,4 @@
       - Fix accessibility transit round trip path is available bug 
       - Fix CDAP grade school age bug
       - Set all zones with short walk transit
-  - Publish (release) updated version (see PR [#259](https://github.com/ActivitySim/activitysim/pull/259))
+  - Published (released) updated version (see PR [#259](https://github.com/ActivitySim/activitysim/pull/259))
