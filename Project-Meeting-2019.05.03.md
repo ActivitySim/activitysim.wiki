@@ -9,6 +9,7 @@
       - Fix CDAP grade school age bug
       - Set all zones with short walk transit
   - Re-ran verification summaries and still some work to do so currently investigating 
+  - Added [verification script](https://github.com/ActivitySim/activitysim/blob/master/scripts/verify_results.py) to the repo
   - Published (released) updated version (see PR [#259](https://github.com/ActivitySim/activitysim/pull/259))
       - User documentation updated - https://activitysim.github.io/activitysim
       - PyPi package updated - https://pypi.org/project/activitysim
