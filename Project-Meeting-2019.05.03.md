@@ -5,8 +5,8 @@
     - Added non-mandatory tour frequency extension [#258](https://github.com/ActivitySim/activitysim/issues/258)
     - Both helped better match TM1 results
   - Re-ran TM1 with comparable setup:
-      - Fix accessibility transit round trip path is available bug 
-      - Fix CDAP grade school age bug
+      - Fixed accessibility transit round trip path is available bug (and submitted a pull request to MTC's TM1 repo)
+      - Fixed CDAP grade school age bug (and submitted a pull request to MTC's TM1 repo)
       - Set all zones with short walk transit
   - Re-ran verification summaries and still some work to do so currently investigating 
   - Added [verification script](https://github.com/ActivitySim/activitysim/blob/master/scripts/verify_results.py) to the repo
