@@ -11,5 +11,8 @@
   - Re-ran verification summaries and still some work to do so currently investigating 
   - Cleaned-up and added [verification script](https://github.com/ActivitySim/activitysim/blob/master/scripts/verify_results.py) to the repo
   - Published (released) updated version (see PR [#259](https://github.com/ActivitySim/activitysim/pull/259))
-      - User documentation updated - https://activitysim.github.io/activitysim
-      - PyPi package updated - https://pypi.org/project/activitysim
+      - Updated user documentation - https://activitysim.github.io/activitysim
+      - Updated PyPi package - https://pypi.org/project/activitysim
+
+## TRB Planning Applications Prep
+  - Team to discuss workshop planning
