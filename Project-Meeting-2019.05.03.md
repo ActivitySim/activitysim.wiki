@@ -15,4 +15,4 @@
       - Updated PyPi package - https://pypi.org/project/activitysim
 
 ## TRB Planning Applications Prep
-  - Team to discuss workshop planning
+  - @Team discuss workshop planning
