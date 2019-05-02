@@ -7,7 +7,7 @@
   - Re-ran TM1 with comparable setup:
       - Fixed accessibility transit round trip path is available bug (and submitted a pull request to MTC's TM1 repo)
       - Fixed CDAP grade school age bug (and submitted a pull request to MTC's TM1 repo)
-      - Set all zones with short walk transit
+      - Set all zones to short walk transit for now for testing
   - Re-ran verification summaries and still some work to do so currently investigating 
   - Added [verification script](https://github.com/ActivitySim/activitysim/blob/master/scripts/verify_results.py) to the repo
   - Published (released) updated version (see PR [#259](https://github.com/ActivitySim/activitysim/pull/259))
