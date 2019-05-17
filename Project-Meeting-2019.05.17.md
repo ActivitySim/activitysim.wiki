@@ -34,7 +34,7 @@
 ## Admin
   - Welcome MetCouncil
   - @Team discuss [workshop](Planning-Applications-Conference-Activitysim-Tutorial)
-  - @Jeff working on updating our multiprocessing runs for our TRB Planning Applications conference paper
+  - @Jeff working on updating our multiprocessing runtimes for our TRB Planning Applications conference paper
   - @Ben to draft SOW for next phase of work.  I'm planning to scope the following tasks for consideration:
     - Features
       - Support for multiple zones
