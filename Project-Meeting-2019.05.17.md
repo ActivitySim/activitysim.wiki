@@ -43,6 +43,6 @@
     - Usability
       - Improved input validation / checking for easier use
       - Output reporting / summarization functionality for easier use
-      - Additional user documentation / tutorial
+      - Additional user documentation / tutorial with exercises
     - Additional performance tuning (i.e. optimization)
     - DaySim like estimation mode to output alternatives, logsums, etc
