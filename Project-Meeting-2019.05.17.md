@@ -44,5 +44,5 @@
       - Improved input validation / checking for easier use
       - Output reporting / summarization functionality for easier use
       - Additional user documentation / tutorial
-    - Additional performance tuning
+    - Additional performance tuning (i.e. optimization)
     - DaySim like estimation mode to output alternatives, logsums, etc
