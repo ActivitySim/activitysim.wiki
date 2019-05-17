@@ -33,7 +33,6 @@
 
 ## Admin
   - Welcome Dennis Farmer from MetCouncil
-  - @Team discuss [workshop](Planning-Applications-Conference-Activitysim-Tutorial)
   - @Joe follow-up with agency partners about implementation plans for workshop
   - @Jeff working on updating our multiprocessing runtimes for our TRB Planning Applications conference paper
   - @Ben to draft SOW for next phase of work.  I'm planning to scope the following tasks for consideration:
