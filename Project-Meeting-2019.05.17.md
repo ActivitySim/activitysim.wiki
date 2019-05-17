@@ -1,6 +1,6 @@
 ## Verification
   - See the [verification](Verification) table for the current summaries
-  - Issues we fixed since our last call, which are in pull request [#261](https://github.com/ActivitySim/activitysim/pull/261)
+  - Issues we fixed since our last call, which are in pull request [PR#261](https://github.com/ActivitySim/activitysim/pull/261)
       - Add at least one non-preschooler to filter for households that participate in the joint tour freq
       - Calculate time overlaps for all persons in HH for joint tour freq
       - Correct ptype, cdap expressions for calculating HH time overlaps
