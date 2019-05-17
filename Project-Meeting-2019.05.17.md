@@ -34,7 +34,7 @@
 ## Admin
   - Welcome MetCouncil
   - @Team discuss [workshop](Planning-Applications-Conference-Activitysim-Tutorial)
-  - Draft task for next phase of work
+  - @Ben to draft SOW for next phase of work.  I'm planning to scope the following tasks:
     - Features
       - Support for multiple zones
       - Incorporation of PopulationSim into the consortium 
