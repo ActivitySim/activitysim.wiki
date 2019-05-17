@@ -29,7 +29,7 @@
   - Still working on reviewing tour stop frequency
   - Plan to publish (release) an updated version soon
   - Updated [verification script](https://github.com/ActivitySim/activitysim/blob/verification-updates/scripts/verify_results.py) to run for either ASIM (or ASIM and TM1)
-  - Likely do one more review to correct remaining issues
+  - Likely do one more pass through to correct remaining issues
 
 ## TRB Planning Applications Prep
   - @Team discuss workshop planning
