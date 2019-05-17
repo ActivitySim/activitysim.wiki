@@ -32,7 +32,7 @@
   - Updated [verification script](https://github.com/ActivitySim/activitysim/blob/verification-updates/scripts/verify_results.py) to run for either ASIM (or ASIM and TM1)
 
 ## Admin
-  - Welcome MetCouncil
+  - Welcome Dennis Farmer from MetCouncil
   - @Team discuss [workshop](Planning-Applications-Conference-Activitysim-Tutorial)
   - @Joe follow-up with agency partners about implementation plans for workshop
   - @Jeff working on updating our multiprocessing runtimes for our TRB Planning Applications conference paper
