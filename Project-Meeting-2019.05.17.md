@@ -1,10 +1,10 @@
 ## Verification
   - See the [verification](Verification) table for the current summaries
   - Issues we fixed since our last call, which are in pull request [PR#261](https://github.com/ActivitySim/activitysim/pull/261)
-      - Add at least one non-preschooler to filter for households that participate in the joint tour freq
+      - Add at least one non-preschooler to filter for HHs that participate in the joint tour freq
       - Calculate time overlaps for all persons in HH for joint tour freq
       - Correct ptype, cdap expressions for calculating HH time overlaps
-      - Correct use of employment status (full or part time) instead of person type in atwork tour freq
+      - Correct use of emp status (full or part time) instead of person type in atwork tour freq
       - Correct non-worker indicators in atwork tour freq
       - Add constants for preschoolers for non-man tour freq
       - Correct expressions offset error for school and preschool ptypes for non-man tour freq
