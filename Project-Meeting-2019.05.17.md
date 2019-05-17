@@ -21,7 +21,7 @@
       - Correct trip mode choice IVT coefficients by transit submode
       - Set trip mode choice max walk to 1 mi instead of 1.5 like tour mode choice 
       - Fix transit origin and dest walk times for trip mode choice
-  - Re-ran TM1 with comparable setup, which includes these additional UEC fixes (see [PR#22](https://github.com/BayAreaMetro/travel-model-one/pull/22))
+  - Re-ran TM1 with comparable setup, which includes these additional UEC fixes, see [PR#22](https://github.com/BayAreaMetro/travel-model-one/pull/22)
       - IndividualMandatoryTourFrequency.xls - not divide auto skims by 100
       - JointTours.xls - moreCarsThanWorkers calculated incorrectly
       - ModeChoice.xls - Drive transit coefficients on IVT incorrect
