@@ -37,8 +37,8 @@
   - @Ben to draft SOW for next phase of work.  I'm planning to scope the following tasks for consideration:
     - Features
       - Support for multiple zones
-      - Incorporation of PopulationSim into the consortium 
       - Support for AVs/TNCs
+      - Incorporation of PopulationSim into the consortium 
     - Usability
       - Improved input validation / checking for easier use
       - Output reporting / summarization functionality for easier use
