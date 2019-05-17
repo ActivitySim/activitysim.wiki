@@ -1,5 +1,5 @@
 ## Verification
-  - See the [verification](Verification) table for the current summaries
+  - See the [verification](Verification) table for the current summaries, which keep looking better and better
   - Issues we fixed since our last call, which are in pull request [PR#261](https://github.com/ActivitySim/activitysim/pull/261)
       - Add at least one non-preschooler to filter for HHs that participate in the joint tour freq
       - Calculate time overlaps for all persons in HH for joint tour freq
@@ -34,15 +34,22 @@
 ## Admin
   - Welcome MetCouncil
   - @Team discuss [workshop](Planning-Applications-Conference-Activitysim-Tutorial)
+  - @Joe follow-up with agency partners about implementation plans for workshop
   - @Jeff working on updating our multiprocessing runtimes for our TRB Planning Applications conference paper
   - @Ben to draft SOW for next phase of work.  I'm planning to scope the following tasks for consideration:
     - Features
       - Support for multiple zones
       - Support for AVs/TNCs
       - Incorporation of PopulationSim into the consortium 
+      - Parking location choice
+      - OD demand matrix builder
     - Usability
       - Improved input validation / checking for easier use
       - Output reporting / summarization functionality for easier use
-      - Additional user documentation / tutorial with exercises
+      - Additional user documentation / tutorial with exercises in the wiki
     - Additional performance tuning (i.e. optimization)
     - DaySim like estimation mode to output alternatives, logsums, etc
+  - Project wiki
+    - @Ben to add the Phase 1 (Synthicity) materials to the wiki
+    - @Ben to restructure wiki for new users - move current stuff up, move historic stuff down
+    - @Ben add a possible future features page with ideas, ranking, and target release date for @Alex and others to add to
