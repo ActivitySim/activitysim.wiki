@@ -44,4 +44,4 @@
       - Output reporting / summarization functionality for easier use
       - Additional user documentation / tutorial
     - Additional performance tuning
-    - DaySim style estimation mode to read survey files and append choices, logsums, etc
+    - DaySim like estimation mode to output alternatives, logsums, etc
