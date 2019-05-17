@@ -28,12 +28,13 @@
       - TripModeChoice.xls - correct walk mode walk time max
   - Still working on reviewing tour stop frequency
   - Plan to publish (release) an updated version after that 
-  - Likely do one more pass through to correct additional issues
+  - Likely do one more pass through to correct additional differences
   - Updated [verification script](https://github.com/ActivitySim/activitysim/blob/verification-updates/scripts/verify_results.py) to run for either ASIM (or ASIM and TM1)
 
 ## Admin
   - Welcome MetCouncil
   - @Team discuss [workshop](Planning-Applications-Conference-Activitysim-Tutorial)
+  - @Jeff working on updating our multiprocessing runs for our TRB Planning Applications conference paper
   - @Ben to draft SOW for next phase of work.  I'm planning to scope the following tasks for consideration:
     - Features
       - Support for multiple zones
