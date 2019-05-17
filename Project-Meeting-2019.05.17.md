@@ -1,0 +1,33 @@
+## Verification
+  - See the [verification](Verification) table for the current summaries
+  - Issues we fixed since our last call, which are in pull request [PR#261](https://github.com/ActivitySim/activitysim/pull/261)
+      - Add at least one non-preschooler to filter for HHs that participate in the joint tour freq
+      - Calculate time overlaps for all persons in HH for joint tour freq
+      - Correct ptype, cdap expressions for calculating HH time overlaps
+      - Correct use of emp status (full or part time) instead of person type in atwork tour freq
+      - Correct non-worker indicators in atwork tour freq
+      - Add constants for preschoolers for non-man tour freq
+      - Correct expressions offset error for school and preschool ptypes for non-man tour freq
+      - Add constants for joint tours for non-man tour freq
+      - Turn on stop freq num stops by purpose expressions
+      - Correct income expression for stop freq atwork
+      - Correct max distance by purpose for stop freq
+      - Correct tour mode choice IVT coefficients by transit submode
+      - Correct auto ownership filter for transit for tour mode choice
+      - Drive alone not available for escort for tour mode choice
+      - Fix transit origin and dest walk times for tour mode choice
+      - Use offpeak parking costs for non-man for tour mode choice
+      - Divide transit skims by 100 (because they are in Cube format) in tour mode choice 
+      - Correct trip mode choice IVT coefficients by transit submode
+      - Set trip mode choice max walk to 1 mi instead of 1.5 like tour mode choice 
+      - Fix transit origin and dest walk times for trip mode choice
+  - Re-ran TM1 with comparable setup, which includes these additional UEC fixes (see [PR#22](https://github.com/BayAreaMetro/travel-model-one/pull/22))
+      - IndividualMandatoryTourFrequency.xls - not divide auto skims by 100
+      - JointTours.xls - moreCarsThanWorkers calculated incorrectly
+      - ModeChoice.xls - Drive transit coefficients on IVT incorrect
+      - TripModeChoice.xls - correct walk mode walk time max
+  - Updated [verification script](https://github.com/ActivitySim/activitysim/blob/verification-updates/scripts/verify_results.py) to run for either ASIM (or ASIM and TM1)
+  - Plan to publish (release) an updated version soon
+
+## TRB Planning Applications Prep
+  - @Team discuss workshop planning

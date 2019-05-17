@@ -1,15 +1,18 @@
 ## Verification
   - See the [verification](Verification) table for the current summaries
   - Issues we fixed since our last call:
-    - Update CDAP person participation selection to be random for remaining persons [#256](https://github.com/ActivitySim/activitysim/issues/256)
-    - Add non-mandatory tour frequency extension [#258](https://github.com/ActivitySim/activitysim/issues/258)
+    - Updated CDAP person participation selection to be random for remaining persons [#256](https://github.com/ActivitySim/activitysim/issues/256)
+    - Added non-mandatory tour frequency extension [#258](https://github.com/ActivitySim/activitysim/issues/258)
     - Both helped better match TM1 results
   - Re-ran TM1 with comparable setup:
-      - Fix accessibility transit round trip path is available bug 
-      - Fix CDAP grade school age bug
-      - Set all zones with short walk transit
+      - Fixed accessibility transit round trip path is available bug (and submitted a pull request to MTC's TM1 repo)
+      - Fixed CDAP grade school age bug (and submitted a pull request to MTC's TM1 repo)
+      - Set all zones to short walk transit for now for testing
   - Re-ran verification summaries and still some work to do so currently investigating 
-  - Added [verification script](https://github.com/ActivitySim/activitysim/blob/master/scripts/verify_results.py) to the repo
+  - Cleaned-up and added [verification script](https://github.com/ActivitySim/activitysim/blob/master/scripts/verify_results.py) to the repo
   - Published (released) updated version (see PR [#259](https://github.com/ActivitySim/activitysim/pull/259))
-      - User documentation updated - https://activitysim.github.io/activitysim
-      - PyPi package updated - https://pypi.org/project/activitysim
+      - Updated user documentation - https://activitysim.github.io/activitysim
+      - Updated PyPi package - https://pypi.org/project/activitysim
+
+## TRB Planning Applications Prep
+  - @Team discuss workshop planning
