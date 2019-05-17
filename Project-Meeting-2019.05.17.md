@@ -27,9 +27,21 @@
       - ModeChoice.xls - Drive transit coefficients on IVT incorrect
       - TripModeChoice.xls - correct walk mode walk time max
   - Still working on reviewing tour stop frequency
-  - Plan to publish (release) an updated version soon
+  - Plan to publish (release) an updated version after that 
+  - Likely do one more pass through to correct additional issues
   - Updated [verification script](https://github.com/ActivitySim/activitysim/blob/verification-updates/scripts/verify_results.py) to run for either ASIM (or ASIM and TM1)
-  - Likely do one more pass through to correct remaining issues
 
-## TRB Planning Applications Prep
-  - @Team discuss workshop planning
+## Admin
+  - Welcome MetCouncil
+  - @Team discuss [workshop](Planning-Applications-Conference-Activitysim-Tutorial)
+  - Draft task for next phase of work
+    - Features
+      - Support for multiple zones
+      - Incorporation of PopulationSim into the consortium 
+      - Support for AVs/TNCs
+    - Usability
+      - Improved input validation / checking for easier use
+      - Output reporting / summarization functionality for easier use
+      - Additional user documentation / tutorial
+    - Additional performance tuning
+    - Estimation mode
