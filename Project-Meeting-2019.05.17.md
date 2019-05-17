@@ -51,4 +51,4 @@
   - Project wiki
     - @Ben to add the Phase 1 (Synthicity) materials to the wiki
     - @Ben to restructure wiki for new users - move current stuff up, move historic stuff down
-    - @Ben add a possible future features page with ideas, ranking, and target release date for @Alex and others to add to
+    - @Ben add a possible future features page with ideas, ranking, and target release date for @Alex and others to contribute
