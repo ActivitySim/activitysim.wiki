@@ -27,9 +27,7 @@
       - ModeChoice.xls - Drive transit coefficients on IVT incorrect
       - TripModeChoice.xls - correct walk mode walk time max
   - Updated [verification script](https://github.com/ActivitySim/activitysim/blob/master/scripts/verify_results.py) to run for just ASIM (as opposed to also for TM1)
-  - Published (released) updated version (see PR [#259](https://github.com/ActivitySim/activitysim/pull/259))
-      - Updated user documentation - https://activitysim.github.io/activitysim
-      - Updated PyPi package - https://pypi.org/project/activitysim
+  - Plan to publish (release) an updated version soon
 
 ## TRB Planning Applications Prep
   - @Team discuss workshop planning
