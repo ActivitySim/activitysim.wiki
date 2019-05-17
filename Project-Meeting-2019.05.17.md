@@ -1,9 +1,9 @@
 ## Verification
   - See the [verification](Verification) table for the current summaries
   - Issues we fixed since our last call, which are in [this](https://github.com/ActivitySim/activitysim/pull/261) pull request
-      - HHs with more than one travel_active person AND at least one non-preschooler participate in the joint tour freq
-      - calculate time overlaps for all persons in HH for joint tour freq
-      - correct ptype, cdap expressions for calculating HH time overlaps
+      - Add at least one non-preschooler to filter for households that participate in the joint tour freq
+      - Calculate time overlaps for all persons in HH for joint tour freq
+      - Correct ptype, cdap expressions for calculating HH time overlaps
       - Correct use of employment status (full time or part time) instead of person type in atwork tour freq
       - Correct non-worker indicators in atwork tour freq
       - Add constants for preschoolers for non-man tour freq
@@ -13,7 +13,7 @@
       - Correct income expression for stop freq atwork
       - Correct max distance by purpose for stop freq
       - Correct tour mode choice IVT coefficients by transit submode
-      - correct auto ownership filter for transit for tour mode choice
+      - Correct auto ownership filter for transit for tour mode choice
       - Drive alone not available for escort for tour mode choice
       - Fix transit origin and dest walk times for tour mode choice
       - Use offpeak parking costs for non-man for tour mode choice
