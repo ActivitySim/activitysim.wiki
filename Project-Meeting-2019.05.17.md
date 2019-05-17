@@ -26,7 +26,7 @@
       - JointTours.xls - moreCarsThanWorkers calculated incorrectly
       - ModeChoice.xls - Drive transit coefficients on IVT incorrect
       - TripModeChoice.xls - correct walk mode walk time max
-  - Updated [verification script](https://github.com/ActivitySim/activitysim/blob/master/scripts/verify_results.py) to run for just ASIM (as opposed to also for TM1)
+  - Updated [verification script](https://github.com/ActivitySim/activitysim/blob/verification-updates/scripts/verify_results.py) to run for just ASIM (as opposed to also for TM1)
   - Plan to publish (release) an updated version soon
 
 ## TRB Planning Applications Prep
