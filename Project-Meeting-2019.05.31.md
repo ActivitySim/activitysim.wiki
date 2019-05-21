@@ -6,5 +6,6 @@
       - Updates to atwork tour freq expressions
       - Updates to tour stop freq expressions
       - Updates to tour and trip mode expressions
-  - Added multiprocessing example full 100% sample run settings example
+  - The verification results of these submodels are better as a result
+  - Added 100% sample multiprocessing example run setup to the user documentation 
   - Plan to publish (release) an updated version after regression tests passing
