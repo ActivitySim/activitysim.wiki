@@ -77,7 +77,7 @@ At the direction of the PMC, the PMC contractor may act on behalf of the PMC.
 * [Lisa Zorn](https://github.com/lmz), [MTC](http://mtc.ca.gov)
 * [Jilan Chen](https://github.com/JilanChen), [SEMCOG](http://semcog.org)
 * [Alex Bettinardi](https://github.com/bettinardi), [Oregon DOT](https://www.oregon.gov/ODOT)
-* [Jonathan Ehrlich](https://github.com/JonathanEhrlichMC), [Met Council](https://metrocouncil.org/)
+* [Dennis Farmer](https://github.com/dvfarmer), [Met Council](https://metrocouncil.org/)
 
 ### Electing New Committers and PMC Members
 
