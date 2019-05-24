@@ -9,4 +9,4 @@
   - The verification results of these submodels are better as a result
   - Added 100% sample multiprocessing example run setup to the user documentation 
   - Updated the Windows Azure run setup scripts as part of the exercise to better understand performance 
-  - Published (released) an updated version
+  - Published (released) an updated version - https://pypi.org/project/activitysim/
