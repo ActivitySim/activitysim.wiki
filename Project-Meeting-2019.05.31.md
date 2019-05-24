@@ -8,4 +8,5 @@
       - Updates to tour and trip mode expressions
   - The verification results of these submodels are better as a result
   - Added 100% sample multiprocessing example run setup to the user documentation 
-  - Plan to publish (release) an updated version after regression tests passing
+  - Updated Windows Azure runs for better understanding performance
+  - Published (released) an updated version
