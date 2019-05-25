@@ -10,4 +10,4 @@
   - Added 100% sample multiprocessing example run setup to the user documentation 
   - Refreshed the multiprocessing runs for the conference materials
       - Updated the Azure run setup scripts 
-  - Published (released) an updated version - https://pypi.org/project/activitysim/
+  - Published (released) an updated version - https://pypi.org/project/activitysim
