@@ -9,7 +9,7 @@ This page maintains possible future features for the activitysim platform.  Addi
 | Telecommuting (work-from-home) | | | | | 
 | Transit pass and toll transponder ownership | | | | |
 | Explicit school pickup/dropoff model ||||
-| (Capacity constrained) CBD parking location choice model | MTC TM1 has two parking models: free parking eligibility at the person level and CBD parking location choice at the stop/trip level. The free parking eligibility model uses household and person level information (including work location choice) to identify if the person has free parking at work. The CBD parking location model is segmented by mandatory free, mandatory paid, and non-mandatory and is only run if the stop destination choice is the user specified CBD (as coded as a TAZ attribute). The model requires a distance skim and parking cost by TAZ. Unlike other parking location models, the TM1 CBD parking location model is not shadow priced (i.e. iterated based on capacity). The new procedures will be described in the online documentation. |||
+| (Capacity constrained) CBD parking location choice model |  |||
 | OD demand matrix building at the end of the model run ||||
 | Integration of affiliated packages | [[Affiliated-Packages]] | |||
 
