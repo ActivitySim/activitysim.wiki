@@ -21,5 +21,6 @@
   - OSX and Linux running faster than Windows
   - Python 2 running faster than Python 3
   - Intel MKL library settings important for Windows
+  - Still working on understanding these runtime differences 
   - Updated the Azure run setup scripts 
   - @Discuss additional preparation for the workshop
