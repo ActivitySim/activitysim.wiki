@@ -116,5 +116,7 @@ The model system will operate at the "zone" level, which could be either MAZs or
 | SANDAG |           |                     |  X                                  | Does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a model run to build MAZ to MAZ impedance through the best transit access and egress stops           |
 | SEMCOG |    ?      |        ?             |            ?                         | Trip-based model uses TAZs          |
 | ARC    |    X      |                     |                                     |             |
+| ODOT   |          |                     |   X                                  | Does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a model run to build MAZ to MAZ impedance through the best transit access and egress stops           |
+| MetCouncil   |   X       |                     |                                     |             |
 
 [top](#table-of-contents)
