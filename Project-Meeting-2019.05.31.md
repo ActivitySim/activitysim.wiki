@@ -11,18 +11,21 @@
   - Published (released) an updated version - https://pypi.org/project/activitysim
 
 ## Planning Applications preparation
-  - Refreshed the multiprocessing runs for the two presentations
-  - Full scale model runs
-    - 28 core Windows server 165 minutes
-    - 64 core Windows cloud server 170 minutes
-    - 128 core Windows cloud server 135 minutes 
-    - 64 core Linux cloud server 71 minutes
-    - 128 core Linux cloud server 51 minutes 
-  - OSX and Linux running faster than Windows
-  - Python 2 running faster than Python 3
-  - Experimented a bit with Intel MKL library settings on Windows
-  - Still working on understanding these runtime differences 
-  - Updated the Azure cloud run setup scripts 
-  - Bhargava running sensitivity tests
-  - Brice setup Tableau dashboard for reviewing results
-  - @Joe discuss remaining preparation for the workshop
+  - Parallelization presentation
+    - Refreshed the full scale multiprocessing runs for our presentation
+      - 28 core Windows server 165 minutes
+      - 64 core Windows cloud server 105 minutes, $12
+      - 128 core Windows cloud server 84 minutes, $27
+      - 64 core Linux cloud server 71 minutes, $8
+      - 128 core Linux cloud server 51 minutes, $16
+    - OSX and Linux running faster than Windows
+    - Python 2 running faster than Python 3 due to multiprocessing shared data [issue](https://github.com/ActivitySim/activitysim/issues/263) that we're investigating 
+    - Need to experiment more with Intel MKL library settings on Windows
+    - Updated the Azure cloud run setup scripts 
+  - Workshop
+    - @Joe working on beginning and end of workshop slides
+    - @Ben on platform and runtimes
+    - @Bhargava on setup, running the model, sensitivity tests
+    - @Brice on outputs, including Tableau dashboards
+    - @Joe/Brice add some verification slides
+    - @Bill to close session and welcome follow-up
