@@ -13,7 +13,7 @@ If you are interested in contributing to ActivitySim, please review the [Contrib
 
 ### Phase V
 Phase V starting in summer 2019 is likely to focus on:
- * integration of multiple zone system support (TAZ, MAZ/parcels, transit stops)
+ * integration of multiple zone system support
  * support for modeling AVs and TNCs 
  * input validation checking
  * output summarization
