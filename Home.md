@@ -18,7 +18,7 @@ Phase V starting in summer 2019 is likely to focus on:
  * additional documentation / tutorial
  * performance tuning
 
-See the draft [[Phase 5 Scope of Work]] for more information.  
+See the in-development draft [[Phase 5 Scope of Work]] for more information.  
 
 ### Phase IV
 Phase IV in the second half of 2018 and early 2019 focused on:
