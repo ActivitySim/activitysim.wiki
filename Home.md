@@ -10,7 +10,7 @@ with the example is on our [website](http://activitysim.github.io/activitysim/).
 If you are interested in contributing to ActivitySim, please review the [Contribution Review Criteria](Contribution-Review).  [Affiliated Packages](Affiliated-Packages) are another avenue for contribution.
 
 ## Project Progress and Road Map
-
+ActivitySim work is done in Phases.  Phases are twelve months in length and start in the summer.  The project phases are below.  In addition, the [[Future Features]] page keeps track of potential future features.
 
 ### Phase V
 Phase V starting in summer 2019 is likely to focus on:
