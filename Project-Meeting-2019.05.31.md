@@ -23,4 +23,4 @@
   - Intel MKL library settings important for Windows
   - Still working on understanding these runtime differences 
   - Updated the Azure run setup scripts 
-  - @Discuss additional preparation for the workshop
+  - @Discuss remaining preparation for the workshop
