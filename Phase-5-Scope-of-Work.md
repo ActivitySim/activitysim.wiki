@@ -77,6 +77,7 @@ The model system will operate at the "zone" level, which could be either MAZs or
 [top](#table-of-contents)
 
 ### Task 6: Integration of PopulationSim
+Integration of [PopulationSim](https://github.com/RSGInc/populationsim) into the consortium.  
 
 **Deliverable(s):** *(Due XXX weeks from NTP)*
 - xxxx
