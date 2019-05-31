@@ -11,7 +11,7 @@
   - Published (released) an updated version - https://pypi.org/project/activitysim
 
 ## Planning Applications preparation
-  - Refreshed the multiprocessing runs for the presentations
+  - Refreshed the multiprocessing runs for the two presentations
   - Full scale model runs
     - 28 core Windows server 165 minutes
     - 64 core Windows cloud server 170 minutes
