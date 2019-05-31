@@ -25,4 +25,4 @@
   - Updated the Azure cloud run setup scripts 
   - Bhargava running sensitivity tests
   - Brice setup Tableau dashboard for reviewing results
-  - @Discuss remaining preparation for the workshop
+  - @Joe discuss remaining preparation for the workshop
