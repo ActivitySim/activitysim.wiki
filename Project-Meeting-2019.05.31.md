@@ -22,7 +22,7 @@
   - Python 2 running faster than Python 3
   - Experimented a bit with Intel MKL library settings on Windows
   - Still working on understanding these runtime differences 
-  - Updated the Azure run setup scripts 
+  - Updated the Azure cloud run setup scripts 
   - Bhargava running sensitivity tests
   - Brice setup Tableau dashboard for reviewing results
   - @Discuss remaining preparation for the workshop
