@@ -20,7 +20,7 @@
     - 128 core Linux cloud server 51 minutes 
   - OSX and Linux running faster than Windows
   - Python 2 running faster than Python 3
-  - Intel MKL library settings important for Windows
+  - Experimented a bit with Intel MKL library settings on Windows
   - Still working on understanding these runtime differences 
   - Updated the Azure run setup scripts 
   - @Discuss remaining preparation for the workshop
