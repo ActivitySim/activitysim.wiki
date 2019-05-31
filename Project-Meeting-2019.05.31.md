@@ -8,6 +8,18 @@
       - Updates to tour and trip mode expressions
   - The verification results of these submodels are better as a result
   - Added 100% sample multiprocessing example run setup to the user documentation 
-  - Refreshed the multiprocessing runs for the conference materials
-      - Updated the Azure run setup scripts 
   - Published (released) an updated version - https://pypi.org/project/activitysim
+
+## Planning Applications preparation
+  - Refreshed the multiprocessing runs for the presentations
+  - Full scale model runs
+    - 28 core Windows server 165 minutes
+    - 64 core Windows cloud server 170 minutes
+    - 128 core Windows cloud server 135 minutes 
+    - 64 core Linux cloud server 71 minutes
+    - 128 core Linux cloud server 51 minutes 
+  - OSX and Linux running faster than Windows
+  - Python 2 running faster than Python 3
+  - Intel MKL library settings important for Windows
+  - Updated the Azure run setup scripts 
+  - @Discuss additional preparation for the workshop
