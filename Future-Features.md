@@ -6,7 +6,7 @@ This page maintains possible future features for the activitysim platform.  Addi
 | Transit virtual path building | [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) | better representation of transit LOS; already in ODOT, SANDAG and TM2 models | potential performance issuses | 2020? |
 | 30 minute time periods | 30 minute instead of 1 hour time periods | Better temporal sensitivity | More choices, but not more logsums since logsums use the more aggregate skim time periods | ? |
 | ARC stop time choice model | Stop departure time choice model instead of simple lookup table | Sensitive to policy variables | ? | ? |
-| Telecommuting | Add stay home and work | | | | 
+| Telecommuting | | | | | 
 | Transit pass and toll transponder ownership | | | | |
 | Explicit school pickup/dropoff model ||||
 | CBD parking location choice model ||||
