@@ -1,5 +1,5 @@
 ### Overview
-Phase VI will be performed during FY2021, ending in June 2021, and is likely to focus on additional features, support for initial implementation in two regions, and verification of model results and remaining fixes.
+Phase VI will be performed during FY2021, ending in June 2021, and is likely to focus on additional features.
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
