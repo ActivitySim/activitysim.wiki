@@ -1,10 +1,6 @@
 # ActivitySim
  
-The mission of the ActivitySim project is to create and maintain advanced, open-source, activity-based travel behavior modeling software based on best software development practices for distribution at no charge to the public.
-
-The ActivitySim project is led by a consortium of Metropolitan Planning Organizations (MPOs) and other transportation planning agencies, which provides technical direction and resources to support project development. New member agencies are welcome to join the consortium. All member agencies help make decisions about development priorities and benefit from contributions of other agency partners.
-
-Additional information about the ActivitySim software, as well as how to get started
+The mission of the ActivitySim project is to create and maintain advanced, open-source, activity-based travel behavior modeling software based on best software development practices for distribution at no charge to the public.  Additional information about the software, as well as how to get started
 with the example is on our [website](http://activitysim.github.io/activitysim/).  You may also be interested in our [presentation](ActivitySim_TRBPA.pptx) at the 2017 TRB Planning Applications conference.  
 
 If you are interested in contributing to ActivitySim, please review the [Contribution Review Criteria](Contribution-Review).  [Affiliated Packages](Affiliated-Packages) are another avenue for contribution.
