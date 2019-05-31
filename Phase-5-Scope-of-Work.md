@@ -26,7 +26,7 @@ Phase 5 will be performed during FY1920, ending in June 2020, and is likely to f
 
 [top](#table-of-contents)
 
-### Task 6: Support for Two Zone Systems
+### Task 2: Support for Two Zone Systems
 The goal of this task is to integrate comprehensive support for two zone system network level-of-service (see [partner zone systems](#partner-zone-systems)) into the ActivitySim framework.  In two zone system models, for example the PSRC and SFCTA models, trips are modeled from MAZ/parcel-to-MAZ/parcel and the network level-of-service zone system varies by mode:
   - Auto - TAZ-to-TAZ skims
   - Walk/bike/near auto - MAZ-to-MAZ for nearby zone pairs using path costs from an allstreets network
@@ -46,7 +46,7 @@ The model system will operate at the "zone" level, which could be either MAZs or
 
 [top](#table-of-contents)
 
-### Task 3: Three Zone Systems
+### Task 3: Support for Modeling AVs and TNCs
 
 **Deliverable(s):** *(Due XXX weeks from NTP)*
 - xxxx
@@ -56,7 +56,7 @@ The model system will operate at the "zone" level, which could be either MAZs or
 
 [top](#table-of-contents)
 
-### Task 3: Transit Virtual Path Building
+### Task 4: Input Validation Checking
 
 **Deliverable(s):** *(Due XXX weeks from NTP)*
 - xxxx
@@ -66,6 +66,45 @@ The model system will operate at the "zone" level, which could be either MAZs or
 
 [top](#table-of-contents)
 
+### Task 5: Output Summarization
+
+**Deliverable(s):** *(Due XXX weeks from NTP)*
+- xxxx
+
+**Comments**
+ - xxxx
+
+[top](#table-of-contents)
+
+### Task 6: Integration of PopulationSim
+
+**Deliverable(s):** *(Due XXX weeks from NTP)*
+- xxxx
+
+**Comments**
+ - xxxx
+
+[top](#table-of-contents)
+
+### Task 7: Additional Documentation and Tutorial
+
+**Deliverable(s):** *(Due XXX weeks from NTP)*
+- xxxx
+
+**Comments**
+ - xxxx
+
+[top](#table-of-contents)
+
+### Task 8: Performance Tuning
+
+**Deliverable(s):** *(Due XXX weeks from NTP)*
+- xxxx
+
+**Comments**
+ - xxxx
+
+[top](#table-of-contents)
 
 ### Partner Zone Systems
 | Region | TAZs  (1)    | TAZs + MAZs/parcels (2) | TAZs + MAZs/parcels + transit stops (3) | Notes                        |
