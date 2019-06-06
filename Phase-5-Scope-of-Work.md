@@ -42,6 +42,7 @@ The scope of this task is to integrate the prototyped three zone system implemen
 The model system will operate at the "zone" level, which could be either MAZs or TAZs, and it will be possible to index into skims using the zone IDs or other zone attributes (such as TAZ if zones are MAZs for example).  For testing, the MTC TM1 TAZ data will be copied to MAZs as if there is a one-to-one correspondence.  In order to better test the relationships between the different data structures, a few sample MAZs will be re-assigned to different TAZs.  The complete new example model will be tested and documented.
 
 **Deliverable(s):** *(Due XXX from NTP)*
+  - Final Design Wiki Specification
   - Integration of Support for both One and Two Zone System Models
   - Additional Full Scale Example Test Setup
   - Updated Documentation and Tests
@@ -74,9 +75,19 @@ The purpose of this task is to add support for modeling Transportation Networkin
 [top](#table-of-contents)
 
 ### Task 4: Input Validation Checking
+The purpose of this task is to make it easier and less error prone to setup a new regional model implementation or scenario.  The following set of features will be added to ActivitySim.  The list of improvements, as well as the specifics of each feature will be finalized in cooperation with the PMC.  The final set of features implemented will not exceed task budget.  
+  - The script to convert the input CSV tables to an HDF5 file of tables will be formally integrated into the system so the user can simply specify the CSV tables in the initialize step settings files
+  - When reading in inputs, the software will perform a series of validation checks:
+    - Each person belongs to a household, each household belongs to a microzone or zone, and each microzone belongs to a zone if applicable
+    - Each expression file is well formed and there are no formatting or syntax errors
+    - Each yaml file is well formed and there are no formatting or syntax errors
+    - All attributes referenced in expressions are in the input table or skims
 
-**Deliverable(s):** *(Due XXX weeks from NTP)*
-- xxxx
+**Deliverable(s):** *(Due XXX from NTP)*
+  - Final Design Wiki Specification
+  - Input Validation Checking
+  - Full Scale Example Test Setup
+  - Updated Documentation and Tests
 
 **Comments**
  - xxxx
