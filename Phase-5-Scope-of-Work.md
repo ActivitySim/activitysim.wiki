@@ -114,10 +114,11 @@ The purpose of this task is to make it easier and less error prone to summarize 
 [top](#table-of-contents)
 
 ### Task 6: Integration of PopulationSim
-Integration of [PopulationSim](https://github.com/RSGInc/populationsim) into the consortium.  
+The purpose of this task is to formally integrate [PopulationSim](https://github.com/RSGInc/populationsim) into the consortium in order to maintain the tool.  This means moving the repository from github.com/RSGInc/populationsim to github.com/activitysim/populationsim, updating the PopulationSim user guide, updating activitysim.org, and updating the overall project issues and wiki.  The final plan for migration of PopulationSim will be decided in cooperation with the PMC before execution.  
 
 **Deliverable(s):** *(Due XXX weeks from NTP)*
-- xxxx
+  - Final Migration Plan Wiki Specification
+  - Updated Project Resources
 
 **Comments**
  - xxxx
@@ -125,9 +126,19 @@ Integration of [PopulationSim](https://github.com/RSGInc/populationsim) into the
 [top](#table-of-contents)
 
 ### Task 7: Additional Documentation and Tutorial
+The purpose of this task is to add a tutorial on setting up, running, and analyzing the results of ActivitySim modeling scenarios.  The tutorial will include example data for the user to use.  The draft tutorial outline is below, and will be finalized with the PMC before being implemented.
+  - What is activity-based modeling and why do we do it?
+  - What are the core components of an activity-based model?
+  - Setting up and running a base model
+  - Setting up and running an alternative scenario
+  - Comparing results
+  - Next steps and further reading
 
 **Deliverable(s):** *(Due XXX weeks from NTP)*
-- xxxx
+  - Final Tutorial Outline Wiki Specification
+  - Tutorial Added to the User Guide
+  - Tutorial Example Test Setup
+  - Updated Documentation and Tests
 
 **Comments**
  - xxxx
@@ -135,9 +146,16 @@ Integration of [PopulationSim](https://github.com/RSGInc/populationsim) into the
 [top](#table-of-contents)
 
 ### Task 8: Performance Tuning
+Quick activity-based model runtimes are critical to model relevance in the planning process.  The purpose of this task is to tune runtime performance by investigating and implementing strategies to improve performance.  The task includes three steps:
+  - Profiling of the single and multi-threaded implementation to identify issues
+  - Improvements to the existing code such as replacing costly string operations with faster categorical data operations
+  - Machine tuning optimizations such as additional research with the Windows Intel MKL settings
 
 **Deliverable(s):** *(Due XXX weeks from NTP)*
-- xxxx
+  - Final Design Wiki Specification
+  - Improved Source Code
+  - Full Scale Example Test Setup
+  - Updated Documentation and Tests
 
 **Comments**
  - xxxx
