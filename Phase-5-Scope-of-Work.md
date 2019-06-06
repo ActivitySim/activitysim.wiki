@@ -14,7 +14,7 @@ Phase 5 will be performed during FY1920, ending in June 2020, and is likely to f
 [Task 8: Performance Tuning](#task-8-performance-tuning)  
 
 ### Task 1: Project Management and Contribution Review
-  The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, coordination with the AMPO agency partners, and coordination with contributors.  Contribution review and support will be done according to our [Contribution Review](https://github.com/ActivitySim/activitysim/wiki/Contribution-Review) guidelines.  The budget for contribution review and support cannot exceed the task budget.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.
+The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, coordination with the AMPO agency partners, and coordination with contributors.  Contribution review and support will be done according to our [Contribution Review](https://github.com/ActivitySim/activitysim/wiki/Contribution-Review) guidelines.  The budget for contribution review and support cannot exceed the task budget.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.
 
 **Deliverable(s):** *(Due XXX weeks from NTP)*
 - Management of Bi-Weekly Meetings
@@ -60,8 +60,7 @@ The purpose of this task is to add support for modeling Transportation Networkin
     - Similarly, the TNC mode may be cheaper due to the elimination of labor as an input to the cost of TNC use. This would affect all travelers, not just those with AV ownership at a household level.
     - Travelers in households with AV ownership will have less stringent or no age restrictions for single-occupant vehicle use. 
     - Travelers in households with AV ownership but fewer vehicles than licensed drivers would be less likely to choose shared-ride modes since the same vehicle could be used for multiple SOV trips more efficiently.
-
-All model expressions reflecting AV ownership assumptions will be implemented with a generic set of parameters (AV ownership constants, in-vehicle time modifiers, mode-specific constants, etc.) that can be easily modified in central model settings yaml files.
+  - All model expressions reflecting AV ownership assumptions will be implemented with a generic set of parameters (AV ownership constants, in-vehicle time modifiers, mode-specific constants, etc.) that can be easily modified in central model settings yaml files.
 
 **Deliverable(s):** *(Due XXX from NTP)*
   - Final Design Wiki Specification
