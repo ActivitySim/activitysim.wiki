@@ -49,9 +49,25 @@ The model system will operate at the "zone" level, which could be either MAZs or
 [top](#table-of-contents)
 
 ### Task 3: Support for Modeling AVs and TNCs
+The purpose of this task is to add support for modeling Transportation Networking Company (TNC) vehicle availability and Automated\Autonomous Vehicles (AVs).  The design of these features will be based on work done previously to add TNC and AV to DaySim and the MTC CT-RAMP model.  
 
-**Deliverable(s):** *(Due XXX weeks from NTP)*
-- xxxx
+  - The existing tour and trip mode choice models will be updated with a new taxi\TNC nest. Both modes will use the toll-eligible HOV2 skims.  The drive transit nest will be updated to include TNC versus private auto as well.  The model coefficients will be borrowed from the previous development efforts and validated for reasonableness.  The models will not be re-calibrated.  
+  - The example model will be updated to explicitly consider Autonomous Vehicle (AV) ownership. The mode choice models will be updated to explicitly consider implications of AV ownership on mobility, such as less onerous in-vehicle time coefficients and reduced or free parking costs. Specific activities are:
+  - The auto ownership model will be extended to include an upper level choice between AV\non-AV.  The model will reflect assumptions regarding implications for number of autos owned based on whether vehicles are AV or not (e.g. AV ownership likely to reduce total number of autos owned), as well as income, household size, and other variables on AV ownership.  The tour and trip mode choice models will be updated to reflect AV assumptions, as follows:
+    - Travelers in households with AV ownership will see reduced in-vehicle time as a result of increased comfort and safety of AVs.
+    - Travelers in households with AV ownership can see lower or free parking costs as they have the option of parking their car in remote lots or sending their vehicle back home.
+    - Travelers in households with AV ownership may be more likely to use their car for drive access to transit as they are able to send their car back home for parking.
+    - Similarly, the TNC mode may be cheaper due to the elimination of labor as an input to the cost of TNC use. This would affect all travelers, not just those with AV ownership at a household level.
+    - Travelers in households with AV ownership will have less stringent or no age restrictions for single-occupant vehicle use. 
+    - Travelers in households with AV ownership but fewer vehicles than licensed drivers would be less likely to choose shared-ride modes since the same vehicle could be used for multiple SOV trips more efficiently.
+
+All model expressions reflecting AV ownership assumptions will be implemented with a generic set of parameters (AV ownership constants, in-vehicle time modifiers, mode-specific constants, etc.) that can be modified in model settings yaml file. This way any given scenario can be run by the analyst quickly without changing parameters in multiple places.
+
+**Deliverable(s):** *(Due XXX from NTP)*
+  - Final Design Plan
+  - Integration of Support for AVs and TNCs
+  - Full Scale Example Test Setup
+  - Updated Documentation and Tests
 
 **Comments**
  - xxxx
