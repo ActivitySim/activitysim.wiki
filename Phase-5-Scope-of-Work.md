@@ -61,7 +61,7 @@ The purpose of this task is to add support for modeling Transportation Networkin
     - Travelers in households with AV ownership will have less stringent or no age restrictions for single-occupant vehicle use. 
     - Travelers in households with AV ownership but fewer vehicles than licensed drivers would be less likely to choose shared-ride modes since the same vehicle could be used for multiple SOV trips more efficiently.
 
-All model expressions reflecting AV ownership assumptions will be implemented with a generic set of parameters (AV ownership constants, in-vehicle time modifiers, mode-specific constants, etc.) that can be modified in model settings yaml file. This way any given scenario can be run by the analyst quickly without changing parameters in multiple places.
+All model expressions reflecting AV ownership assumptions will be implemented with a generic set of parameters (AV ownership constants, in-vehicle time modifiers, mode-specific constants, etc.) that can be easily modified in central model settings yaml files.
 
 **Deliverable(s):** *(Due XXX from NTP)*
   - Final Design Plan
