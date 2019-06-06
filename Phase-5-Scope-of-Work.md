@@ -1,10 +1,10 @@
 # **DRAFT**
 
 ### Overview
-Phase 5 will be performed during FY1920, ending in June 2020, and is likely to focus on, integration of multiple zone system support, support for modeling AVs and TNCs, input validation checking, output summarization, integration of PopulationSim, additional documentation / tutorial, and performance tuning.
+Phase 5 will be performed during FY1920, ending in June 2020, and is likely to focus on project management (including contribution review and support), support for multiple zone systems, support for modeling AVs and TNCs, input validation checking, output summarization, integration of PopulationSim, additional documentation / tutorial, and performance tuning.
 
 ### Table of Contents
-[Task 1: Project Management](#task-1-project-management)  
+[Task 1: Project Management and Contribution Review](#task-1-project-management-and-contribution-review)  
 [Task 2: Support for Two Zone Systems](#task-2-support-for-two-zone-systems)  
 [Task 3: Support for Modeling AVs and TNCs](#task-3-support-for-modeling-avs-and-tncs)  
 [Task 4: Input Validation Checking](#task-4-input-validation-checking)  
@@ -13,15 +13,15 @@ Phase 5 will be performed during FY1920, ending in June 2020, and is likely to f
 [Task 7: Additional Documentation and Tutorial](#task-7-additional-documentation-and-tutorial)  
 [Task 8: Performance Tuning](#task-8-performance-tuning)  
 
-### Task 1: Project Management
-  The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, and coordination with the AMPO agency partners.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.  UrbanLabs will twice review project progress and QA/QC select project deliverables, as identified by the AMPO partners.
-  
+### Task 1: Project Management and Contribution Review
+  The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, coordination with the AMPO agency partners, and coordination with contributors.  Contribution review and support will be done according to our [Contribution Review](https://github.com/ActivitySim/activitysim/wiki/Contribution-Review) guidelines.  The budget for contribution review and support cannot exceed the task budget.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.
+
 **Deliverable(s):** *(Due XXX weeks from NTP)*
 - Management of Bi-Weekly Meetings
 - Pre- and Post-Meeting Notes
 - Invoicing and Progress Reports
 - Client Coordination
-- QA/QC of Select Deliverables
+- Contribution Review and Support
 
 **Comments**
  - xxxx
@@ -39,11 +39,11 @@ In three zone system models, for example the SANDAG and MTC TM2 models, transit 
 
 The scope of this task is to integrate the prototyped three zone system implementation into a new two zone system example model for the MTC TM1 example.  This will include switching from the one-zone skims classes to the multi-zone NetworkLOS classes, updating logging, updating tracing, updating all expression files with spatial data, including logsums, updating tests, updating expected test results, and updating the documentation.  Full support for three zone systems (which adds transit virtual path building) may be done in a later phase of work.
 
-The model system will operate at the "zone" level, which could be either MAZs or TAZs, and it will be possible to index into skims using the zone IDs or other zone attributes (such as TAZ if zones are MAZs for example).  For testing, the MTC TM1 TAZ data will be copied to MAZs as if there is a one-to-one correspondence.  In order to better test the relationships between the different data structures, a couple of MAZs will be re-assigned to different TAZs.  The complete new example model will be tested and documented.
+The model system will operate at the "zone" level, which could be either MAZs or TAZs, and it will be possible to index into skims using the zone IDs or other zone attributes (such as TAZ if zones are MAZs for example).  For testing, the MTC TM1 TAZ data will be copied to MAZs as if there is a one-to-one correspondence.  In order to better test the relationships between the different data structures, a few sample MAZs will be re-assigned to different TAZs.  The complete new example model will be tested and documented.
 
 **Deliverable(s):** *(Due XXX from NTP)*
   - Integration of Support for both One and Two Zone System Models
-  - Additional Full Scale Example
+  - Additional Full Scale Example Test Setup
   - Updated Documentation and Tests
 
 [top](#table-of-contents)
