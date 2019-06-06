@@ -95,9 +95,18 @@ The purpose of this task is to make it easier and less error prone to setup a ne
 [top](#table-of-contents)
 
 ### Task 5: Output Summarization
+The purpose of this task is to make it easier and less error prone to summarize model results.  The following set of features will be added to ActivitySim.  The list of improvements, as well as the specifics of each feature will be finalized in cooperation with the PMC.  The final set of features implemented will not exceed task budget.  
+  - Output table indexes will be added as columns to make it more straightforward how to join the tables
+  - Key additional fields will be added to the output tables such as:
+    - A sequential trip id in time and space by person to sort trips in order on the simulation day in order to pass the trips to a dynamic traffic assignment model
+    - Key skims data added to tour and trip output tables such as time, distance, and cost
+  - A new "reports" module will be added that takes as input a settings yaml file and expression file(s) and processes the outputs to produce tabular summaries, charts, and maps of results in an agreed upon format.  The suggested output format is a [Jupyter](https://jupyter.org/) notebook, which is a very popular Python reporting framework, is similar to the popular R equivalent, [R Markdown](https://rmarkdown.rstudio.com/), and is included with Anaconda Python and therefore is included with ActivitySim.
 
-**Deliverable(s):** *(Due XXX weeks from NTP)*
-- xxxx
+**Deliverable(s):** *(Due XXX from NTP)*
+  - Final Design Wiki Specification
+  - Output Summarization Functionality
+  - Full Scale Example Test Setup
+  - Updated Documentation and Tests
 
 **Comments**
  - xxxx
