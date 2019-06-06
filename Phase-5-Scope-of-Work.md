@@ -64,7 +64,7 @@ The purpose of this task is to add support for modeling Transportation Networkin
 All model expressions reflecting AV ownership assumptions will be implemented with a generic set of parameters (AV ownership constants, in-vehicle time modifiers, mode-specific constants, etc.) that can be easily modified in central model settings yaml files.
 
 **Deliverable(s):** *(Due XXX from NTP)*
-  - Final Design Plan
+  - Final Design Wiki Specification
   - Integration of Support for AVs and TNCs
   - Full Scale Example Test Setup
   - Updated Documentation and Tests
