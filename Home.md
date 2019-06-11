@@ -10,6 +10,7 @@ ActivitySim work is done in Phases.  Phases are twelve months in length and star
 
 ### Phase V
 Phase V starting in summer 2019 is likely to focus on:
+ * project management, including contribution review and support
  * integration of multiple zone system support
  * support for modeling AVs and TNCs 
  * input validation checking

@@ -1,10 +1,10 @@
 # **DRAFT**
 
 ### Overview
-Phase 5 will be performed during FY1920, ending in June 2020, and is likely to focus on, integration of multiple zone system support, support for modeling AVs and TNCs, input validation checking, output summarization, integration of PopulationSim, additional documentation / tutorial, and performance tuning.
+Phase 5 will be performed during FY1920, ending in June 2020, and is likely to focus on project management (including contribution review and support), support for multiple zone systems, support for modeling AVs and TNCs, input validation checking, output summarization, integration of PopulationSim, additional documentation / tutorial, and performance tuning.
 
 ### Table of Contents
-[Task 1: Project Management](#task-1-project-management)  
+[Task 1: Project Management and Contribution Review](#task-1-project-management-and-contribution-review)  
 [Task 2: Support for Two Zone Systems](#task-2-support-for-two-zone-systems)  
 [Task 3: Support for Modeling AVs and TNCs](#task-3-support-for-modeling-avs-and-tncs)  
 [Task 4: Input Validation Checking](#task-4-input-validation-checking)  
@@ -13,15 +13,15 @@ Phase 5 will be performed during FY1920, ending in June 2020, and is likely to f
 [Task 7: Additional Documentation and Tutorial](#task-7-additional-documentation-and-tutorial)  
 [Task 8: Performance Tuning](#task-8-performance-tuning)  
 
-### Task 1: Project Management
-  The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, and coordination with the AMPO agency partners.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.  UrbanLabs will twice review project progress and QA/QC select project deliverables, as identified by the AMPO partners.
-  
+### Task 1: Project Management and Contribution Review
+The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, coordination with the AMPO agency partners, and coordination with contributors.  Contribution review and support will be done according to our [Contribution Review](https://github.com/ActivitySim/activitysim/wiki/Contribution-Review) guidelines.  The budget for contribution review and support cannot exceed the task budget.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.
+
 **Deliverable(s):** *(Due XXX weeks from NTP)*
 - Management of Bi-Weekly Meetings
 - Pre- and Post-Meeting Notes
 - Invoicing and Progress Reports
 - Client Coordination
-- QA/QC of Select Deliverables
+- Contribution Review and Support
 
 **Comments**
  - xxxx
@@ -39,19 +39,35 @@ In three zone system models, for example the SANDAG and MTC TM2 models, transit 
 
 The scope of this task is to integrate the prototyped three zone system implementation into a new two zone system example model for the MTC TM1 example.  This will include switching from the one-zone skims classes to the multi-zone NetworkLOS classes, updating logging, updating tracing, updating all expression files with spatial data, including logsums, updating tests, updating expected test results, and updating the documentation.  Full support for three zone systems (which adds transit virtual path building) may be done in a later phase of work.
 
-The model system will operate at the "zone" level, which could be either MAZs or TAZs, and it will be possible to index into skims using the zone IDs or other zone attributes (such as TAZ if zones are MAZs for example).  For testing, the MTC TM1 TAZ data will be copied to MAZs as if there is a one-to-one correspondence.  In order to better test the relationships between the different data structures, a couple of MAZs will be re-assigned to different TAZs.  The complete new example model will be tested and documented.
+The model system will operate at the "zone" level, which could be either MAZs or TAZs, and it will be possible to index into skims using the zone IDs or other zone attributes (such as TAZ if zones are MAZs for example).  For testing, the MTC TM1 TAZ data will be copied to MAZs as if there is a one-to-one correspondence.  In order to better test the relationships between the different data structures, a few sample MAZs will be re-assigned to different TAZs.  The complete new example model will be tested and documented.
 
 **Deliverable(s):** *(Due XXX from NTP)*
+  - Final Design Wiki Specification
   - Integration of Support for both One and Two Zone System Models
-  - Additional Full Scale Example
+  - Additional Full Scale Example Test Setup
   - Updated Documentation and Tests
 
 [top](#table-of-contents)
 
 ### Task 3: Support for Modeling AVs and TNCs
+The purpose of this task is to add support for modeling Transportation Networking Company (TNC) vehicle availability and Automated\Autonomous Vehicles (AVs).  The design of these features will be based on work done previously to add TNC and AV to DaySim and the MTC CT-RAMP model.  
 
-**Deliverable(s):** *(Due XXX weeks from NTP)*
-- xxxx
+  - The existing tour and trip mode choice models will be updated with a new taxi\TNC nest. Both modes will use the toll-eligible HOV2 skims.  The drive transit nest will be updated to include TNC versus private auto as well.  The model coefficients will be borrowed from the previous development efforts and validated for reasonableness.
+  - The example model will be updated to explicitly consider Autonomous Vehicle (AV) ownership. The mode choice models will be updated to explicitly consider implications of AV ownership on mobility, such as less onerous in-vehicle time coefficients and reduced or free parking costs.
+  - The auto ownership model will be extended to include an upper level choice between AV\non-AV.  The model will reflect assumptions regarding implications for number of autos owned based on whether vehicles are AV or not (e.g. AV ownership likely to reduce total number of autos owned), as well as income, household size, and other variables on AV ownership.  The tour and trip mode choice models will be updated to reflect AV assumptions such as:
+    - Travelers in households with AV ownership will see reduced in-vehicle time as a result of increased comfort and safety of AVs.
+    - Travelers in households with AV ownership can see lower or free parking costs as they have the option of parking their car in remote lots or sending their vehicle back home.
+    - Travelers in households with AV ownership may be more likely to use their car for drive access to transit as they are able to send their car back home for parking.
+    - Similarly, the TNC mode may be cheaper due to the elimination of labor as an input to the cost of TNC use. This would affect all travelers, not just those with AV ownership at a household level.
+    - Travelers in households with AV ownership will have less stringent or no age restrictions for single-occupant vehicle use. 
+    - Travelers in households with AV ownership but fewer vehicles than licensed drivers would be less likely to choose shared-ride modes since the same vehicle could be used for multiple SOV trips more efficiently.
+  - All model expressions reflecting AV ownership assumptions will be implemented with a generic set of parameters (AV ownership constants, in-vehicle time modifiers, mode-specific constants, etc.) that can be easily modified in central model settings yaml files.
+
+**Deliverable(s):** *(Due XXX from NTP)*
+  - Final Design Wiki Specification
+  - Integration of Support for AVs and TNCs
+  - Full Scale Example Test Setup
+  - Updated Documentation and Tests
 
 **Comments**
  - xxxx
@@ -59,9 +75,19 @@ The model system will operate at the "zone" level, which could be either MAZs or
 [top](#table-of-contents)
 
 ### Task 4: Input Validation Checking
+The purpose of this task is to make it easier and less error prone to setup a new regional model implementation or scenario.  The following set of features will be added to ActivitySim.  The list of improvements, as well as the specifics of each feature will be finalized in cooperation with the PMC.  The final set of features implemented will not exceed task budget.  
+  - The script to convert the input CSV tables to an HDF5 file of tables will be formally integrated into the system so the user can simply specify the CSV tables in the initialize step settings files
+  - When reading in inputs, the software will perform a series of validation checks:
+    - Each person belongs to a household, each household belongs to a microzone or zone, and each microzone belongs to a zone if applicable
+    - Each expression file is well formed and there are no formatting or syntax errors
+    - Each yaml file is well formed and there are no formatting or syntax errors
+    - All attributes referenced in expressions are in the input table or skims
 
-**Deliverable(s):** *(Due XXX weeks from NTP)*
-- xxxx
+**Deliverable(s):** *(Due XXX from NTP)*
+  - Final Design Wiki Specification
+  - Input Validation Checking
+  - Full Scale Example Test Setup
+  - Updated Documentation and Tests
 
 **Comments**
  - xxxx
@@ -69,9 +95,18 @@ The model system will operate at the "zone" level, which could be either MAZs or
 [top](#table-of-contents)
 
 ### Task 5: Output Summarization
+The purpose of this task is to make it easier and less error prone to summarize model results.  The following set of features will be added to ActivitySim.  The list of improvements, as well as the specifics of each feature will be finalized in cooperation with the PMC.  The final set of features implemented will not exceed task budget.  
+  - Output table indexes will be added as columns to make it more straightforward how to join the tables
+  - Key additional fields will be added to the output tables such as:
+    - A sequential trip id in time and space by person to sort trips in order on the simulation day in order to pass the trips to a dynamic traffic assignment model
+    - Key skims data added to tour and trip output tables such as time, distance, and cost
+  - A new "reports" module will be added that takes as input a settings yaml file and expression file(s) and processes the outputs to produce tabular summaries, charts, and maps of results in an agreed upon format.  The suggested output format is a [Jupyter](https://jupyter.org/) notebook, which is a very popular Python reporting framework, is similar to the popular R equivalent, [R Markdown](https://rmarkdown.rstudio.com/), and is included with Anaconda Python and therefore is included with ActivitySim.
 
-**Deliverable(s):** *(Due XXX weeks from NTP)*
-- xxxx
+**Deliverable(s):** *(Due XXX from NTP)*
+  - Final Design Wiki Specification
+  - Output Summarization Functionality
+  - Full Scale Example Test Setup
+  - Updated Documentation and Tests
 
 **Comments**
  - xxxx
@@ -79,10 +114,11 @@ The model system will operate at the "zone" level, which could be either MAZs or
 [top](#table-of-contents)
 
 ### Task 6: Integration of PopulationSim
-Integration of [PopulationSim](https://github.com/RSGInc/populationsim) into the consortium.  
+The purpose of this task is to formally integrate [PopulationSim](https://github.com/RSGInc/populationsim) into the consortium in order to maintain the tool.  This means moving the repository from github.com/RSGInc/populationsim to github.com/activitysim/populationsim, updating the PopulationSim user guide, updating activitysim.org, and updating the overall project issues and wiki.  The final plan for migration of PopulationSim will be decided in cooperation with the PMC before execution.  
 
 **Deliverable(s):** *(Due XXX weeks from NTP)*
-- xxxx
+  - Final Migration Plan Wiki Specification
+  - Updated Project Resources
 
 **Comments**
  - xxxx
@@ -90,9 +126,19 @@ Integration of [PopulationSim](https://github.com/RSGInc/populationsim) into the
 [top](#table-of-contents)
 
 ### Task 7: Additional Documentation and Tutorial
+The purpose of this task is to add a tutorial on setting up, running, and analyzing the results of ActivitySim modeling scenarios.  The tutorial will include example data for the user to use.  The draft tutorial outline is below, and will be finalized with the PMC before being implemented.
+  - What is activity-based modeling and why do we do it?
+  - What are the core components of an activity-based model?
+  - Setting up and running a base model
+  - Setting up and running an alternative scenario
+  - Comparing results
+  - Next steps and further reading
 
 **Deliverable(s):** *(Due XXX weeks from NTP)*
-- xxxx
+  - Final Tutorial Outline Wiki Specification
+  - Tutorial Added to the User Guide
+  - Tutorial Example Test Setup
+  - Updated Documentation and Tests
 
 **Comments**
  - xxxx
@@ -100,9 +146,16 @@ Integration of [PopulationSim](https://github.com/RSGInc/populationsim) into the
 [top](#table-of-contents)
 
 ### Task 8: Performance Tuning
+Quick activity-based model runtimes are critical to model relevance in the planning process.  The purpose of this task is to tune runtime performance by investigating and implementing strategies to improve performance.  The task includes three steps:
+  - Profiling of the single and multi-threaded implementation to identify issues
+  - Improvements to the existing code such as replacing costly string operations with faster categorical data operations
+  - Machine tuning optimizations such as the setting used with the [Intel MKL](https://software.intel.com/en-us/mkl), which is used by the Anaconda pandas and numpy distribution
 
 **Deliverable(s):** *(Due XXX weeks from NTP)*
-- xxxx
+  - Final Design Wiki Specification
+  - Improved Source Code
+  - Full Scale Example Test Setup
+  - Updated Documentation and Tests
 
 **Comments**
  - xxxx
