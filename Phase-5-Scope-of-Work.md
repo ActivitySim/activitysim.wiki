@@ -33,7 +33,7 @@ The purpose of this task is to coordinate and review contributions by others.  C
 
 **Deliverable(s):** *(Due XXX weeks from NTP)*
 - Contribution Review and Support
-- Management of the repository resources
+- Management of Repository Resources
 
 **Comments**
  - xxxx
