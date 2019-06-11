@@ -7,9 +7,13 @@ This page maintains possible future features for the activitysim platform.  Addi
 | 30 minute time periods | 30 minute instead of 1 hour time periods | Better temporal sensitivity | More choices, but not more logsums since logsums use the more aggregate skim time periods | ? |
 | ARC stop time choice model | Stop departure time choice model instead of simple lookup table | Sensitive to policy variables | ? | ? |
 | Telecommuting (work-from-home) | | | | | 
-| Transit pass and toll transponder ownership | | | | |
+| Transit pass ownership | The transit pass ownership model would better address parking and transit fare policies.   | | | |
+| Toll transponder ownership | The toll transponder ownership model would better address road pricing policies and  highway assignment results for tolled/priced corridors | | | |
 | Explicit school pickup/dropoff model ||||
 | (Capacity constrained) CBD parking location choice model |  |||
 | OD demand matrix building at the end of the model run ||||
 | Integration of affiliated packages | [[Affiliated-Packages]] | |||
 | Passive data O/D shadow pricing | Drawing from work done with DaySim, add some O/D-district shadow prices into the destination choice model expression files and then develop a module that compares the distribution results to the passive data generated targets and adjusts the shadow prices between iterations.  These are not like ad hoc k-factors in old gravity models.  These are like constants in a mode choice model and they are estimated from data.  The required code is quite similar to the existing shadow pricing code.  We should think some more about criteria for and design of an optimal constant set as well. |  | ||
+
+
+A worker telecommute model determines whether each worker with an out-of-home workplace participates in a telecommute program. We also suggest This would alsoadding this be a new model in Phase II to provide increased usability for scenarios in which telecommute levels are expected to increase significantly.
