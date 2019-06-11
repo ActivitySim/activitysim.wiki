@@ -11,7 +11,7 @@ Phase 5 will be performed during FY1920, ending in June 2020, and is likely to f
 [Task 5: Input Validation Checking](#task-5-input-validation-checking)  
 [Task 6: Output Summarization](#task-6-output-summarization)  
 [Task 7: Integration of PopulationSim](#task-7-integration-of-populationsim)  
-[Task 8: user Tutorial](#task-8-user-tutorial)  
+[Task 8: User Tutorial](#task-8-User-tutorial)  
 [Task 9: Performance Tuning](#task-9-performance-tuning)  
 
 ### Task 1: Project Management
@@ -136,7 +136,7 @@ The purpose of this task is to formally integrate [PopulationSim](https://github
 
 [top](#table-of-contents)
 
-### Task 8: Additional Documentation and Tutorial
+### Task 8: User Tutorial
 The purpose of this task is to add a tutorial on setting up, running, and analyzing the results of ActivitySim modeling scenarios.  The tutorial will include example data for the user to use.  The draft tutorial outline is below, and will be finalized with the PMC before being implemented.
   - What is activity-based modeling and why do we do it?
   - What are the core components of an activity-based model?
