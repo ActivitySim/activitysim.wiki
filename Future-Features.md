@@ -2,9 +2,9 @@ This page maintains possible future features for the activitysim platform.  Addi
 
 | **Feature**   | **Description** | **Benefits**| **Costs/Issues**  | **Desired Date/Phase** | 
 |---------------|-----------------|-------------|-------------------|------------------|
-| Estimation mode | read HH, person, tour, trip survey files in activitysim output formats and append submodel choices and attributes and write out results in order to use the files for estimation of submodel coefficients | avoid duplicating complex data processing code; already in DaySim | significant implementation cost | 2020? |
-| Transit virtual path building | [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) | better representation of transit LOS; already in ODOT, SANDAG and TM2 models | potential performance issues | 2020? |
-| 30 minute time periods | 30 minute instead of 1 hour time periods | Better temporal sensitivity | More choices, but not more logsums since logsums use the more aggregate skim time periods |  |
+| Estimation mode | read HH, person, tour, trip survey files in activitysim output formats and append submodel choices and attributes and write out results in order to use the files for estimation of submodel coefficients | avoid duplicating complex data processing code; already in DaySim |  |  |
+| Transit virtual path building | [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) | better representation of transit LOS; already in ODOT, SANDAG and TM2 models |  |  |
+| 30 minute time periods | 30 minute instead of 1 hour time periods | Better temporal sensitivity |  |  |
 | ARC stop time choice model | Stop departure time choice model instead of simple lookup table | Sensitive to policy variables |  |  |
 | Telecommuting (work-from-home) |  A worker telecommute model determines whether each worker with an out-of-home workplace participates in a telecommute program and therefore might not travel on the simulation day. | This model would be added to increase usability for scenarios in which telecommute levels are expected to increase significantly. | | | 
 | Transit pass ownership | Person level transit pass ownership model  | Better address parking and transit fare policies | | |
