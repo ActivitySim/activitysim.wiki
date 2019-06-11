@@ -157,7 +157,7 @@ The purpose of this task is to add a tutorial on setting up, running, and analyz
 [top](#table-of-contents)
 
 ### Task 9: Performance Tuning
-Quick activity-based model runtimes are critical to model relevance in the planning process.  The purpose of this task is to tune runtime performance by investigating and implementing strategies to improve performance.  The task includes three steps:
+Quick activity-based model runtimes are critical for model relevance in the transportation planning process.  The purpose of this task is to tune runtime performance by investigating and implementing strategies to improve performance.  The task includes three steps:
   - Profiling of the single and multi-threaded implementation to identify issues
   - Improvements to the existing code such as replacing costly string operations with faster categorical data operations
   - Machine tuning optimizations such as the setting used with the [Intel MKL](https://software.intel.com/en-us/mkl), which is used by the Anaconda pandas and numpy distribution
