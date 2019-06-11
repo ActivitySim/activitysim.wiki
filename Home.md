@@ -10,13 +10,14 @@ ActivitySim work is done in Phases.  Phases are twelve months in length and star
 
 ### Phase V
 Phase V starting in summer 2019 is likely to focus on:
- * project management, including contribution review and support
+ * project management
+ * contribution review and support
  * integration of multiple zone system support
  * support for modeling AVs and TNCs 
  * input validation checking
  * output summarization
  * integration of [PopulationSim](https://github.com/RSGInc/populationsim)
- * additional documentation / tutorial
+ * user tutorial
  * performance tuning
 
 See the in-development draft [[Phase 5 Scope of Work]] for more information.  
