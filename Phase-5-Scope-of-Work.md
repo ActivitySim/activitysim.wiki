@@ -181,7 +181,7 @@ Quick activity-based model runtimes are critical for model relevance in the tran
 | MTC TM1|    X      |                     |                                     |             |
 | MTC TM2|           |                     |  X                                  | Does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a model run to build MAZ to MAZ impedance through the best transit access and egress stops          |
 | SANDAG |           |                     |  X                                  | Does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a model run to build MAZ to MAZ impedance through the best transit access and egress stops           |
-| SEMCOG |    ?      |        ?             |            ?                         | Trip-based model uses TAZs          |
+| SEMCOG |          |                     |                                     | Trip-based model uses TAZs          |
 | ARC    |    X      |                     |                                     |             |
 | ODOT   |          |                     |   X                                  | Does [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a model run to build MAZ to MAZ impedance through the best transit access and egress stops           |
 | MetCouncil   |   X       |                     |                                     |             |
