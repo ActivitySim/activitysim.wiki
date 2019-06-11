@@ -110,7 +110,7 @@ The purpose of this task is to make it easier and less error prone to summarize 
   - Output table indexes will be added as columns to make it more straightforward how to join the tables
   - Key additional fields will be added to the output tables such as:
     - A sequential trip id in time and space by person to sort trips in order on the simulation day in order to pass the trips to a dynamic traffic assignment model
-    - Key skims data added to tour and trip output tables such as time, distance, and cost
+    - Key travel data such as time, distance, and cost will be added to the tour and trip output tables 
   - A new "reports" module will be added that takes as input a settings yaml file and expression file(s) and processes the outputs to produce tabular summaries, charts, and maps of results in an agreed upon format.  The suggested output format is a [Jupyter](https://jupyter.org/) notebook, which is a very popular Python reporting framework, is similar to the popular R equivalent, [R Markdown](https://rmarkdown.rstudio.com/), and is included with Anaconda Python and therefore is included with ActivitySim.
 
 **Deliverable(s):** *(Due XXX from NTP)*
