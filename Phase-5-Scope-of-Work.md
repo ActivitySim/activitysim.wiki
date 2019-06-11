@@ -1,45 +1,56 @@
 # **DRAFT**
 
 ### Overview
-Phase 5 will be performed during FY1920, ending in June 2020, and is likely to focus on project management (including contribution review and support), support for multiple zone systems, support for modeling AVs and TNCs, input validation checking, output summarization, integration of PopulationSim, additional documentation / tutorial, and performance tuning.
+Phase 5 will be performed during FY1920, ending in June 2020, and is likely to focus on project management, contribution review and support, support for multiple zone systems, support for modeling AVs and TNCs, input validation checking, output summarization, integration of PopulationSim, a user tutorial, and performance tuning.
 
 ### Table of Contents
-[Task 1: Project Management and Contribution Review](#task-1-project-management-and-contribution-review)  
-[Task 2: Support for Two Zone Systems](#task-2-support-for-two-zone-systems)  
-[Task 3: Support for Modeling AVs and TNCs](#task-3-support-for-modeling-avs-and-tncs)  
-[Task 4: Input Validation Checking](#task-4-input-validation-checking)  
-[Task 5: Output Summarization](#task-5-output-summarization)  
-[Task 6: Integration of PopulationSim](#task-6-integration-of-populationsim)  
-[Task 7: Additional Documentation and Tutorial](#task-7-additional-documentation-and-tutorial)  
-[Task 8: Performance Tuning](#task-8-performance-tuning)  
+[Task 1: Project Management](#task-1-project-management)  
+[Task 2: Contribution Review](#task-2-contribution-review)  
+[Task 3: Support for Two Zone Systems](#task-3-support-for-two-zone-systems)  
+[Task 4: Support for Modeling AVs and TNCs](#task-4-support-for-modeling-avs-and-tncs)  
+[Task 5: Input Validation Checking](#task-5-input-validation-checking)  
+[Task 6: Output Summarization](#task-6-output-summarization)  
+[Task 7: Integration of PopulationSim](#task-7-integration-of-populationsim)  
+[Task 8: user Tutorial](#task-8-user-tutorial)  
+[Task 9: Performance Tuning](#task-9-performance-tuning)  
 
-### Task 1: Project Management and Contribution Review
-The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, coordination with the AMPO agency partners, and coordination with contributors.  Contribution review and support will be done according to our [Contribution Review](https://github.com/ActivitySim/activitysim/wiki/Contribution-Review) guidelines.  The budget for contribution review and support cannot exceed the task budget.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.
+### Task 1: Project Management
+The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, and coordination with the AMPO agency partners.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.
 
 **Deliverable(s):** *(Due XXX weeks from NTP)*
 - Management of Bi-Weekly Meetings
 - Pre- and Post-Meeting Notes
 - Invoicing and Progress Reports
 - Client Coordination
-- Contribution Review and Support
 
 **Comments**
  - xxxx
 
 [top](#table-of-contents)
 
-### Task 2: Support for Two Zone Systems
-The goal of this task is to integrate comprehensive support for two zone system network level-of-service (see [partner zone systems](#partner-zone-systems)) into the ActivitySim framework.  In two zone system models, for example the PSRC and SFCTA models, trips are modeled from MAZ/parcel-to-MAZ/parcel and the network level-of-service zone system varies by mode:
-  - Auto - TAZ-to-TAZ skims
-  - Walk/bike/near auto - MAZ-to-MAZ for nearby zone pairs using path costs from an allstreets network
-  - Transit - TAZ-to-TAZ skims except for access/egress time, which comes from the MAZ/parcel file, which includes access distance by transit line-haul for each MAZ
+### Task 2: Contribution Review
+The purpose of this task is to coordinate and review contributions by others.  Contribution review and support will be done according to our [Contribution Review](https://github.com/ActivitySim/activitysim/wiki/Contribution-Review) guidelines.  The budget for contribution review and support cannot exceed the task budget.
 
-In three zone system models, for example the SANDAG and MTC TM2 models, transit stop-to-stop skims + a set of nearby stops for each MAZ are used to do [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a demand model run in order to build MAZ-to-MAZ transit impedance through the best access and egress stops. 
- Under a separate contract, support for three zone systems (minus transit virtual path building) was prototyped using the SANDAG ABM model inputs. 
+**Deliverable(s):** *(Due XXX weeks from NTP)*
+- Contribution Review and Support
+- Management of the repository resources
 
-The scope of this task is to integrate the prototyped three zone system implementation into a new two zone system example model for the MTC TM1 example.  This will include switching from the one-zone skims classes to the multi-zone NetworkLOS classes, updating logging, updating tracing, updating all expression files with spatial data, including logsums, updating tests, updating expected test results, and updating the documentation.  Full support for three zone systems (which adds transit virtual path building) may be done in a later phase of work.
+**Comments**
+ - xxxx
 
-The model system will operate at the "zone" level, which could be either MAZs or TAZs, and it will be possible to index into skims using the zone IDs or other zone attributes (such as TAZ if zones are MAZs for example).  For testing, the MTC TM1 TAZ data will be copied to MAZs as if there is a one-to-one correspondence.  In order to better test the relationships between the different data structures, a few sample MAZs will be re-assigned to different TAZs.  The complete new example model will be tested and documented.
+[top](#table-of-contents)
+
+### Task 3: Support for Two Zone Systems
+The goal of this task is to integrate comprehensive support for two zone system network level-of-service (see [partner zone systems](#partner-zone-systems)) into the ActivitySim framework.  In two zone system models, for example the PSRC and SFCTA models, trips are modeled from microzone/parcel-to-microzone/parcel and the network level-of-service zone system varies by mode:
+  - Auto - zone-to-zone skims
+  - Walk/bike/near auto - microzone-to-microzone for nearby zone pairs using path costs from an allstreets network
+  - Transit - zone-to-zone skims except for access/egress time, which comes from the microzone/parcel file, which includes access distance by transit line-haul for each microzone
+
+In three zone system models, for example the SANDAG and MTC TM2 models, transit stop-to-stop skims + a set of nearby stops for each microzone are used to do [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a demand model run in order to build microzone-to-microzone transit impedance through the best access and egress stops.  Under a separate contract, support for three zone systems (minus transit virtual path building) was prototyped using the SANDAG ABM model inputs. 
+
+The scope of this task is to integrate the prototyped three zone system implementation into a new two zone system example model for the MTC TM1 example.  This will include switching from the one-zone skims classes to the multi-zone NetworkLOS classes, updating logging/tracing, updating all expression files with spatial data, including logsums, updating expected test results, and updating the documentation.  Full support for three zone systems (which adds transit virtual path building) may be done in a later phase of work.
+
+The model system will operate at the zone level, which could be either microzones or zones, and it will be possible to index into skims using the zone IDs or other zone attributes (such as microzone for example).  For testing, the MTC TM1 zone data will be copied to microzones as if there is a one-to-one correspondence.  In order to better test the relationships between the different data structures, a few sample microzones will be re-assigned to different zones.  The complete new example model will be tested and documented.
 
 **Deliverable(s):** *(Due XXX from NTP)*
   - Final Design Wiki Specification
@@ -49,7 +60,7 @@ The model system will operate at the "zone" level, which could be either MAZs or
 
 [top](#table-of-contents)
 
-### Task 3: Support for Modeling AVs and TNCs
+### Task 4: Support for Modeling AVs and TNCs
 The purpose of this task is to add support for modeling Transportation Networking Company (TNC) vehicle availability and Automated\Autonomous Vehicles (AVs).  The design of these features will be based on work done previously to add TNC and AV to DaySim and the MTC CT-RAMP model.  
 
   - The existing tour and trip mode choice models will be updated with a new taxi\TNC nest. Both modes will use the toll-eligible HOV2 skims.  The drive transit nest will be updated to include TNC versus private auto as well.  The model coefficients will be borrowed from the previous development efforts and validated for reasonableness.
@@ -74,7 +85,7 @@ The purpose of this task is to add support for modeling Transportation Networkin
 
 [top](#table-of-contents)
 
-### Task 4: Input Validation Checking
+### Task 5: Input Validation Checking
 The purpose of this task is to make it easier and less error prone to setup a new regional model implementation or scenario.  The following set of features will be added to ActivitySim.  The list of improvements, as well as the specifics of each feature will be finalized in cooperation with the PMC.  The final set of features implemented will not exceed task budget.  
   - The script to convert the input CSV tables to an HDF5 file of tables will be formally integrated into the system so the user can simply specify the CSV tables in the initialize step settings files
   - When reading in inputs, the software will perform a series of validation checks:
@@ -94,7 +105,7 @@ The purpose of this task is to make it easier and less error prone to setup a ne
 
 [top](#table-of-contents)
 
-### Task 5: Output Summarization
+### Task 6: Output Summarization
 The purpose of this task is to make it easier and less error prone to summarize model results.  The following set of features will be added to ActivitySim.  The list of improvements, as well as the specifics of each feature will be finalized in cooperation with the PMC.  The final set of features implemented will not exceed task budget.  
   - Output table indexes will be added as columns to make it more straightforward how to join the tables
   - Key additional fields will be added to the output tables such as:
@@ -113,7 +124,7 @@ The purpose of this task is to make it easier and less error prone to summarize 
 
 [top](#table-of-contents)
 
-### Task 6: Integration of PopulationSim
+### Task 7: Integration of PopulationSim
 The purpose of this task is to formally integrate [PopulationSim](https://github.com/RSGInc/populationsim) into the consortium in order to maintain the tool.  This means moving the repository from github.com/RSGInc/populationsim to github.com/activitysim/populationsim, updating the PopulationSim user guide, updating activitysim.org, and updating the overall project issues and wiki.  The final plan for migration of PopulationSim will be decided in cooperation with the PMC before execution.  
 
 **Deliverable(s):** *(Due XXX weeks from NTP)*
@@ -125,7 +136,7 @@ The purpose of this task is to formally integrate [PopulationSim](https://github
 
 [top](#table-of-contents)
 
-### Task 7: Additional Documentation and Tutorial
+### Task 8: Additional Documentation and Tutorial
 The purpose of this task is to add a tutorial on setting up, running, and analyzing the results of ActivitySim modeling scenarios.  The tutorial will include example data for the user to use.  The draft tutorial outline is below, and will be finalized with the PMC before being implemented.
   - What is activity-based modeling and why do we do it?
   - What are the core components of an activity-based model?
@@ -145,7 +156,7 @@ The purpose of this task is to add a tutorial on setting up, running, and analyz
 
 [top](#table-of-contents)
 
-### Task 8: Performance Tuning
+### Task 9: Performance Tuning
 Quick activity-based model runtimes are critical to model relevance in the planning process.  The purpose of this task is to tune runtime performance by investigating and implementing strategies to improve performance.  The task includes three steps:
   - Profiling of the single and multi-threaded implementation to identify issues
   - Improvements to the existing code such as replacing costly string operations with faster categorical data operations
