@@ -107,7 +107,7 @@ The purpose of this task is to make it easier and less error prone to setup a ne
 
 ### Task 6: Output Summarization
 The purpose of this task is to make it easier and less error prone to summarize model results.  The following set of features will be added to ActivitySim.  The list of improvements, as well as the specifics of each feature will be finalized in cooperation with the PMC.  The final set of features implemented will not exceed task budget.  
-  - Output table indexes will be added as columns to make it more straightforward how to join the tables
+  - Table indexes will be added as columns to the output CSV files to make it easier to join the tables later
   - Key additional fields will be added to the output tables such as:
     - A sequential trip id in time and space by person to sort trips in order on the simulation day in order to pass the trips to a dynamic traffic assignment model
     - Key travel data such as time, distance, and cost will be added to the tour and trip output tables 
