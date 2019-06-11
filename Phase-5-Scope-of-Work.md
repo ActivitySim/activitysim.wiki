@@ -163,7 +163,7 @@ Quick activity-based model runtimes are critical for model relevance in the tran
   - Machine tuning optimizations such as the setting used with the [Intel MKL](https://software.intel.com/en-us/mkl), which is used by the Anaconda pandas and numpy distribution
 
 **Deliverable(s):** *(Due XXX weeks from NTP)*
-  - Final Design Wiki Specification
+  - Final Plan Wiki Specification
   - Improved Source Code
   - Full Scale Example Test Setup
   - Updated Documentation and Tests
