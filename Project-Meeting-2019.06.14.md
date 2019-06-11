@@ -1,6 +1,6 @@
 ## Conference
   - @Group discuss conference feedback and action items
-  - Added new [presentations](Presentations) page and added Planning Applications presentations
+  - Added new [Presentations](Presentations) page and added Planning Applications presentations
 
 ## Project admin
   - Restructured wiki to be more friendly for new users
