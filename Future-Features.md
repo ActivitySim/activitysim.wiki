@@ -5,7 +5,7 @@ This page maintains possible future features for the activitysim platform.  Addi
 | Estimation mode | Read HH, person, tour, trip survey files in activitysim output formats and append submodel choices and attributes and write out results in order to use the files for estimation of submodel coefficients | Avoid duplicating complex data processing code; already in DaySim |  |  |
 | Transit virtual path building | [Transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) | Better representation of transit LOS; already in ODOT, SANDAG and TM2 models |  |  |
 | 30 minute time periods | 30 minute instead of 1 hour time periods | Better temporal sensitivity |  |  |
-| ARC stop time choice model | Stop departure time choice model instead of simple lookup table | Sensitive to policy variables |  |  |
+| Stop time choice model | ARC Stop departure time choice model instead of simple lookup table | Sensitive to policy variables |  |  |
 | Telecommuting (work-from-home) |  A worker telecommute model determines whether each worker with an out-of-home workplace participates in a telecommute program and therefore might not travel on the simulation day. | Increase usability for scenarios in which telecommute levels are expected to increase significantly | | | 
 | Transit pass ownership | Person level transit pass ownership model  | Better address parking and transit fare policies | | |
 | Toll transponder ownership | Person level toll transponder ownership model | Better address road pricing policies and  highway assignment results for tolled/priced corridors | | |
