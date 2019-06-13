@@ -4,7 +4,7 @@
 
 ## Project admin
   - Restructured wiki to be more friendly for new users
-  - Drafted [Phase 5 Scope of Work](Phase-5-Scope-of-Work) for discussion; cost estimate emailed
+  - Drafted [Phase 5 Scope of Work](Phase-5-Scope-of-Work) for discussion
   - Added [Future Features](Future-Features) page as well for tracking feature requests
   - Phase 4 budget just about spent; let's get Phase 5 executed soon
   - Received our first external pull request, [#265](https://github.com/ActivitySim/activitysim/pull/265), so added contribution review and support to Phase 5 scope
