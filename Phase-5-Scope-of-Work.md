@@ -50,7 +50,7 @@ In three zone system models, for example the SANDAG and MTC TM2 models, transit 
 
 The scope of this task is to integrate the prototyped three zone system software into activitysim and develop a new two zone system example model for the MTC TM1 example.  This will include switching from the one-zone skims classes to the multi-zone NetworkLOS (skims + related data files) classes, updating logging/tracing, updating all expression files with spatial data, including logsums, updating expected test results, and updating the documentation.  The model system will be able to operate at the microzone or zone level, and it will be possible to index into zone-skims using the zone IDs or other zone attributes (such as microzone ID if using microzones as well).  Full support for three zone systems (which adds transit virtual path building) may be done in a later phase of work.
 
-For software testing, the MTC TM1 zone data will be copied to microzones as if there is a one-to-one correspondence.  In order to test the relationships between the different data structures, a few sample microzones will be re-assigned to different zones.  The full scale example model included with the project will essentially operate at the zone level, but with a few microzones for illustrative purposes.  (Should we plan to deliver a more complete example?).  The updated example model will be tested and documented.
+For software testing, the MTC TM1 zone data will be copied to microzones as if there is a one-to-one correspondence.  In order to test the relationships between the different data structures, a few sample microzones will be re-assigned to different zones.  The full scale example model included with the project will essentially operate at the zone level, but with a few microzones for illustrative purposes.  **(Should we plan to deliver a more complete example?).**  The updated example model will be tested and documented.
 
 **Deliverable(s):** *(Due XXX from NTP)*
   - Final Design Wiki Specification
@@ -75,7 +75,7 @@ The purpose of this task is to add support for modeling Transportation Networkin
     - Travelers in households with AV ownership but fewer vehicles than licensed drivers would be less likely to choose shared-ride modes since the same vehicle could be used for multiple SOV trips more efficiently.
   - All model expressions reflecting AV ownership assumptions will be implemented with a generic set of parameters (AV ownership constants, in-vehicle time modifiers, mode-specific constants, etc.) that can be easily modified in central model settings yaml files.
 
-The model coefficients will be borrowed from previous development efforts and results of the updated full scale example model will be verified for reasonableness. (What level of effort is expected for verifying the results of this new feature?  We'll need to generate some validation data as well since these features are not in the previous TM1 target data).  The updated example model will be tested and documented.
+The model coefficients will be borrowed from previous development efforts and results of the updated full scale example model will be verified for reasonableness. **(What level of effort is expected for verifying the results of this new feature?  We'll need to generate some validation data as well since these features are not in the previous TM1 target data).**  The updated example model will be tested and documented.
 
 **Deliverable(s):** *(Due XXX from NTP)*
   - Final Design Wiki Specification
