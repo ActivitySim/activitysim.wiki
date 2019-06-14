@@ -165,6 +165,7 @@ Quick activity-based model runtimes are critical for model relevance in the tran
   - Profiling of the single and multi-threaded implementation to identify potential issues and areas of improvement
   - Improvements to the existing code, such as possibly replacing costly string operations with faster categorical data operations
   - Machine tuning optimizations research such as the setting used with the [Intel MKL](https://software.intel.com/en-us/mkl), which is used by the Anaconda pandas and numpy distribution
+
 Runtimes are expected to be reduced as a result of this task, although by how much we do know until we do the work.
 
 **Deliverable(s):** *(Due XXX weeks from NTP)*
