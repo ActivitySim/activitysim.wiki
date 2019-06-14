@@ -4,7 +4,7 @@
 
 ## Project admin
   - Restructured wiki to be more friendly for new users
-  - Drafted [Phase 5 Scope of Work](Phase-5-Scope-of-Work) for discussion
+  - Drafted [Phase 5 Scope of Work](Phase-5-Scope-of-Work) for @Group discussion
   - Currently assuming an approximate budget of eight annual contributions
   - @Group discuss level of effort for model development / calibration/validation for the new features in Task 2 and 3.  We're starting to transition from replication of an existing system to a new system and example with new results that need to be verified.
   - Added [Future Features](Future-Features) page as well for tracking feature requests
