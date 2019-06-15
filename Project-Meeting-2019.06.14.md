@@ -1,7 +1,7 @@
 ## Conference
   - @Group discuss conference feedback and action items
   - Added new [Presentations](Presentations) page and added new presentations
-  - We will follow up with a few agencies that expressed significant interest
+  - We will follow up with the few agencies that expressed significant interest
 
 ## Project admin
   - Restructured wiki to be more friendly for new users
