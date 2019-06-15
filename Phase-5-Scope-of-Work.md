@@ -24,7 +24,7 @@ The purpose of this first task is to manage the overall project, including invoi
 - Client Coordination
 
 **Comments**
- - xxxx
+  - Generally looks good
 
 [top](#table-of-contents)
 
@@ -36,7 +36,7 @@ The purpose of this task is to coordinate and review contributions by others.  C
 - Management of Repository Resources
 
 **Comments**
- - xxxx
+ - Generally looks good
 
 [top](#table-of-contents)
 
@@ -58,6 +58,11 @@ For software testing, the MTC TM1 zone data will be copied to microzones as if t
   - Additional Full Scale Example Test Setup
   - Verification of Results
   - Updated Documentation and Tests
+
+**Comments**
+ - We didn't discuss this in detail, but we discussed it a lot last time
+ - We did discuss that we want to build core functionality that we all share
+ - We don't want six asim models in the end with features we can't share
 
 [top](#table-of-contents)
 
@@ -85,7 +90,9 @@ The model coefficients will be borrowed from previous development efforts and re
   - Updated Documentation and Tests
 
 **Comments**
- - xxxx
+ - Revise to be less prescriptive and more of a design, plan, and implement the core functionality we want task
+ - Split AVs and TNCs into separate tasks
+ - Make sure to budget for building something, with a recognition that the budget may be too much or too little depending on the final plan 
 
 [top](#table-of-contents)
 
@@ -105,7 +112,9 @@ The purpose of this task is to make it easier and less error prone to setup a ne
   - Updated Documentation and Tests
 
 **Comments**
- - xxxx
+  - Revise to Input Preparation Tools and Validation Checking
+  - Add every road OD pair is connected in the skims test for example
+  - Input preparation tools like LEHD employment data to Asim employment types to ease setup
 
 [top](#table-of-contents)
 
@@ -124,7 +133,9 @@ The purpose of this task is to make it easier and less error prone to summarize 
   - Updated Documentation and Tests
 
 **Comments**
- - xxxx
+  - Remove suggested technology since we'll have agencies share their ideas, existing tools, etc. at the start
+  - Revise task to be more share/brainstrom ideas, plan, and implement
+  - Brice share output data aggregations tool developed for workshop
 
 [top](#table-of-contents)
 
@@ -136,7 +147,8 @@ The purpose of this task is to formally integrate [PopulationSim](https://github
   - Updated Project Resources
 
 **Comments**
- - xxxx
+  - How much code work will be needed?  
+  - We need to think some more about how we want to integrate it - Separate repo, folder, etc?  How is the core related?
 
 [top](#table-of-contents)
 
@@ -156,7 +168,8 @@ The purpose of this task is to add a tutorial on setting up, running, and analyz
   - Updated Documentation and Tests
 
 **Comments**
- - xxxx
+  - Generally looks good
+  - Add a separate task for sensitivity testing as well
 
 [top](#table-of-contents)
 
@@ -175,7 +188,10 @@ The expected improvements in runtime are unknown at this time and will be better
   - Updated Documentation and Tests
 
 **Comments**
- - xxxx
+  - Generally looks good
+  - Make sure to discuss memory footprint needs and hardware as well
+  - Add a separate task for sharing / maintaining the set of expression files across regions
+  - We're building a standardized model with options (both software and model development)
 
 [top](#table-of-contents)
 
