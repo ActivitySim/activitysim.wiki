@@ -13,5 +13,5 @@
   - Received our first external pull request, [#265](https://github.com/ActivitySim/activitysim/pull/265), so added contribution review and support to Phase 5 scope
   - @Ben to revise draft scope of work based on feedback
   - @Group please review and send me comments via email
-  - Schedule for scoping discussion is to have a solid draft for the next call and then to basically finalize on the subsequent call (so in one month)
+  - Schedule for scoping discussion is to have a solid draft for the next call and then to finalize on the subsequent call (so in one month)
   - Comments on specific tasks added to the [scope](Phase-5-Scope-of-Work)
