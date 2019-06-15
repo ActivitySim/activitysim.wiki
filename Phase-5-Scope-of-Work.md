@@ -148,7 +148,7 @@ The purpose of this task is to formally integrate [PopulationSim](https://github
 
 **Comments**
   - How much code work will be needed?  
-  - We need to think some more about how we want to integrate it - Separate repo, folder, etc?  How is the core related?
+  - We need to think some more about how we want to integrate it - separate repo?, separate folder in the main repo?, how is the core related to the abm and popsim?
 
 [top](#table-of-contents)
 
