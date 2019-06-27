@@ -138,6 +138,7 @@ The purpose of this task is to make it easier and less error prone to setup a ne
     - Each yaml file is well formed and there are no formatting or syntax errors
     - Each skim referenced in the expressions are in the input skim files
     - Check that every zone pair has a valid distance skim value
+
 The list of features will be finalized in cooperation with the PMC.  The final set of features implemented will not exceed task budget.
 
 **Deliverable(s):** *(Due XXX from NTP)*
@@ -158,6 +159,7 @@ The purpose of this task is to make it easier and less error prone to summarize 
     - A sequential trip id in time and space by person in order to sort trips in chronological order.  This is important for passing the trips to a dynamic traffic assignment model.
     - Key travel data such as time, distance, and cost will be added to the tour and trip output tables via annotation expressions
   - A new reporting/visualization module will be added that produces tabular summaries, charts, and maps of results in an agreed upon format.
+
 The list of features will be finalized in cooperation with the PMC.  The final set of features implemented will not exceed task budget.  Options for implementation technology will be discussed with the project team and finalized before implementation.  It is anticipated that project team members will share some ideas and tools to help the team formulate an approach.
 
 **Deliverable(s):** *(Due XXX from NTP)*
