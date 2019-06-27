@@ -50,7 +50,7 @@ The purpose of this task is to coordinate and review contributions by others.  C
 ### Task 3: Support for Two Zone Systems
 The purpose of this task is to integrate support for two zone system network level-of-service (see [partner zone systems](#partner-zone-systems)) into the ActivitySim framework.  In two zone system models, for example the PSRC and SFCTA models, trips are modeled from microzone/parcel-to-microzone/parcel and the network level-of-service zone system varies by mode:
   - Auto - zone-to-zone skims
-  - Walk/bike/near auto - microzone-to-microzone for nearby zone pairs using path costs from an allstreets network
+  - Walk or bike - microzone-to-microzone for nearby zone pairs using path costs from an allstreets network
   - Transit - zone-to-zone skims except for access/egress time, which comes from the microzone/parcel file, which includes access distance by transit line-haul mode for each microzone
 
 In three zone system models, for example the SANDAG and MTC TM2 models, transit stop-to-stop skims + a set of nearby stops for each microzone are used to do [transit virtual path building](Multiple-Zone-Systems-Design#transit-virtual-path-building) during a demand model run in order to build microzone-to-microzone transit impedance through the best access and egress stops.  Under a separate contract, support for three zone systems (minus transit virtual path building) was prototyped using the SANDAG ABM model inputs. 
@@ -73,20 +73,13 @@ For software testing, the MTC TM1 zone data will be copied to microzones as if t
 [top](#table-of-contents)
 
 ### Task 4: Support for Modeling TNCs
-The purpose of this task is to add support for modeling Transportation Networking Company (TNC) vehicle availability.  The design of these features will likely be inspired by work done previously to add TNCs to DaySim and the MTC CT-RAMP model.
-
-  - The existing tour and trip mode choice models will be updated with a new taxi\TNC nest. Both modes will use the toll-eligible HOV2 skims.  The drive transit nest will be updated to include TNC versus private auto as well.
-  - The example model will be updated to explicitly consider Autonomous Vehicle (AV) ownership. The mode choice models will be updated to explicitly consider implications of AV ownership on mobility, such as less onerous in-vehicle time coefficients and reduced or free parking costs.
-  - The auto ownership model will be extended to include an upper level choice between AV\non-AV.  The model will reflect assumptions regarding implications for number of autos owned based on whether vehicles are AV or not (e.g. AV ownership likely to reduce total number of autos owned), as well as income, household size, and other variables on AV ownership.  The tour and trip mode choice models may be updated to reflect AV assumptions such as:
-    - Travelers in households with AV ownership will see reduced in-vehicle time as a result of increased comfort and safety of AVs.
-    - Travelers in households with AV ownership can see lower or free parking costs as they have the option of parking their car in remote lots or sending their vehicle back home.
-    - Travelers in households with AV ownership may be more likely to use their car for drive access to transit as they are able to send their car back home for parking.
-    - Similarly, the TNC mode may be cheaper due to the elimination of labor as an input to the cost of TNC use. This would affect all travelers, not just those with AV ownership at a household level.
-    - Travelers in households with AV ownership will have less stringent or no age restrictions for single-occupant vehicle use. 
-    - Travelers in households with AV ownership but fewer vehicles than licensed drivers would be less likely to choose shared-ride modes since the same vehicle could be used for multiple SOV trips more efficiently.
-  - All model expressions reflecting AV ownership assumptions will be implemented with a generic set of parameters (AV ownership constants, in-vehicle time modifiers, mode-specific constants, etc.) that can be easily modified in central model settings yaml files.
-
-The model coefficients will be borrowed from previous development efforts and results of the updated full scale example model will be verified for reasonableness. **(What level of effort is expected for verifying the results of this new feature?  We'll need to generate some validation data as well since these features are not in the previous TM1 target data).**  The updated example model will be tested and documented.
+The purpose of this task is to add support for modeling Transportation Networking Companies (TNCs) vehicle availability. To begin this task, we will share methods implemented in DaySim and MTC as a starting point for the ActivitySim design.  In brief, key ideas implemented include:
+  - Add a TNC nest to tour and trip mode choice, including TNC vs. private auto for drive access transit as well
+  - Specify wait time as a function of land-use density
+  - Assert reasonable TNC mode in-vehicle time, cost, etc. coefficients
+  - Revise relationship to household auto ownership
+  - Calibrate/validate the mode share to available data
+The final design will be agreed upon with the project team.  The full scale example model will be updated and verified for reasonableness using target data provided by the consortium.  The tests and documentation will be updated as well.
 
 **Deliverable(s):** *(Due XXX from NTP)*
   - Final Task Plan in the Wiki
@@ -96,26 +89,17 @@ The model coefficients will be borrowed from previous development efforts and re
   - Updated Documentation and Tests
 
 **Comments**
- - Revise to be less prescriptive and more of a design, plan, and implement the core functionality we want task
- - Make sure to budget for building something, with a recognition that the budget may be too much or too little depending on the final plan 
+ - How do we validate this new feature? 
 
 [top](#table-of-contents)
 
 ### Task 5: Support for Modeling CAVs
-The purpose of this task is to add support for modeling Connected and Autonomous Vehicles (CAVs).  The design of these features will likely be inspired by work done previously to add CAVs to DaySim and the MTC CT-RAMP model. 
-
-  - The existing tour and trip mode choice models will be updated with a new taxi\TNC nest. Both modes will use the toll-eligible HOV2 skims.  The drive transit nest will be updated to include TNC versus private auto as well.
-  - The example model will be updated to explicitly consider Autonomous Vehicle (AV) ownership. The mode choice models will be updated to explicitly consider implications of AV ownership on mobility, such as less onerous in-vehicle time coefficients and reduced or free parking costs.
-  - The auto ownership model will be extended to include an upper level choice between AV\non-AV.  The model will reflect assumptions regarding implications for number of autos owned based on whether vehicles are AV or not (e.g. AV ownership likely to reduce total number of autos owned), as well as income, household size, and other variables on AV ownership.  The tour and trip mode choice models may be updated to reflect AV assumptions such as:
-    - Travelers in households with AV ownership will see reduced in-vehicle time as a result of increased comfort and safety of AVs.
-    - Travelers in households with AV ownership can see lower or free parking costs as they have the option of parking their car in remote lots or sending their vehicle back home.
-    - Travelers in households with AV ownership may be more likely to use their car for drive access to transit as they are able to send their car back home for parking.
-    - Similarly, the TNC mode may be cheaper due to the elimination of labor as an input to the cost of TNC use. This would affect all travelers, not just those with AV ownership at a household level.
-    - Travelers in households with AV ownership will have less stringent or no age restrictions for single-occupant vehicle use. 
-    - Travelers in households with AV ownership but fewer vehicles than licensed drivers would be less likely to choose shared-ride modes since the same vehicle could be used for multiple SOV trips more efficiently.
-  - All model expressions reflecting AV ownership assumptions will be implemented with a generic set of parameters (AV ownership constants, in-vehicle time modifiers, mode-specific constants, etc.) that can be easily modified in central model settings yaml files.
-
-The model coefficients will be borrowed from previous development efforts and results of the updated full scale example model will be verified for reasonableness. **(What level of effort is expected for verifying the results of this new feature?  We'll need to generate some validation data as well since these features are not in the previous TM1 target data).**  The updated example model will be tested and documented.
+The purpose of this task is to add support for modeling Connected and Autonomous Vehicles (CAVs).  To begin this task, we will share methods implemented in DaySim and MTC as a starting point for the ActivitySim design.  In brief, key ideas implemented include:
+  - Update auto ownership with an upper level choice between AV\non-AV
+  - Assert reasonable AV mode in-vehicle time, cost, etc. coefficients such as less onerous IVT coefficients and no parking costs
+  - Revise relationship to household auto ownership
+  - Calibrate/validate the mode share to available data
+The final design will be agreed upon with the project team.  The full scale example model will be updated and verified for reasonableness using target data provided by the consortium.  The tests and documentation will be updated as well.
 
 **Deliverable(s):** *(Due XXX from NTP)*
   - Final Task Plan in the Wiki
@@ -125,8 +109,7 @@ The model coefficients will be borrowed from previous development efforts and re
   - Updated Documentation and Tests
 
 **Comments**
- - Revise to be less prescriptive and more of a design, plan, and implement the core functionality we want task
- - Make sure to budget for building something, with a recognition that the budget may be too much or too little depending on the final plan 
+ - xxx 
 
 [top](#table-of-contents)
 
