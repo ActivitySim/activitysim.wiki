@@ -1,7 +1,8 @@
 ## Project admin
   - Two ITM sessions being drafted
-    - ActivitySim "New Developments"
-      - Treatment of TNCs & AVs, and sensitivity testing
+    - ActivitySim "New Developments" being developed by the PMC
+      - Treatment of TNCs & AVs
+      - Sensitivity testing
       - ActivitySim-specific data visualizations
       - Performance
       - Two zone systems
