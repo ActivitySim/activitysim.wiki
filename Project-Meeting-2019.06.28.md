@@ -1,5 +1,5 @@
 ## Project admin
-  - Two ITM sessions being drafted:
+  - Two ITM sessions being drafted
     - ActivitySim "New Developments"
       - Treatment of TNCs & AVs, and sensitivity testing
       - ActivitySim-specific data visualizations
