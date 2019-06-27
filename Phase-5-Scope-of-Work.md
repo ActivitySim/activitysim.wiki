@@ -74,7 +74,7 @@ For software testing, the MTC TM1 zone data will be copied to microzones as if t
 
 ### Task 4: Support for Modeling TNCs
 The purpose of this task is to add support for modeling Transportation Networking Companies (TNCs) vehicle availability. To begin this task, we will share methods implemented in DaySim and MTC as a starting point for the ActivitySim design.  In brief, key ideas implemented include:
-  - Add a TNC nest to tour and trip mode choice, including TNC vs. private auto for drive access transit as well
+  - Add a TNC nest to tour and trip mode choice, including drive access TNC to transit
   - Specify wait time as a function of land-use density
   - Assert reasonable TNC mode in-vehicle time, cost, etc. coefficients
   - Revise relationship to household auto ownership
