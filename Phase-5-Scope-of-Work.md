@@ -60,7 +60,7 @@ For software testing, the MTC TM1 zone data will be copied to microzones as if t
   - Updated Documentation and Tests
 
 **Comments**
- - We didn't discuss this in detail, but we discussed it a lot last time
+ - We didn't discuss this in detail, but we discussed it quite a bit last time around
  - We did discuss that we want to build core functionality that we all share
  - We don't want six asim models in the end with features we can't share
 
