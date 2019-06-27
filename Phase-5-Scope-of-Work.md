@@ -11,11 +11,11 @@ Phase 5 will be performed during FY1920, ending in June 2020, and includes the f
   - [Task 3: Support for Two Zone Systems](#task-3-support-for-two-zone-systems)  
   - [Task 4: Support for Modeling TNCs](#task-4-support-for-modeling-tncs)  
   - [Task 5: Support for Modeling CAVs](#task-5-support-for-modeling-cavs)  
-  - [Task 8: Integration of PopulationSim](#task-8-integration-of-populationsim)  
+  - [Task 6: Integration of PopulationSim](#task-6-integration-of-populationsim)  
 
 **Usability**
-  - [Task 6: Input Preparation Tools and Validation Checking](#task-6-input-preparation-tools-and-validation-checking)  
-  - [Task 7: Output Summarization](#task-7-output-summarization)  
+  - [Task 7: Input Preparation Tools and Validation Checking](#task-7-input-preparation-tools-and-validation-checking)  
+  - [Task 8: Output Summarization](#task-8-output-summarization)  
   - [Task 9: User Tutorial](#task-9-User-tutorial)  
   - [Task 10: Performance Tuning](#task-10-performance-tuning)  
   - [Task 11: Sensitivity Testing Assistance](#task-11-sensitivity-testing-assistance)  
@@ -130,7 +130,19 @@ The model coefficients will be borrowed from previous development efforts and re
 
 [top](#table-of-contents)
 
-### Task 6: Input Preparation Tools and Validation Checking
+### Task 6: Integration of PopulationSim
+The purpose of this task is to formally integrate [PopulationSim](https://github.com/RSGInc/populationsim) into the consortium in order to maintain the tool moving forward.  Formal integration means transferring the repository from the current owner's GitHub account to ActivitySim's account, updating the PopulationSim user guide, updating activitysim.org, and updating any other resources such as the project wiki.  PopulationSim will remain a separate repository that depends on the activitysim package.  The existing ActivitySim repository, which currently contains [submodules](https://github.com/ActivitySim/activitysim/tree/master/activitysim) for core and abm, will remain intact.  At a later point in time, it may make sense to split the core and abm into their own packages, still under the ActivitySim GitHub organization account, but this is not required for contribution of PopulationSim to the consortium.  The final plan for migration of PopulationSim will be decided in cooperation with the PMC before execution.
+
+**Deliverable(s):** *(Due XXX weeks from NTP)*
+  - Final Migration Plan in the Wiki
+  - Updated Project Resources
+
+**Comments**
+  - xxx
+
+[top](#table-of-contents)
+
+### Task 7: Input Preparation Tools and Validation Checking
 The purpose of this task is to make it easier and less error prone to setup a new regional model implementation or scenario.  To begin the task, the project team will draft a list of features that may be added to ActivitySim.  Some initial ideas for improving input preparation and validation checking include:
   - Script input preparation tools to assist with data development
     - A Census [LEHD](https://lehd.ces.census.gov/) employment data to example model employment types by zone processor 
@@ -155,7 +167,7 @@ The list of features will be finalized in cooperation with the PMC.  The final s
 
 [top](#table-of-contents)
 
-### Task 7: Output Summarization
+### Task 8: Output Summarization
 The purpose of this task is to make it easier and less error prone to summarize model results.  To begin the task, the project team will draft a list of features that may be added to ActivitySim.  Some initial ideas for improving output summarization include:
   - Table indexes will be added as columns to the output CSV files to make it easier to join the tables later
   - Key additional fields will be added to the output tables such as:
@@ -169,18 +181,6 @@ The list of features will be finalized in cooperation with the PMC.  The final s
   - Output Summarization Functionality
   - Full Scale Example Test Setup
   - Updated Documentation and Tests
-
-**Comments**
-  - xxx
-
-[top](#table-of-contents)
-
-### Task 8: Integration of PopulationSim
-The purpose of this task is to formally integrate [PopulationSim](https://github.com/RSGInc/populationsim) into the consortium in order to maintain the tool moving forward.  Formal integration means transferring the repository from the current owner's GitHub account to ActivitySim's account, updating the PopulationSim user guide, updating activitysim.org, and updating any other resources such as the project wiki.  PopulationSim will remain a separate repository that depends on the activitysim package.  The existing ActivitySim repository, which currently contains [submodules](https://github.com/ActivitySim/activitysim/tree/master/activitysim) for core and abm, will remain intact.  At a later point in time, it may make sense to split the core and abm into their own packages, still under the ActivitySim GitHub organization account, but this is not required for contribution of PopulationSim to the consortium.  The final plan for migration of PopulationSim will be decided in cooperation with the PMC before execution.
-
-**Deliverable(s):** *(Due XXX weeks from NTP)*
-  - Final Migration Plan in the Wiki
-  - Updated Project Resources
 
 **Comments**
   - xxx
