@@ -98,8 +98,7 @@ The final design will be agreed upon with the project team.  The full scale exam
 The purpose of this task is to add support for modeling Connected and Autonomous Vehicles (CAVs).  To begin this task, we will share methods implemented in DaySim and MTC as a starting point for the ActivitySim design.  In brief, key ideas implemented include:
   - Update auto ownership with an upper level choice between AV\non-AV
   - Assert reasonable AV mode in-vehicle time, cost, etc. coefficients such as less onerous IVT coefficients and no parking costs
-  - Revise relationship to household auto ownership
-  - Calibrate/validate the mode share to available data
+  - Test the model for reasonableness
 
 The final design will be agreed upon with the project team.  The full scale example model will be updated and verified for reasonableness using target data provided by the consortium.  The tests and documentation will be updated as well.
 
