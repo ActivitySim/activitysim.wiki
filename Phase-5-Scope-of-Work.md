@@ -3,17 +3,17 @@
 ### Table of Contents
 Phase 5 will be performed during FY1920, ending in June 2020, and includes the following tasks.
 
-Coordination
+**Coordination**
   - [Task 1: Project Management](#task-1-project-management)  
   - [Task 2: Contribution Review](#task-2-contribution-review)  
 
-New Features
+**New Features**
   - [Task 3: Support for Two Zone Systems](#task-3-support-for-two-zone-systems)  
   - [Task 4: Support for Modeling TNCs](#task-4-support-for-modeling-tncs)  
   - [Task 5: Support for Modeling CAVs](#task-5-support-for-modeling-cavs)  
   - [Task 8: Integration of PopulationSim](#task-8-integration-of-populationsim)  
 
-Usability 
+**Usability**
   - [Task 6: Input Preparation Tools and Validation Checking](#task-6-input-preparation-tools-and-validation-checking)  
   - [Task 7: Output Summarization](#task-7-output-summarization)  
   - [Task 9: User Tutorial](#task-9-User-tutorial)  
