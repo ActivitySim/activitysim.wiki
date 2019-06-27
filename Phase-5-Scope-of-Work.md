@@ -160,7 +160,7 @@ The purpose of this task is to make it easier and less error prone to summarize 
     - Key travel data such as time, distance, and cost will be added to the tour and trip output tables via annotation expressions
   - A new reporting/visualization module will be added that produces tabular summaries, charts, and maps of results in an agreed upon format.
 
-The list of features will be finalized in cooperation with the PMC.  The final set of features implemented will not exceed task budget.  Options for implementation technology will be discussed with the project team and finalized before implementation.  It is anticipated that project team members will share some ideas and tools to help the team formulate an approach.
+The list of features will be finalized in cooperation with the PMC.  Options for implementation technology will be discussed with the project team and finalized before implementation.  It is anticipated that project team members will share ideas and tools to help the team formulate an approach.  The final set of features implemented will not exceed task budget.  
 
 **Deliverable(s):** *(Due XXX from NTP)*
   - Final Task Plan in the Wiki
