@@ -35,7 +35,7 @@ The purpose of this first task is to manage the overall project, including invoi
 [top](#table-of-contents)
 
 ### Task 2: Contribution Review
-The purpose of this task is to coordinate and review contributions by others.  Contribution review and support will be done according to our [Contribution Review](https://github.com/ActivitySim/activitysim/wiki/Contribution-Review) guidelines.  In addition, since ActivitySim is to be a standardized model with options (both software and model development), we will develop a plan to share / maintain expression files across regions, with an eye toward potential software enhancements under the next work order.  The budget for contribution review and support cannot exceed the task budget.
+The purpose of this task is to coordinate and review contributions by others.  Contribution review and support will be done according to our [Contribution Review](https://github.com/ActivitySim/activitysim/wiki/Contribution-Review) guidelines.  In addition, since ActivitySim is to be a standardized model with options, we will develop a plan to share / maintain expression files across regions, with an eye toward potential software enhancements under the next work order.  The budget for contribution review and support cannot exceed the task budget.
 
 **Deliverable(s):** *(Due XXX weeks from NTP)*
 - A Plan to Share / Maintain Expression Files Across Regions
