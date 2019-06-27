@@ -13,7 +13,8 @@ Phase V starting in summer 2019 is likely to focus on:
  * project management
  * contribution review and support
  * integration of multiple zone system support
- * support for modeling AVs and TNCs 
+ * support for modeling TNCs 
+ * support for modeling CAVs
  * input validation checking
  * output summarization
  * integration of [PopulationSim](https://github.com/RSGInc/populationsim)
