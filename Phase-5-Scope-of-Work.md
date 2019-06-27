@@ -43,7 +43,7 @@ The purpose of this task is to coordinate and review contributions by others.  C
 - Management of Repository Resources
 
 **Comments**
- - xxx
+ - Generally looks good
 
 [top](#table-of-contents)
 
@@ -110,7 +110,7 @@ The final design will be agreed upon with the project team.  The full scale exam
   - Updated Documentation and Tests
 
 **Comments**
- - xxx 
+ - How do we validate this new feature? 
 
 [top](#table-of-contents)
 
