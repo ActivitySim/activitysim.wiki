@@ -1,7 +1,7 @@
 # **DRAFT**
 
 ### Overview
-Phase 5 will be performed during FY1920, ending in June 2020, and includes the following development tasks.
+Phase 5 will be performed during FY1920, ending in June 2020, and includes the following tasks.
 
 ### Table of Contents
 [Task 1: Project Management](#task-1-project-management)  
