@@ -100,13 +100,13 @@ The purpose of this task is to add support for modeling Connected and Autonomous
   - Assert reasonable AV mode in-vehicle time, cost, etc. coefficients such as less onerous IVT coefficients and no parking costs
   - Test the model for reasonableness
 
-The final design will be agreed upon with the project team.  The full scale example model will be updated and verified for reasonableness using target data provided by the consortium.  The tests and documentation will be updated as well.
+The final design will be agreed upon with the project team.  The full scale example model will be updated and tested for reasonableness under a few simple scenario tests.  The tests and documentation will be updated as well.
 
 **Deliverable(s):** *(Due XXX from NTP)*
   - Final Task Plan in the Wiki
   - Integration of Support for CAVs
   - Full Scale Example Test Setup
-  - Verification of Results
+  - Testing of Results
   - Updated Documentation and Tests
 
 **Comments**
