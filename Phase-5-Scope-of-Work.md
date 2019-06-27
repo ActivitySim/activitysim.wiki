@@ -79,6 +79,7 @@ The purpose of this task is to add support for modeling Transportation Networkin
   - Assert reasonable TNC mode in-vehicle time, cost, etc. coefficients
   - Revise relationship to household auto ownership
   - Calibrate/validate the mode share to available data
+
 The final design will be agreed upon with the project team.  The full scale example model will be updated and verified for reasonableness using target data provided by the consortium.  The tests and documentation will be updated as well.
 
 **Deliverable(s):** *(Due XXX from NTP)*
@@ -99,6 +100,7 @@ The purpose of this task is to add support for modeling Connected and Autonomous
   - Assert reasonable AV mode in-vehicle time, cost, etc. coefficients such as less onerous IVT coefficients and no parking costs
   - Revise relationship to household auto ownership
   - Calibrate/validate the mode share to available data
+
 The final design will be agreed upon with the project team.  The full scale example model will be updated and verified for reasonableness using target data provided by the consortium.  The tests and documentation will be updated as well.
 
 **Deliverable(s):** *(Due XXX from NTP)*
