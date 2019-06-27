@@ -158,7 +158,9 @@ The purpose of this task is to make it easier and less error prone to summarize 
   - Key additional fields will be added to the output tables such as:
     - A sequential trip id in time and space by person in order to sort trips in chronological order.  This is important for passing the trips to a dynamic traffic assignment model.
     - Key travel data such as time, distance, and cost will be added to the tour and trip output tables via annotation expressions
-  - A new reporting/visualization module will be added that produces tabular summaries, charts, and maps of results in an agreed upon format.
+  - A new reporting/visualization module will be added that produces tabular summaries, charts, and maps of results in an agreed upon format
+  - A simpler additional output data pipeline file with just the final household, person, tour, and trip tables like a travel survey
+  - Add field descriptions to the data schema in the User's Guide
 
 The list of features will be finalized in cooperation with the PMC.  Options for implementation technology will be discussed with the project team and finalized before implementation.  It is anticipated that project team members will share ideas and tools to help the team formulate an approach.  The final set of features implemented will not exceed task budget.  
 
