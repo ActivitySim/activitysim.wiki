@@ -1,9 +1,8 @@
 # **DRAFT**
 
-### Overview
+### Table of Contents
 Phase 5 will be performed during FY1920, ending in June 2020, and includes the following tasks.
 
-### Table of Contents
 Coordination
   - [Task 1: Project Management](#task-1-project-management)  
   - [Task 2: Contribution Review](#task-2-contribution-review)  
