@@ -1,11 +1,6 @@
 ## Project admin
   - Two ITM sessions being drafted
-    - ActivitySim "New Developments" being developed by the PMC
-      - Treatment of TNCs & AVs
-      - Sensitivity testing
-      - ActivitySim-specific data visualizations
-      - Performance
-      - Two zone systems
+    - ActivitySim "New Developments" being developed by @Joe and the PMC
     - ActivitySim "Implementation" being developed by Greg MacFarlane, BYU
   - Phase 5 Scope of Work
     - Revised [Phase 5 Scope of Work](Phase-5-Scope-of-Work) for @Group discussion
