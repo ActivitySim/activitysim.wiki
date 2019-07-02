@@ -5,7 +5,7 @@
   - Potential additional models to be implemented in the framework
     - Cross border resident travel model
     - Commercial vehicle / freight model
-    - Let's continue the discussion of implementing additional models in the framework
+    - Let's continue to discuss implementing additional models in the framework
   - Phase 5 Scope of Work
     - Discussed revised [Phase 5 Scope of Work](Phase-5-Scope-of-Work)
     - Currently assuming an approximate budget of eight annual contributions, but don't let that constrain the cost estimate and scoping exercise.  We may need to drop tasks depending on the final scope and budget.  
