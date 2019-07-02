@@ -19,4 +19,4 @@
     - Hoping to finalize the Phase 5 SOW by next call
     - @Joe to post scope of work in Google Doc for comment by end of next week (7/5)
     - @Ben to revise ahead of 7/12 call and cost well defined tasks
-  - Please everyone get their signatures in for ODOT
+  - Please get your signatures in for ODOT
