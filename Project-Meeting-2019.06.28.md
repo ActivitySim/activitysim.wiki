@@ -1,8 +1,22 @@
 ## Project admin
   - Two ITM sessions being drafted
     - ActivitySim "New Developments" being developed by @Joe and the partners
-    - ActivitySim New User "Implementations" being developed by Greg MacFarlane, BYU and a few of the partners
+    - ActivitySim New User "Implementations" being developed by Greg MacFarlane (BYU) and a few of the partners
+  - Potential additional models to be implemented in the framework
+    - Cross border resident travel model
+    - Commercial vehicle / freight model
+    - Let's continue the discussion of implementing additional models in the framework
   - Phase 5 Scope of Work
-    - Revised [Phase 5 Scope of Work](Phase-5-Scope-of-Work) for @Group discussion
-    - Currently assuming an approximate budget of eight annual contributions
+    - Discussed revised [Phase 5 Scope of Work](Phase-5-Scope-of-Work)
+    - Currently assuming an approximate budget of eight annual contributions, but don't let that constrain the cost estimate and scoping exercise.  We may need to drop tasks depending on the final scope and budget.  
+    - Rename Task 11 to Implementation and Testing Support since can be more than sensitivity testing
+    - Move Task 11 under Coordination (instead of Usability)
+    - Revise Task 2 to discuss developing a Strategy for Collaboration Across Regions instead of just sharing expression files.  Bullet out some specific strategy items to discuss.
+    - Some features from the Future Features table should be considered for the the upcoming phase of work
+    - Are we working toward an ABM data model?  How does this relate to the outputs / reporting improvements task?
+    - Should we stick with TM1 as the test bed or add new regions for testing new features such as multiple zones?
+    - Some of the tasks are now well defined and can be costed; others need some additional work
     - Hoping to finalize the Phase 5 SOW by next call
+    - @Joe to post scope of work in Google Doc for comment by end of next week (7/5)
+    - @Ben to revise ahead of 7/12 call and cost well defined tasks
+  - Please everyone get their signatures in for ODOT
