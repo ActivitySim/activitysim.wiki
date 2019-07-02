@@ -14,7 +14,7 @@
     - Some features from the Future Features table should be considered for the the upcoming phase of work
     - Are we working toward an ABM data model?  How does this relate to the outputs / reporting improvements task?
     - Should we stick with TM1 as the test bed or add new regions for testing new features such as multiple zones?
-    - Some of the tasks are now well defined and can be costed; others need some additional work
+    - Some of the tasks are now well defined and can be costed; others need additional work
     - Hoping to finalize the Phase 5 SOW by next call
     - @Joe to post scope of work in Google Doc for comment by end of next week (7/5)
     - @Ben to revise ahead of 7/12 call and cost well defined tasks
