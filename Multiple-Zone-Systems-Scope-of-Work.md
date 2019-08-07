@@ -1,7 +1,7 @@
 # Mission Statement
 The objective of this project is to prototype support for multiple zone system in ActivitySim in order to support implementation for SANDAG. 
 
-#Background and Overview of Work
+# Background and Overview of Work
 The San Diego Association of Governments (SANDAG) of San Diego, California, the Metropolitan Transportation Commission (MTC) of Oakland, California, the Atlanta Regional Commission (ARC) of Atlanta, Georgia, the Puget Sound Regional Council (PSRC) of Seattle, Washington and the San Francisco County Transportation Authority (SFCTA) of San Francisco, California, in partnership with The Association of Metropolitan Planning Organizations (AMPO), are undertaking the development of ActivitySim, a common transportation modeling software platform based off CT-RAMP.  The motivation of developing ActivitySim is to reduce the overall costs of maintenance and development associated with isolated model implementations.  RSG is the prime contractor for the development of ActivitySim.  
 
 # Task 1: Project Management
