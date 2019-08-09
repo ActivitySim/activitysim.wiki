@@ -5,4 +5,4 @@
   - Task 9 estimation mode - will automate round-tripping coefficients from activitysim to estimation tool back to activitysim for the selected example models
   - Task 12 three zone / TVPB - pushed to next year; SANDAG and MTC may be able to fund outside of this project, especially for the Cross Border model
   - AMPO needs admin budget as well, especially since our group is growing!  @Joe/@Bill finalize
-  - Scope / cost are close to final, @Joe finalize with @Ben the scope and cost next week
+  - Scope / cost are close to final, @Joe finalize with @Ben next week
