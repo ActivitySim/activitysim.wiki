@@ -5,7 +5,6 @@
   - Consensus with moving forward with the phase 5 scope and budget
   - Any additional comments due mid next week
   - @Bill to prepare work order and discuss funding schedule with accounting
-  - @Bill and partners to discuss better alignment of fiscal years for more consistent cash flow
   - @Joe to issue NTP once task order is ready, likely in a few weeks
-  - @Ben update project wiki with [Phase 5 scope of work](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work) *done*
-
+  - @Ben update project wiki with [Phase 5 scope of work](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work) *(done)*
+  - @Bill and partners to discuss better alignment of fiscal years for more consistent cash flow
