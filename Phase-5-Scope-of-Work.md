@@ -1,5 +1,3 @@
-# **DRAFT**
-
 ### Table of Contents
 Phase 5 will be performed during FY1920, ending in June 2020, and includes the following tasks.
 
