@@ -9,23 +9,19 @@ If you are interested in contributing to ActivitySim, please review the [Contrib
 ActivitySim work is done in Phases.  Phases are twelve months in length and start in the summer.  The project phases are below.  In addition, the [[Future Features]] page keeps track of potential future features.
 
 ### Phase V
-Phase V starting in summer 2019 is likely to focus on:
- * Coordination
+Phase V starting in Fall 2019 is focused on:
    * project management
-   * contribution review and support
- * New features
-   * integration of multiple zone system support
-   * support for modeling TNCs 
-   * support for modeling CAVs
-   * integration of [PopulationSim](https://github.com/RSGInc/populationsim)
- * Usability 
-   * input preparation tools and validation checking
-   * output summarization
-   * user tutorial
+   * strategic development and contribution plan
+   * support for two zone systems
+   * input and output improvements
+   * support for modeling TNCs and for-hire vehicles
+   * model developer tutorial
    * performance tuning
-   * sensitivity testing assistance
+   * [PopulationSim](https://github.com/RSGInc/populationsim) integration
+   * model estimation mode
+   * support for three zone systems and transit virtual path building
 
-See the in-development draft [[Phase 5 Scope of Work]] for more information.  
+See the [[Phase 5 Scope of Work]] for more information.  
 
 ### Phase IV
 Phase IV in the second half of 2018 and early 2019 focused on:
