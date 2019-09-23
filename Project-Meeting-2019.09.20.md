@@ -1,6 +1,6 @@
 # Phase 5 Scoping
   - Joe, Wu, Alex, and I worked on revising / finalizing tasks 3 and 10.  The latest version of the Google Docs scope is [here](https://docs.google.com/document/d/1xWCInpe3CJOJSy7aJ_tVXGoC3x1OdYXduyg8efC29L4).  The four of us are now ready to move forward.
-  - SANDAG will assist with developing the three zone + TVPB example for task 10, including inputs and time/resources
+  - SANDAG will assist with developing the three zone + TVPB example for task 10
   - The TVPB will offer flexible market segmentation, for example a different expression file by income group
   - Consensus with moving forward with the phase 5 scope and budget
   - Any additional comments due mid next week
