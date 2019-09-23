@@ -1,8 +1,8 @@
 # [[ActivitySim|home]]
 
 ### Phase 5
-- Summer 2019
-- [[Draft Scope of Work | Phase 5 Scope of Work]]
+- [[Scope of Work | Phase 5 Scope of Work]]
+- [[Meeting Notes]]
 
 ### Phase 4
 - [[Scope of Work | Phase 4 Scope of Work]]
