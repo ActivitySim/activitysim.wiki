@@ -19,7 +19,7 @@ Phase V starting in Fall 2019 is focused on:
    * performance tuning
    * [PopulationSim](https://github.com/RSGInc/populationsim) integration
    * model estimation mode
-   * support for three zone systems and transit virtual path building
+   * support for three zone systems and [transit virtual path building](Multiple-Zone-Systems-Design)
 
 See the [[Phase 5 Scope of Work]] for more information.  
 
