@@ -117,6 +117,7 @@ Quick and memory efficient activity-based model runtimes are critical for model 
   - Investigating machine tuning optimizations research such as the setting used with the Intel MKL, which is used by the Anaconda pandas and numpy distribution
   - Implementing improvements to the existing code, such as possibly replacing costly string operations with faster categorical data operations
   - Documenting code updates
+
 The expected improvements in runtime are unknown at this time and will be better understood after completing the profiling exercise and experimenting with some ideas for improvements.
 
 **Deliverable(s):** *(Due 36 from NTP)*
