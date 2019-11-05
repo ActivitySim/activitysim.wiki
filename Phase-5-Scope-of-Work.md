@@ -25,11 +25,11 @@ The purpose of this first task is to manage the overall project, including invoi
 
 ### Task 2: Strategic Development and Contribution Plan
 The purpose of this task is to create a strategic development and contribution plan.  The plan will provide further guidance on governance, coordination and management as the ActivitySim contributing and user group continues to grow and expand.  The plan will address issues such as:
-How to share / maintain expression files across regions, with an eye toward potential software enhancements under later phases of work
-How to manage and prioritize the expansion of the Future Features wiki page
-How members coordinate creating, responding, and directing existing or new issues in the repo
-What guidance (rule book) can be created so that new members can be easily informed on existing protocols, group etiquette, and past decisions
-Improved guidance on coordinating and reviewing contributions by others, specifically contributions made by teams that are not formally ActivitySim members. The [Contribution Review](https://github.com/ActivitySim/activitysim/wiki/Contribution-Review) wiki guidelines  will be incorporated into the strategy. 
+  - How to share / maintain expression files across regions, with an eye toward potential software enhancements under later phases of work
+  - How to manage and prioritize the expansion of the Future Features wiki page
+  - How members coordinate creating, responding, and directing existing or new issues in the repo
+  - What guidance (rule book) can be created so that new members can be easily informed on existing protocols, group etiquette, and past decisions
+  - Improved guidance on coordinating and reviewing contributions by others, specifically contributions made by teams that are not formally ActivitySim members. The [Contribution Review](https://github.com/ActivitySim/activitysim/wiki/Contribution-Review) wiki guidelines will be incorporated into the strategy. 
 
 The consultant will solicit from the Project Management Committee and finalize a list of key issues that the strategic development and contribution plan will address.  The consultant will share a draft strategic development and contribution plan, and subsequently convene two online two hour workshops with agency partners to discuss and refine the plan.  The consultant will then finalize the strategic development and contribution plan and update the project governance documents as necessary.
 
