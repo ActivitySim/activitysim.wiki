@@ -25,11 +25,11 @@ The purpose of this first task is to manage the overall project, including invoi
 
 ### Task 2: Strategic Development and Contribution Plan
 The purpose of this task is to create a strategic development and contribution plan.  The plan will provide further guidance on governance, coordination and management as the ActivitySim contributing and user group continues to grow and expand.  The plan will address issues such as:
-How to share / maintain expression files across regions, with an eye toward potential software enhancements under later phases of work
-How to manage and prioritize the expansion of the Future Features wiki page
-How members coordinate creating, responding, and directing existing or new issues in the repo
-What guidance (rule book) can be created so that new members can be easily informed on existing protocols, group etiquette, and past decisions
-Improved guidance on coordinating and reviewing contributions by others, specifically contributions made by teams that are not formally ActivitySim members. The [Contribution Review](https://github.com/ActivitySim/activitysim/wiki/Contribution-Review) wiki guidelines  will be incorporated into the strategy. 
+  - How to share / maintain expression files across regions, with an eye toward potential software enhancements under later phases of work
+  - How to manage and prioritize the expansion of the Future Features wiki page
+  - How members coordinate creating, responding, and directing existing or new issues in the repo
+  - What guidance (rule book) can be created so that new members can be easily informed on existing protocols, group etiquette, and past decisions
+  - Improved guidance on coordinating and reviewing contributions by others, specifically contributions made by teams that are not formally ActivitySim members. The [Contribution Review](https://github.com/ActivitySim/activitysim/wiki/Contribution-Review) wiki guidelines will be incorporated into the strategy. 
 
 The consultant will solicit from the Project Management Committee and finalize a list of key issues that the strategic development and contribution plan will address.  The consultant will share a draft strategic development and contribution plan, and subsequently convene two online two hour workshops with agency partners to discuss and refine the plan.  The consultant will then finalize the strategic development and contribution plan and update the project governance documents as necessary.
 
@@ -117,6 +117,7 @@ Quick and memory efficient activity-based model runtimes are critical for model 
   - Investigating machine tuning optimizations research such as the setting used with the Intel MKL, which is used by the Anaconda pandas and numpy distribution
   - Implementing improvements to the existing code, such as possibly replacing costly string operations with faster categorical data operations
   - Documenting code updates
+
 The expected improvements in runtime are unknown at this time and will be better understood after completing the profiling exercise and experimenting with some ideas for improvements.
 
 **Deliverable(s):** *(Due 36 from NTP)*
@@ -151,9 +152,9 @@ The consultant will revise each submodel to support  a MODEL_ESTIMATION_MODE = T
 
 The consultant will also revise existing expression files to ensure separation between coefficients and data so coefficients are isolated in order to be easily updated during estimation.  This includes revising all example expression files for all submodels and ensuring the same model results via the test system.  
 
-The consultant will inventory available open-source model estimation tools, such as Larch, Biogeme, pylogit, and choicemodels (specifically for fast estimation runtimes for destination choice estimation since this is a known issue with some alternative packages), evaluate their capabilities and limitations, including estimation runtimes, and document the findings.  The consultant will work with the PMC to identify preferred model estimation tools for two core activitysim models, nested mode choice and work destination choice.  The consultant will create example nested tour mode choice and work destination choice estimation scripts that take the estimation data bundle as input, prepare estimation configuration / control file(s) for the preferred model estimation tool from ActivitySim model specifications, estimate the models, and convert the estimation tool outputs such as coefficients into the form required by ActivitySim.  
+The consultant will inventory available open-source model estimation tools, such as Larch, Biogeme, pylogit, and choicemodels (specifically for fast estimation runtimes for destination choice estimation since this is a known issue with some alternative packages), evaluate their capabilities and limitations, including estimation runtimes, and document the findings.  The consultant will work with the PMC to identify preferred model estimation tools for two core activitysim models, nested work tour mode choice and work destination choice.  The consultant will create example nested work tour mode choice and work destination choice estimation scripts that take the estimation data bundle as input, prepare estimation configuration / control file(s) for the preferred model estimation tool from ActivitySim model specifications, estimate the models, and convert the estimation tool outputs such as coefficients into the form required by ActivitySim.  
 
-The consultant will use the recently completed MTC/SFCTA travel diary survey or the Bay Area component of the 2017 National Household Travel Survey (NHTS) as the observed travel survey database for verification.   The PMC will provide to the consultant the observed travel diary surveys to match the existing activitysim format,  include all key input tables and fields for households, persons, tours, and trips.  If the PMC does not provide this data, a sample of existing activitysim output for development.
+The consultant will use the recently completed MTC/SFCTA travel diary survey or the Bay Area component of the 2017 National Household Travel Survey (NHTS) as the observed travel survey database for verification.   The PMC will provide to the consultant the observed travel diary surveys to match the existing activitysim format, include all key input tables and fields for households, persons, tours, and trips.  If the PMC does not provide this data, a sample of existing activitysim output will be used for development.
 
 **Deliverable(s):** *(Due 24 weeks from NTP)*
   - Revised ActivitySim code base that includes Model Estimation Mode

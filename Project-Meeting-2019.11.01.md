@@ -1,0 +1,3 @@
+ - Status of contracting
+ - ITM Tutorial update
+ - Implementation updates from partners
