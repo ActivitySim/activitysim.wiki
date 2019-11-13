@@ -1,4 +1,4 @@
 ## Project admin
-  - Update on contracting / accounting
-  - Update on ITM presentation prep
-  - Report from Ben's Ohio travel demand model user group meeting [presentation](Presentations)
+  - @Joe/Bill update on contracting / accounting
+  - @Joe update on ITM presentation prep
+  - @Ben report from Ohio travel demand model user group meeting [presentation](Presentations)
