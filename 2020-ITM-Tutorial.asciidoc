@@ -1,19 +1,19 @@
-## List of tutorial objectives (e.g.. by the end of this tutorial, attendees will be able to…)
+### List of tutorial objectives (e.g.. by the end of this tutorial, attendees will be able to…)
    * Introduce ActivitySim project to community
    * Update community on recent ActivitySim developments
    * Update community on recent ActivitySim implementations
    * Summarize project governance and future plans
 
-## Motivation, or an explanation of why these objectives are important (e.g. this skill is increasingly important in the field of travel analysis because…..)
+### Motivation, or an explanation of why these objectives are important (e.g. this skill is increasingly important in the field of travel analysis because…..)
    * Inform existing and potential users about ActivitySim progress
 
-## Prerequisites for attendees, including recommended methods for gaining them (i.e. an online tutorial, a MOOC, a textbook etc.)
+### Prerequisites for attendees, including recommended methods for gaining them (i.e. an online tutorial, a MOOC, a textbook etc.)
    * No prerequisites
 
-## Delivery mechanism and technology requirements (e.g. This tutorial will use an interactive Jupyter Notebook. In order to follow along with this tutorial, participants must have access to the following GitHub site and have downloaded and installed the following required software… )
+### Delivery mechanism and technology requirements (e.g. This tutorial will use an interactive Jupyter Notebook. In order to follow along with this tutorial, participants must have access to the following GitHub site and have downloaded and installed the following required software… )
    * TBD
 
-## Lesson segment descriptions and timing/duration
+### Lesson segment descriptions and timing/duration
    * Introduction to the ActivitySim project (10 min)
    * Update on Phase 5 work program (5 min)
    * Tutorial (60 min)
@@ -26,7 +26,7 @@
    * SEMCOG
    * WFRC
 
-## Governance & Future Plans (15 min)
+### Governance & Future Plans (15 min)
    * Task management teams
    * Peer review and guidance
    * Scoping process
