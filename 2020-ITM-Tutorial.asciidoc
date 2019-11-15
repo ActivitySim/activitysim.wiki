@@ -22,9 +22,9 @@
 	- like this
 		- and deeper
 
-* Introduction to the ActivitySim project (10 min)
-* Update on Phase 5 work program (5 min)
-* Tutorial (60 min)
+	- Introduction to the ActivitySim project (10 min)
+	- Update on Phase 5 work program (5 min)
+	- Tutorial (60 min)
 	* Inputs / Outputs
 	* TNCs & AVs
 	* Multi-zone system
