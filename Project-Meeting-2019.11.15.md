@@ -1,11 +1,10 @@
 ## Project admin
   - Contracting / accounting
-    -  NTP expected early next week for Phase 5A (task 1 (partial), 4, 5, 8)
+    - @Bill issue NTP expected early next week for Phase 5A (task 1 (partial), 4, 5, 8)
     - Task 4, 5, and 8 will be deliverable-based
-    -  Phase 5B (remaining phase 5 scope) executed early Jan
+    - Phase 5B (remaining phase 5 scope) executed early Jan
     - AMPO will invoice Jan 1 for Phase 5B 
     - AMPO will invoice July 1 for Phase 6
-    - @Bill working on items above
   - ITM presentation prep
     - See [wiki page](https://github.com/ActivitySim/activitysim/wiki/2020-ITM-Tutorial)
     - Will split into two sections - executive/management and tutorial
