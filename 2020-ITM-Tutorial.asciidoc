@@ -17,7 +17,11 @@
 
    * TBD
 
-### Lesson segment descriptions and timing/duration
+**Lesson segment descriptions and timing/duration**
+
+	- like this
+		- and deeper
+
 * Introduction to the ActivitySim project (10 min)
 * Update on Phase 5 work program (5 min)
 * Tutorial (60 min)
