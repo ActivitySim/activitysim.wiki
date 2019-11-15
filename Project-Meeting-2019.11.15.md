@@ -8,7 +8,7 @@
     - @Bill working on items above
   - ITM presentation prep
     - See [wiki page](https://github.com/ActivitySim/activitysim/wiki/2020-ITM-Tutorial)
-    - Will split into two sections - executive / management and tutorial
+    - Will split into two sections - executive/management and tutorial
     - Likely do a Jupyter Notebook walk through for the tutorial
     - Still need to think through the tutorial topics
     - @Joe update wiki page and @everyone provide comments
