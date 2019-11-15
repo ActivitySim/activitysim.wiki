@@ -11,8 +11,8 @@
     - Will split into two sections - executive/management and tutorial
     - Likely do a Jupyter Notebook walk through for the tutorial
     - @Joe update wiki page and @everyone provide comments
-  - Ohio travel demand model user group meeting [presentation](Presentations) went well
-    - Slides posted on the presentation page
+  - Ohio travel demand model user group meeting 90 minute presentation went well
+    - Slides posted on the [presentation](Presentations) page
   - Move next call back a week
   - Try to schedule a TRB meeting
     - @Bill look for space
