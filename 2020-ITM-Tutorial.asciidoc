@@ -17,14 +17,14 @@
    * Introduction to the ActivitySim project (10 min)
    * Update on Phase 5 work program (5 min)
    * Tutorial (60 min)
-   * Inputs / Outputs
-   * TNCs & AVs
-   * Multi-zone system
-   * Model estimation
+      * Inputs / Outputs
+      * TNCs & AVs
+      * Multi-zone system
+      * Model estimation
    * Implementation Updates (status, lessons learned, challenges) (30 min)
-   * ARC
-   * SEMCOG
-   * WFRC
+      * ARC
+      * SEMCOG
+      * WFRC
 
 ### Governance & Future Plans (15 min)
    * Task management teams
