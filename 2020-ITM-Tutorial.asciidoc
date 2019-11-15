@@ -19,9 +19,6 @@
 
 **Lesson segment descriptions and timing/duration**
 
-	- like this
-		- and deeper
-
 	- Introduction to the ActivitySim project (10 min)
 	- Update on Phase 5 work program (5 min)
 	- Tutorial (60 min)
@@ -29,10 +26,10 @@
 	* TNCs & AVs
 	* Multi-zone system
 	* Model estimation
-* Implementation Updates (status, lessons learned, challenges) (30 min)
-* ARC
-* SEMCOG
-* WFRC
+	- Implementation Updates (status, lessons learned, challenges) (30 min)
+	* ARC
+	* SEMCOG
+	* WFRC
 
 **Governance & Future Plans (15 min)**
 
