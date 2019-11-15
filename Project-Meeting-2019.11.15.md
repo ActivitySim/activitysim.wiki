@@ -4,7 +4,7 @@
     - Task 4, 5, and 8 will be deliverable-based
     -  Phase 5B (remaining phase 5 scope) executed early Jan
     - AMPO will invoice Jan 1 for Phase 5B 
-    - AMPO will invoice invoice July 1 for Phase 6
+    - AMPO will invoice July 1 for Phase 6
     - @Bill working on items above
   - ITM presentation prep
     - See [wiki page](https://github.com/ActivitySim/activitysim/wiki/2020-ITM-Tutorial)
