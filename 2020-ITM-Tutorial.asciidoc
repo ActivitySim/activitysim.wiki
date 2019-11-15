@@ -1,9 +1,8 @@
 **List of tutorial objectives (e.g.. by the end of this tutorial, attendees will be able to…)**
 
-* Bullet list
-  * Nested bullet
-    * Sub-nested bullet etc
-      * Bullet list item 2
+1. So here
+	- like this
+		- and deeper
 
    * Introduce ActivitySim project to community
    * Update community on recent ActivitySim developments
