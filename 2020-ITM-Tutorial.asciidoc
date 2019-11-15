@@ -1,4 +1,8 @@
-### List of tutorial objectives (e.g.. by the end of this tutorial, attendees will be able to…)
+**List of tutorial objectives (e.g.. by the end of this tutorial, attendees will be able to…)**
+
+* Item 2
+  * Item 2a
+
    * Introduce ActivitySim project to community
    * Update community on recent ActivitySim developments
    * Update community on recent ActivitySim implementations
