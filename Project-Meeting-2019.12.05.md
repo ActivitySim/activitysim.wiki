@@ -16,5 +16,5 @@
   - TRB meeting planning
   - ITM session prep
   - Any updates with regard to contracting
-  - Discuss response for [pull requests](https://github.com/ActivitySim/activitysim/pulls).  We have the existing [contribution review criteria](https://github.com/ActivitySim/activitysim/wiki/Contribution-Review) and the upcoming [strategic development and contribution plan](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-2-strategic-development-and-contribution-plan) task.
+  - Discuss response for [pull requests](https://github.com/ActivitySim/activitysim/pulls).  The existing [contribution review criteria](https://github.com/ActivitySim/activitysim/wiki/Contribution-Review) and the upcoming [strategic development and contribution plan](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-2-strategic-development-and-contribution-plan) task are relevant.
  
