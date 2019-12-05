@@ -10,7 +10,7 @@
         - The [existing rst user documentation](https://activitysim.github.io/activitysim/gettingstarted.html)
         - An online runnable Google Colab Jupyter notebook like I recently created for [open matrix](https://colab.research.google.com/drive/1PUoNc1o-n1042F-xmTH9MEMxramvduHr)
         - I'm thinking the tutorial is the Colab notebook and it is referenced in rst user documentation 
-        - Any thoughts / suggestions?
+    - After we get these going, I'll setup a discussion with Mark and Joel about task 5 (addition of TNCs)
 
 ## Project Admin
   - Some pull requests https://github.com/ActivitySim/activitysim/pulls
