@@ -13,8 +13,8 @@
     - After we get these going, I'll setup a discussion with Mark and Joel about task 5 (addition of TNCs)
 
 ## Project Admin
-  - Some pull requests https://github.com/ActivitySim/activitysim/pulls
-  - TRB meeting prep?
-  - ITM session update
-  - Contracting update
-  - 
+  - TRB meeting planning
+  - ITM session prep
+  - Any updates on contracting?
+  - Discuss plan for [pull requests](https://github.com/ActivitySim/activitysim/pulls)
+ 
