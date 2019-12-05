@@ -15,6 +15,6 @@
 ## Project Admin
   - TRB meeting planning
   - ITM session prep
-  - Any updates on contracting?
+  - Any updates with regard to contracting
   - Discuss plan for [pull requests](https://github.com/ActivitySim/activitysim/pulls)
  
