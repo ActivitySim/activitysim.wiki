@@ -7,10 +7,10 @@
       - Include table indexes as columns in the output CSV tables to make it easier to join the tables later (we may have already implemented this)
     - Jeff draft plan for task 4 item - whenever a logit model is solved, add the ability to get the logsum in addition to the choice
     - I'll work on task 6 (developer tutorial)
-      - I'd like to discuss the format and I think we have two good options:
-        - The [existing rst user documentation](https://activitysim.github.io/activitysim/gettingstarted.html)
-        - An online runnable Google Colab Jupyter notebook like I recently created for [open matrix](https://colab.research.google.com/drive/1PUoNc1o-n1042F-xmTH9MEMxramvduHr)
-        - I'm thinking the tutorial is the Colab notebook and it is referenced in rst user documentation 
+      - I'd like to discuss the format and I think we have two good options
+      - The [existing rst user documentation](https://activitysim.github.io/activitysim/gettingstarted.html)
+      - An online runnable Google Colab Jupyter notebook like I recently created for [open matrix](https://colab.research.google.com/drive/1PUoNc1o-n1042F-xmTH9MEMxramvduHr)
+      - I'm thinking the tutorial is the Colab notebook and it is referenced in rst user documentation 
     - After we get these going, I'll setup a discussion with Mark and Joel about task 5 (addition of TNCs)
 
 ## Project Admin
