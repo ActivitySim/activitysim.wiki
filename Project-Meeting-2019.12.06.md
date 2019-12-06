@@ -1,5 +1,6 @@
 ## Phase 5a Getting Started
   - Phase 5a executed, which is [phase 5](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work) tasks 1 (partial), 4, 5, 6, and 8
+  - @Ben create milestones for task and issues for work items; team to watch and comment 
   - Suggested plan for getting started:
     - Jeff and Blake start working on task 8 (popsim migration) and the much needed task 4 (I/O improvements) items:
       - Allow users to specify separate input CSV tables or an HDF5 file in the initialize step (which basically means creating a new model step to replace [this](https://github.com/ActivitySim/activitysim/blob/master/scripts/mtc_inputs.py) script)
