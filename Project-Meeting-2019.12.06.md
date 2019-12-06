@@ -4,7 +4,7 @@
     - Jeff and Blake start working on task 8 (popsim migration) and the much needed task 4 (I/O improvements) items:
       - Allow users to specify separate input CSV tables or an HDF5 file in the initialize step (which basically means creating a new model step to replace [this](https://github.com/ActivitySim/activitysim/blob/master/scripts/mtc_inputs.py) script)
       - Provide automatic generation of simpler and more typical activity-based model output files such as the final household, person, tour, and trip files. (which basically means adding a CSV or HDF5 option to the write_tables function)
-      - Include table indexes as columns in the output CSV tables to make it easier to join the tables later (maybe we already implemented this earlier this year)
+      - Include table indexes as columns in the output CSV tables to make it easier to join the tables later (we may have already implemented this)
     - Jeff draft plan for task 4 item - whenever a logit model is solved, add the ability to get the logsum in addition to the choice
     - I'll work on task 6 (developer tutorial)
       - I'd like to discuss the format and I think we have two good options:
