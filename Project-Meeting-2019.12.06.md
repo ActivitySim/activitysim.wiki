@@ -11,11 +11,12 @@
       - The [existing rst user documentation](https://activitysim.github.io/activitysim/gettingstarted.html)
       - An online runnable Google Colab Jupyter notebook like I recently created for [open matrix](https://colab.research.google.com/drive/1PUoNc1o-n1042F-xmTH9MEMxramvduHr)
       - I'm thinking the tutorial is the Colab notebook and it is referenced in rst user documentation 
+      - @Ben share similar tutorial / examples
     - For task 5 (TNCs), I'll setup a requirements/design meeting with the team and Mark and Joel
 
 ## Project Admin
   - TRB meeting planning
-  - ITM session prep
+  - @Joe share ITM tutorial 
   - Any updates with regard to contracting
   - Discuss response for [pull requests](https://github.com/ActivitySim/activitysim/pulls).  The existing [contribution review criteria](https://github.com/ActivitySim/activitysim/wiki/Contribution-Review) and the upcoming [strategic development and contribution plan](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-2-strategic-development-and-contribution-plan) task are relevant.
  
