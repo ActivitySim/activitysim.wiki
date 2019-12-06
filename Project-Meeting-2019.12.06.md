@@ -11,7 +11,7 @@
       - The [existing rst user documentation](https://activitysim.github.io/activitysim/gettingstarted.html)
       - An online runnable Google Colab Jupyter notebook like I recently created for [open matrix](https://colab.research.google.com/drive/1PUoNc1o-n1042F-xmTH9MEMxramvduHr)
       - I'm thinking the tutorial is the Colab notebook and it is referenced in rst user documentation 
-    - After we get these going, I'll setup a discussion with Mark and Joel about task 5 (addition of TNCs)
+    - For task 5 (TNCs), I'll setup a requirements/design meeting with the team and Mark and Joel
 
 ## Project Admin
   - TRB meeting planning
