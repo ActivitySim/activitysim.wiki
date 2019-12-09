@@ -1,6 +1,6 @@
 ## Phase 5a Getting Started
   - Phase 5a executed, which is [phase 5](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work) tasks 1 (partial), 4, 5, 6, and 8
-  - @Ben create milestones for task and issues for work items
+  - @Ben create [milestones](https://github.com/ActivitySim/activitysim/milestones) for task and issues for work items
   - We won't assign @PMC point-of-contact for tasks/issues; we'll have everyone follow issues for now and see how it goes
   - Discussed plan for getting started:
     - @Jeff and @Blake start work on task 4 (I/O improvements) items:
