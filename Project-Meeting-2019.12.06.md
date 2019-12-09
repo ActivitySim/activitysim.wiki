@@ -21,4 +21,4 @@
     - @RSG to review as part of task 1 (PM)
     - Likely ask contributors to answer the [contribution review criteria](https://github.com/ActivitySim/activitysim/wiki/Contribution-Review) questions as part of the PR
     - We'll do a quick review this time, with an eye toward a more formal process under the upcoming [strategic development and contribution plan](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-2-strategic-development-and-contribution-plan) task
-  - Shift 12/20 meeting 
+  - Shift next meeting to 12/20 meeting and then every two weeks after that
