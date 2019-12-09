@@ -2,7 +2,7 @@
   - Phase 5a executed, which is [phase 5](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work) tasks 1 (partial), 4, 5, 6, and 8
   - @Ben create milestones for task and issues for work items
   - We won't assign @PMC point-of-contact for tasks/issues; we'll have everyone follow issues for now and see how it goes
-  - Suggested plan for getting started:
+  - Discussed plan for getting started:
     - @Jeff and @Blake start work on task 4 (I/O improvements) items:
       - Allow users to specify separate input CSV tables or an HDF5 file in the initialize step (which basically means creating a new model step to replace [this](https://github.com/ActivitySim/activitysim/blob/master/scripts/mtc_inputs.py) script)
       - Provide automatic generation of simpler and more typical activity-based model output files such as the final household, person, tour, and trip files. (which basically means adding a CSV or HDF5 option to the write_tables function)
