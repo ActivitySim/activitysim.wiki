@@ -11,7 +11,7 @@ To submit a contribution for review, issue a pull request with a comment introdu
   5. Is it licensed with the ActivitySim license that allows the code to be freely distributed and modified and includes attribution so that the ‘provenance’ of the code can be tracked? Does it include an official release of ownership from the funding agency if applicable?
   6. Does it appropriately interact with the data pipeline (i.e. it doesn't create new ways of managing data)?  
   7. Does it include regression tests to enable checking that consistent results will be returned when updates are made to the framework?
-  8. Does it include sufficient test coverage and test data? 
+  8. Does it include sufficient test coverage and test data for existing and new features? 
   9. Any other comments or suggestions for improving the developer experience? 
 
 ## Feedback
