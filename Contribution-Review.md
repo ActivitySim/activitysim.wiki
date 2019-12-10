@@ -22,4 +22,3 @@ The PMC and/or its Contractor will provide feedback for each review criteria abo
 | Accept                         |          |                   |                |
 | Accept but recommend revisions |          |                   |                |
 | Do not accept                  |          |                   |                |
-| Abstain                        |          |                   |                |
