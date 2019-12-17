@@ -1,7 +1,7 @@
 # ActivitySim
  
 The mission of the ActivitySim project is to create and maintain advanced, open-source, activity-based travel behavior modeling software based on best software development practices for distribution at no charge to the public.  Additional information about the software, as well as how to get started
-with the example is on our [website](http://activitysim.github.io/activitysim/).  You may also be interested in our [[Presentations]].  
+with the example is on our [website](http://activitysim.org).  You may also be interested in our [[Presentations]].  
 
 If you are interested in contributing to ActivitySim, please review the [Contribution Review Criteria](Contribution-Review).  [Affiliated Packages](Affiliated-Packages) are another avenue for contribution.
 
