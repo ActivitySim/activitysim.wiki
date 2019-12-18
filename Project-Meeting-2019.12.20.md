@@ -1,4 +1,4 @@
-## Project management
+## Project Management
   - Reviewed ARC's PRs and accepted with a note about increasing test coverage
   - @Ben discuss test coverage in more detail (and schedule a follow-up call if needed)
 
