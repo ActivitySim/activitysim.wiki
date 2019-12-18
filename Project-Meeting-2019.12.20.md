@@ -1,6 +1,6 @@
 ## Project management
   - Reviewed ARC's PRs and accepted with a note about increasing test coverage
-  - @Ben discuss test coverage in more detail (and schedule a call with interested parties if needed)
+  - @Ben discuss test coverage in more detail (and schedule a follow-up call if needed)
 
 ## Task 4 I/O Improvements
   - @Blake just about done with input reader and write a simple travel survey database output improvements 
