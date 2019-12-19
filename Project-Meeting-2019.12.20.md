@@ -9,5 +9,5 @@
 ## Task 5 TNC
   - @Ben reviewed DaySim and CT-RAMP TM1.5 setups and preparing draft spec to discuss 
 
-## Task 8 PopSim Integration (milestone)[https://github.com/ActivitySim/activitysim/milestone/22]
+## Task 8 PopSim Integration [milestone](https://github.com/ActivitySim/activitysim/milestone/22)
   - Done - repo transferred to ActivitySim, all docs and websites updated, better separated ODOT products from PopSim products, posted package to pypi
