@@ -6,11 +6,12 @@
   - ActivitySim TRB project management committee meeting Tuesday 11am at AMPO
 
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
-  - @Blake done with input reader and write a simple travel survey database output improvements 
-  - @Jeff and @Ben discussed adding the ability to get the logsum when a choice is a made; @Ben drafting spec
+  - @Blake working on input reader and write a simple travel survey database output improvements 
+  - @Jeff working on adding the ability to get the logsum when a choice is a made
+  - @Blake soon start on adding tour and trip annotation processors for adding skim data like distance to output files
 
 ## Task 5 TNC ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
   - @Ben reviewed DaySim and CT-RAMP TM1.5 setups and preparing draft spec to discuss 
 
 ## Task 8 PopSim Integration ([milestone](https://github.com/ActivitySim/activitysim/milestone/22))
-  - Done - repo transferred to ActivitySim, all docs and websites updated, better separated ODOT products from PopSim products, posted package to pypi
+  - @Blake and @Ben transferred repo to ActivitySim, updated all docs and websites, better separated ODOT products from PopSim products, and posted package to pypi
