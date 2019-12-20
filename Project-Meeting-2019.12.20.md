@@ -11,7 +11,8 @@
   - @Blake soon start on adding tour and trip annotation processors for adding skim data like distance to output files
 
 ## Task 5 TNC ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
-  - @Ben reviewed DaySim and CT-RAMP TM1.5 setups and preparing spec to discuss 
+  - @Ben reviewed DaySim and CT-RAMP TM1.5 setups and preparing spec to discuss
+  - With vacations, I think our task meeting should be in Jan or maybe part of our TRB meeting?
 
 ## Task 8 PopSim Integration ([milestone](https://github.com/ActivitySim/activitysim/milestone/22))
   - @Blake and @Ben transferred repo to ActivitySim, updated all docs and websites, better separated ODOT products from PopSim products, and posted package to pypi
