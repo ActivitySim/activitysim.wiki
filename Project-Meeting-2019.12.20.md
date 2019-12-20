@@ -15,4 +15,4 @@
   - With vacations, I think our task meeting should be in Jan or maybe part of our TRB meeting?
 
 ## Task 8 PopSim Integration ([milestone](https://github.com/ActivitySim/activitysim/milestone/22))
-  - @Blake and @Ben transferred repo to ActivitySim, updated all docs and websites, better separated ODOT products from PopSim products, and posted package to pypi
+  - @Blake and @Ben transferred repo to ActivitySim, updated all docs and websites, better separated ODOT products from PopSim products, and posted [package](https://pypi.org/project/populationsim/) to pypi
