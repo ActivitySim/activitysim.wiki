@@ -1,7 +1,7 @@
 ## Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Reviewed ARC's PRs and accepted with a note about increasing test coverage
   - @Ben and Clint (as part of the ARC project) discuss test coverage in more detail
-  - Move next meeting
+  - Move Jan 3 meeting to the 10th and cancel 17th meeting due to TRB
   - ActivitySim TRB meetup Sunday night starting at 8pm at City Tap House
   - ActivitySim TRB project management committee meeting Tuesday 11am at AMPO
 
