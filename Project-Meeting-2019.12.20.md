@@ -1,12 +1,15 @@
-## Project Management
+## Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Reviewed ARC's PRs and accepted with a note about increasing test coverage
   - @Ben discuss test coverage in more detail (and schedule a follow-up call if needed)
+  - Move next meeting
+  - ActivitySim TRB meetup Sunday night starting at 8pm at City Tap House
+  - ActivitySim TRB project management committee meeting Tuesday 11am at AMPO
 
-## Task 4 I/O Improvements
-  - @Blake just about done with input reader and write a simple travel survey database output improvements 
+## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
+  - @Blake done with input reader and write a simple travel survey database output improvements 
   - @Jeff and @Ben discussed adding the ability to get the logsum when a choice is a made; @Ben drafting spec
 
-## Task 5 TNC
+## Task 5 TNC ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
   - @Ben reviewed DaySim and CT-RAMP TM1.5 setups and preparing draft spec to discuss 
 
 ## Task 8 PopSim Integration ([milestone](https://github.com/ActivitySim/activitysim/milestone/22))
