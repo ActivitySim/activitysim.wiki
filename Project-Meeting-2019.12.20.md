@@ -3,7 +3,7 @@
   - @Ben and Clint (as part of the ARC project) discuss test coverage in more detail
   - Move Jan 3 meeting to the 10th and cancel 17th meeting due to TRB
   - ActivitySim TRB meetup Sunday night starting at 8pm at City Tap House
-  - ActivitySim TRB project management committee meeting Tuesday 11am at AMPO
+  - ActivitySim TRB project management committee meeting Tuesday 11am at AMPO and call-in will be provided
 
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
   - @Blake working on input reader and write a simple travel survey database output improvements 
