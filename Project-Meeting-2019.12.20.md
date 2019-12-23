@@ -6,7 +6,7 @@
   - ActivitySim TRB meetup Sunday night starting at 8pm at City Tap House
   - ActivitySim TRB project management committee meeting Tuesday 11am at AMPO and call-in will be provided
   - Draft meeting agenda:
-    - Admin / contracting issues 
+    - Admin / contracting / new members / outreach
     - Approach to modeling TNCs
     - Review Phase 5B scope and discuss contribution coordination
 
