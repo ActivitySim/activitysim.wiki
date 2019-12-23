@@ -17,7 +17,8 @@
 
 ## Task 5 TNC ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
   - @Ben reviewed DaySim and CT-RAMP TM1.5 setups and preparing spec to discuss
-  - Will include review of DaySim and TM1.5 approaches; @Dennis to check on TourCast approach
+  - Will include review of DaySim and TM1.5 approaches
+  - @Dennis check on TourCast approach for inclusion in review
   - With vacations, I think our task meeting should be in Jan or maybe part of our TRB meeting?
 
 ## Task 8 PopSim Integration ([milestone](https://github.com/ActivitySim/activitysim/milestone/22))
