@@ -2,6 +2,7 @@
   - Reviewed ARC's PRs and accepted with a note about increasing test coverage
   - Team + ARC/Clint discussed contribution process and the need to specify a test (coverage) plan
     - Maybe we draft it as part of Phase 5b [Task 2](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-2-strategic-development-and-contribution-plan)?
+  - Another PR coming soon from Clint; @Ben to review 
   - Move Jan 3 meeting to the 10th and shift all calls a week
   - ActivitySim TRB meetup Sunday night starting at 8pm at City Tap House
   - ActivitySim TRB project management committee meeting Tuesday 11am at AMPO and call-in will be provided. Draft meeting agenda: 
