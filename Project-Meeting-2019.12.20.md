@@ -23,4 +23,4 @@
 
 ## Task 8 PopSim Integration ([milestone](https://github.com/ActivitySim/activitysim/milestone/22))
   - @Blake and @Ben transferred repo to ActivitySim, updated all docs and websites, better separated ODOT products from PopSim products, and posted [package](https://pypi.org/project/populationsim/) to pypi
-  - For SEMCOG ABM, @JilanChen, put the converter code that converts popsim household and persons to activitysim households and persons in an activitysim household and person annotation step as opposed to a stand alone script
+  - For SEMCOG ABM, @JilanChen, put the converter code that converts popsim household and persons to activitysim households and persons in an activitysim household and person annotation step as opposed to a stand alone script since it is likely useful to other users
