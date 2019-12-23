@@ -4,11 +4,10 @@
     - Maybe we draft it as part of Phase 5b [Task 2](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-2-strategic-development-and-contribution-plan)?
   - Move Jan 3 meeting to the 10th and shift all calls a week
   - ActivitySim TRB meetup Sunday night starting at 8pm at City Tap House
-  - ActivitySim TRB project management committee meeting Tuesday 11am at AMPO and call-in will be provided
-    - Draft meeting agenda: 
-      - Admin / contracting / new members / outreach
-      - Approach to modeling TNCs
-      - Review Phase 5B scope and discuss contribution coordination
+  - ActivitySim TRB project management committee meeting Tuesday 11am at AMPO and call-in will be provided. Draft meeting agenda: 
+    - Admin / contracting / new members / outreach
+    - Approach to modeling TNCs
+    - Review Phase 5B scope and discuss contribution coordination
 
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
   - @Blake working on input reader and write a simple travel survey database output improvements 
