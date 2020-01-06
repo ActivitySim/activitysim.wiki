@@ -1,5 +1,10 @@
 * Admin
-  * Contracting
+  * Project governance review
+    * Governance Document
+    * MOU/MOA
+    * Contracting
+      * Aligning contributions & scope
+    * Project operating plan?
   * Membership
   * Outreach
 * Phase 5A
