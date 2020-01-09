@@ -16,4 +16,4 @@
 * Phase 5B
   * Scope review
   * Contribution coordination
-    * ARC experience
+    * ARC and SEMCOG projects
