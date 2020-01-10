@@ -44,7 +44,7 @@ For more information see the [TM1.5 documentation](https://github.com/BayAreaMet
 
 ### TourCast
 
-No information available.  MetCouncil (@Denise) to research.
+Doesn't currently support TNCs, but @Dennis to confirm at TRB.
 
 ## Suggested Approach
 
