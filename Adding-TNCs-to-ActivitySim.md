@@ -59,4 +59,4 @@ Some additional questions:
   - Should we omit these options to save on runtime and complexity?  It is pretty easy to add taxi, especially since it was already done for TM1.5.
   - What data is available to help answer these questions and validate the revisions?
 
-No Python code is expected to be modified as a result of taking the suggested approach.  Addings new modes to tour and trip mode choice is done through revisions to the model step expression files and settings files.
+No Python code is expected to be modified under the suggested approach.  Adding new modes to tour and trip mode choice is done through revisions to the model step expression files and settings files.  
