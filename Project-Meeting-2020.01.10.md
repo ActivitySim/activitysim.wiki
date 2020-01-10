@@ -5,7 +5,7 @@
   - Wednesday morning [poster](presentations/stabler_doyle_trb_asim_poster_v4.pdf) on parallelization 
 
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
-  - Done with multiple items (CSVs or HDF5, table indexes, tour/trip logsums).  See [this](https://github.com/ActivitySim/activitysim/pull/290) PR and another PR coming soon for the logsums.  I need to update the docs.
+  - Done with multiple items (CSVs or HDF5, table indexes, tour/trip logsums).  See [this](https://github.com/ActivitySim/activitysim/pull/290) PR and another PR coming soon for the logsums.  We need to update the docs.
 
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
   - Draft review and design [wiki page](https://github.com/ActivitySim/activitysim/wiki/Adding-TNCs-to-ActivitySim) posted
@@ -13,7 +13,7 @@
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
   - Drafted [example](https://colab.research.google.com/drive/1OAD7Vs47hkFIuayaEl6etDE3ixNx_Dul#scrollTo=PQnGYM-gzwNR) interactive online Jupyter notebook hosted in Google Colaboratory
-  - We need to decide on a good alternative scenario for building it out
+  - We need to decide on a good alternative scenario for building it out.  We could use the TNCs addition?
 
 ## Task 8 PopSim Integration ([milestone](https://github.com/ActivitySim/activitysim/milestone/22))
   - Done
