@@ -27,7 +27,7 @@ For more information see the [DaySim documentation](https://github.com/RSGInc/Da
 
 ### CT-RAMP MTC 1.5
 
-A Taxi\TNC nest was added to the TM1.5 tour and trip models.  Within the nest are traditional taxi, single-party TNC (e.g. uberX), and shared TNC (e.g. uberPOOL).  TM1.5 does not model TNC\taxi to transit.  
+A Taxi\TNC nest (called Mobility As a Service) was added to the TM1.5 tour and trip models.  Within the nest are traditional taxi, single-party TNC (e.g. uberX), and shared TNC (e.g. uberPOOL).  TM1.5 does not model TNC\taxi to transit.  
 
 The taxi\TNC utility is illustrated in [this table](https://github.com/BayAreaMetro/modeling-website/wiki/TravelModel1.5#taxi-and-tnc-utility-components) and consists of:
   - In-vehicle time
