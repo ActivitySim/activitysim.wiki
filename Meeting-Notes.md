@@ -1,4 +1,5 @@
 ### Meeting Notes
+- [[January 10, 2020|Project Meeting 2020.01.10]]
 - [[December 20, 2019|Project Meeting 2019.12.20]]
 - [[December 6, 2019|Project Meeting 2019.12.06]]
 - [[November 15, 2019|Project Meeting 2019.11.15]]
