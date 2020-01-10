@@ -58,3 +58,4 @@ Some additional questions:
   - How important is TNC to transit?  It was < 1% of TNC trips in the SANDAG travel survey.
   - How important is taxi?  It was < 0.1% of trip modes in the SANDAG travel survey.
   - Should we omit these options to save on runtime and complexity?
+  - What data is available to help answer these questions and validate the revisions?
