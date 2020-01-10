@@ -6,8 +6,8 @@
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
   - Done with multiple items (CSVs or HDF5, table indexes, tour/trip logsums).  See [this](https://github.com/ActivitySim/activitysim/pull/290) PR and another PR coming soon for the logsums.  I need to update the docs.
 
-## Task 5 TNC ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
-  - Discussion [wiki page](https://github.com/ActivitySim/activitysim/wiki/Adding-TNCs-to-ActivitySim) posted
+## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
+  - Draft review and design [wiki page](https://github.com/ActivitySim/activitysim/wiki/Adding-TNCs-to-ActivitySim) posted
   - We plan to discuss in more detail at TRB
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
