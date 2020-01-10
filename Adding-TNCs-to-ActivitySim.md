@@ -52,5 +52,6 @@ Replicate the TM1.5 approach for the ActivitySim example model.  The ActivitySim
   - Utilization of a proven and validated approach
   - Using existing expressions and settings to avoid errors
   - Getting closer to the MTC production model so an MTC migration to ActivitySim is easier
-  - In addition, the TM1.5 approach includes basically everything in the DaySim approach.
+  - In addition, the TM1.5 approach includes basically everything in the DaySim approach except TNC to transit.  
+How important is TNC to transit?  Should it be added?
 
