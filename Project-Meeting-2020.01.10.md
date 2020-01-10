@@ -1,7 +1,7 @@
 ## Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Worked with ARC/WSP to accept the two pull requests
   - ActivitySim TRB meetup Sunday night starting at 8pm at City Tap House
-  - ActivitySim TRB PMC meeting Tuesday 11am at AMPO and call-in will be provided.  [Agenda](https://github.com/ActivitySim/activitysim/wiki/2020-TRB-Meeting-Agenda).
+  - ActivitySim TRB PMC meeting Tuesday 11am at AMPO and call-in will be provided.  [Meeting Agenda](https://github.com/ActivitySim/activitysim/wiki/2020-TRB-Meeting-Agenda).
 
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
   - Done with multiple items (CSVs or HDF5, table indexes,  tour/trip logsums, planning to merge soon)
