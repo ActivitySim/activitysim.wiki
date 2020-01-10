@@ -19,6 +19,7 @@
   - Folks think the format is great
   - The hope is to have many recipes in the tutorial - not just one
   - Tutorial will be version controlled in the repo once ready
+  - Is the 25 San Francisco zones with 1000 hhs example complete enough to show good results?  Maybe we need a more complete example?
 
 ## Task 8 PopSim Integration ([milestone](https://github.com/ActivitySim/activitysim/milestone/22))
   - Done
