@@ -3,6 +3,7 @@
   - TRB meetup Sunday night starting at 8pm at City Tap House
   - TRB PMC meeting Tuesday 11am at AMPO and call-in will be provided.  [Meeting Agenda](https://github.com/ActivitySim/activitysim/wiki/2020-TRB-Meeting-Agenda).
   - Wednesday 8-9:45am [poster](presentations/stabler_doyle_trb_asim_poster_v4.pdf) on parallelization.  Poster-board Location Number: A124.
+  - Python 2 no longer officially supported
 
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
   - Almost done with multiple items (CSVs or HDF5, table indexes, tour/trip logsums).  See [this](https://github.com/ActivitySim/activitysim/pull/290) PR and another PR coming soon for the logsums.  We need to update the docs.
