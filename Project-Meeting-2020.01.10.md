@@ -4,7 +4,7 @@
   - ActivitySim TRB PMC meeting Tuesday 11am at AMPO and call-in will be provided.  [Meeting Agenda](https://github.com/ActivitySim/activitysim/wiki/2020-TRB-Meeting-Agenda).
 
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
-  - Done with multiple items (CSVs or HDF5, table indexes,  tour/trip logsums, planning to merge soon)
+  - Done with multiple items (CSVs or HDF5, table indexes, tour/trip logsums).  See [this](https://github.com/ActivitySim/activitysim/pull/290) PR and another PR coming soon for the logsums.
 
 ## Task 5 TNC ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
   - Discussion [wiki page](https://github.com/ActivitySim/activitysim/wiki/Adding-TNCs-to-ActivitySim) posted
