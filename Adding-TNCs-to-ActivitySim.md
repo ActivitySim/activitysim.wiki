@@ -1,4 +1,4 @@
-In response to [Phase 5 Task 5](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-5-support-for-modeling-tncs-and-for-hire-vehicles).  ActivitySim currently supports one zone system and so the approach to adding TNC assumes zone-to-zone skims and trips.  In addition, ActivitySim is concerned with the generation of synthetic travel diaries (i.e. travel demand) and so revisions to supply side TNC modeling considerations (such as deadheading) are not discussed.  
+In response to [Phase 5 Task 5](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-5-support-for-modeling-tncs-and-for-hire-vehicles).  ActivitySim currently supports one zone system and so the approach to adding TNC assumes zone-to-zone skims and trips.  In addition, ActivitySim is currently concerned with the generation of synthetic travel diaries (i.e. travel demand) and so considerations of supply side TNC modeling (such as deadheading) are not included.
 
 ## Review of Existing ABM Approaches
 
@@ -58,3 +58,5 @@ Some additional questions:
   - How important is taxi?  It was < 0.1% of trip modes in the SANDAG travel survey.
   - Should we omit these options to save on runtime and complexity?  It is pretty easy to add taxi, especially since it was already done for TM1.5.
   - What data is available to help answer these questions and validate the revisions?
+
+No Python code is expected to be modified as a result of taking the suggested approach.  Addings new modes to tour and trip mode choice is done through revisions to the model step expression files and settings files.
