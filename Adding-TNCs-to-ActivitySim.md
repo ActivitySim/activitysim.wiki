@@ -48,7 +48,7 @@ No information available.  MetCouncil (@Denise) to research.
 
 ## Suggested Approach
 
-Replicate the TM1.5 approach for the ActivitySim example model.  The ActivitySim example model is MTC TM1 and so there are many benefits to updating with features from TM1.5:
+Replicate the TM1.5 approach for the ActivitySim example model.  The ActivitySim example model is MTC TM1 and so there are many benefits to updating it with features from TM1.5:
   - Utilization of a proven and validated approach
   - Using existing expressions and settings to avoid errors
   - Getting closer to the MTC production model so an MTC migration to ActivitySim is easier
