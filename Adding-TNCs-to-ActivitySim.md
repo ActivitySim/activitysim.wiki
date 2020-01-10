@@ -1,4 +1,4 @@
-In response to [Phase 5 Task 5](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-5-support-for-modeling-tncs-and-for-hire-vehicles).  ActivitySim currently supports one zone system and so the approach to adding TNC assumes zone-to-zone skims and trips.  
+In response to [Phase 5 Task 5](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-5-support-for-modeling-tncs-and-for-hire-vehicles).  ActivitySim currently supports one zone system and so the approach to adding TNC assumes zone-to-zone skims and trips.  In addition, ActivitySim is concerned with the generation of synthetic travel diaries (i.e. travel demand) and so revisions to supply side TNC modeling considerations (such as deadheading) are not discussed.  
 
 ## Review of Existing ABM Approaches
 
@@ -47,7 +47,6 @@ For more information see the [TM1.5 documentation](https://github.com/BayAreaMet
 Doesn't currently support TNCs, but @Dennis to confirm at TRB.
 
 ## Suggested Approach
-
 Replicate the TM1.5 approach for the ActivitySim example model.  The ActivitySim example model is MTC TM1 and so there are many benefits to updating it with features from TM1.5:
   - Utilization of a proven and validated approach
   - Using existing expressions and settings to avoid errors
@@ -57,5 +56,5 @@ Replicate the TM1.5 approach for the ActivitySim example model.  The ActivitySim
 Some additional questions:
   - How important is TNC to transit?  It was < 1% of TNC trips in the SANDAG travel survey.
   - How important is taxi?  It was < 0.1% of trip modes in the SANDAG travel survey.
-  - Should we omit these options to save on runtime and complexity?
+  - Should we omit these options to save on runtime and complexity?  It is pretty easy to add taxi, especially since it was already done for TM1.5.
   - What data is available to help answer these questions and validate the revisions?
