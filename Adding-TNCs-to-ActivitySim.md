@@ -53,5 +53,8 @@ Replicate the TM1.5 approach for the ActivitySim example model.  The ActivitySim
   - Using existing expressions and settings to avoid errors
   - Getting closer to the MTC production model so an MTC migration to ActivitySim is easier
   - In addition, the TM1.5 approach includes basically everything in the DaySim approach except TNC to transit.  
-How important is TNC to transit?  Should it be added?
+
+Some additional questions:
+  - How important is TNC to transit?  Should it be added?  It was < 1% of TNC trips in the SANDAG travel survey.
+  - Should we bother with taxi?  It was < 0.1% of trips in the SANDAG travel survey.
 
