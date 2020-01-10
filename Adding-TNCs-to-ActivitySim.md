@@ -46,7 +46,7 @@ For more information see the [TM1.5 documentation](https://github.com/BayAreaMet
 
 No information available.  MetCouncil (@Denise) to research.
 
-## Proposed Approach
+## Suggested Approach
 
 Replicate the TM1.5 approach for the ActivitySim example model.  The ActivitySim example model is MTC TM1 and so there are many benefits to borrowing the latest MTC TM1.5 approach:
   - Utilization of a proven and validated approach
