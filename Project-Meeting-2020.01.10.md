@@ -13,7 +13,7 @@
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
   - Drafted [example](https://colab.research.google.com/drive/1OAD7Vs47hkFIuayaEl6etDE3ixNx_Dul) interactive online Jupyter notebook hosted in Google Colaboratory
-  - We need to decide on a good alternative scenario for building it out.  We could use the TNCs addition?
+  - We need to decide on good scenarios for building it out.  We could use the TNCs addition?
 
 ## Task 8 PopSim Integration ([milestone](https://github.com/ActivitySim/activitysim/milestone/22))
   - Done
