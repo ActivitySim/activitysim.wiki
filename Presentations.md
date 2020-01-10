@@ -1,3 +1,4 @@
+  - [Parallelization of the ActivitySim Activity-Based Modeling Framework Poster](presentations/stabler_doyle_trb_asim_poster_v4.pdf), TRB, Washington, DC, January, 2020
   - [ActivitySim Introduction](presentations/ActivitySim_OhioMUG_Nov2019.pptx), Ohio Travel Demand Model User Group Meeting, Columbus, Ohio, November, 2019 
   - [ActivitySim Tutorial](presentations/ActivitySim%20Tutorial.pptx), TRB Planning Applications, Portland, Oregon, June, 2019 
   - [Parallelization of the ActivitySim Activity-Based Modeling Framework](presentations/ActivitySim_Parallel_TRBPA.pptx), TRB Planning Applications, Portland, Oregon, June, 2019 
