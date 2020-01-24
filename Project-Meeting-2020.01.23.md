@@ -2,7 +2,7 @@
   - We all met at TRB and decided upon some action items, see [notes](2020-TRB-Meeting-Agenda)
   - We're moving to weekly calls since we have a lot to do over the next 6 months so we're going to have a management call and then a technical call.  I sent out invites.
   - @Joe to discuss [website/wiki updates](https://github.com/ActivitySim/activitysim/issues/292)
-  - Created a [GitHub release](https://github.com/ActivitySim/activitysim/releases)
+  - Created our first [GitHub release](https://github.com/ActivitySim/activitysim/releases)
 
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
   - Jeff completed the [saving of logsums revisions](https://github.com/ActivitySim/activitysim/issues/279) and now I need to review and update the docs
