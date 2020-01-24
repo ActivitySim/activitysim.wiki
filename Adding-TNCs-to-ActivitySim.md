@@ -40,11 +40,12 @@ The taxi\TNC utility is illustrated in [this table](https://github.com/BayAreaMe
 
 Taxi\TNC uses the HOV2 skims.  There are calibration constants by tour type and auto availability level.  
 
-For more information see the [TM1.5 documentation](https://github.com/BayAreaMetro/modeling-website/wiki/TravelModel1.5), [UECs](https://github.com/BayAreaMetro/travel-model-one/tree/master/model-files/model), and [properties files](https://github.com/BayAreaMetro/travel-model-one/blob/master/config/params_2015.properties).  The SANDAG multiple zone system CT-RAMP model includes a similar TNC design.
+For more information see the [TM1.5 documentation](https://github.com/BayAreaMetro/modeling-website/wiki/TravelModel1.5), [UECs](https://github.com/BayAreaMetro/travel-model-one/tree/master/model-files/model), and [properties files](https://github.com/BayAreaMetro/travel-model-one/blob/master/config/params_2015.properties).  
+
+The SANDAG multiple zone system CT-RAMP model, as well as the in-development MTC [Travel Model Two](http://bayareametro.github.io/travel-model-two/), include a similar TNC design + TNC to transit.  
 
 ### TourCast
-
-Doesn't currently support TNCs, but @Dennis to confirm at TRB.
+@Dennis to get details on TNC design in TourCast.
 
 ## Suggested Approach
 Replicate the TM1.5 approach for the ActivitySim example model.  The ActivitySim example model is MTC TM1 and so there are many benefits to updating it with features from TM1.5:
@@ -55,8 +56,7 @@ Replicate the TM1.5 approach for the ActivitySim example model.  The ActivitySim
 
 Some additional questions:
   - How important is TNC to transit?  It was < 1% of TNC trips in the SANDAG travel survey.
-  - How important is taxi?  It was < 0.1% of trip modes in the SANDAG travel survey.
-  - Should we omit these options to save on runtime and complexity?  It is pretty easy to add taxi, especially since it was already done for TM1.5.
+  - How important is taxi?  It was < 0.1% of trip modes in the SANDAG travel survey, but it is already in TM1.5 so let's just add it as well.
   - What data is available to help answer these questions and validate the revisions?
 
 No Python code is expected to be modified under the suggested approach.  Adding new modes to tour and trip mode choice is done through revisions to the model step expression files and settings files.  
