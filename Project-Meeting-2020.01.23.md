@@ -3,6 +3,7 @@
   - @Joe/@Bill working on getting the contracting finished
   - We're moving to weekly calls since we have a lot to do over the next 6 months so we're going to have a management call and then a technical call.  I sent out invites.
   - @Joe, @Alex, others working on better organizing the [website/wiki](https://github.com/ActivitySim/activitysim/issues/292).  Maybe the website is more marketing focused and the wiki more internal / in-the-weeds focused?
+  - Add visibility on the new AMPO website as well
   - Created our first [GitHub release](https://github.com/ActivitySim/activitysim/releases)
 
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
