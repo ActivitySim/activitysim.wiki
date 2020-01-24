@@ -9,7 +9,7 @@
   - We're working toward a new *example_estimation* example we think, including example setup and documentation.  Let's discuss.
 
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
-  - I've started on the [design](https://github.com/ActivitySim/activitysim/wiki/Adding-TNCs-to-ActivitySim) we discussed at TRB
+  - I've started implementing the [design](https://github.com/ActivitySim/activitysim/wiki/Adding-TNCs-to-ActivitySim) we discussed at TRB
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
   - We decided to discuss the [example](https://colab.research.google.com/drive/1OAD7Vs47hkFIuayaEl6etDE3ixNx_Dul) in more detail on today's call.  See the TRB meeting [notes](2020-TRB-Meeting-Agenda).
