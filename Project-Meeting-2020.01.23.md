@@ -15,5 +15,7 @@
   - @Ben add discussion about CT-RAMP 2 approach 
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
-  - We decided to discuss the [example](https://colab.research.google.com/drive/1OAD7Vs47hkFIuayaEl6etDE3ixNx_Dul) in more detail on today's call.  See the TRB meeting [notes](2020-TRB-Meeting-Agenda).
+  - The [example](https://colab.research.google.com/drive/1OAD7Vs47hkFIuayaEl6etDE3ixNx_Dul) will
+    - Be integrated with the online user's guide to avoid duplication
+    - Split into two tutorials - application (auto own example) and development (add TNCs)
   - @Ben add link to issues page for ActivitySim questions/support 
