@@ -45,7 +45,7 @@ For more information see the [TM1.5 documentation](https://github.com/BayAreaMet
 The SANDAG multiple zone system CT-RAMP model, as well as the in-development MTC [Travel Model Two](http://bayareametro.github.io/travel-model-two/), include a similar TNC design + TNC to transit.  
 
 ### TourCast
-@Dennis to get details on TNC design in TourCast.
+The Metropolitan Council's Tourcast model does not currently include TNCs as a travel mode.  The Houston-Galveston Area Council is currently developing a TNC mode for their Tourcast model.  TNCs in the H-GAV Tourcast model would be both a primary mode and an access-egress mode for transit.  The mode choice model variables for TNC will include fares, in-vehicle time, and wait times (which will vary by area or zone).  The TNC mode will not include parking costs and would use HOV skims.
 
 ## Suggested Approach
 Replicate the TM1.5 approach for the ActivitySim example model.  The ActivitySim example model is MTC TM1 and so there are many benefits to updating it with features from TM1.5:
