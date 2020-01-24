@@ -21,7 +21,7 @@
     * ARC and SEMCOG projects
 
 ## Meeting Slides
-Coming soon
+[ActivitySim_Partners_Meeting_TRB_2020_Annual_Meeting.pptx](presentations/ActivitySim_Partners_Meeting_TRB_2020_Annual_Meeting.pptx)
 
 ## Notes
   - MOA
