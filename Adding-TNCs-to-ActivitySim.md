@@ -59,4 +59,6 @@ Some additional questions:
   - How important is taxi?  It was < 0.1% of trip modes in the SANDAG travel survey, but it is already in TM1.5 so let's just add it as well.
   - What data is available to help answer these questions and validate the revisions?
 
-No Python code is expected to be modified under the suggested approach.  Adding new modes to tour and trip mode choice is done through revisions to the model step expression files and settings files.  
+No Python code is expected to be modified under the suggested approach.  Adding new modes to tour and trip mode choice is done through revisions to the model step expression files and settings files.
+
+*Update 1/14/20: we decided to include taxi and TNC to transit in the example*
