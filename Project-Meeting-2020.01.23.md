@@ -11,4 +11,4 @@
   - I've started on the [design](https://github.com/ActivitySim/activitysim/wiki/Adding-TNCs-to-ActivitySim) we discussed at TRB
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
-  - We decided to discuss the [example](https://colab.research.google.com/drive/1OAD7Vs47hkFIuayaEl6etDE3ixNx_Dul) in more detail on today's call.  
+  - We decided to discuss the [example](https://colab.research.google.com/drive/1OAD7Vs47hkFIuayaEl6etDE3ixNx_Dul) in more detail on today's call.  See the TRB meeting [notes](2020-TRB-Meeting-Agenda).
