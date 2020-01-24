@@ -53,9 +53,9 @@
     - Reviewed [TNC design](Adding-TNCs-to-ActivitySim) and @Ben to add discussion of TNC in TourCast and CT-RAMP 2 approach
     - We will have taxi and TNC to transit in the example
     - Reviewed the in-development [tutorial](https://colab.research.google.com/drive/1OAD7Vs47hkFIuayaEl6etDE3ixNx_Dul)
-    - Plan to have two examples - an auto ownership recipe and adding TNCs recipe
+    - Plan to have two recipes - an auto ownership recipe and adding TNCs recipe
     - It will be integrated with the online user's guide to avoid duplication
-    - Maybe split into two tutorials - application versus development 
+    - Maybe split into two tutorials - application (auto own example) versus development (add TNC)
     - We can discuss in more detail on the next call
   - Phase 5b review
     - We quickly reviewed the upcoming work and plan to get started soon
