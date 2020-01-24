@@ -21,7 +21,7 @@
     * ARC and SEMCOG projects
 
 ## Meeting Slides
-  [SLIDES]
+Coming soon
 
 ## Notes
   - MOA
