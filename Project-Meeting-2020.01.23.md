@@ -5,7 +5,7 @@
 
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
   - Jeff completed the [saving of logsums revisions](https://github.com/ActivitySim/activitysim/issues/279) and now I need to review and update the docs
-  - We're working toward a new example_estimation example we think, including example setup and documentation.  Let's discuss.
+  - We're working toward a new *example_estimation* example we think, including example setup and documentation.  Let's discuss.
 
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
   - I've started on the [design](https://github.com/ActivitySim/activitysim/wiki/Adding-TNCs-to-ActivitySim) we discussed at TRB
