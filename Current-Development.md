@@ -28,5 +28,10 @@ All of the meeting notes relevant to phase V of the work are captured below:
 - [[August 9, 2019|Project Meeting 2019.08.09]]
 - [[July 12, 2019|Project Meeting 2019.07.12]]
 
+A topic of specific note has been occurring around [[Adding TNCs | Adding-TNCs-to-ActivitySim]].  Which is [[Task 5 | Phase-5-Scope-of-Work#task-5-support-for-modeling-tncs-and-for-hire-vehicles]] from the Phase V scope of work.
+
 ### Phase V Major Events
-During phase V of the work an ActivitySim meeting was held at the 2020 TRB Meeting.  Here is the [[2020 TRB Meeting Agenda]].
+During phase V of the work an ActivitySim meeting was held at the 2020 TRB Meeting.  Here is the [[2020 TRB Meeting Agenda]] and notes.
+
+The 2020 ITM meeting will also occur under Phase V.  Work towards that meeting is underway, part of which is the [[2020 ITM Turorial]].
+
