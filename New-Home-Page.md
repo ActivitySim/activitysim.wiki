@@ -16,8 +16,8 @@ This wiki covers the following:
   - Working Operations - This covers a handful of group procedures and rules to decide on work
     - [[Contribution Review]] - The rules and process on reviewing and deciding on contributions
 
-
-**Additional Note Capture**
+### Additional Note Capture
+**This content is just notes, not intended to be kept on the page**
 The current development page would be updated as each new set of work was initiated and active.  As sections of work were completed they would be moved to the “Past Development” page and off of the current development page.  You will see that I noted that we would change the “Future Features” page to the “Future Development” page.  It could stay as-is for now, but as we approached the next phase of work, we would do our active scoping for the next phase of work (VI) on the top of that future page and have longer term projects below that scoping to capture all improvement ideas.  I would note that I think the strategic document (Phase V task 2) needs to help clarify how we capture and prioritize / phase all the improvement ideas from the group.  So whatever Phase V task 2 helps us figure out would go on the future development page.
 
 For the Past Development page, it would largely be a copy of what is currently on the home page, but it would need some work to add in all the detail currently in the TOC.  The TOC would be reduced down to ~5 bullets (maybe it could grow over time).
