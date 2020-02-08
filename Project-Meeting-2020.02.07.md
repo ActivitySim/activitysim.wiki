@@ -10,7 +10,7 @@ Just an update since we didn't have a call
 
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
   - [TNC revisions](https://github.com/bstabler/activitysim/commit/0a21839324d535f03decc32faf0572d220bd9a0e) mostly done 
-  - Currently investigating an issue with TNC wait times random number management
+  - Investigating an issue with TNC wait times random number management
   - Reached out to Ohio DOT about CT-RAMP 2 approach for TNCs and they are working on it
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
