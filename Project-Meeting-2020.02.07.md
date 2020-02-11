@@ -9,7 +9,7 @@ Just an update since we didn't have a call
   - Documentation updates done for [saving of logsums revisions](https://github.com/ActivitySim/activitysim/issues/279)
 
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
-  - [Taxi, single TNC, shared TNC](https://github.com/bstabler/activitysim/commit/0a21839324d535f03decc32faf0572d220bd9a0e) mostly working
+  - [Taxi, single TNC, shared TNC](https://github.com/RSGInc/activitysim/commit/a6fd71dd8e94) mostly working
   - Investigating an issue with TNC wait times random number management
   - Reached out to Ohio DOT about CT-RAMP 2 approach for TNCs and they are working on getting me a response
 
