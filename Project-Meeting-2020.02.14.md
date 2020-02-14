@@ -1,5 +1,5 @@
 ## Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
-  - @Bill AMPO contracting and admin
+  - @Bill AMPO admin and contracting update
   - Released [version 0.9.2](https://github.com/ActivitySim/activitysim/releases)
   - Fixed an activitysim [issue](https://github.com/ActivitySim/activitysim/issues/296) due to the latest version of pandas
   - Fixed a populationsim [issue](https://github.com/ActivitySim/populationsim/issues/108) due to the latest version of ortools
