@@ -8,6 +8,7 @@
     - [New wiki home](https://github.com/ActivitySim/activitysim/wiki/New-Home-Page)
     - [Current Development](https://github.com/ActivitySim/activitysim/wiki/Current-Development)
     - Improved [future features/work](https://github.com/ActivitySim/activitysim/wiki/Future-Features)
+    - Page/links to other relevant activities
   - Released [version 0.9.2](https://github.com/ActivitySim/activitysim/releases)
   - Fixed an activitysim [issue](https://github.com/ActivitySim/activitysim/issues/296) due to the latest version of pandas
   - Fixed a populationsim [issue](https://github.com/ActivitySim/populationsim/issues/108) due to the latest version of ortools
