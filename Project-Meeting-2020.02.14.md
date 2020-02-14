@@ -1,10 +1,15 @@
 ## Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - @Bill AMPO admin and contracting update
+    - MetCouncil confirmed
+    - Will re-circulate MOA for signature
+    - @Joe, Ben, Bill final review 5B amendment
+    - Check AMPO budget related to website needs 
+  - @Joe, @Alex discuss website improvements
   - Released [version 0.9.2](https://github.com/ActivitySim/activitysim/releases)
   - Fixed an activitysim [issue](https://github.com/ActivitySim/activitysim/issues/296) due to the latest version of pandas
   - Fixed a populationsim [issue](https://github.com/ActivitySim/populationsim/issues/108) due to the latest version of ortools
   - We should add TravisCI testing for Windows, see [#297](https://github.com/ActivitySim/activitysim/issues/297)
-  - @Joe, @Alex discuss website improvements
+
   - @Ben share outreach discussion with [TransLink](https://www.translink.ca/) and [BEAM](http://beam.lbl.gov/)
   - Getting started on Phase 5B tasks
 
