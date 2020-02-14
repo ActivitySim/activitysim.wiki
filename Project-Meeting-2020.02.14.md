@@ -4,7 +4,7 @@
   - Fixed a populationsim [issue](https://github.com/ActivitySim/populationsim/issues/108) due to the latest version of ortools
   - @Joe, @Alex discuss website improvements
   - @Ben share outreach discussion with [TransLink](https://www.translink.ca/) and [BEAM](http://beam.lbl.gov/)
-  - Getting started on Phase 5B
+  - Getting started on Phase 5B tasks
 
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
   - Documentation updates done for [saving of logsums revisions](https://github.com/ActivitySim/activitysim/issues/279)
