@@ -6,9 +6,10 @@
     - Check AMPO budget related to website needs 
   - @Joe, @Alex discuss website improvements
     - @Joe working on plan for the [website](https://activitysim.github.io/)
-    - [New wiki home](https://github.com/ActivitySim/activitysim/wiki/New-Home-Page)
-    - [Current Development](https://github.com/ActivitySim/activitysim/wiki/Current-Development)
-    - Improved [future features/work](https://github.com/ActivitySim/activitysim/wiki/Future-Features)
+    - @Alex drafted updated wiki setup:
+      - [New wiki home](https://github.com/ActivitySim/activitysim/wiki/New-Home-Page)
+      - [Current Development](https://github.com/ActivitySim/activitysim/wiki/Current-Development)
+      - Improved [future features/work](https://github.com/ActivitySim/activitysim/wiki/Future-Features)
     - Page/links to other relevant activities
     - @Everyone comment via the [Issue](https://github.com/ActivitySim/activitysim/issues/292)
   - Releases
