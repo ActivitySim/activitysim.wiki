@@ -9,13 +9,12 @@
     - [Current Development](https://github.com/ActivitySim/activitysim/wiki/Current-Development)
     - Improved [future features/work](https://github.com/ActivitySim/activitysim/wiki/Future-Features)
     - Page/links to other relevant activities
-  - Released [version 0.9.2](https://github.com/ActivitySim/activitysim/releases)
-  - Fixed an activitysim [issue](https://github.com/ActivitySim/activitysim/issues/296) due to the latest version of pandas
-  - Fixed a populationsim [issue](https://github.com/ActivitySim/populationsim/issues/108) due to the latest version of ortools
-  - We should add TravisCI testing for Windows, see [#297](https://github.com/ActivitySim/activitysim/issues/297)
-
+  - Releases
+    - Released [version 0.9.2](https://github.com/ActivitySim/activitysim/releases)
+    - Fixed an activitysim [issue](https://github.com/ActivitySim/activitysim/issues/296) due to the latest version of pandas
+    - Fixed a populationsim [issue](https://github.com/ActivitySim/populationsim/issues/108) due to the latest version of ortools
+    - We should add TravisCI testing for Windows, see [#297](https://github.com/ActivitySim/activitysim/issues/297)
   - @Ben share outreach discussion with [TransLink](https://www.translink.ca/) and [BEAM](http://beam.lbl.gov/)
-  - Getting started on Phase 5B tasks
 
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
   - Documentation updates done for [saving of logsums revisions](https://github.com/ActivitySim/activitysim/issues/279)
