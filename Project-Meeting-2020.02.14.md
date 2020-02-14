@@ -15,4 +15,4 @@
   - Reached out to Ohio DOT about CT-RAMP 2 approach for TNCs and they will soon respond
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
-  - Working on [command line tool](https://github.com/RSGInc/bca4abm/issues/109) to distribute the example to make the tutorial/user experience better.  Finising up for the bca tool and then we'll create for ActivitySim.  
+  - Working on cool [command line tool](https://github.com/RSGInc/bca4abm/issues/109) to distribute the example to make the tutorial/user experience better.  Testing with the bca tool and then we'll create for ActivitySim.  
