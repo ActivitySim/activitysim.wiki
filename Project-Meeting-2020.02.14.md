@@ -9,6 +9,7 @@
     - [Current Development](https://github.com/ActivitySim/activitysim/wiki/Current-Development)
     - Improved [future features/work](https://github.com/ActivitySim/activitysim/wiki/Future-Features)
     - Page/links to other relevant activities
+    - @Everyone comment via the Issues
   - Releases
     - Released [version 0.9.2](https://github.com/ActivitySim/activitysim/releases)
     - Fixed an activitysim [issue](https://github.com/ActivitySim/activitysim/issues/296) due to the latest version of pandas
