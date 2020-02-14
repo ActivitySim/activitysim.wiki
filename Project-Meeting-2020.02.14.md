@@ -1,0 +1,15 @@
+## Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
+  - Released [version 0.9.2](https://github.com/ActivitySim/activitysim/releases)
+  - Fixed an activitysim [issue](https://github.com/ActivitySim/activitysim/issues/296) due to the latest version of pandas
+  - Fixed a populationsim [issue](https://github.com/ActivitySim/populationsim/issues/108) due to the latest version of ortools
+
+## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
+  - Documentation updates done for [saving of logsums revisions](https://github.com/ActivitySim/activitysim/issues/279)
+
+## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
+  - [Taxi, single TNC, shared TNC](https://github.com/RSGInc/activitysim/commit/4cf3dab980bcd7280f1ae07f5460d6140b84cd17) working
+  - Improved stable random number generation for destination choice sampling by adding ability to (broadcast random numbers)[https://github.com/RSGInc/activitysim/commit/7b0c33206b8a6c9ef7e224bb3c3ed835f367cecb] across alternatives
+  - Reached out to Ohio DOT about CT-RAMP 2 approach for TNCs and they are working on getting me a response
+
+## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
+  - Working on [command line tool](https://github.com/RSGInc/bca4abm/issues/109) to distribute the example to make the tutorial/user experience better.  Finising up for the bca tool and then we'll create for ActivitySim.  
