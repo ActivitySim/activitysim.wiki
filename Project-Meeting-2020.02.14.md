@@ -3,7 +3,7 @@
   - Fixed an activitysim [issue](https://github.com/ActivitySim/activitysim/issues/296) due to the latest version of pandas
   - Fixed a populationsim [issue](https://github.com/ActivitySim/populationsim/issues/108) due to the latest version of ortools
   - @Joe, @Alex discuss website improvements
-  - @Ben share discussion with TransLink and http://beam.lbl.gov/
+  - @Ben share outreach discussion with TransLink and http://beam.lbl.gov/
   - Getting started on Phase 5B
 
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
