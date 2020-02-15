@@ -31,4 +31,4 @@
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
   - We'll discuss this next week, Friday 2/21
-  - Working on cool [command line tool](https://github.com/RSGInc/bca4abm/issues/109) to distribute the example to make the tutorial/user experience better.  Testing with the bca tool and then let's create for ActivitySim.  
+  - Working on cool [command line tool](https://github.com/RSGInc/bca4abm/issues/109) to distribute the example to make the tutorial/user experience better.  Testing with the bca tool (as part of another project) and then let's create for ActivitySim.  
