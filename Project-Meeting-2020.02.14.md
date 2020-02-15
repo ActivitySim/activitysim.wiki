@@ -2,7 +2,7 @@
   - @Bill discuss AMPO admin and contracting update
     - MetCouncil confirmed membership
     - Will now re-circulate MOA for signature
-    - @Joe, Ben, Bill final review 5B amendment
+    - @Joe, Ben, Bill final review 5B amendment so we can soon issue an NTP
     - Check AMPO budget related to website needs 
   - @Joe, @Alex discuss website improvements
     - @Joe working on plan for the [website](https://activitysim.github.io/)
