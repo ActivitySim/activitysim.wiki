@@ -5,7 +5,7 @@
     - @Joe, Ben, Bill final review 5B amendment so we can soon issue an NTP
     - Check AMPO budget related to website needs 
   - @Joe, @Alex discuss website improvements
-    - @Joe working on plan for the [website](https://activitysim.github.io/)
+    - @Joe working on update plan for the [website](https://activitysim.github.io/)
     - @Alex drafted updated wiki setup:
       - [New wiki home](https://github.com/ActivitySim/activitysim/wiki/New-Home-Page)
       - [Current Development](https://github.com/ActivitySim/activitysim/wiki/Current-Development)
