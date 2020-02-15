@@ -1,7 +1,7 @@
 ## Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - @Bill discuss AMPO admin and contracting update
-    - MetCouncil confirmed
-    - Will re-circulate MOA for signature
+    - MetCouncil confirmed membership
+    - Will now re-circulate MOA for signature
     - @Joe, Ben, Bill final review 5B amendment
     - Check AMPO budget related to website needs 
   - @Joe, @Alex discuss website improvements
