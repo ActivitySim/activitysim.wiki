@@ -25,7 +25,7 @@
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
   - [Taxi, single TNC, shared TNC](https://github.com/RSGInc/activitysim/commit/4cf3dab980bcd7280f1ae07f5460d6140b84cd17) working; need to run full example to summarize results and also update docs
   - Improved stable random number generation for destination choice sampling by adding ability to [broadcast random numbers](https://github.com/RSGInc/activitysim/commit/7b0c33206b8a6c9ef7e224bb3c3ed835f367cecb) across alternatives
-  - We're standing up version 1 of TNC support under this task with the expectation that we may revisit the approach to TNCs modeling in a later phase of work when we have better data.  SANDAG also uses the lognormal wait times by density bins approach.  We could add TNC2.0 to Alex's future features / roadmap page.
+  - We're standing up version 1 of TNC support under this task with the expectation that we may revisit the approach to TNCs modeling in a later phase of work when we have better data.  SANDAG also uses the lognormal wait times by density bins approach.  We could add the TNC2.0 task to Alex's future features / roadmap page.
   - This feature is just TNCs (and not AVs).  AVs may be added later.
   - Reached out to Ohio DOT about CT-RAMP 2 approach for TNCs and they will soon respond
 
