@@ -24,7 +24,7 @@
       - A recommended example / good starting point for a model design
     - So, it was decided to:
       - Use just mean wait times for now
-      - Not add TNC to transit since the mode share is super tiny, it means changes in logsums and calibration updates, and it isn't worth the additional effort, expression complexity, and runtimes
+      - Not add TNC to transit since the mode share is super tiny, it means changes in logsums and calibration updates, and it isn't worth the additional effort, expression complexity, and runtime.
       - @SFCTA to look into new TNC data for better insights related to wait times and costs
       - @MTC to review Portland data used for estimating TM1.5 wait time distributions
     - The exercise of adding TNC illustrates that is straightforward to add TNC to transit if desired
