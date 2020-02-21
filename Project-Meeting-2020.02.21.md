@@ -1,6 +1,6 @@
 ## Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - 5B amendment looks good; @Bill process amendment and NTP soon
-  - @Ben process [PopulationSim release](https://github.com/ActivitySim/populationsim/pull/110); [This is now done](https://github.com/ActivitySim/populationsim/releases)
+  - @Ben process [PopulationSim release](https://github.com/ActivitySim/populationsim/pull/110); This is now [done](https://github.com/ActivitySim/populationsim/releases).
   - Both ActivitySim and PopulationSim are Python 3
   - @PMC revisit [future features](https://github.com/ActivitySim/activitysim/wiki/Future-Features) to plan for upcoming work
     - see @Alex's email
