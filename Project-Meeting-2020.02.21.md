@@ -4,6 +4,8 @@
   - @PMC revisit [future features](https://github.com/ActivitySim/activitysim/wiki/Future-Features) to plan for upcoming work
     - see @Alex's email
     - @Joe setup separate March discussion
+   - @Bill working on MOU updates with MetCouncil
+   - Will get feedback from @PMC on AMPO website pages for ActivitySim
 
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
   - Discuss lognormal distributed wait times 
