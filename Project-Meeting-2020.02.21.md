@@ -1,6 +1,6 @@
 ## Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - 5B amendment looks good; @Bill process amendment and NTP soon
-  - Finalize updated [PopulationSim release](https://github.com/ActivitySim/populationsim/pull/110)
+  - @Ben process [PopulationSim release](https://github.com/ActivitySim/populationsim/pull/110)
   - @PMC revisit [future features](https://github.com/ActivitySim/activitysim/wiki/Future-Features) to plan for upcoming work, see @Alex's email
 
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
