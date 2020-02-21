@@ -14,8 +14,8 @@
     - No wait time 
     - TNC mode applies modifiers to taxi mode
     - Auto ownership uses an accessibility measure by TNC mode as well.  The accessibility by TNC coefficient was asserted.
-  - @Ben add notes above to [Adding TNCs](https://github.com/ActivitySim/activitysim/wiki/Adding-TNCs-to-ActivitySim)
-  - Discuss lognormal distributed wait times 
+  - @Ben add notes above to [Adding TNCs](https://github.com/ActivitySim/activitysim/wiki/Adding-TNCs-to-ActivitySim).  This is now done.
+  - Discussed lognormal distributed wait times
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
   - Discuss [command line interface](https://github.com/RSGInc/bca4abm/issues/109) to distribute setup and example to improve the tutorial/user experience
