@@ -2,10 +2,11 @@ In response to [Phase 5 Task 5](https://github.com/ActivitySim/activitysim/wiki/
 
 ## Review of Existing ABM Approaches
 
-There are three AB modeling platforms in use today:
+The major AB modeling platforms in use today are:
   - [DaySim](https://github.com/RSGInc/DaySim/wiki) as represented by the PSRC [SoundCast](https://www.psrc.org/activity-based-travel-model-soundcast) model and SFCTA [SF-CHAMP](https://www.sfcta.org/sf-champ-modeling) model.
   - [CT-RAMP](https://github.com/BayAreaMetro/modeling-website/wiki/TravelModel1.5) as represented by MTC Travel Model 1.5.  The ARC, SANDAG, and Oregon DOT models are also versions of CT-RAMP.
   - [TourCast](ftp://ftp.metc.state.mn.us/MTS/NetworkRebuild/WSP_010319/MetCouncil%20ABM%20User%20Guide%20June%2025%202015%20Final.pdf) as represented by the MetCouncil model.
+  - CT-RAMP 2 as represented by the Ohio 3C and MAG models.
 
 ### DaySim
 
@@ -47,6 +48,12 @@ The SANDAG multiple zone system CT-RAMP model, as well as the in-development MTC
 ### TourCast
 The Metropolitan Council's Tourcast model does not currently include TNCs as a travel mode.  The Houston-Galveston Area Council is currently developing a TNC mode for their Tourcast model.  TNCs in the H-GAV Tourcast model would be both a primary mode and an access-egress mode for transit.  The mode choice model variables for TNC will include fares, in-vehicle time, and wait times (which will vary by area or zone).  The TNC mode will not include parking costs and would use HOV skims.
 
+### CT-RAMP 2
+  - Includes taxi mode with utility = ivt_time + constant_fare + cost_per_mile * distance 
+  - No wait time 
+  - TNC mode applies modifiers to taxi mode
+  - Auto ownership uses an accessibility measure by TNC mode as well.  The accessibility by TNC coefficient was asserted.
+
 ## Suggested Approach
 Replicate the TM1.5 approach for the ActivitySim example model.  The ActivitySim example model is MTC TM1 and so there are many benefits to updating it with features from TM1.5:
   - Utilization of a proven and validated approach
@@ -60,5 +67,3 @@ Some additional questions:
   - What data is available to help answer these questions and validate the revisions?
 
 No Python code is expected to be modified under the suggested approach.  Adding new modes to tour and trip mode choice is done through revisions to the model step expression files and settings files.
-
-*Update 1/14/20: we decided to include taxi and TNC to transit in the example*
