@@ -1,7 +1,7 @@
 ## Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
-  - Finalize 5B amendment for execution 
-  - Finalize updated PopulationSim release
-  - Website update
+  - 5B amendment looks good; @Bill process amendment and NTP soon
+  - Finalize updated [PopulationSim release](https://github.com/ActivitySim/populationsim/pull/110)
+  - Website update, see @Alex's email
 
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
   - Discuss lognormal distributed wait times 
