@@ -6,7 +6,7 @@
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
   - Updated example to use just mean wait times for now
   - Finalized code changes and added Mobility-As-A-Service modes (taxi, TNC single, TNC shared) to the docs
-  - Ran full scale example and summarizing mode shares 
+  - Running full scale example so I can check results - mode shares, by land use density, etc.
   - @All - any updates on observed TNC wait times data?
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
