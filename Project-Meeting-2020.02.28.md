@@ -1,7 +1,7 @@
 ## Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - @All - any admin, website, future features, etc. updates?
   - 5B amendment out for signature 
-  - For 5B, we've drafted a more detailed approach for [model estimation mode](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-9-model-estimation-mode) based on a conversation with Jeff Newman, the developer of [larch](https://github.com/jpn--/larch).  I'll put my notes into a wiki page.
+  - For 5B, we drafted an approach for [model estimation mode](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-9-model-estimation-mode) based on conversation with Jeff Newman, the developer of [larch](https://github.com/jpn--/larch).  I'll soon put my notes into a wiki page to get this task started.  
 
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
   - Updated example to use just mean wait times for now
