@@ -1,0 +1,17 @@
+## Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
+  - @All - any admin, website, future features, etc. updates?
+  - 5B amendment out for signature 
+  - We're going to start with the [model estimation mode task](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-9-model-estimation-mode)
+     - We've drafted an approach and talked with the [larch](https://github.com/jpn--/larch) developer
+     - I'll soon draft up a wiki page for the plan
+
+## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
+  - Updated example to use just mean wait times for now
+  - Finalized code changes and added Mobility-As-A-Service modes (taxi, TNC single, TNC shared) to the docs
+  - Ran full scale example and summarizing mode shares 
+  - @All - any updates on observed TNC wait times data?
+
+## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
+  - BCA [command line utility](http://rsginc.github.io/bca4abm/gettingstarted.html#running-the-model) released and so we're going to do the same for ActivitySim
+  - I'll then update the tutorial, add TNCs
+
