@@ -1,6 +1,6 @@
 ## Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
-  - @All - any admin, website, future features, etc. updates?
-  - 5B amendment out for signature 
+  - @Joe set meeting time for phase 6 scoping call
+  - 5B amendment out for signature; @Bill send NTP
   - For 5B, we starting thinking about an approach for [model estimation mode](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-9-model-estimation-mode) based on conversation with Jeff Newman, the developer of [larch](https://github.com/jpn--/larch).  I'll soon put my notes into a wiki page to get this task started.  
 
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
