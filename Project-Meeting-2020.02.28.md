@@ -11,5 +11,5 @@
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
   - BCA [command line utility](http://rsginc.github.io/bca4abm/gettingstarted.html#running-the-model) released and so we're going to do the same for ActivitySim
-  - I'll then update the tutorial, add TNCs
+  - I'll then update and finish the tutorial
 
