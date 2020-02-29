@@ -21,4 +21,4 @@
   - We'll update docs to include our recipe book, and we'll have two recipes for now (i.e. the auto own and TNC tutorials)
   - Future work orders probably want to create a couple new recipes each time
   - @Ben ask Greg at BYU to pull request a recipe from his efforts once we have our recipe book framework in place 
-
+  - Upcoming Task 2 strategic plan is a good spot to discuss co-evolving docs/recipes together 
