@@ -31,7 +31,7 @@ Some additional considerations
   - We will also read in the observed_choice (alternative) in order to use it instead of the chosen alternative for subsequent model step re-estimation.  This includes for post-processor annotators as well.
   - If destination sampling is done, then the observed alternative may not be in the estimation data bundle.  Therefore, we'll just run it without sampling for now so we get all the alternatives.  It should be ok since the sample size is not very big.
 
-## Getting started (with milestone tasks/issues):
+## Getting started
   - We will prototype tour mode choice
   - We will use CSV formats
   - Create the 10k HH asim format HH survey through tour_mode_choice
