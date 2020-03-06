@@ -4,7 +4,7 @@ See [Phase 5 Task 9](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Sco
   - [larch](https://github.com/jpn--/larch) (includes MTC nested mode choice and destination choice examples; uses numpy)
   - [PandasBiogeme](https://biogeme.epfl.ch) (i.e. the latest pip-able biogeme version; includes MNL and NL)
   - [pylogit](https://github.com/timothyb0912/pylogit) (not very active; is slower for large alternative MNL like destination choice)
-  - [choicemodels](https://github.com/UDST/choicemodels) (fast large alternative MNL like destination choice; doesn't do nested logit)
+  - [choicemodels](https://github.com/UDST/choicemodels) (uses pylogit; fast large alternative MNL like destination choice; doesn't do nested logit)
 
 We need to build a table of characteristics, pros, cons and select the best estimation tool to prototype estimation mode integration.
 
