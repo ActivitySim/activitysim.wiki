@@ -3,9 +3,6 @@ See [Phase 5 Task 9](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Sco
 ## Estimation tools to review
 Starting to build a [table](Estimation-Tools-Review) of characteristics, pros, cons and select the best estimation tool to prototype estimation mode integration.
 
-## Model structure
-Inspired by [DaySim estimation mode](https://github.com/RSGInc/DaySim/wiki/Estimation-Mode) design, which means new terms / alternative model structures (say changing the nesting structure) are done first in asim and then required data is written out to the estimation tool
-
 ## Integration
 A script will transform the activitysim estimation data export to estimation formats, run the estimation tool, and update the activitysim model coefficients.
 
@@ -28,6 +25,7 @@ Some additional considerations
   - We will also read in the observed_choice (alternative) in order to use it instead of the chosen alternative for subsequent model step re-estimation.  This includes for post-processor annotators as well.
   - When we do destination choice, if destination sampling is done, then the observed alternative may not be in the estimation data bundle.  To get started, we'll just run it without sampling for now so we get all the alternatives, and think about how best to do this.
   - Estimation mode runs singled processed and doesn't use shadow pricing
+  - Inspired by [DaySim estimation mode](https://github.com/RSGInc/DaySim/wiki/Estimation-Mode) design, which means new terms / alternative model structures (say changing the nesting structure) are done first in asim and then required data is written out to the estimation tool
 
 ## Getting started
   - We will prototype tour mode choice
