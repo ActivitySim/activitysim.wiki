@@ -1,10 +1,11 @@
 See [Phase 5 Task 9](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-9-model-estimation-mode) for an overview of the task.
 
-## Open source scientific Python model estimation tools to review
+## Open source Python model estimation tools to review
   - [larch](https://github.com/jpn--/larch)
   - [PandasBiogeme](https://biogeme.epfl.ch)
   - [pylogit](https://github.com/timothyb0912/pylogit)
   - [choicemodels](https://github.com/UDST/choicemodels)
+  - Will soon build review, pros/cons table 
 
 ## Model structure
 Inspired by [DaySim estimation mode](https://github.com/RSGInc/DaySim/wiki/Estimation-Mode) design, which means new terms / alternative model structures (say changing the nesting structure) are done first in asim and then required data is written out to the estimation tool
