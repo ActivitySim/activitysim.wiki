@@ -2,7 +2,7 @@
   - 5B amendment executed so we discussed getting started on the work tasks
     - @Ben still working on finishing 5A tasks with plan to have PMC review before releasing updates
     - @Doyle starting on Task 9 estimation mode
-    - PMC start [Task 2 - Strategic Development and Contribution Plan](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-2-strategic-development-and-contribution-plan) and Ben really help once Phase 5A done.  
+    - @PMC start [Task 2 Strategic Plan](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-2-strategic-development-and-contribution-plan) and Ben really help once Phase 5A done.  
     - After estimation mode, @Doyle and @Blake to focus on Task 3/10 multiple zones
    -  Task 7 performance tuning comes at the end
   - Created milestones for the new tasks
