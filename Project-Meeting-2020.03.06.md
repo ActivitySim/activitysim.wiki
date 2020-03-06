@@ -26,7 +26,7 @@
   - Discussed Estimation Mode [wiki page](Estimation-Mode)
   - Created a couple getting started task issues that @Jeff is working on
   - Drafted Estimation Tools Review [wiki page](Estimation-Tools-Review) that I still need to complete
-  - We noted that we'll need to eventually clean-up the expressions to separate coefficients from data for all the submodels, not just the piloted models scoped
+  - We noted that we'll need to eventually clean-up the expressions by separating coefficients from data for all the submodels, not just the piloted models scoped
   - We plan to discuss the estimation mode work flow / usage needs / plans on the next call
   - @SFCTA and @PSRC to share their current experiences with DaySim 
 
