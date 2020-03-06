@@ -4,7 +4,7 @@
   - Discuss PopulationSim [standard license](https://github.com/ActivitySim/populationsim/issues/115) issue 
 
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
-  - Summarized full scale example mode shares and identified coding issue in trip mode choice that I'm investigating.  Tour mode choice looks ok.
+  - Summarized full scale example trip mode shares and identified coding issue in trip mode choice that I'm investigating.  Tour mode choice shares looks ok.
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
   - @Blake now starting on the [command line utility](http://rsginc.github.io/bca4abm/gettingstarted.html#running-the-model) for ActivitySim
