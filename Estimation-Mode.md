@@ -29,7 +29,7 @@ Some additional considerations
   - We will prototype tour mode choice
   - We will use CSV formats
   - Create the 10k HH asim format HH survey through tour_mode_choice
-  - Clean-up coefficients separation [#303]((https://github.com/ActivitySim/activitysim/issues/303) and write out the estimation data bundle [#304]((https://github.com/ActivitySim/activitysim/issues/304))
+  - Clean-up coefficients separation [#303](https://github.com/ActivitySim/activitysim/issues/303) and write out the estimation data bundle [#304](https://github.com/ActivitySim/activitysim/issues/304)
   - Write pandas script to transform data, run estimation tool, transform coefficient file, etc.
   - We'll create a first version and then iterate as needed
   - For now we're focused on just the integration with the estimation tool; we'll work on the "using the observed choice and running downstream models" need in the second half of this task
