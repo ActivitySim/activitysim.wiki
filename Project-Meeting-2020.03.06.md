@@ -1,5 +1,5 @@
 ## Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
-  - 5B amendment executed so let's discuss getting started on the work tasks
+  - 5B amendment executed so we discussed getting started on the work tasks
     - @Ben still working on finishing 5A tasks with plan to have PMC review before releasing updates
     - @Doyle starting on Task 9 estimation mode
     - PMC start [Task 2 - Strategic Development and Contribution Plan](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-2-strategic-development-and-contribution-plan) and Ben really help once Phase 5A done.  
