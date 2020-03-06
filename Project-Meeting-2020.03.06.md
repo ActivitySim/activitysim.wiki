@@ -11,6 +11,6 @@
 
 ## Task 9 Estimation Model ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Drafted Estimation Mode [wiki page](Estimation-Mode)
-  - Created a couple getting started issues
+  - Created a couple getting started task issues
   - @Jeff working on the issues
 
