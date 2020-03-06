@@ -6,6 +6,8 @@ See [Phase 5 Task 9](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Sco
   - [pylogit](https://github.com/timothyb0912/pylogit) (not very active; is slower for large alternative MNL like destination choice)
   - [choicemodels](https://github.com/UDST/choicemodels) (fast large alternative MNL like destination choice; doesn't do nested logit)
 
+We need to build a table of characteristics, pros, cons and select the best estimation tool to prototype estimation mode integration.
+
 ## Model structure
 Inspired by [DaySim estimation mode](https://github.com/RSGInc/DaySim/wiki/Estimation-Mode) design, which means new terms / alternative model structures (say changing the nesting structure) are done first in asim and then required data is written out to the estimation tool
 
