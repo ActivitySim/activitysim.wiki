@@ -1,4 +1,3 @@
-## Estimation Mode Plan
 See [Phase 5 Task 9](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-9-model-estimation-mode) for an overview of the task.
 
 ## Model structure
@@ -17,7 +16,7 @@ The basic workflow:
     - Plus model specification inputs such as the yaml, spec, and coefficients file
   - A Pandas script then:
     - Reads the chooser table, expression values, raw_utilities, tour_mode_choice.yaml, tour_mode_choice.csv, and tour_mode_choice_coeffs.csv
-    - Transforms the data into the formats required by larch
+    - Transforms the data into the formats required by the estimation tool
     - Runs estimation
     - Writes the output coefficients back to activitysim format
 
@@ -33,4 +32,4 @@ Some additional considerations
   - Clean-up coefficients separation [#303]((https://github.com/ActivitySim/activitysim/issues/303) and write out the estimation data bundle [#304]((https://github.com/ActivitySim/activitysim/issues/304))
   - Write pandas script to transform data, run estimation tool, transform coefficient file, etc.
   - We'll create a first version and then iterate as needed
-  - For now we're focused on just the integration with the estimation tool; we'll work on the "using the observed choice and running downstream models" need in the next iteration of work
+  - For now we're focused on just the integration with the estimation tool; we'll work on the "using the observed choice and running downstream models" need in the second half of this task
