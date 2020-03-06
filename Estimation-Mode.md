@@ -1,10 +1,10 @@
 See [Phase 5 Task 9](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-9-model-estimation-mode) for an overview of the task.
 
 ## Open source Python model estimation tools to review
-  - [larch](https://github.com/jpn--/larch) (the new version of the ELM package from Northwestern)
-  - [PandasBiogeme](https://biogeme.epfl.ch) (i.e. the latest pip-able biogeme version)
-  - [pylogit](https://github.com/timothyb0912/pylogit) (is slow for large alternative MNL like destination choice)
-  - [choicemodels](https://github.com/UDST/choicemodels) (doesn't do nested logit)
+  - [larch](https://github.com/jpn--/larch) (the new version of the ELM package from Northwestern; includes MTC mode choice and destination choice examples)
+  - [PandasBiogeme](https://biogeme.epfl.ch) (i.e. the latest pip-able biogeme version; includes MNL and NL)
+  - [pylogit](https://github.com/timothyb0912/pylogit) (not very active; is slow for large alternative MNL like destination choice)
+  - [choicemodels](https://github.com/UDST/choicemodels) (doesn't do nested logit but does fast large alternative MNL like destination choice)
 
 ## Model structure
 Inspired by [DaySim estimation mode](https://github.com/RSGInc/DaySim/wiki/Estimation-Mode) design, which means new terms / alternative model structures (say changing the nesting structure) are done first in asim and then required data is written out to the estimation tool
