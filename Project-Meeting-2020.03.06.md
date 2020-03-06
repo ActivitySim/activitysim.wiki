@@ -7,6 +7,7 @@
    -  Task 7 performance tuning comes at the end
   - Created milestones for the new tasks
   - Discuss PopulationSim [standard license](https://github.com/ActivitySim/populationsim/issues/115) request on next call
+  - @PMC need to start working on the ITM tutorial
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - @PMC to build annotated plan outline to help get task going
