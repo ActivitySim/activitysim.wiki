@@ -1,0 +1,19 @@
+## Open source Python model estimation tools to review
+  - [larch](https://github.com/jpn--/larch)
+    - includes MTC nested mode choice and destination choice examples
+    - uses numpy
+    - oriented toward practical linear models
+    - etc.
+  - [PandasBiogeme](https://biogeme.epfl.ch) 
+    - i.e. the latest pip-able biogeme version
+    - includes MNL and NL
+    - oriented toward research (non-linear) models
+    - etc.
+  - [pylogit](https://github.com/timothyb0912/pylogit)
+    - not too active
+    - slower for large alternative MNL like dest choice
+    - etc.
+  - [choicemodels](https://github.com/UDST/choicemodels)
+    - uses pylogit
+    - fast large alternative MNL like dest choice; no nested logit
+    - etc.
