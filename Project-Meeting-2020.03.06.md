@@ -1,5 +1,5 @@
 ## Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
-  - 5B amendment executed
+  - 5B amendment executed so let's discuss getting started on the work tasks
   - Created milestones for the new tasks
   - Discuss PopulationSim [standard license](https://github.com/ActivitySim/populationsim/issues/115) issue 
 
