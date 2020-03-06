@@ -32,6 +32,7 @@ Some additional considerations
   - We need to better separate coefficients from data so the coefficients can be re-estimated in the estimation tool and then easily passed back to asim for model simulation.  I think this means every logit model needs an explicit coefficients.csv input file now.
   - We will also read in the observed_choice (alternative) in order to use it instead of the chosen alternative for subsequent model step re-estimation.  This includes for post-processor annotators as well.
   - When we do destination choice, if destination sampling is done, then the observed alternative may not be in the estimation data bundle.  To get started, we'll just run it without sampling for now so we get all the alternatives, and think about how best to do this.
+  - Estimation mode runs singled processed and doesn't use shadow pricing
 
 ## Getting started
   - We will prototype tour mode choice
