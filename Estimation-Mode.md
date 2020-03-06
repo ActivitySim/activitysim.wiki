@@ -1,11 +1,6 @@
 See [Phase 5 Task 9](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-9-model-estimation-mode) for an overview of the task.
 
 ## Estimation tools to review
-  - [larch](https://github.com/jpn--/larch)
-  - [PandasBiogeme](https://biogeme.epfl.ch) 
-  - [pylogit](https://github.com/timothyb0912/pylogit)
-  - [choicemodels](https://github.com/UDST/choicemodels)
-
 Starting to build a [table](Estimation-Tools-Review) of characteristics, pros, cons and select the best estimation tool to prototype estimation mode integration.
 
 ## Model structure
