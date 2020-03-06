@@ -1,8 +1,8 @@
 See [Phase 5 Task 9](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-9-model-estimation-mode) for an overview of the task.
 
 ## Open source Python model estimation tools to review
-  - [larch](https://github.com/jpn--/larch) (includes MTC nested mode choice and destination choice examples; uses numpy)
-  - [PandasBiogeme](https://biogeme.epfl.ch) (i.e. the latest pip-able biogeme version; includes MNL and NL)
+  - [larch](https://github.com/jpn--/larch) (includes MTC nested mode choice and destination choice examples; uses numpy; build more for practice-oriented linear models)
+  - [PandasBiogeme](https://biogeme.epfl.ch) (i.e. the latest pip-able biogeme version; includes MNL and NL; build more for advanced/experimental models)
   - [pylogit](https://github.com/timothyb0912/pylogit) (not very active; is slower for large alternative MNL like destination choice)
   - [choicemodels](https://github.com/UDST/choicemodels) (uses pylogit; fast large alternative MNL like destination choice; doesn't do nested logit)
 
