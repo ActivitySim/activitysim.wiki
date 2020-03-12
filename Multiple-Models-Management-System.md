@@ -12,7 +12,7 @@ A contribution (i.e. pull request) to ActivitySim, runs registered models agains
     - SANDAG Cross Border
     - Etc.
 
-All must pass their test(s) before acceptance of the contribution (i.e. the PR is merged and the code released).
+All must pass their test(s) before acceptance of the contribution (i.e. the PR is merged and an update released).
 
 Inclusion in the system is part of consortium membership.  
 
