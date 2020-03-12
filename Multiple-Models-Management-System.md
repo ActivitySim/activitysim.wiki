@@ -1,8 +1,8 @@
 ## Goal
-To develop a system for ensuring cooperative management of a shared AB modeling software platform.
+To develop a system for ensuring cooperative management of a shared AB modeling software platform, ActivitySim.
 
 ## Idea
-A contribution (i.e. pull request) to ActivitySim, runs registered models against the code to ensure revisions are desired:
+A contribution (i.e. pull request) to ActivitySim runs registered models against the code to ensure revisions are desired:
 
   - in the core repository
     - Tm1_example
