@@ -4,13 +4,13 @@ To develop a system for ensuring cooperative management of a shared AB modeling 
 ## Idea
 A contribution (i.e. pull request) to ActivitySim runs registered models against the code to ensure revisions are desired:
 
-  - in the core repository
+  - registered models in the core repository
     - Tm1_example
     - Tm1_estimation
     - Tm1_multiple_zone
     - Etc.
 
-  - in partner repositories
+  - registered models in partner repositories
     - ARC
     - SEMCOG
     - SANDAG Cross Border
