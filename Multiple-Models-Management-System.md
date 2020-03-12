@@ -1,3 +1,7 @@
+## Goal
+To develop a system for ensuring cooperative management of a shared AB modeling software platform.
+
+## Idea
 A contribution (i.e. pull request) to ActivitySim, runs registered models against the code to ensure revisions are desired:
 
   - in the core repository
@@ -14,8 +18,7 @@ A contribution (i.e. pull request) to ActivitySim, runs registered models agains
 
 All must pass their test(s) before acceptance of the contribution (i.e. the PR is merged and an update released).
 
-Inclusion in the system is part of consortium membership.  
-
-This is similar to the [DaySim test system](https://github.com/RSGInc/DaySim/wiki/docs/Daysim_CI_TRB_Poster.pdf) and [aintenance plan](https://github.com/RSGInc/DaySim/wiki/Maintenance).  
-
-The details, including a scope for developing the system, setuping up a maintenance plan, etc. still need to be worked out.
+## Notes 
+  - Inclusion in the system is part of consortium membership.  
+  - This is similar to the [DaySim test system](https://github.com/RSGInc/DaySim/wiki/docs/Daysim_CI_TRB_Poster.pdf) and [aintenance plan](https://github.com/RSGInc/DaySim/wiki/Maintenance).  
+  - The details, including a scope for developing the system, setuping up a maintenance plan, etc. still need to be worked out.
