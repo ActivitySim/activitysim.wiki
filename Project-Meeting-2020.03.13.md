@@ -2,7 +2,7 @@
   - Plan to discuss draft multiple models management system
 
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
-  - [Verification](verification/asim_tncs.xlsx) summaries completed
+  - [Verification summaries](verification/asim_tncs.xlsx) posted
   - Can revisit with updated @MTC TM1.5 results later
   - Next, create PR and integrate adding TNCs into tutorial
 
