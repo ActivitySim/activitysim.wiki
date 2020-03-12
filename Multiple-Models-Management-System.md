@@ -16,6 +16,6 @@ All must pass their test(s) before acceptance of the contribution (i.e. the PR i
 
 Inclusion in the system is part of consortium membership.  
 
-This is similar to the [DaySim test system](https://github.com/RSGInc/DaySim/wiki/docs/Daysim_CI_TRB_Poster.pdf) and [Maintenance Plan](https://github.com/RSGInc/DaySim/wiki/Maintenance).  
+This is similar to the [DaySim test system](https://github.com/RSGInc/DaySim/wiki/docs/Daysim_CI_TRB_Poster.pdf) and [aintenance plan](https://github.com/RSGInc/DaySim/wiki/Maintenance).  
 
 We need to work out the details, draft a scope for developing the system, setup a maintenance plan, etc.
