@@ -10,7 +10,7 @@ A contribution (i.e. pull request) to ActivitySim runs registered models against
     - Tm1_multiple_zone
     - Etc.
 
-  - registered models in partner repositories
+  - registered test models in partner repositories
     - ARC
     - SEMCOG
     - SANDAG Cross Border
