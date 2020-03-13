@@ -1,5 +1,5 @@
 ## Goal
-To develop a system for ensuring cooperative management of a shared AB modeling software platform, ActivitySim.
+To develop a system for ensuring cooperative management of a shared AB modeling software platform, ActivitySim.  See also [Phase 5 Task 2](Phase-5-Scope-of-Work#task-2-strategic-development-and-contribution-plan) scope for more detail.
 
 ## Idea
 A contribution (i.e. pull request) to ActivitySim runs registered models against the code to ensure revisions are desired:
