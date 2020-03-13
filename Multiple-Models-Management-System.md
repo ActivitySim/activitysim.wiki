@@ -6,7 +6,7 @@ A contribution (i.e. pull request) to ActivitySim runs registered models against
 
   - registered models in the core repository
     - Tm1_example
-    - Tm1_estimation
+    - Tm1_estimation_mode
     - Tm1_multiple_zone
     - Etc.
 
