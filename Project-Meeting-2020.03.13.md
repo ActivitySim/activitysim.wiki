@@ -17,15 +17,16 @@
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - @Jeff making good progress separating coefficients from data and writing out EDB
   - Both tour mode choice and school location choice being cleaned up
-  - @SFCTA share their current experiences with DaySim 
+  - SFCTA shared their current experiences with DaySim 
     - DaySim estimation mode works well
     - prepares ALOGIT data files and specs
     - assumes fixed model structure
     - numbered coefficients can be tricky to keep track of
     - SFCTA will help us with testing
-    - adding additional variables is difficult since the input file formats for DaySim are difficult to change
-    - it is good to have a decoupled system so little revisions can be made in estimation as needed
-  - @PSRC share their current experiences with DaySim 
-    - working on Python script to reformat 2019-2020 survey into DaySim format
-    - plan to eventually modify it to work with activitysim
+    - adding additional variables is difficult since the input file formats are difficult to change
+    - it is good to have a decoupled system so revisions can be made in estimation as needed
+  - PSRC shared their current experiences with DaySim 
+    - works great and have used it before
+    - working on Python script to reformat latest survey into DaySim format and plan to eventually update it to work for activitysim
+    - looking forward to discussion of estimation tool options
 
