@@ -2,7 +2,7 @@
   - We need to develop the outline for the strategic plan, @Ben to start
   - We discussed a [multiple models management system](multiple-models-management-system) (MMMS) as a possible technical component of the plan
     - Do partners need to stay up-to-date and inline with the software, and if not, does it hold up releasing updates?
-    - Do partners need some sort of certification?  Could be a lot of work to take care of this thing?
+    - Do partner models need some sort of certification?  Could be a lot of work to take care of this thing?
     - PSRC has found the DaySim test system helpful for improving confidence in updating to new releases
     - One of the key things that is different about activitysim when compared to most ABM software is the management of a comprehensive set of tests to ensure software integrity (rather than just running the regional AB model to test revisions)
     - Will add MMMS to the Phase 6 wish list
