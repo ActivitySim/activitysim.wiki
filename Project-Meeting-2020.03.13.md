@@ -8,7 +8,7 @@
   - Will now integrate adding TNCs into tutorial and create pull request
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
-  - Plan to discuss estimation mode in more detail
+  - Plan to discuss [estimation mode](Estimation-Mode) in more detail
   - @Jeff making good progress separating coefficients from data and writing out EDB
   - @SFCTA and @PSRC to share their current experiences with DaySim 
 
