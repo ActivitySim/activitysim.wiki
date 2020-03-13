@@ -4,7 +4,8 @@
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
   - [Verification summaries](verification/asim_tncs.xlsx) by mode, zone, and time-of-day posted
   - Around 1% mode share and in the right locations.  Shared TNC overly attractive as a trip mode.
-  - Will now integrate adding TNCs into tutorial and create pull request 
+  - Will now integrate adding TNCs into tutorial and create pull request
+  - Would be good to get updated TM1.5 results from @MTC for comparison
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Plan to discuss estimation mode in more detail
