@@ -12,6 +12,8 @@ The basic workflow:
   - We then run just tour_mode_choice again, but this time with estimation mode set to true to write out all the required data for re-estimating the model.  We're calling this the estimation data bundle, which is a subset of the trace data, but for every household :
     - chooser table
     - expression values table
+    - coefficients
+    - choices
     - raw_utilities table (to determine if alternatives are available)
     - Plus model specification inputs such as the yaml, spec, and coefficients file
   - A pandas script then:
