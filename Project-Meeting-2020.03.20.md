@@ -3,6 +3,9 @@
   - Next Joe will review and then he will share for everyone to review and contribute
   - A pull request for writing trip matrices is coming soon - thanks SEMCOG
 
+## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
+  - No work this week
+
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
   - I've coded an example to add skim data to the trips table and to sort trips in time/space order
   - Will include in upcoming tutorial pull request
