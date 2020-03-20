@@ -15,3 +15,4 @@
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Jeff made code improvements for writing out estimation data bundle for destination choice 
+  - Still working on the first cut of the estimation data bundle for the two example models
