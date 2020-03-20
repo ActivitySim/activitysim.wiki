@@ -15,7 +15,7 @@ The basic workflow:
     - coefficients table
     - choices table
     - raw_utilities table (to determine if alternatives are available)
-    - Plus model specification inputs such as the yaml, spec, and coefficients file
+    - Plus model specification inputs such as the yaml, spec, etc
   - A pandas script then:
     - Reads the chooser table, expression values, raw_utilities, tour_mode_choice.yaml, tour_mode_choice.csv, and tour_mode_choice_coeffs.csv
     - Transforms the data into the formats required by the estimation tool
