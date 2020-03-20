@@ -1,7 +1,7 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Joe and I discussed the Phase 6 brainstorming list and I'm working on putting the spreadsheet into a Google Sheet
   - Next Joe will review and then he will share for everyone to review and contribute
-  - A SEMCOG write trip matrices model step pull request is coming soon
+  - A pull request for writing trip matrices is coming soon - thanks SEMCOG
 
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
   - I've added an example to add skims to trip table and sort trips in time/space order
