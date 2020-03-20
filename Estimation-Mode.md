@@ -9,7 +9,7 @@ A script will transform the activitysim estimation data export to estimation for
 The basic workflow:
   - Run a 10k household sample up through a model such as tour_mode_choice to create a synthetic version of a household travel survey in activitysim format up to that point.  In reality the user uses their actual household survey and not a synthetic one, but this is a detail for subsequent work on this task.
   - The output pipeline then becomes the input to running activitysim in estimation mode
-  - We then run just tour_mode_choice again, but this time with estimation mode set to true to write out all the required data for re-estimating the model.  We're calling this the estimation data bundle, which is a subset of the trace data, but for every household :
+  - We then run just tour_mode_choice again, but this time with estimation mode set to true to write out all the required data for re-estimating the model.  We're calling this the estimation data bundle, which is a subset of the trace data, but for every household:
     - chooser table
     - expression values table
     - coefficients table
