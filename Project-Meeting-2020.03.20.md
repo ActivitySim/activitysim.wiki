@@ -4,7 +4,7 @@
   - A pull request for writing trip matrices is coming soon - thanks SEMCOG
 
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
-  - I've added an example to add skims to trip table and sort trips in time/space order
+  - I've coded an example to add skim data to the trips table and to sort trips in time/space order
   - Will include in upcoming tutorial pull request
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
