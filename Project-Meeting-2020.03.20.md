@@ -13,7 +13,7 @@
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
   - I've coded an example to add skim data to the trips table
     - Will include in upcoming tutorial pull request
-    - Coding the skim appending logic in this way, especially for transit, works fine for the taz-based tm1 example, but will be more difficult for multiple zone systems
+    - Coding the skim appending logic in this way works fine for the taz-based tm1 example, but will be more difficult for multiple zone systems, especially for transit
   - I've coded an example to sort trips in time/space order
     - Will include in upcoming tutorial pull request
     - Fixed small stop scheduling bug in the process
