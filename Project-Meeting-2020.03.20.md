@@ -1,6 +1,6 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Joe and I discussed the Phase 6 brainstorming list and I'm working on putting the spreadsheet into a Google Sheet
-  - Next Joe will review and then he will share for everyone to review and contribute
+  - Joe will then review and share for everyone to review and contribute
   - A pull request for writing trip matrices is coming soon as part of the SEMCOG project
     - will create the pull request through SEMCOG's account
     - will fill out the [Contribution Review Criteria](Contribution-Review)
