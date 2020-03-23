@@ -1,18 +1,31 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Joe and I discussed the Phase 6 brainstorming list and I'm working on putting the spreadsheet into a Google Sheet
   - Next Joe will review and then he will share for everyone to review and contribute
-  - A pull request for writing trip matrices is coming soon - thanks SEMCOG
+  - A pull request for writing trip matrices is coming soon as part of the SEMCOG project
+    - will create the pull request through SEMCOG's account
+    - will fill out the [Contribution Review Criteria](Contribution-Review)
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - No work this week
 
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
-  - I've coded an example to add skim data to the trips table and to sort trips in time/space order
-  - Will include in upcoming tutorial pull request
+  - I've coded an example to add skim data to the trips table
+    - Will include in upcoming tutorial pull request
+    - Coding the skim appending logic in this way, especially for transit, works fine for the taz-based tm1 example, but will be more difficult for multiple zone systems
+  - I've coded an example to sort trips in time/space order
+    - Will include in upcoming tutorial pull request
+    - Fixed small stop scheduling bug in the process
+    - Let's continue to work on the data model so we don't need these types of scripts moving forward
+    - We've made many improvements over CT-RAMP, but of course there is always more work that can be done
+
+## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
+  - @MTC to provide updated TNC model run results for verification and setup meeting to discuss
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
-  - I'm integrating the command line interface in to the tutorial
+  - I shared the command line interface and am adding it to the tutorial
+  - Created issue [#307](https://github.com/ActivitySim/activitysim/issues/307) for logging/saving settings used
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
-  - Jeff made code improvements for writing out estimation data bundle for destination choice 
-  - Getting close to first cut of the estimation data bundle for the two example models
+  - Jeff working on improvements for writing out estimation data bundle for destination choice models
+  - Getting close to first cut of the estimation data bundle for our piloted models - tour mode choice and school and work location choice
+  - @SANDAG setup meeting to learn more about estimation mode functionality
