@@ -17,8 +17,7 @@
   - I've coded an example to sort trips in time/space order
     - Will include in upcoming tutorial pull request
     - Fixed small stop scheduling bug in the process
-    - Let's continue to work on the data model so we don't need these types of scripts moving forward
-    - We've made many improvements over CT-RAMP, but of course there is always more work that can be done
+    - It's just an example for now, and it is an improvement over the original CT-RAMP data model, but we'll continue to work on deeper improvements to the data model as we move forward
 
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
   - @MTC to provide updated TNC model run results for verification and setup meeting to discuss
