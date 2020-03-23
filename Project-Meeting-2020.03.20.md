@@ -17,7 +17,8 @@
   - I've coded an example to sort trips in time/space order
     - Will include in upcoming tutorial pull request
     - Fixed small stop scheduling bug in the process
-    - Let's continue to improve the data model so these additional components are not needd.  We've made several improvement over the original CT-RAMP data model, but of course work continues
+    - This is part of the effort to continue to improve the data model, which is something we've been working on as we go
+    - DaySim is useful in this regard since the input format for estimation mode matches the output format for simulation 
 
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
   - @MTC to provide updated TNC model run results for verification and setup meeting to discuss
