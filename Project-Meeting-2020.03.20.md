@@ -28,6 +28,6 @@
   - Created issue [#307](https://github.com/ActivitySim/activitysim/issues/307) for logging/saving settings used
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
-  - Jeff working on improvements for writing out estimation data bundle for destination choice models
+  - Jeff working on improvements for writing out estimation data bundle for work location
   - Getting close to first cut of the estimation data bundle for our piloted models - tour mode choice and school and work location choice
   - @SANDAG setup meeting to learn more about estimation mode functionality
