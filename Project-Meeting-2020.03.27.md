@@ -20,4 +20,4 @@
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Jeff finishing up first draft of estimation data bundle example
   - Working on functionality to read observed choices instead of simulate choices and build downstream data as a result
-  - How did the SFCTA Daysim estimation mode meeting go?
+  - Share insights from the SFCTA Daysim estimation mode meeting
