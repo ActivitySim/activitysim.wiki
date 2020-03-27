@@ -8,7 +8,7 @@
 
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
   - Blake reconciled and merged the TNCs, task 4 I/O improvements, and command line interface branches into the develop branch in this [pull request](https://github.com/ActivitySim/activitysim/pull/309)
-  - The next pull request will be the recipe, with the additional examples to add skim data to the trips table and sort trips in time/space order
+  - The next pull request will be the recipes, with the additional examples to add skim data to the trips table and sort trips in time/space order
 
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
   - @MTC to provide updated TNC model run results for verification and setup meeting to discuss
