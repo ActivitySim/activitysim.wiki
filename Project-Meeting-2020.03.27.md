@@ -26,8 +26,8 @@
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Jeff finishing up first draft of estimation data bundle example
-  - Working on functionality to read observed choices instead of simulate choices and build downstream data as a result
   - Mark helping us spec it out
+  - Also working on functionality to read observed choices instead of simulated choices and build downstream data
   - We're implementing just a few submodels round trip - from activitysim to estimation and back
   - Definitely need to keep talking about this feature and the work since it is a complicated and big effort
   - We're planning to have an example next week to aid in the discussion
