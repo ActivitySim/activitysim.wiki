@@ -12,7 +12,7 @@
   - The next pull request will be the recipes, with the additional examples to add skim data to the trips table and sort trips in time/space order
 
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
-  - @MTC shared updated model run results for TNC results verification
+  - MTC share updated model run results for TNC results verification
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
   - Still working on it
