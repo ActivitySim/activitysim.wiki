@@ -1,0 +1,22 @@
+## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
+  - Joe and I are working on the draft Phase 6 scoping Google sheet
+  - Discuss SEMCOG [pull request](https://github.com/ActivitySim/activitysim/pull/311) for write_trip_matrices feature
+  - Any updates on ITM planning? 
+
+## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
+  - Draft outline [here] for discussion
+
+## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
+  - Blake all the latest in this [pull request](https://github.com/ActivitySim/activitysim/pull/309)
+  - I need to include the add skim data to the trips table and 
+    - Will include in upcoming tutorial pull requesI've coded an example to sort trips in time/space order
+
+## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
+  - @MTC to provide updated TNC model run results for verification and setup meeting to discuss
+
+## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
+  - Still working on it
+
+## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
+  - Jeff finishing up first draft of estimation data bundle example
+  - How did the SFCTA Daysim estimation mode meeting go?
