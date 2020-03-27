@@ -4,8 +4,7 @@
   - Any updates on ITM planning? 
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
-  - Draft outline [here](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing) for discussion
-  - Next step is for PMC to review/edit outline
+  - Draft strategic development and contribution plan outline [here](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing) for discussion
 
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
   - Blake reconciled and merged the TNCs, task 4 I/O improvements, and command line interface branches into the develop branch in this [pull request](https://github.com/ActivitySim/activitysim/pull/309)
