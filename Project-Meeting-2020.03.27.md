@@ -1,5 +1,5 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
-  - Joe and I are working on the draft Phase 6 scoping Google sheet
+  - Joe and I are working on the draft Phase 6 scoping Google doc
   - Discuss SEMCOG [pull request](https://github.com/ActivitySim/activitysim/pull/311) for write_trip_matrices feature
   - Any updates on ITM planning? 
 
