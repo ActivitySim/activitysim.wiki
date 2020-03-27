@@ -3,7 +3,7 @@
   - Plan to share by next week's call
   - Discussed SEMCOG [pull request](https://github.com/ActivitySim/activitysim/pull/311) for write_trip_matrices feature
   - SEMCOG approves the contribution
-  - Discussed what's required from a legal POV for contribution, such as a [CLA]9https://github.com/microsoft/vscode/wiki/Contributor-License-Agreement)
+  - Discussed what's required from a legal POV for contribution, such as a [CLA](https://github.com/microsoft/vscode/wiki/Contributor-License-Agreement)
   - Will proceed with current process while team considers additional ideas
   - ITM may go online and tutorials/workshops may get cancelled as a result
 
