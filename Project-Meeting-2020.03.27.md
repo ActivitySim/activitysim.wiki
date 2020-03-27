@@ -7,9 +7,8 @@
   - Draft outline [here] for discussion
 
 ## Task 4 I/O Improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/19))
-  - Blake all the latest in this [pull request](https://github.com/ActivitySim/activitysim/pull/309)
-  - I need to include the add skim data to the trips table and 
-    - Will include in upcoming tutorial pull requesI've coded an example to sort trips in time/space order
+  - Blake merged the TNCs, task 4 I/O improvements, and command line interface branches into develop in this [pull request](https://github.com/ActivitySim/activitysim/pull/309)
+  - The next pull request will be the recipe, with the additional examples to add skim data to the trips table and sort trips in time/space order
 
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
   - @MTC to provide updated TNC model run results for verification and setup meeting to discuss
@@ -19,4 +18,5 @@
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Jeff finishing up first draft of estimation data bundle example
+  - Working on functionality to read observed choices instead of simulate choices and build downstream data as a result
   - How did the SFCTA Daysim estimation mode meeting go?
