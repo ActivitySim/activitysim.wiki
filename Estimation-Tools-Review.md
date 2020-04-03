@@ -7,7 +7,7 @@ The purpose of this page is to review available Python estimation tools in order
 | Efficient handling of large alternative sets | x | x |   | x |
 | Active development | x |  |  | x |
 | Sufficient user community  | x | x | x | x |
-| Sufficient documentation  | x | x | x | x |
+| Good documentation  | x | x | x | x |
 | Industry maintainer  | x | x |  | x |
 | Focus on practical models | x |  | x | x |
 
