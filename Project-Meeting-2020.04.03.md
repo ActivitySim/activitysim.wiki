@@ -15,4 +15,4 @@
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Discuss draft estimation data bundle
-  - Discuss estimation work flow improvements
+  - Discuss improvements related to doing estimation (i.e. the sequential work flow and input and output data, etc.)
