@@ -1,9 +1,9 @@
-The purpose of this page is to review available Python estimation tools in order to select one for prototyping estimation integration.  The activitysim sub-models to be integrated and estimated at this point in time are auto ownership, work location, and tour mode choice.  Auto ownership is a multinomial logit model (MNL) with few alternatives, work location is an MNL model with size terms and many alternatives, and tour mode choice is a nested logit (NL) model with a few alternatives and a significant amount of data.  
+The purpose of this page is to review available Python estimation tools in order to select one for prototyping estimation integration.  The activitysim sub-models to be integrated and estimated at this point in time are auto ownership, work location, and tour mode choice.  Auto ownership is a multinomial logit model with few alternatives, work location is an multinomial logit model with size terms and many alternatives, and tour mode choice is a nested logit model with a few alternatives and a significant amount of data.  
 
 | **Feature**  | **[larch](https://github.com/jpn--/larch)**| **[PandasBiogeme](https://github.com/michelbierlaire/biogeme)**  | **[pylogit](https://github.com/timothyb0912/pylogit)** | **[choicemodels](https://github.com/UDST/choicemodels)** | 
 |------------------|-------------|-------------------|------------------|------------------|
-| Includes MNL | x | x | x | x |
-| Includes NL  | x | x | x |   |
+| Includes multinomial logit | x | x | x | x |
+| Includes nested logit | x | x | x |   |
 | Efficient handling of large alternative sets | x | x |   | x |
 | Active development | x |  |  | x |
 | Sufficient user community  | x | x | x | x |
