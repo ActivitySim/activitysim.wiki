@@ -11,4 +11,4 @@ The purpose of this page is to review available Python estimation tools in order
 | Industry maintainer  | x | x |  | x |
 | Easy-to-use, focus on practical models | x |  | x | x |
 
-We've decided to use larch for prototyping because it supports MNL and NL, large alternative sets, is designed for linear models and is therefore straightforward to use, is active, is maintained by a member of the industry, has good documentation, and has a sufficient user base.
+We've decided to use larch for prototyping integration because it supports nested logit, supports large alternative sets for destination choice, is being actively maintained and developed, has good documentation, is maintained by a member of the industry, and is oriented to practice.
