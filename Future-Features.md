@@ -1,4 +1,4 @@
-*The next phase of work is currently being discussed....*
+*The next phase of work is currently being discussed and so this page will be updated soon....*
 
 This page maintains possible future features for the activitysim platform.  Additional possible future features may also be found in the [Issues](https://github.com/ActivitySim/activitysim/issues).
 
