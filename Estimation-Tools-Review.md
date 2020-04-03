@@ -9,6 +9,6 @@ The purpose of this page is to review available Python estimation tools in order
 | Sufficient user community  | x | x | x | x |
 | Sufficient documentation  | x | x | x | x |
 | Industry maintainer  | x | x |  | x |
-| Easy-to-use, focus on practical models | x |  | x | x |
+| Focus on practical models | x |  | x | x |
 
 We decided to use larch for prototyping integration because it supports nested logit, supports large alternative sets for destination choice, is being actively maintained and developed, has good documentation, is maintained by a member of the industry, and is oriented to practice.
