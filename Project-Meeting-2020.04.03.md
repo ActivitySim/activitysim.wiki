@@ -14,7 +14,7 @@
   - No updates
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
-  - Discuss the draft estimation data bundle for auto ownership, work location, tour mode choice
-  - Discuss improvements to the software for doing sub-model re-estimation
+  - Discuss the draft output estimation data bundle for auto ownership, work location, tour mode choice
+  - Discuss improvements to the software to support sub-model re-estimation
     - inputting observed choices, overriding choices and generating dependent data, sequentially working through the sub-models from start to finish, etc.
     - describing the input household, person, tour, trip table used for re-estimation
