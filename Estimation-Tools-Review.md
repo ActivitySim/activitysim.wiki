@@ -4,7 +4,7 @@ The purpose of this page is to review available Python estimation tools in order
 |------------------|-------------|-------------------|------------------|------------------|
 | Includes multinomial logit | x | x | x | x |
 | Includes nested logit | x | x | x |   |
-| Efficient handling of large # of alternatives | x | x |   | x |
+| Efficient handling of large alternative sets | x | x |   | x |
 | Active development | x |  |  | x |
 | Sufficient user community  | x | x | x | x |
 | Good documentation  | x | x | x | x |
