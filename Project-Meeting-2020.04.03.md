@@ -35,5 +35,5 @@
   - Next steps
      - Jeff continue to work though code, Ben to work on estimation integration round trip scripts
      - About 2/3 of task budget spent
-     - How much bad data, error checking will be included?  Plan to have articulate logging.  Do we toss bad records?  More input data QA/QC is a specific phase 6 item, aka the input checker, as described by ODOT.  
+     - How much bad data, error checking will be included?  Do we toss bad records?  For now plan is to have more articulate logging around input data issues.  Additional input data QA/QC is on the phase 6 wish list and it could apply to estimation integration functionality as well. 
      
