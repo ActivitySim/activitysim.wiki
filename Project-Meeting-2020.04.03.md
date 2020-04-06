@@ -25,7 +25,7 @@
      - New estimation.yaml config file and estimation example being built
      - Each sub model gets an override choice input table with either HHs, persons, tour, or trips and a choice column override
      - Lots of work done to clean-up expressions so coefficients are separate from data
-     - Working with sanitized data instead of an actual household travel survey since we're building estimation functionality as opposed to cleaning survey data
+     - Working with sanitized data instead of an actual household travel survey since we're building estimation functionality and don't want to spend budget on cleaning survey data
      - Software is quite agnostic with respect to data fields so functionality is flexible
      - User will input a household, person, tour, trip table and activitysim can also output the same thing (it currently outputs additional intermeidate data fields as well)
      - Estimation data bundle (EDB) built for auto ownership, work location, tour mode choice
