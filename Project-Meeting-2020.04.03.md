@@ -23,7 +23,7 @@
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Discussed progress to date:
      - New estimation.yaml config file and estimation example being built
-     - Each sub model gets an override choice input table with HHs, persons, tour, or trips and choice column override
+     - Each sub model gets an override choice input table with either HHs, persons, tour, or trips and a choice column override
      - Lots of work done to clean-up expressions so coefficients are separate from data
      - Working with sanitized data instead of an actual household travel survey since we're building estimation functionality as opposed to cleaning survey data
      - Software is quite agnostic with respect to data fields so functionality is flexible
