@@ -33,7 +33,7 @@
      - Working through all submodel now and restructuring inputs + adding estimation integration code
      - [Python estimation tools reviewed](Estimation-Tools-Review) and going forward with larch
   - Next steps
-     - Jeff continue to work though code, Ben to work on estimation integration round trip scripts
+     - Jeff continue to work though code, Ben to work on estimation integration scripts
      - About 2/3 of task budget spent
      - How much bad data, error checking will be included?  Do we toss bad records?  For now plan is to have more articulate logging around input data issues.  Additional input data QA/QC is on the phase 6 wish list and it could apply to estimation integration functionality as well. 
      
