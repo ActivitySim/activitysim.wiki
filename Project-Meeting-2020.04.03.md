@@ -27,7 +27,7 @@
      - Lots of work done to clean-up expressions so coefficients are separate from data
      - Working with sanitized data as opposed to an actual household travel survey so we don't use resources cleaning specific survey data
      - Software is quite agnostic with respect to data fields so functionality is flexible
-     - User will input a household, person, tour, trip table and activitysim can also output the same thing (it currently outputs additional intermeidate data fields as well)
+     - User will input a household, person, tour, trip table and activitysim can also output the same thing (it currently outputs this + additional intermediate data fields as well)
      - Estimation data bundle (EDB) built for auto ownership, work location, tour mode choice
      - EDB includes coefficient file, model specification file, data values combined file (chooser data and alternatives data), and choices file
      - Working through all submodel now and restructuring inputs + adding estimation integration code
