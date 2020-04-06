@@ -29,7 +29,7 @@
      - Software is quite agnostic with respect to data fields so functionality is flexible
      - User will input a household, person, tour, trip table and activitysim can also output the same thing (it currently outputs additional intermeidate data fields as well)
      - Estimation data bundle (EDB) built for auto ownership, work location, tour mode choice
-     - EDB includes coefficient file, model specification, data values combined file (chooser data and alternatives data), and choice files
+     - EDB includes coefficient file, model specification file, data values combined file (chooser data and alternatives data), and choices file
      - Working through all submodel now and restructuring inputs + adding estimation integration code
      - [Python estimation tools reviewed](Estimation-Tools-Review) and going forward with larch
   - Next steps
