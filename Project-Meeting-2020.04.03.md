@@ -21,6 +21,19 @@
   - No updates
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
-  - Discuss draft estimation data bundle for auto ownership, work location, tour mode choice
-  - Discuss improvements to the software to support sub-model re-estimation (i.e. overriding choices and generating dependent data, sequentially working through the sub-models, describing the input household, person, tour, trip table used for re-estimation)
-  - Discuss [Python estimation tools review](Estimation-Tools-Review)
+  - Discussed progress to date:
+     - New estimation.yaml config file
+     - Each sub model gets an override choice input table with HHs, persons, tour, or trips and choice column override
+     - Lots of work done to clean-up expressions so coefficients are separate from data
+     - Working with sanitized data instead of an actual household travel survey since we're building estimation functionality as opposed to cleaning survey data
+     - Software is quite agnostic with respect to data fields so functionality is flexible
+     - User will input a household, person, tour, trip table and activitysim can also output the same thing (it currently outputs additional intermeidate data fields as well)
+     - Estimation data bundle (EDB) built for auto ownership, work location, tour mode choice
+     - EDB includes coefficient file, model specification, data values combined file (chooser data and alternatives data), and choice files
+     - Working through all submodel now and restructuring inputs + adding estimation integration code
+     - [Python estimation tools reviewed](Estimation-Tools-Review) and going forward with larch
+  - Next steps
+     - Jeff continue to work though code, Ben to work on estimation integration round trip scripts
+     - About 2/3 of task budget spent
+     - How much bad data, error checking will be included?  Plan to have articulate logging.  Do we toss bad records?  More input data QA/QC is a specific phase 6 item, aka the input checker, as described by ODOT.  
+     
