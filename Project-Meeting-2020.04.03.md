@@ -35,5 +35,5 @@
   - Next steps
      - Jeff continue to work though code, Ben to work on estimation integration scripts
      - About 2/3 of task budget spent
-     - How much bad data, error checking will be included?  Do we toss bad records?  For now plan is to have more articulate logging around input data issues.  Input data QA/QC is also on the phase 6 wish list.
+     - How much bad data, error checking will be included?  Do we toss bad records?  For now plan is to have more articulate logging around input data issues.
      
