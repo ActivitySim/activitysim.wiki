@@ -14,7 +14,7 @@
   - No updates
 
 ## Task 5 TNCs ([milestone](https://github.com/ActivitySim/activitysim/milestone/20))
-  - Updated [comparisons](https://github.com/ActivitySim/activitysim/wiki/verification/asim_ride_hail_comparison.xlsx) to latest TM1.5 match reasonably well given TM1.5 changes since asim fork
+  - Updated [comparisons](https://github.com/ActivitySim/activitysim/wiki/verification/asim_ride_hail_comparison.xlsx) to latest TM1.5 match reasonably well given TM1 changes since asim fork
   - TM1.5 was also re-calibrated and has some other improvements since asim fork 
   - Results confirm software improvements and so we'll finish adding TNCs to the tutorial now
 
