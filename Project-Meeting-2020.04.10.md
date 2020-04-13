@@ -1,7 +1,8 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Discuss draft Phase 6 scoping Google doc [here](https://docs.google.com/spreadsheets/d/1wB_8HGpmtXL9vvysYdEItYyVMvw73r9FuRH3P-_bfEo/edit?usp=sharing)
   - Comments due 4/17
-  - Likely eventually group issues and first prioritization due 4/24
+  - First prioritization due 4/24
+  - Can tag issues with groups since many are similar
   - Please add features if you want and write the description
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
