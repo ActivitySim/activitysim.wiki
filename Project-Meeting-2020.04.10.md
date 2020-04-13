@@ -27,5 +27,5 @@
   - About halfway through adding estimation mode to all submodels
   - Team agrees to try and add functionality to all submodels
   - Task budget may be an issue so we'll monitor it closely and potentially shift budget, likely from performance tuning, but that's for the PMC to decide
-  - Want to protect the multizone task budget as well
+  - Protect the multizone task budget too
      
