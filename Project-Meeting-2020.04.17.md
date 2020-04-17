@@ -15,7 +15,7 @@
   - No updates
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
-  - Working on Jupyter notebooks
+  - Working on Jupyter notebook recipes
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Currently working on additional submodels, joint tours and non-mandatory tours
