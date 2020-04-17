@@ -27,7 +27,7 @@
     - Identified some improvements for integration
       - Factor out compound coefficients in tour mode choice
       - Put nesting coefficients in the coefficients file
-    - Will have model re-estimation recipes in our recipe book
+    - Will have fully automated model re-estimation recipes in our recipe book
       - Auto ownership and destination choice drafted
       - Working on nested mode choice
        
