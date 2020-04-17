@@ -19,7 +19,7 @@
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Currently working on additional submodels, joint tours and non-mandatory tours
-    - Models completed 
+    - Submodels completed 
       - school_location
       - workplace_location
       - auto_ownership_simulate
