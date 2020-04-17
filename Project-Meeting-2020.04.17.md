@@ -21,7 +21,7 @@
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Currently working on revisions to additional submodels
-    - joint tours
+    - joint tour submodels
   - Working on larch integration
     - Working with package author, Jeff Newman
     - Identified some improvements for integration
