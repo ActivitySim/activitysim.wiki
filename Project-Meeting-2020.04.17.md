@@ -38,5 +38,6 @@
       - Factor out compound coefficients in tour mode choice
       - Put nesting coefficients in the coefficients file and reference in yaml
     - Will have model re-estimation recipes in our recipe book
-      - Auto ownership and destination choice drafted, working on mode choice
+      - Auto ownership and destination choice drafted
+      - Working on nested mode choice
        
