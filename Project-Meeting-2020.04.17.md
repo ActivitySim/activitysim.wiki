@@ -34,7 +34,9 @@
       - (still to do)
   - Working on larch integration
     - Working with package author, Jeff Newman
-    - Made some revisions for tour mode choice compound coefficients, basically split them out
-    - Identified need to put nesting coefficients in the coefficients file as well
+    - Identified some improvements for integration
+      - Factor out compound coefficients in tour mode choice
+      - Put nesting coefficients in the coefficients file and reference in yaml
     - Will have model re-estimation recipes in our recipe book
+      - Auto ownership and destination choice drafted, working on mode choice
        
