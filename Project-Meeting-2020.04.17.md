@@ -21,19 +21,6 @@
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Currently working on additional submodels, joint tours and non-mandatory tours
-    - Submodels completed 
-      - school_location
-      - workplace_location
-      - auto_ownership_simulate
-      - free_parking
-      - cdap_simulate
-      - mandatory_tour_frequency
-      - mandatory_tour_scheduling
-      - joint_tour_frequency
-      - joint_tour_composition
-      - (still to do)
-      - tour_mode_choice_simulate
-      - (still to do)
   - Working on larch integration
     - Working with package author, Jeff Newman
     - Identified some improvements for integration
