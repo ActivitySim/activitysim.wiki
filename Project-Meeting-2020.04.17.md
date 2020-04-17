@@ -20,7 +20,8 @@
   - Working on Jupyter notebook recipes
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
-  - Currently working on additional submodels, joint tours and non-mandatory tours
+  - Currently working on revisions to additional submodels
+    - joint tours
   - Working on larch integration
     - Working with package author, Jeff Newman
     - Identified some improvements for integration
