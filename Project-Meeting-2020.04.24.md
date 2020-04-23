@@ -17,5 +17,4 @@
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Working on revisions to additional submodels, currently joint travel models
-  - Working on larch integration in this [RSG pull request](https://github.com/RSGInc/activitysim/pull/18)
-    - Auto ownership and destination choice working great, still working on tour mode choice
+  - Working on larch integration in this [RSG pull request](https://github.com/RSGInc/activitysim/pull/18); auto ownership and destination choice working great, still working on tour mode choice
