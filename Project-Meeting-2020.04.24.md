@@ -1,6 +1,6 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Discuss draft Phase 6 scoping Google doc [here](https://docs.google.com/spreadsheets/d/1wB_8HGpmtXL9vvysYdEItYyVMvw73r9FuRH3P-_bfEo/edit?usp=sharing)
-  - In the SEMCOG [develop branch](https://github.com/SEMCOG/SEMCOG_actsim/tree/develop), fixed a couple little issues.  Will create a pull request once we've got a full population up and running
+  - Fixed a couple small issues in the SEMCOG [develop branch](https://github.com/SEMCOG/SEMCOG_actsim/tree/develop).  Will create a pull request once we've got a full population up and running.
   - PopulationSim Jupyter notebook validation script [pull request](https://github.com/ActivitySim/populationsim/pull/119)
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
