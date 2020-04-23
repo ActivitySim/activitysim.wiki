@@ -1,7 +1,7 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Discussed draft Phase 6 scoping Google doc [here](https://docs.google.com/spreadsheets/d/1wB_8HGpmtXL9vvysYdEItYyVMvw73r9FuRH3P-_bfEo/edit?usp=sharing)
     - Comments due by COB
-    - Will have 2 hour discussion next week, including initial prioritization
+    - Will have 2 hour discussion next week, including initial ranking
     - @Ben and @Joe to organize spreadsheet for discussion
   - ITM [postponed](http://www.cvent.com/events/trb-8th-innovations-in-travel-modeling-conference/event-summary-411292339ce9482b9caa1fc898fc1a9e.aspx) and therefore the ActivitySim tutorial as well
     - Maybe we host an ActivitySim open house webinar instead?
