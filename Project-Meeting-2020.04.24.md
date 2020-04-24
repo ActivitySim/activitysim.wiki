@@ -26,4 +26,5 @@
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Working on revisions to additional submodels, currently non-mandatory tour destination submodel
   - Working on larch integration in this [RSG pull request](https://github.com/RSGInc/activitysim/pull/18); auto ownership and destination choice working, tour mode choice in progress
+  - Can we add t-statistic to the coefficients file to see significance 
   - Plan to get through tour mode choice and then pause, update the estimation notebooks to produce to EDBs as well, review budget, and then maybe switch to multizones or keep going in consultation with the PMC
