@@ -1,5 +1,13 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
-  - Discuss draft Phase 6 scoping Google doc [here](https://docs.google.com/spreadsheets/d/1wB_8HGpmtXL9vvysYdEItYyVMvw73r9FuRH3P-_bfEo/edit?usp=sharing)
+  - Discussed draft Phase 6 scoping Google doc [here](https://docs.google.com/spreadsheets/d/1wB_8HGpmtXL9vvysYdEItYyVMvw73r9FuRH3P-_bfEo/edit?usp=sharing)
+    - Discuss again next week
+    - Plan for each agency to rank top 10 issues, 1 to 10
+    - Will estimate LOE for top X issues
+    - Then agencies allocate percent of budget to tasks
+    - Better split out vehicle related tasks
+    - Usability improvements important
+    - No clear best practice parking model so would be a design task + develop and calibrate example
+    - Working toward end of May scope, budget for execution July 1
   - Fixed a couple small issues in the SEMCOG [develop branch](https://github.com/SEMCOG/SEMCOG_actsim/tree/develop); will PR once full run complete.
   - PopulationSim Jupyter notebook validation script [PR](https://github.com/ActivitySim/populationsim/pull/119)
 
@@ -16,5 +24,5 @@
   - Working on Jupyter notebook recipes
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
-  - Working on revisions to additional submodels, currently joint travel models
+  - Working on revisions to additional submodels, currently non-mandatory tour destination submodel
   - Working on larch integration in this [RSG pull request](https://github.com/RSGInc/activitysim/pull/18); auto ownership and destination choice working, tour mode choice in progress
