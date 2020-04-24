@@ -6,7 +6,7 @@
     - Then agencies allocate percent of budget to tasks
     - Better split out vehicle related tasks
     - Usability improvements important
-    - No clear best practice parking model so would be a design task + develop and calibrate example
+    - No clear best practice parking model so would be a design and develop and calibrate example task
     - Working toward end of May scope, budget for execution July 1
   - Fixed a couple small issues in the SEMCOG [develop branch](https://github.com/SEMCOG/SEMCOG_actsim/tree/develop); will PR once full run complete.
   - PopulationSim Jupyter notebook validation script [PR](https://github.com/ActivitySim/populationsim/pull/119)
