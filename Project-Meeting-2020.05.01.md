@@ -7,6 +7,6 @@
   - Need to update the estimation notebooks to run the estimation example
 
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
-  - I'm going to soon build the test example so we can soon get started
+  - I'm going to soon build the test example so we can get started next week
 
 
