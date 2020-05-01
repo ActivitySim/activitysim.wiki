@@ -3,10 +3,10 @@
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Updated through atwork subtours, see estimation example [setting.yaml](https://github.com/RSGInc/activitysim/blob/estimation/example_estimation/configs/estimation.yaml)
-  - Reconciling with other commits, cli and tncs
+  - Now tidying up and reconciling with other branches
   - Need to update the estimation notebooks to run the estimation example
 
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
-  - We need to soon build the test example
+  - I'm going to build the test example so we can soon get started
 
 
