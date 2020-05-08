@@ -10,7 +10,7 @@
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - All tour models updated, see estimation example [setting.yaml](https://github.com/RSGInc/activitysim/blob/develop/activitysim/examples/example_estimation/configs/estimation.yaml)
   - Need to improve example distribution since estimation needs a bigger example than the mini example in order to produce reasonable estimates.
-  - cli can get example data from a new activitysim data repo.  Move these data sets off of the mtc box account.
+  - We're thinking the cli can get example data from a new activitysim data repo (as opposed to manually from the mtc box account)
   - Need to update example notebooks to run the EDB creation code
   - Need to add tests and user documentation
 
