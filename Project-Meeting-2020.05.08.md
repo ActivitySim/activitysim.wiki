@@ -16,6 +16,7 @@
       - SF county 190 zone example (required for estimation)
       - Full scale example
       - Multizone example data
+    - Move these data sets off of the mtc box account
     - Add a create argument to get a certain data set from the new repo
   - Need to update example notebooks to run the EDB creation code
   - Need to add tests and user documentation
