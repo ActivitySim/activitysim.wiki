@@ -6,7 +6,6 @@
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
   - Continued work on the [Jupyter notebook recipes](https://github.com/RSGInc/activitysim/tree/develop/notebooks)
-  - Starting on an improvement to the command line interface (cli) for estimation example distribution (see next item)
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - All tour models updated, see estimation example [setting.yaml](https://github.com/RSGInc/activitysim/blob/develop/activitysim/examples/example_estimation/configs/estimation.yaml)
