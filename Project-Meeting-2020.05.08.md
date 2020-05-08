@@ -21,6 +21,6 @@
   - Need to add tests and user documentation
 
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
-  - Created [example test data](https://github.com/RSGInc/activitysim/blob/develop/notebooks/two_and_three_zone_example_data.ipynb)
+  - Created [example test data (https://github.com/RSGInc/activitysim/blob/develop/notebooks/two_and_three_zone_example_data.ipynb) to start with
 
 
