@@ -12,7 +12,7 @@
   - Need to improve example distribution since estimation needs a bigger example than the mini example in order to produce reasonable estimates.
   - We're thinking the cli can get example data from a new activitysim data repo (as opposed to manually from the mtc box account)
   - Need to update example notebooks to run the EDB creation code
-  - Need to add tests and user documentation
+  - Need to add formal tests and user documentation
 
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
   - Created [example test data](https://github.com/RSGInc/activitysim/blob/develop/notebooks/two_and_three_zone_example_data.ipynb) to start with
