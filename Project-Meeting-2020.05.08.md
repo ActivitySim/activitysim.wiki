@@ -6,13 +6,21 @@
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
   - Continued work on the [Jupyter notebook recipes](https://github.com/RSGInc/activitysim/tree/develop/notebooks)
+  - Starting on an improvement to the command line interface (cli) for estimation example distribution (see next item)
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
-  - Updated through atwork subtours, see estimation example [setting.yaml](https://github.com/RSGInc/activitysim/blob/estimation/example_estimation/configs/estimation.yaml)
-  - Now tidying up and reconciling with other branches
-  - Need to update the estimation notebooks to run the estimation example
+  - All tour models updated, see estimation example [setting.yaml](https://github.com/RSGInc/activitysim/blob/develop/activitysim/examples/example_estimation/configs/estimation.yaml)
+  - Need to improve example distribution since estimation needs a bigger example than the mini example in order to produce reasonable estimates.  Here's the basic plan:
+    - cli can get example data from a new activitysim data repo
+      - Mini 25 zone example (included in the software repo)
+      - SF county 190 zone example (required for estimation)
+      - Full scale example
+      - Multizone example data
+    - Add a create argument to get a certain data set from the new repo
+  - Need to update example notebooks to run the EDB creation code
+  - Need to add tests and user documentation
 
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
-  - I'm going to soon build the test example so we can get started next week
+  - Created [example test data](https://github.com/RSGInc/activitysim/blob/develop/notebooks/two_and_three_zone_example_data.ipynb)
 
 
