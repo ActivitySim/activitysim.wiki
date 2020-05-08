@@ -1,7 +1,7 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Discuss Phase 6 scoping and ranking [here](https://docs.google.com/spreadsheets/d/1wB_8HGpmtXL9vvysYdEItYyVMvw73r9FuRH3P-_bfEo/edit?usp=sharing)
   - Fixed TravisCI so test system works again since GitHub migrated to a new TravisCI setup
-  - Pulled another [SEMCOG PR](https://github.com/ActivitySim/activitysim/pull/319)
+  - Pulled some small fixes for SEMCOG in this [PR](https://github.com/ActivitySim/activitysim/pull/319)
   - The Berkeley/LBL [BEAM](http://beam.lbl.gov/) project is now running ActivitySim for Austin.  I suggested they share their work with the team once they are ready.
 
 ## Task 6 Model Developer Tutorial ([milestone](https://github.com/ActivitySim/activitysim/milestone/21))
