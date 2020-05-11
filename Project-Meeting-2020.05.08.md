@@ -3,7 +3,7 @@
     - Sorted Features Ranking tab includes the latest prioritization
     - Will include maintenance and support even though ranked low
     - Telecommute model may be built in cooperation with SEMCOG project
-    - Targeting ~$240k, which does include AMPO admin, marketing, and contingent
+    - Targeting ~$240k, which does not include AMPO admin, marketing, and contingent
     - Several tasks - such as a freight model - switched to a review and design task to be more phased and more likely to get funded this phase
     - Roll leaner pipeline into visualization and reporting task; lots can be done to write out better/smarter initial files for users
     - Split visualizer into reporting improvements and online visualization
