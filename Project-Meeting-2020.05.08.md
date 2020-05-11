@@ -4,7 +4,7 @@
     - Will include maintenance and support even though ranked low
     - Telecommute model may be built in cooperation with SEMCOG project
     - Targeting ~$240k, which does not include AMPO admin, marketing, and contingent
-    - Several tasks - such as build a freight model - were switched to a review and design task to be more phased and more likely to get funded this phase
+    - Several tasks - such as build a freight model - were revised to a review and design task to be more phased and more likely to get funded this phase
     - Roll leaner pipeline into visualization and reporting task; lots can be done to write out better/smarter initial files for users
     - Split visualizer into reporting improvements and online visualization
     - Vehicle type model labels household vehicles with existing types - regular, EV, truck, etc. but not AV since AVs don't yet exist
