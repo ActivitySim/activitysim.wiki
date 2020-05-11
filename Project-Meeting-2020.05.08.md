@@ -7,7 +7,7 @@
     - Several tasks - such as build a freight model - were revised to a review and design task to be more phased and more likely to get funded in this round
     - Roll leaner pipeline into visualization and reporting task; lots can be done to write out better/smarter initial files for users
     - Split visualizer into reporting improvements and online visualization
-    - The vehicle type model task labels household vehicles with existing types - regular, EV, truck, etc. but not AV since AVs don't yet exist
+    - The vehicle type model task labels household vehicles with existing types - regular, EV, truck, etc. but not AV since AVs don't yet exist.  It doesn't add tracking of explicit vehicles through the downstream models.
     - Next steps, assign a point-of-contact to better refine the description for each task for scoping and LOE estimate
     - Due by next call, Friday May 15h
   - Fixed TravisCI so test system works again since GitHub migrated to a new TravisCI setup
