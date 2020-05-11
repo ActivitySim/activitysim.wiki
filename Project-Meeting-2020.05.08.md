@@ -8,7 +8,7 @@
     - Roll leaner pipeline into visualization and reporting task; lots can be done to write out better/smarter initial files for users
     - Split visualizer into reporting improvements and online visualization
     - The vehicle type model task labels household vehicles with existing types - regular, EV, truck, etc. but not AV since AVs don't yet exist.  It doesn't add tracking of explicit vehicles through the downstream models.
-    - Next steps, @Everyone - point-of-contact for each task to better refine the description for scoping and LOE estimate
+    - @Everyone - point-of-contact for each task to better refine the description for scoping and LOE estimate
     - Due by next call, Friday May 15h
   - Fixed TravisCI so test system works again since GitHub migrated to a new TravisCI setup
   - Pulled some small fixes for SEMCOG in this [PR](https://github.com/ActivitySim/activitysim/pull/319)
