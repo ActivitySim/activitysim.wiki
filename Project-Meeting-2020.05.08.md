@@ -1,5 +1,15 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Discuss Phase 6 scoping and ranking [here](https://docs.google.com/spreadsheets/d/1wB_8HGpmtXL9vvysYdEItYyVMvw73r9FuRH3P-_bfEo/edit?usp=sharing)
+    - Sorted Features Ranking tab includes the latest prioritization
+    - Will include maintenance and support even though ranked low
+    - Telecommute model may be built in cooperation with SEMCOG project
+    - Targeting ~$240k, which does include AMPO admin, marketing, and contingent
+    - Several tasks - such as a freight model - switched to a review and design task to be more phased and more likely to get funded this phase
+    - Roll leaner pipeline into visualization and reporting task; lots can be done to write out better/smarter initial files for users
+    - Split visualizer into reporting improvements and online visualization
+    - Vehicle type model labels household vehicles with existing types - regular, EV, truck, etc. but not AV since AVs don't yet exist
+    - Next steps, assign a point-of-contact to better refine the description for each task for scoping and LOE estimate
+    - Due by next call, Friday May 15h
   - Fixed TravisCI so test system works again since GitHub migrated to a new TravisCI setup
   - Pulled some small fixes for SEMCOG in this [PR](https://github.com/ActivitySim/activitysim/pull/319)
     - Joe/SFCTA: Looks like this PR was submitted and accepted in ~1 day, without any discussion with project management committee.  Should even small PRs like this be mentioned to PMC (even if as consent item) prior to accepting?
