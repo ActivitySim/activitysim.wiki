@@ -2,7 +2,7 @@
   - Discuss Phase 6 scoping and ranking [here](https://docs.google.com/spreadsheets/d/1wB_8HGpmtXL9vvysYdEItYyVMvw73r9FuRH3P-_bfEo/edit?usp=sharing)
     - Team discussed updates to task descriptions
     - Collaborating with SEMCOG on telecommute and transit pass makes sense
-    - Tasks that go into significantly new modeling territory should probably start with a review/design task and be phased since they are likely too big for each round of work given the need to continue to improve the existing software
+    - Tasks that go into significantly new modeling territory should probably start with a review/design task and be phased since they probably would consume too much resources in each phase
     - Maybe ARC time-of-day choice model is an incremental step toward time-of-day improvement without the large scale architectural revisions required for the complete move to the DaySim approach?
     - Adding a household vehicle table is a good foundational first step toward more involved vehicle modeling
     - Add more detail to the transit pass plan
