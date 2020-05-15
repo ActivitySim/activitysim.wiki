@@ -4,7 +4,7 @@
     - Collaborating with SEMCOG on telecommute and transit pass makes sense
     - Tasks that go into significantly new modeling territory should probably start with a review/design task and be phased since they likely consume too much resource in each phase
     - Maybe ARC time-of-day choice model is an incremental step toward time-of-day improvement without the large scale architectural revisions required for the move to the DaySim approach?
-    - Adding a household vehicle table is a good foundational first step toward more involved vehicle modeling
+    - Adding a household vehicle table is a foundational first step toward more involved vehicle modeling
     - Add more detail to the transit pass plan
     - Add more discussion about types of testing 
     - Important for partners to download future updates to the software and it works with minimal problems for them
