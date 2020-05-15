@@ -5,7 +5,7 @@
     - Tasks that go into significantly new modeling territory should probably start with a review/design task and be phased since they likely consume too much resource in each phase
     - Maybe ARC time-of-day choice model is an incremental step toward time-of-day improvement without the large scale revisions required for the DaySim approach?
     - Adding a household vehicle table is a foundational first step toward more involved vehicle modeling
-    - Partial automation of calibration could mean writing a calibration data bundle + Jupyter notebook like estimation
+    - Partial automation of calibration could mean writing a calibration data bundle + Jupyter notebook
     - Airport model maybe use SANDAG as the example?
     - Add more detail to the transit pass plan
     - Better articulate the testing space
