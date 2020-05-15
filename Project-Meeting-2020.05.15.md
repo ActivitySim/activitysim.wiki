@@ -7,7 +7,7 @@
     - Adding a household vehicle table is a foundational first step toward more involved vehicle modeling
     - Add more detail to the transit pass plan
     - Add more discussion about types of testing 
-    - Important for partners to download future updates to the software and it works with minimal problems for them
+    - Important for partners to download future updates to the software and it just generally works
     - Support for partners yes, support for others to a lesser extent
     - Next steps - @Ben add some more detail and add rough LOE estimates
     - We discuss next time (5/22) and then PMC prioritize by next call (5/29)
