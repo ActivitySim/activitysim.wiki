@@ -12,7 +12,7 @@
     - Next steps - @Ben add some more detail and add rough LOE estimates
     - We discuss next time (5/22) and then PMC prioritize by next call (5/29)
     - Then draft scope of work first week of June
-  - Let's leave PRs open for a week or so so everyone gets a chance to see it / review it
+  - Let's leave PRs open for a week or so so everyone has a chance to see/review
   - FYI, SEMCOG full sample single process run works but we're investigating a multiprocessing issue
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
