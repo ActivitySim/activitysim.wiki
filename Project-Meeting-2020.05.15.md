@@ -1,6 +1,6 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Discussed Phase 6 scoping and ranking [here](https://docs.google.com/spreadsheets/d/1wB_8HGpmtXL9vvysYdEItYyVMvw73r9FuRH3P-_bfEo/edit?usp=sharing)
-    - Team discussed updates to task descriptions
+    - Team discussed updates to task descriptions included in the doc under Feature Descriptions, Revised Descriptions
     - Collaborating with SEMCOG on the telecommute and transit pass models makes sense
     - Tasks that go into significantly new modeling territory should probably start with a review/design task and be phased since they likely consume too much resource in each phase
     - Maybe ARC time-of-day choice model is an incremental step toward time-of-day improvement without the large scale revisions required for the DaySim approach?
