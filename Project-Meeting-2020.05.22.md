@@ -4,6 +4,7 @@
     - Plan for PMC to discuss tasks and then allocate funds
   - FYI, SEMCOG full sample multiprocessing setup is working and runs in about 2.5 hours with 16 processors.  Also added caching of skims for quick re-reading for model development.
   - We have a PopulationSim [PR](https://github.com/ActivitySim/populationsim/pull/123) that we should discuss.
+  - Discuss ARC sub model naming [suggestion](https://github.com/ActivitySim/activitysim/issues/320) 
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Mostly cleaned-up implementation, including some small issues in expressions based on SEMCOG project feedback
