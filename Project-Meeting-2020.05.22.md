@@ -5,6 +5,7 @@
     - Group design tasks into one with a focus on version 2 and to reduce level of effort
     - Design tasks will include delivery of a scope/cost
     - Share Joel's updates to Bill's feature write-up
+    - Add addressing GitHub issues such as multiple input skims to maintenance and support
     - Each agency allocate their funds to tasks by Thursday COB
     - Plan to review and discuss on next call and then RSG draft scope after that
   - SEMCOG full scale model multiprocessing setup is working 
