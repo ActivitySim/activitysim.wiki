@@ -2,7 +2,7 @@
   - Discussed Phase 6 scoping and ranking [here](https://docs.google.com/spreadsheets/d/1wB_8HGpmtXL9vvysYdEItYyVMvw73r9FuRH3P-_bfEo/edit?usp=sharing)
     - Discussed organizing plan around versions and the need to really build a solid version 1
     - We want our first users to have as pain free an experience as possible
-    - Group several of the design tasks into one with a focus on version 2 and to reduce level of effort
+    - Group design tasks into one with a focus on version 2 and to reduce level of effort
     - Design tasks will include delivery of a scope/cost
     - Share Joel's updates to Bill's feature write-up
     - Each agency allocate their funds to tasks by Thursday COB
