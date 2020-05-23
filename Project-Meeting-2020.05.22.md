@@ -7,7 +7,8 @@
     - Share Joel's updates to Bill's feature write-up
     - Each agency allocate their funds to tasks by Thursday COB
     - Plan to review and discuss on next call and then RSG draft scope after that
-  - SEMCOG full scale model multiprocessing setup is working and runs in about 2.5 hours with 16 processors
+  - SEMCOG full scale model multiprocessing setup is working 
+    - Runs in about 2.5 hours with 16 processors
     - Issue was a core Python bug on Windows related to re-entry into large shared memory
     - Also added caching of skims for quick re-reading for model development
     - Important for the consortium to have unallocated resources for unanticipated issues such as this
