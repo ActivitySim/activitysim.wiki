@@ -11,7 +11,7 @@
     - Runs in about 2.5 hours with 16 processors
     - Issue was a core Python bug on Windows related to re-entry into large shared memory
     - Also added caching of skims for quick re-reading for model development
-    - Important for the consortium to have unallocated resources for unanticipated issues such as this
+    - Important for the consortium to have unallocated resources for unanticipated issues
   - Discussed PopulationSim [PR](https://github.com/ActivitySim/populationsim/pull/123)
     - I will comment on the PR for the team to review
     - Team will use GitHub for discussion so contributors can more easily participate
