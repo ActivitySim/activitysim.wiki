@@ -1,6 +1,6 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Discussed Phase 6 scoping [here](https://docs.google.com/spreadsheets/d/1wB_8HGpmtXL9vvysYdEItYyVMvw73r9FuRH3P-_bfEo/edit?usp=sharing) and Joe/Ben's suggestion for moving forward
-  - Split phase 6 into two phases - 6a July to Dec, 6b Jan to June 2021
+  - Split phase 6 into two phases - 6a July to Dec 2020; 6b Jan to June 2021
   - Group / add a version 2 design task
   - Toll transponders likely going away
   - Multiple models test system needs more clarity
