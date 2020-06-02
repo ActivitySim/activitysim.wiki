@@ -6,7 +6,7 @@
   - Multiple models test system needs more clarity
   - Team agreed to phase 6 a and b rough scopes and budgets
   - @RSG to scope 6a now
-  - @Partners discuss updated procurement process offline
+  - @Partners continue to discuss procurement process updates offline
 
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
   - Jeff getting into the task now with the example test data
