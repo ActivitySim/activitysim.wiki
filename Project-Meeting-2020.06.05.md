@@ -2,7 +2,7 @@
   - I'm working on Phase 6a scope based on phase 6 scoping discussion [here](https://docs.google.com/spreadsheets/d/1wB_8HGpmtXL9vvysYdEItYyVMvw73r9FuRH3P-_bfEo/edit?usp=sharing).
 
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
-  - Jeff cleaning up zone handling and labeling so we have three possible setups:
+  - Jeff cleaning up zone handling and labeling so we'll have three possible setups:
     - Zones for trip ods, land use.
     - If one zone system, then zones are used for skims.
     - If two zone system, then we'll have zones and tazs.  Tazs are added for highway skims.
