@@ -3,9 +3,10 @@
 
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
   - Jeff cleaning up zone handling and labeling so we have three possible setups:
-    - Zones for trip ods, land use.  This is the default setup and for a one zone system setup, this is the same as tazs.
-    - If two zone system, then we'll have zones and tazs.  Tazs for highway skims.
-    - If three zone system, then we'll have zones, tazs, and taps.  Taps for transit access point (or stop-to-stop) skims.
+    - Zones for trip ods, land use
+    - If one zone system, then zones are used for skims.
+    - If two zone system, then we'll have zones and tazs.  Tazs are added for highway skims.
+    - If three zone system, then we'll have zones, tazs, and taps.  Taps are added for transit access point (or stop-to-stop) skims.
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Updated the estimation example notebooks [here](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks)
