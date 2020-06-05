@@ -5,8 +5,8 @@
   - Jeff cleaning up zone handling and labeling so we'll have three possible setups:
     - Zones for trip ODs and land use regardless of the number of zone systems.
     - If one zone system, then zones are used for skims.
-    - If two zone system, then we'll have zones and tazs.  Tazs are aggregations of zones and added for highway skims.
-    - If three zone system, then we'll have zones, tazs, and taps.  Taps are added for transit access point (or stop-to-stop) skims and each tap has an associated zone.
+    - If two zone system, then we'll have zones and tazs.  Tazs are aggregations of zones and used for network skims.
+    - If three zone system, then we'll have zones, tazs, and taps.  Taps are added for transit access point skims and each tap has an associated zone.
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Updated the estimation example notebooks [here](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks).
