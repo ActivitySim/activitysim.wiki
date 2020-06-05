@@ -3,12 +3,12 @@
 
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
   - Jeff cleaning up zone handling and labeling so we have three possible setups:
-    - Zones for trip ods, land use
+    - Zones for trip ods, land use.
     - If one zone system, then zones are used for skims.
     - If two zone system, then we'll have zones and tazs.  Tazs are added for highway skims.
     - If three zone system, then we'll have zones, tazs, and taps.  Taps are added for transit access point (or stop-to-stop) skims.
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
-  - Updated the estimation example notebooks [here](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks)
-  - Finishing up example distribution system [here](https://github.com/RSGInc/activitysim/pull/22), which will use the new [activitysim_resources]( https://github.com/ActivitySim/activitysim_resources) repository instead of the mtc box account moving forward
+  - Updated the estimation example notebooks [here](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks).
+  - Finishing up example distribution system [here](https://github.com/RSGInc/activitysim/pull/22), which will use the new [activitysim_resources]( https://github.com/ActivitySim/activitysim_resources) repository instead of the mtc box account moving forward.
 
