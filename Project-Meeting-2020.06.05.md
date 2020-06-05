@@ -3,7 +3,7 @@
 
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
   - Jeff cleaning up zone handling and labeling so we'll have three possible setups:
-    - Zones for trip ods, land use regardless of the number of zone systems.
+    - Zones for trip ods and land use regardless of the number of zone systems.
     - If one zone system, then zones are used for skims.
     - If two zone system, then we'll have zones and tazs.  Tazs are added for highway skims.
     - If three zone system, then we'll have zones, tazs, and taps.  Taps are added for transit access point (or stop-to-stop) skims.
