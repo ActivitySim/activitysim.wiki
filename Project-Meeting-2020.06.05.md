@@ -6,9 +6,10 @@
     - I'm out the following week so cancel 19th meeting.  No other major vacations planned.
   - Project progress:
     - ~60% of project budget spent so ~$110k remaining
-    - Major work left to do - strategic development plan, two-zone systems, three zones / TVPB
+    - Major work left - strategic development plan, two-zone systems, three zones / TVPB
     - Once example distribution feature working, will ask for review of new notebooks, documentation, estimation mode related contributions
     - Overspent estimation mode by $10k with some documentation remaining to do.  Performance tuning task is $35k and we discussed using some of it for estimation mode.  Maybe we wait until we get closer to finishing two and three zones to decide about that budget?
+    - Strategic development plan draft document should be a good solid draft.
     - Cancel July 3rd meeting as well.
 
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
