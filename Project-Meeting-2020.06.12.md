@@ -1,0 +1,14 @@
+## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
+  - Phase 6a draft scope [here](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing)
+
+## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
+  - Jeff almost done converting existing one zone skims object to support one zone system or two zone systems
+  - No changes required to the expressions for one zone or two zone system!
+  - For nearby (microzone to microzone bike, walk distances/times) read a ragged array input and use the same skim expressions
+  - If OD pair not found (e.g. the OD pair is far away, not nearby) then fall back to a skim of the same name
+  - Again, no changes required to the expressions for one zone or two zone system!
+  - Also updating transit access/egress costs to use land use file input columns
+
+## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
+  - Finished example distribution system [here](https://github.com/RSGInc/activitysim/pull/22), which uses the new [activitysim_resources](https://github.com/RSGInc/activitysim_resources) repository instead of the mtc box account moving forward.
+  - Need to updated the estimation example notebooks [here](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks) to use distribution system.
