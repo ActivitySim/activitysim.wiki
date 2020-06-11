@@ -1,5 +1,5 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
-  - Phase 6a draft scope [here](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing)
+  - Phase 6a draft scope [here](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing) for discussion
 
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
   - Jeff almost done converting existing one zone skims object to support one zone system or two zone systems
