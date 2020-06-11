@@ -3,10 +3,10 @@
 
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
   - Jeff almost done converting existing one zone system skims object to support one zone system or two zone system
-  - No changes required to the expressions for one zone or two zone system!
+  - No changes required to the expressions for one zone or two zone system :-)
   - For nearby (microzone to microzone bike, walk distances/times) read a ragged array input and use the same skim expressions
-  - If OD pair not found (e.g. the OD pair is far away, not nearby) then fall back to a skim of the same name
-  - Again, no changes required to the expressions for one zone or two zone system!
+  - If OD pair not found in the ragged array (e.g. the OD pair is far away, not nearby) then fall back to a skim of the same name
+  - Again, no changes required to the expressions for one zone or two zone system :-)
   - Also updating transit access/egress costs to use land use file input columns
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
