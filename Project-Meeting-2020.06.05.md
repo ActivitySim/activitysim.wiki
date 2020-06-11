@@ -10,7 +10,7 @@
     - Once example distribution feature working, will ask for review of new notebooks, documentation, estimation mode related contributions
     - Overspent estimation mode by $10k with some documentation remaining to do.  Performance tuning task is $35k and we discussed using some of it for estimation mode.  Maybe we wait until we get closer to finishing two and three zones to decide about that budget?
     - Strategic development plan draft document should be a good solid draft.
-    - Cancel July 3rd meeting as well.
+    - Cancel July 3rd meeting.
 
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
   - Jeff cleaning up zone handling and labeling so we'll have three possible setups:
