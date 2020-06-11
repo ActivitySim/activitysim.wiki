@@ -22,7 +22,6 @@
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Updated the estimation example notebooks [here](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks).
   - Finishing up example distribution system [here](https://github.com/RSGInc/activitysim/pull/22), which will use the new [activitysim_resources]( https://github.com/ActivitySim/activitysim_resources) repository instead of the mtc box account moving forward.
-  - @Add adding a new term to auto ownership and re-estimating to illustrate workflow
-  - @Add t-statistics to estimation notebook in addition to estimation report
+  - Need to add adding a new term to auto ownership and re-estimating to illustrate workflow and more comments in the notebooks
+  - Need to add t-statistics to estimation notebook in addition to estimation report
   - Will be using estimation functionality for semcog
-  - 
