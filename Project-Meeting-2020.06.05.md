@@ -1,5 +1,15 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - I'm working on Phase 6a scope based on phase 6 scoping discussion [here](https://docs.google.com/spreadsheets/d/1wB_8HGpmtXL9vvysYdEItYyVMvw73r9FuRH3P-_bfEo/edit?usp=sharing).
+  - Schedule:
+    - Planning on two-zone system in June and Three-zones / transit virtual path building in August.  Jeff on vacation in July.
+    - I'm working on Phase 6 SOW, strategic plan, and documentation/tidying up in June.
+    - I'm out the following week so cancel 19th meeting.  No other major vacations planned.
+  - Project progress:
+    - ~60% of project budget spent so ~$110k remaining
+    - Major work left to do - strategic development plan, two-zone systems, three zones / TVPB
+    - Once example distribution feature working, will ask for review of new notebooks, documentation, estimation mode related contributions
+    - Overspent estimation mode by $10k with some documentation remaining to do.  Performance tuning task is $35k and we discussed using some of it for estimation mode.  Maybe we wait until we get closer to finishing two and three zones to decide about that budget?
+    - Cancel July 3rd meeting as well.
 
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
   - Jeff cleaning up zone handling and labeling so we'll have three possible setups:
@@ -11,4 +21,7 @@
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Updated the estimation example notebooks [here](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks).
   - Finishing up example distribution system [here](https://github.com/RSGInc/activitysim/pull/22), which will use the new [activitysim_resources]( https://github.com/ActivitySim/activitysim_resources) repository instead of the mtc box account moving forward.
-
+  - @Add adding a new term to auto ownership and re-estimating to illustrate workflow
+  - @Add t-statistics to estimation notebook in addition to estimation report
+  - Will be using estimation functionality for semcog
+  - 
