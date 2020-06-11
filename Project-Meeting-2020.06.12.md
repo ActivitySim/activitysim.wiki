@@ -11,5 +11,5 @@
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Finished example distribution system [here](https://github.com/RSGInc/activitysim/pull/22), which uses the new [activitysim_resources](https://github.com/RSGInc/activitysim_resources) repository instead of the mtc box account
-  - On RSG account since consortium account doesn't have [Git LFS](https://git-lfs.github.com).  We should add it.
+  - On RSG account since consortium account doesn't have [Git LFS](https://git-lfs.github.com).  We should add it, which requires a paid account.
   - Need to updated the estimation example notebooks [here](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks) to use distribution system.
