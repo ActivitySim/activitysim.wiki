@@ -1,5 +1,5 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
-  - I'm working on Phase 6a scope based on phase 6 scoping discussion [here](https://docs.google.com/spreadsheets/d/1wB_8HGpmtXL9vvysYdEItYyVMvw73r9FuRH3P-_bfEo/edit?usp=sharing).
+  - I'm working on the Phase 6a scope based on phase 6 scoping discussion [here](https://docs.google.com/spreadsheets/d/1wB_8HGpmtXL9vvysYdEItYyVMvw73r9FuRH3P-_bfEo/edit?usp=sharing).
   - Schedule:
     - Planning on two-zone system in June and three-zone / TVPB in August.  Jeff on vacation in July.
     - I'm working on Phase 6 SOW, strategic plan, and documentation/tidying up in June.
