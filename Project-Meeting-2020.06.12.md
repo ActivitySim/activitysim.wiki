@@ -7,7 +7,7 @@
   - For nearby (microzone to microzone bike, walk distances/times) read a ragged array input and use the same skim expressions
   - If OD pair not found in the ragged array (e.g. the OD pair is far away, not nearby) then fall back to a skim of the same name
   - Again, no changes required to the expressions for one zone or two zone system :-)
-  - Also updating transit access/egress costs to use land use file input columns
+  - Also updating transit access/egress cost expressions to use land use file input columns
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Finished example distribution system [here](https://github.com/RSGInc/activitysim/pull/22), which uses the new [activitysim_resources](https://github.com/RSGInc/activitysim_resources) repository instead of the mtc box account moving forward.
