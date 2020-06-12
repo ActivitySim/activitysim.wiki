@@ -9,7 +9,7 @@
   - If OD pair not found in the ragged array (e.g. the OD pair is far away, not nearby) then fall back to a skim of the same name
   - Again, building it so few changes are required to the expressions for one zone or two zone system :-)
   - Also updating transit access/egress cost expressions to use land use file input columns
-  - @Add blending type functionality to avoid cliff effects like DaySim 
+  - @Add configurable blending type functionality to avoid cliff effects like DaySim 
   - Also added support for [multiple input skims files](https://github.com/ActivitySim/activitysim/issues/291)
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
