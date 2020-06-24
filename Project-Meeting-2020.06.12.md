@@ -1,6 +1,11 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Phase 6a draft scope and cost [here](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing) for discussion
   - @Partner review by 6/24, revision by 6/26
+  - Plan to wrap up Phase 5 end of August, I'll confirm ok with @Bill
+  - Phase 5 todos other than multiple zone systems
+     - I need to work on the strategic plan
+     - Now that the example distribution system is in place, I need to finish the tutorials, documentation updates and share with PMC for feedback
+  - @Alex share link to ODOT input checker
 
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
   - Jeff almost done converting existing one zone system skims object to support one zone system or two zone system
