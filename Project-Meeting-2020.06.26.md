@@ -1,7 +1,7 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Discuss comments and revisions to [Phase 6a draft scope and cost](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing) next time
   - Schedule extension for Phase 5 to end of summer ok, will follow-up with @Bill 
-  - Discuss plan for online Zephyr tutorial in July
+  - Discuss plan for online Zephyr tutorial
     - Can we get the website / wiki updates in place by then as well?
     - Maybe July too soon with everything going on and the need to finish up active work items and do an official release
     - Let's wait until Phase 5b done so September likely for tutorial; @Joe reply to Zephyr
