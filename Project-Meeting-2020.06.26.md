@@ -1,6 +1,6 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Discuss comments and revisions to Phase 6a draft scope and cost [here](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing)
-  - Confirm schedule extension for Phase 5 to end of August
+  - Confirm schedule extension for Phase 5 to end of summer
   - Discuss online Zephyr tutorial
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
