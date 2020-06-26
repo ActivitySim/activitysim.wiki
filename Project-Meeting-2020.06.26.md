@@ -1,0 +1,21 @@
+## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
+  - Discuss comments and revisions to Phase 6a draft scope and cost [here](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing)
+  - Confirm schedule extension for Phase 5 to end of August
+  - Discuss online Zephyr tutorial
+
+## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
+  - Making progress on the strategic development and contribution plan outline [here](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)
+  - Reviewed relevant information from peer projects like matsim, astropy, visioneval
+
+## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
+  - Added blending of nearby (maz-to-maz) with taz distances, see the [settings.yaml](https://github.com/RSGInc/activitysim/blob/multi_zone/activitysim/examples/example_multiple_zone/configs_2_zone/settings.yaml)
+  - Two zone system setup tested and working, see [network_los](https://github.com/RSGInc/activitysim/blob/multi_zone/activitysim/examples/example_multiple_zone/configs_2_zone/settings.yaml#L68) in the new example settings file
+
+## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
+  - Working on updating the estimation example notebooks and the tutorials to use the example distribution system
+
+## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
+  - Support for three zone system inputs working, see [configs_3_zone](https://github.com/RSGInc/activitysim/tree/multi_zone/activitysim/examples/example_multiple_zone/configs_3_zone) folder
+  - Basically done integrating the [prototype work](https://github.com/RSGInc/activitysim/tree/multi_zone/other_resources/example_multiple_zone) we did for SANDAG
+  - We're working on the design for downstream models to use the new data structures
+  - We're working on building / designing examples (such as expression files, settings, and example data) to make use of the new data structures
