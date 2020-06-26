@@ -5,6 +5,7 @@
     - Pick date and team members to help
     - Can we get the website / wiki updates in place by then as well?
     - Maybe July too soon with everything going on and the need to finish up active work items and do an official release
+    - Let's wait until Phase 5b done so September likely for tutorial
     - Complete first version of SEMCOG model up and running - yeah!  
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
