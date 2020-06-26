@@ -5,8 +5,8 @@
     - Let's get the website / wiki updates in place by then as well
     - Maybe July too soon with everything going on and the need to finish up active work items and do an official release
     - Let's wait until Phase 5b done so September likely for tutorial; @Joe reply to Zephyr
-    - Complete first version of SEMCOG model up and running - yeah!  @Jilan share visualizer of latest results
     - Decide later who can help out with the tutorial
+  - Complete first version of SEMCOG model up and running - yeah!  @Jilan share visualizer of latest results
   - Move meeting next week from Friday at 11 to Thursday 10
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
