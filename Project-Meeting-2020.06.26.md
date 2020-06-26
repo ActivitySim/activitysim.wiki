@@ -3,6 +3,9 @@
   - Confirm schedule extension for Phase 5 to end of summer
   - Discuss plan for online Zephyr tutorial in July
     - Pick date and team members to help
+    - Can we get the website / wiki updates in place by then as well?
+    - Maybe July too soon with everything going on and the need to finish up active work items and do an official release
+    - Complete first version of SEMCOG model up and running - yeah!  
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - Reviewed relevant information from peer projects like matsim, astropy, visioneval
