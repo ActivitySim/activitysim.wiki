@@ -1,5 +1,5 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
-  - Discuss comments and revisions to Phase 6a draft scope and cost [here](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing)
+  - Discuss comments and revisions to [Phase 6a draft scope and cost](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing) next time
   - Schedule extension for Phase 5 to end of summer ok, will follow-up with @Bill 
   - Discuss plan for online Zephyr tutorial in July
     - Can we get the website / wiki updates in place by then as well?
@@ -7,6 +7,7 @@
     - Let's wait until Phase 5b done so September likely for tutorial; @Joe reply to Zephyr
     - Complete first version of SEMCOG model up and running - yeah!  @Jilan share visualizer of latest results
     - Decide later who can help out with the tutorial
+  - Move meeting next week from Friday at 11 to Thursday 10
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - Reviewed relevant information from peer projects like matsim, astropy, visioneval
@@ -24,4 +25,6 @@
   - Support for three zone system inputs working, see [configs_3_zone](https://github.com/RSGInc/activitysim/tree/multi_zone/activitysim/examples/example_multiple_zone/configs_3_zone) folder
   - Basically done integrating the [prototype work](https://github.com/RSGInc/activitysim/tree/multi_zone/other_resources/example_multiple_zone) we did for SANDAG
   - We're working on the design for downstream models to use the new data structures
-  - We're working on building / designing examples (such as expression files, settings, and example data) to make use of the new data structures
+  - We're working on building / designing examples (such as expression files, settings, and test example data) to make use of the new data structures
+  - @We all think about a more complete test example soon to really exercise performance, memory usage, and other issues  
+
