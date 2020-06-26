@@ -4,8 +4,8 @@
   - Discuss plan for online Zephyr tutorial in July
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
-  - Making progress on the strategic development and contribution plan outline [here](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)
   - Reviewed relevant information from peer projects like matsim, astropy, visioneval
+  - Making progress on the strategic development and contribution plan outline [here](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)
 
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
   - Added blending of nearby (maz-to-maz) with taz distances, see the [settings.yaml](https://github.com/RSGInc/activitysim/blob/multi_zone/activitysim/examples/example_multiple_zone/configs_2_zone/settings.yaml)
