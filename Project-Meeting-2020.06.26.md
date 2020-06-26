@@ -10,6 +10,7 @@
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
   - Added blending of nearby (maz-to-maz) with taz distances, see the [settings.yaml](https://github.com/RSGInc/activitysim/blob/multi_zone/activitysim/examples/example_multiple_zone/configs_2_zone/settings.yaml)
   - Two zone system setup tested and working, see [network_los](https://github.com/RSGInc/activitysim/blob/multi_zone/activitysim/examples/example_multiple_zone/configs_2_zone/settings.yaml#L68) in the new example settings file
+  - Need to work on documentation 
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
   - Working on updating the estimation example notebooks and the tutorials to use the example distribution system
