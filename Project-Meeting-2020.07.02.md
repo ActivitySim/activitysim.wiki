@@ -14,7 +14,6 @@
   - Need to finish updating the examples and tutorials to use the example distribution system
 
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
+  - Team discuss a complete test example soon to really exercise performance, memory usage, and other issues
   - We're working on the design for downstream models to use the new data structures
-  - We're working on building / designing examples (such as expression files, settings, and test example data) to make use of the new data structures
-  - We all need to think about a more complete test example soon to really exercise performance, memory usage, and other issues  
 
