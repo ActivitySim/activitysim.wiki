@@ -1,5 +1,5 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
-  - Discuss comments and revisions to [Phase 6a draft scope and cost](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing) 
+  - Discuss comments and revisions to [Phase 6a draft scope](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing) 
   - Need to finalize PR [#323](https://github.com/ActivitySim/activitysim/pull/323) to fix min inbound departure times
   - MWCOG votes for [autocalculating chunksize](https://github.com/ActivitySim/activitysim/issues/317) improvements because its model would be run by several regional partners with different machine specs, needs, use cases, etc.
 
