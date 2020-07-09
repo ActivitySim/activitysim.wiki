@@ -50,7 +50,7 @@ Estimation recipes for writing estimation data bundles by submodel are below.
 | x           | workplace_location             | interaction_sample_simulate  |       x           |
 | x           | auto_ownership_simulate        | [simple_simulate](https://activitysim.github.io/activitysim/core.html#simulate)              |   x               |
 | x           | free_parking                   | simple_simulate              |                  |
-| x           | cdap_simulate                  | cdap_simulate                |                  |
+| x           | cdap_simulate                  | [cdap_simulate](https://activitysim.github.io/activitysim/models.html#activitysim.abm.models.cdap.cdap_simulate)                |                  |
 | x           | mandatory_tour_frequency       | simple_simulate              |                  |
 | x           | mandatory_tour_scheduling      | interaction_sample_simulate  |                  |
 | x           | joint_tour_frequency           | simple_simulate              |                  |
