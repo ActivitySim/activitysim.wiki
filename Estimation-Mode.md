@@ -37,3 +37,42 @@ Some additional considerations
   - Write pandas script to transform data, run estimation tool, transform coefficient file, etc.
   - We'll create a first version and then iterate as needed
   - For now we're focused on just the integration with the estimation tool; we'll work on the "using the observed choice and running downstream models" need in the second half of this task
+
+## Estimation Recipes by Submode
+Estimation recipes for writing estimation data bundles by submodel are below.
+
+| Estimatable | Submodel                       | Estimation   Recipe          |
+|-------------|--------------------------------|------------------------------|
+|             | initialize_landuse             |                              |
+|             | compute_accessibility          |                              |
+|             | initialize_households          |                              |
+| x           | school_location                | interaction_sample_simulate  |
+| x           | workplace_location             | interaction_sample_simulate  |
+| x           | auto_ownership_simulate        | simple_simulate              |
+| x           | free_parking                   | simple_simulate              |
+| x           | cdap_simulate                  | cdap_simulate                |
+| x           | mandatory_tour_frequency       | simple_simulate              |
+| x           | mandatory_tour_scheduling      | interaction_sample_simulate  |
+| x           | joint_tour_frequency           | simple_simulate              |
+| x           | joint_tour_composition         | simple_simulate              |
+| x           | joint_tour_participation       | simple_simulate              |
+| x           | joint_tour_destination         |  interaction_sample_simulate |
+| x           | joint_tour_scheduling          | interaction_sample_simulate  |
+| x           | non_mandatory_tour_frequency   | interaction_simulate         |
+| x           | non_mandatory_tour_destination | interaction_sample_simulate  |
+| x           | non_mandatory_tour_scheduling  | interaction_sample_simulate  |
+| x           | tour_mode_choice_simulate      | simple_simulate              |
+| x           | atwork_subtour_frequency       | simple_simulate              |
+| x           | atwork_subtour_destination     | interaction_sample_simulate  |
+| x           | atwork_subtour_scheduling      | interaction_sample_simulate  |
+| x           | atwork_subtour_mode_choice     | simple_simulate              |
+| x           | stop_frequency                 |                              |
+|             | trip_purpose                   |                              |
+| x           | trip_destination               |                              |
+|             | trip_purpose_and_destination   |                              |
+| x           | trip_scheduling                |                              |
+| x           | trip_mode_choice               |                              |
+|             | write_data_dictionary          |                              |
+|             | track_skim_usage               |                              |
+|             | write_trip_matrices            |                              |
+|             | write_tables                   |                              |
