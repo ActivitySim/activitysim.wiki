@@ -1,7 +1,7 @@
 See [Phase 5 Task 9](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-9-model-estimation-mode) for an overview of the task.
 
 ## Estimation tools to review
-Starting to build a [table](Estimation-Tools-Review) of characteristics, pros, cons and select the best estimation tool to prototype estimation mode integration.
+See [Estimation Tools Review](Estimation-Tools-Review) for a review of the characteristics, pros, cons and selection of the best estimation tool to prototype estimation mode integration.
 
 ## Integration
 A script will transform the activitysim estimation data export to estimation formats, run the estimation tool, and update the activitysim model coefficients.
