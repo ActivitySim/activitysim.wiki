@@ -1,6 +1,6 @@
 See [Phase 5 Task 9](https://github.com/ActivitySim/activitysim/wiki/Phase-5-Scope-of-Work#task-9-model-estimation-mode) for an overview of the task.
 
-## Estimation tools to review
+## Estimation tools
 See [Estimation Tools Review](Estimation-Tools-Review) for a review of the characteristics, pros, cons and selection of the best estimation tool to prototype estimation mode integration.
 
 ## Integration
@@ -39,16 +39,16 @@ Some additional considerations
   - For now we're focused on just the integration with the estimation tool; we'll work on the "using the observed choice and running downstream models" need in the second half of this task
 
 ## Estimation Recipes by Submode
-The following table lists estimation functionality by submodel.  Estimation recipes define what type of model is written in the estimation data bundle and the example notebook illustrates round-trip estimation integration.
+The following table lists estimation functionality by submodel.  An estimation recipe defines the type of model for writing the estimation data bundle and the example notebook illustrates round-trip estimation integration.
 
 | Estimatable | Submodel                       | Estimation   Recipe          | Example Notebook                  |
 |-------------|--------------------------------|------------------------------|------------------|
 |             | initialize_landuse             |                              |                  |
 |             | compute_accessibility          |                              |                  |
 |             | initialize_households          |                              |                  |
-| x           | school_location                | [interaction_sample_simulate](https://activitysim.github.io/activitysim/core.html#sampling-with-interaction)  |       x           |
-| x           | workplace_location             | interaction_sample_simulate  |       x           |
-| x           | auto_ownership_simulate        | [simple_simulate](https://activitysim.github.io/activitysim/core.html#simulate)              |   x               |
+| x           | school_location                | [interaction_sample_simulate](https://activitysim.github.io/activitysim/core.html#sampling-with-interaction)  |       [notebooks](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks)           |
+| x           | workplace_location             | interaction_sample_simulate  |       [notebooks](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks)           |
+| x           | auto_ownership_simulate        | [simple_simulate](https://activitysim.github.io/activitysim/core.html#simulate)              |   [notebooks](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks)               |
 | x           | free_parking                   | simple_simulate              |                  |
 | x           | cdap_simulate                  | [cdap_simulate](https://activitysim.github.io/activitysim/models.html#activitysim.abm.models.cdap.cdap_simulate)                |                  |
 | x           | mandatory_tour_frequency       | simple_simulate              |                  |
@@ -61,7 +61,7 @@ The following table lists estimation functionality by submodel.  Estimation reci
 | x           | non_mandatory_tour_frequency   | [interaction_simulate](https://activitysim.github.io/activitysim/core.html#simulate-with-interaction)         |                  |
 | x           | non_mandatory_tour_destination | interaction_sample_simulate  |                  |
 | x           | non_mandatory_tour_scheduling  | interaction_sample_simulate  |                  |
-| x           | tour_mode_choice_simulate      | simple_simulate              |      x            |
+| x           | tour_mode_choice_simulate      | simple_simulate              |      [notebooks](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks)            |
 | x           | atwork_subtour_frequency       | simple_simulate              |                  |
 | x           | atwork_subtour_destination     | interaction_sample_simulate  |                  |
 | x           | atwork_subtour_scheduling      | interaction_sample_simulate  |                  |
