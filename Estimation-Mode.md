@@ -46,9 +46,9 @@ Estimation recipes for writing estimation data bundles by submodel are below.
 |             | initialize_landuse             |                              |
 |             | compute_accessibility          |                              |
 |             | initialize_households          |                              |
-| x           | school_location                | interaction_sample_simulate  |
+| x           | school_location                | [interaction_sample_simulate](https://activitysim.github.io/activitysim/core.html#sampling-with-interaction)  |
 | x           | workplace_location             | interaction_sample_simulate  |
-| x           | auto_ownership_simulate        | simple_simulate              |
+| x           | auto_ownership_simulate        | [simple_simulate](https://activitysim.github.io/activitysim/core.html#simulate)              |
 | x           | free_parking                   | simple_simulate              |
 | x           | cdap_simulate                  | cdap_simulate                |
 | x           | mandatory_tour_frequency       | simple_simulate              |
@@ -56,9 +56,9 @@ Estimation recipes for writing estimation data bundles by submodel are below.
 | x           | joint_tour_frequency           | simple_simulate              |
 | x           | joint_tour_composition         | simple_simulate              |
 | x           | joint_tour_participation       | simple_simulate              |
-| x           | joint_tour_destination         |  interaction_sample_simulate |
+| x           | joint_tour_destination         | interaction_sample_simulate  |
 | x           | joint_tour_scheduling          | interaction_sample_simulate  |
-| x           | non_mandatory_tour_frequency   | interaction_simulate         |
+| x           | non_mandatory_tour_frequency   | [interaction_simulate](https://activitysim.github.io/activitysim/core.html#simulate-with-interaction)         |
 | x           | non_mandatory_tour_destination | interaction_sample_simulate  |
 | x           | non_mandatory_tour_scheduling  | interaction_sample_simulate  |
 | x           | tour_mode_choice_simulate      | simple_simulate              |
