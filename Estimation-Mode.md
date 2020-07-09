@@ -39,8 +39,8 @@ Some additional considerations
   - For now we're focused on just the integration with the estimation tool; we'll work on the "using the observed choice and running downstream models" need in the second half of this task
 
 ## Estimation Recipes by Submode
-The following table lists estimation functionality by submodel.  An estimation recipe defines the type of model for writing the estimation data bundle (EDB) and the example notebook illustrates round-trip estimation integration.  An entry in the estimation recipe or example notebook column means the functionality has been implemented.  
-
+The following table lists estimation functionality by submodel.  An estimation recipe defines the type of model for writing the estimation data bundle (EDB) and the example notebook illustrates round-trip estimation integration.  An entry in the estimation recipe or example notebook column means the functionality has been implemented to date.  
+ 
 | Estimatable | Submodel                       | Estimation   Recipe (including reading survey files, overriding choices, and writing EDBs)          |  Estimation with Larch Example Notebook                  |
 |-------------|--------------------------------|------------------------------|------------------|
 |             | initialize_landuse             |                              |                  |
