@@ -7,7 +7,7 @@ See [Estimation Tools Review](Estimation-Tools-Review) for a review of the chara
 A script will transform the activitysim estimation data export to estimation formats, run the estimation tool, and update the activitysim model coefficients.
 
 The basic workflow:
-  - Run a 10k household sample up through a model such as tour_mode_choice to create a synthetic version of a household travel survey in activitysim format up to that point.  In reality the user uses their actual household survey and not a synthetic one.
+  - Run a 2k household sample up through a model such as tour_mode_choice to create a synthetic version of a household travel survey in activitysim format up to that point.  In reality the user uses their actual household survey and not a synthetic one.
   - The output files then becomes the input to running activitysim in estimation mode.
   - We then run just tour_mode_choice again, but this time with estimation mode set to true to write out all the required data for re-estimating the model.  We're calling this the estimation data bundle (EDB), which is somewhat like the trace data, but for every household:
     - chooser table
@@ -26,13 +26,13 @@ Some additional considerations
   - We need to better separate coefficients from data so the coefficients can be re-estimated in the estimation tool and then easily passed back to asim for model simulation.  I think this means every logit model needs an explicit coefficients.csv input file now.
   - We will also read in the observed_choice (alternative) in order to use it instead of the chosen alternative for subsequent model step re-estimation.  This includes for post-processor annotators as well.
   - When we do destination choice, if destination sampling is done, then the observed alternative may not be in the estimation data bundle.  To get started, we'll just run it without sampling for now so we get all the alternatives, and think about how best to do this.
-  - Estimation mode runs singled processed and doesn't use shadow pricing
-  - Inspired by [DaySim estimation mode](https://github.com/RSGInc/DaySim/wiki/Estimation-Mode) design, which means new terms / alternative model structures (say changing the nesting structure) are done first in asim and then required data is written out to the estimation tool
+  - Estimation mode runs singled processed and doesn't use shadow pricing.
+  - Inspired by [DaySim estimation mode](https://github.com/RSGInc/DaySim/wiki/Estimation-Mode) design, which means new terms / alternative model structures (say changing the nesting structure) are done first in asim and then required data is written out to the estimation tool.
 
 ## Getting started
   - We will prototype tour mode choice
   - We will use CSV formats
-  - Create the 10k HH asim format HH survey through tour_mode_choice
+  - Create the 2k HH asim format HH survey through tour_mode_choice
   - Clean-up coefficients separation [#303](https://github.com/ActivitySim/activitysim/issues/303) and write out the estimation data bundle [#304](https://github.com/ActivitySim/activitysim/issues/304)
   - Write pandas script to transform data, run estimation tool, transform coefficient file, etc.
   - We'll create a first version and then iterate as needed
