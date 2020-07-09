@@ -46,9 +46,9 @@ The following table lists estimation functionality by submodel.  An estimation r
 |             | initialize_landuse             |                              |                  |
 |             | compute_accessibility          |                              |                  |
 |             | initialize_households          |                              |                  |
-| x           | school_location                | [interaction_sample_simulate](https://activitysim.github.io/activitysim/core.html#sampling-with-interaction)  |       [notebooks](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks/estimating_school_location.ipynb)           |
-| x           | workplace_location             | interaction_sample_simulate  |       [notebooks](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks/estimating_workplace_location.ipynb)           |
-| x           | auto_ownership_simulate        | [simple_simulate](https://activitysim.github.io/activitysim/core.html#simulate)              |   [notebooks](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks/estimating_auto_ownership.ipynb)               |
+| x           | school_location                | [interaction_sample_simulate](https://activitysim.github.io/activitysim/core.html#sampling-with-interaction)  |       [notebook](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks/estimating_school_location.ipynb)           |
+| x           | workplace_location             | interaction_sample_simulate  |       [notebook](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks/estimating_workplace_location.ipynb)           |
+| x           | auto_ownership_simulate        | [simple_simulate](https://activitysim.github.io/activitysim/core.html#simulate)              |   [notebook](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks/estimating_auto_ownership.ipynb)               |
 | x           | free_parking                   | simple_simulate              |                  |
 | x           | cdap_simulate                  | [cdap_simulate](https://activitysim.github.io/activitysim/models.html#activitysim.abm.models.cdap.cdap_simulate)                |                  |
 | x           | mandatory_tour_frequency       | simple_simulate              |                  |
@@ -61,7 +61,7 @@ The following table lists estimation functionality by submodel.  An estimation r
 | x           | non_mandatory_tour_frequency   | [interaction_simulate](https://activitysim.github.io/activitysim/core.html#simulate-with-interaction)         |                  |
 | x           | non_mandatory_tour_destination | interaction_sample_simulate  |                  |
 | x           | non_mandatory_tour_scheduling  | interaction_sample_simulate  |                  |
-| x           | tour_mode_choice_simulate      | simple_simulate              |      [notebooks](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks/estimating_tour_mode_choice.ipynb)            |
+| x           | tour_mode_choice_simulate      | simple_simulate              |      [notebook](https://github.com/RSGInc/activitysim/tree/develop/activitysim/examples/example_estimation/notebooks/estimating_tour_mode_choice.ipynb)            |
 | x           | atwork_subtour_frequency       | simple_simulate              |                  |
 | x           | atwork_subtour_destination     | interaction_sample_simulate  |                  |
 | x           | atwork_subtour_scheduling      | interaction_sample_simulate  |                  |
