@@ -39,7 +39,7 @@ Some additional considerations
   - For now we're focused on just the integration with the estimation tool; we'll work on the "using the observed choice and running downstream models" need in the second half of this task
 
 ## Estimation Recipes by Submode
-Estimation recipes for writing estimation data bundles by submodel are below.
+The following table lists estimation functionality by submodel.  Estimation recipes define what type of model is written in the estimation data bundle and the example notebook illustrates round-trip estimation integration.
 
 | Estimatable | Submodel                       | Estimation   Recipe          | Example Notebook                  |
 |-------------|--------------------------------|------------------------------|------------------|
