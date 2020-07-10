@@ -1,5 +1,6 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Discuss comments and revisions to [Phase 6a draft scope](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing) 
+  - AMPO management discussion
   - Discuss getting the website and wiki revisions we discussed earlier this year in place before the Zephyr webinar
   - Working on finalizing PR [#323](https://github.com/ActivitySim/activitysim/pull/323) to fix small min inbound departure times issue
 
@@ -17,4 +18,6 @@
   - Making progress on the three zone system revisions
   - I'll share some example inputs Jeff and I drafted for design and programming
   - Trying to do it in such a way that the initial version will be ready to being reworked into a pre-compute/cacheable version
+  - Discuss example test data for exercising the functionality 
+
 
