@@ -15,4 +15,5 @@
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Making progress on the three zone system revisions
   - I'll share some example inputs Jeff and I drafted for design and programming
+  - Trying to do it in such a way that the initial version will be ready to being reworked into a pre-compute/cacheable version
 
