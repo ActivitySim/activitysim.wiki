@@ -4,7 +4,7 @@
   - Working on finalizing PR [#323](https://github.com/ActivitySim/activitysim/pull/323) to fix small min inbound departure times issue
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
-  - Reviewed relevant information from peer projects like matsim, astropy, visioneval
+  - Reviewed relevant information from peer projects like [matsim](https://matsim.org/), [astropy](https://www.astropy.org/), [visioneval](https://visioneval.org/)
   - Making some progress on the strategic development and contribution plan outline [here](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)
 
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
