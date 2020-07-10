@@ -10,7 +10,7 @@
   - Need to work on documentation 
 
 ## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
-  - Finished updating the examples and tutorials to use the example distribution system
+  - Finished updating the [examples and tutorials to use the example distribution system](https://github.com/RSGInc/activitysim/pull/22)
 
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Making progress on the three zone system revisions, I can share some example inputs Jeff and I drafted for design
