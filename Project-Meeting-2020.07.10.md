@@ -6,7 +6,7 @@
     - PMC agrees with moving forward with the scope pending any final comments early next week
     - @Alex please review my revisions
     - Plan to send to @Bill at AMPO end of next week for contracting
-  - Discussed coordination with AMPO around the MOU and contracting and Bill is working on it with his contracting folks
+  - Discussed coordination with AMPO around contracting and Bill is working on it with his contracting folks
   - Discussed getting the website and wiki revisions we discussed earlier this year in place before the Zephyr webinar
     - AMPO adding an ActivitySim website soon that will link to our GitHub site as well
     - @Partners to review before it goes live
