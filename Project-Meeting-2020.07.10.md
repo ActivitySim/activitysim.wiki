@@ -1,7 +1,9 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Discuss comments and revisions to [Phase 6a draft scope](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing) 
-  - AMPO management discussion
+  - Discuss AMPO coordination of MOU and contracting; @Bill starting discussion with his contracting folks
   - Discuss getting the website and wiki revisions we discussed earlier this year in place before the Zephyr webinar
+    - AMPO adding an ActivitySim website soon that will link to our GitHub site as well
+    - @Partners to review before it goes live
   - Working on finalizing PR [#323](https://github.com/ActivitySim/activitysim/pull/323) to fix small min inbound departure times issue
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
