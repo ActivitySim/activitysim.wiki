@@ -5,6 +5,7 @@
   - Zephyr tutorial now planned for Monday, September 14th from 10:00 - 11:30 Pacific
   - Closed PR [#323](https://github.com/ActivitySim/activitysim/pull/323) to fix small min inbound departure times issue since the PR was to master and we're working on develop + it included some fixes already in the develop branch
   - Opened PR [#325](https://github.com/ActivitySim/activitysim/pull/325) from RSG develop to ActivitySim develop for recent work.  Still working on website docs, but plan to finish soon and then pull for your review
+  - SEMCOG team has built a calibration notebook that we'd like to share with the agency partners
   - Move the meeting time so Jeff can attend 
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
