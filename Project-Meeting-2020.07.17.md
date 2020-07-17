@@ -18,6 +18,6 @@
   - Ran all tutorials again to make sure everything works with the latest code and made a few updates for the upcoming PR to ActivitySim develop
 
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
-  - *get_tvpb_logsum* now computes logsums on demand for *interaction_sample_simulate*, which means it returns logsums for expressions like *tvpb_logsum_odt['DTW'] + tvpb_logsum_dot['WTD']* in work/school location choice
+  - *get_tvpb_logsum* now computes logsums on demand for *interaction_sample_simulate*, which means it returns drive transit logsums for expressions like *tvpb_logsum_odt['DTW'] + tvpb_logsum_dot['WTD']* in work/school location choice
   - Do we have any technical questions from last time?  
   - Discuss the need for a more complete example test data setup for exercising the functionality
