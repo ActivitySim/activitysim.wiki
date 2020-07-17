@@ -1,0 +1,21 @@
+## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
+  - Discuss [Phase 6a scope](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing).
+    - Alex is comfortable with the updates
+    - Joe and I discussed adding Jeff Newman, the larch author, to the team to help with the estimation work and I discussed with Jeff and he's now added.  I shifted hours from Binny the task cost increased a bit.
+    - Zephyr tutorial now planned for Monday, September 14th from 10:00 - 11:30 Pacific
+  - Closed PR [#323](https://github.com/ActivitySim/activitysim/pull/323) to fix small min inbound departure times issue since the PR was to master and we're working on develop + it included some fixes already in the develop branch
+  - Opened PR [#325](https://github.com/ActivitySim/activitysim/pull/325) from RSG develop to ActivitySim develop for recent work.  Still working on website docs, but plan to finish soon and then pull for your review
+
+## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
+  - Reviewed relevant information from peer projects like [matsim](https://matsim.org/), [astropy](https://www.astropy.org/), [visioneval](https://visioneval.org/)
+  - Making some progress on the strategic development and contribution plan outline [here](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)
+
+## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
+  - Need to work on documentation 
+
+## Task 9 Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/27))
+  - Finished updating the [examples and tutorials to use the example distribution system](https://github.com/RSGInc/activitysim/pull/22)
+
+## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
+  - Making good progress on the three zone system revisions - do we have any technical questions from last time?  
+  - Discuss the need for a more complete example test data setup for exercising the functionality
