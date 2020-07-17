@@ -1,5 +1,5 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
-  - Discuss [Phase 6a scope](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing).
+  - Discuss [Phase 6a scope](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing)
     - Alex is comfortable with the updates
     - Joe and I discussed adding Jeff Newman, the larch author, to the team to help with the estimation work and I discussed with Jeff and he's now added.  I shifted hours from Binny the task cost increased a bit.
     - Zephyr tutorial now planned for Monday, September 14th from 10:00 - 11:30 Pacific
