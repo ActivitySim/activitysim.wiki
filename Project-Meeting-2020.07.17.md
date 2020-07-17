@@ -1,7 +1,7 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Finalize [Phase 6a scope](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing)
     - Alex is comfortable with the updates
-    - Joe and I discussed adding Jeff Newman, the larch author, to the team to help with the estimation work and I discussed with Jeff and he's now added.  I shifted hours from Binny the task cost increased a few thousand dollars.
+    - Joe and I discussed adding Jeff Newman, the larch author, to the team to help with the estimation work and I discussed with Jeff and he's onboard.  I shifted hours from Binny the task cost increased a few thousand dollars.
     - Zephyr tutorial now planned for Monday, September 14th from 10:00 - 11:30 Pacific
   - Closed PR [#323](https://github.com/ActivitySim/activitysim/pull/323) to fix small min inbound departure times issue since the PR was to master and we're working on develop + it included some fixes already in the develop branch
   - Opened PR [#325](https://github.com/ActivitySim/activitysim/pull/325) from RSG develop to ActivitySim develop for recent work.  Still working on website docs, but plan to finish soon and then pull for your review
