@@ -1,184 +1,155 @@
 ### Table of Contents
-Phase 5 will be performed during FY1920, ending in June 2020, and includes the following tasks.
+Phase 6 of ActivitySim development will be performed during FY2021, ending June 2021, and includes two sub-phases, phase 6a and phase 6b.  Phase 6a is focused on finishing version 1.0 of ActivitySim and is scheduled for July 2020 to December 2020.  Phase 6b adds additional usability improvements and a design plan for version 2.0 and is scheduled for January 2021 to June 2021.  This scope of work is for Phase 6a.
 
   - [Task 1: Project Management](#task-1-project-management)  
-  - [Task 2: Strategic Development and Contribution Plan](#task-2-strategic-development-and-contribution-plan)  
-  - [Task 3: Support for Two Zone Systems](#task-3-support-for-two-zone-systems)  
-  - [Task 4: Input and Output Improvements](#task-4-input-and-output-improvements)  
-  - [Task 5: Support for Modeling TNCs and For-Hire Vehicles](#task-5-support-for-modeling-tncs-and-for-hire-vehicles)  
-  - [Task 6: Model Developer Tutorial](#task-6-model-developer-tutorial)  
-  - [Task 7: Performance Tuning](#task-7-performance-tuning)  
-  - [Task 8: PopulationSim Integration](#task-8-populationsim-integration)  
-  - [Task 9: Model Estimation Mode](#task-9-model-estimation-mode)  
-  - [Task 10: Support for Three Zone Systems and Transit Virtual Path Building](#task-10-support-for-three-zone-systems-and-transit-virtual-path-building)  
+  - [Task 2: Complete Estimation Mode](#task-2-complete-estimation-mode)  
+  - [Task 3: Telecommute Model in Cooperation with SEMCOG](#task-3-telecommute-model-in-cooperation-with-SEMCOG)  
+  - [Task 4: Transit Pass Ownership Model in Cooperation with SEMCOG](#task-4-transit-pass-ownership-model-in-cooperation-with-SEMCOG)  
+  - [Task 5: Performance Enhancements](#task-5-performance-enhancements)  
+  - [Task 6: Prototype multiple models test system](#task-6-prototype-multiple-models-test-system)  
+  - [Task 7: Input checking and error handling and pipeline improvements](#task-7-input-checking-and-error-handling-and-pipeline-improvements)  
+  - [Task 8: Maintenance and support](#task-8-maintenance-and-support)  
 
 ### Task 1: Project Management
-The purpose of this first task is to manage the overall project, including invoicing and conference calls with the project team, and coordination with the AMPO agency partners.  All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.
+Consultant will manage the overall project, including invoicing and conference calls with the project team, and coordination with the ActivitySim Project Management Committee (PMC). All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.
 
-**Deliverable(s):** *(Due 36 weeks from NTP)*
+**Deliverable(s):** *(Due 24 weeks from NTP)*
 - Management of Bi-Weekly Meetings
 - Pre- and Post-Meeting Notes
 - Invoicing and Progress Reports
-- Client Coordination
+- Client and Team Coordination
 
 [top](#table-of-contents)
 
-### Task 2: Strategic Development and Contribution Plan
-The purpose of this task is to create a strategic development and contribution plan.  The plan will provide further guidance on governance, coordination and management as the ActivitySim contributing and user group continues to grow and expand.  The plan will address issues such as:
-  - How to share / maintain expression files across regions, with an eye toward potential software enhancements under later phases of work
-  - How to manage and prioritize the expansion of the Future Features wiki page
-  - How members coordinate creating, responding, and directing existing or new issues in the repo
-  - What guidance (rule book) can be created so that new members can be easily informed on existing protocols, group etiquette, and past decisions
-  - Improved guidance on coordinating and reviewing contributions by others, specifically contributions made by teams that are not formally ActivitySim members. The [Contribution Review](https://github.com/ActivitySim/activitysim/wiki/Contribution-Review) wiki guidelines will be incorporated into the strategy. 
+### Task 2: Complete Estimation Mode
+Consultant will complete implementation of estimation mode for all submodels to enable data exchange with estimation tools.  Consultant will also implement a larch estimation example Jupyter notebook for each remaining submodel. The current version of ActivitySim implements estimation mode (i.e. writes estimation data bundles) up to the trip level models.  In addition, example estimation integrations with larch have been implemented for work location, school location, auto ownership, and tour mode choice.  A table summarizing the existing estimation capabilities by submodel is here.  
+Support for model estimation in each submodel is done through four estimation recipes: simple_simulate, interaction_sample_simulate, interaction_simulate, and cdap_simulate.  These existing recipes will be utilized (and updated if needed) to implement estimation mode for the remaining unimplemented submodels: stop_frequency, trip_destination, trip_scheduling, and trip_mode_choice.  The trip_purpose model is a probability lookup table and is therefore not estimated.  
 
-The consultant will solicit from the Project Management Committee and finalize a list of key issues that the strategic development and contribution plan will address.  The consultant will share a draft strategic development and contribution plan, and subsequently convene two online two hour workshops with agency partners to discuss and refine the plan.  The consultant will then finalize the strategic development and contribution plan and update the project governance documents as necessary.
+The combination of writing an estimation data bundle for a submodel + a larch estimation notebook means users can easily re-estimate submodels.  This combination of functionality means:
+* There is no duplication of model specifications.  ActivitySim owns the specification and larch pivots off of it.
+* The estimation data bundle includes all the data and model structure information and the larch_asim module used by the example notebooks processes the estimation data bundle to setup and estimate the models.
+* Users are able to add zones, alternatives, new chooser data, new taz data, new modes, new coefficients, revise utilities, and revise nesting structures in ActivitySim and larch responds accordingly.  
+
+Eventually it may be desirable for ActivitySim to automatically write larch estimators (or ALOGIT estimators or other estimators), but for now the integration will be loosely coupled rather than tightly coupled in order to provide flexibility.  Upon completion of this task, ActivitySim will be able to write estimation data bundles for every estimatable submodel and will include an example estimation tool integration for each submodel.  The work steps in this task are:
+* Create example survey files for trips
+* Revise expression files for trip submodels to support estimation mode
+* Add trip submodels to infer module
+* Implement writing of estimation bundles for trip submodels
+* Implement larch estimation examples for all remaining submodels
+* Add tests and documentation
+* Additional tidying up of estimation integration as budget allows
 
 **Deliverable(s):** *(Due 12 weeks from NTP)*
-  - Draft Strategic Development and Contribution Plan and Review Meeting
-  - Final Strategic Development and Contribution Plan and Review Meeting
-  - Updated governance document(s)
+  - Updated source code
+  - Updated examples
+  - Updated documentation
+  - Updated tests
 
 [top](#table-of-contents)
 
-### Task 3: Support for Two Zone Systems
-The purpose of this task is to implement two-zone system network level-of-service handling into the ActivitySim framework. In two-zone system models, for example the PSRC and SFCTA models, trips are modeled from microzone/parcel-to-microzone/parcel and the network level-of-service zone system varies by mode:
-  - Auto - zone-to-zone skims
-  - Walk or bike - microzone-to-microzone for nearby zone pairs using path costs from a lookup table developed from an allstreets network
-  - Transit - zone-to-zone skims except for access/egress time, which comes from the microzone/parcel file, which includes access distance or time by transit submode for each microzone. The access distance or time can be any user defined microzone/parcel data column (for example by transit unlabeled mode instead of line-haul mode if unlabeled modes are used). 
+### Task 3: Telecommute Model in Cooperation with SEMCOG
+Consultant will add a person level telecommute model to ActivitySim.  The task will work in cooperation with SEMCOG to design and develop the worker telecommute model as drafted below.  SEMCOG plans to add this model in the summer/fall of 2020.  Consultant and PMC will twice discuss design and coordination with the SEMCOG project team.  Consultant will coordinate the initial and final meeting and prepare draft and final design memos before and after each meeting for review.  The design will include a discussion of topics such as:
+  - The policy or investment decisions the model is intended to inform
+  - Upstream choices and downstream choices the model conditions or informs, for example how it relates the CDAP model 
+  - Survey data items / questions used to estimate this model for SEMCOG and their availability in other regions
+  - Ease of policy / what-if analysis, for example doubling the telecommute rate
 
-The model system will be able to operate at the microzone or zone level, and it will be possible to index into zone-skims using the zone IDs or other zone attributes (such as microzone ID if using microzones as well).
+Consultant will implement an ActivitySim example version (on the Bay Area test data) of the SEMCOG example/design, reasonably calibrate/validate, and update tests and documentation.  PMC will provide validation data.
 
-Consultant will draft a memo on software design to support two zone systems.  This includes specifying how a user configures and make use of two zone system data in the form of the settings (such as num_zone_systems = 1 or 2) and expressions files + revisions to the skims management system to support two zone systems.  The design will be based on the existing MTC, SANDAG, ODOT CT-RAMP design + the ActivitySim prototype already implemented for SANDAG.  Consultant will share the design with the project team and finalize the design based on comments.  
+Telecommute is a mobility choice model, and as such would run at the person level, between work/school location choice and daily activity pattern models, after other mobility models such as auto ownership and employer parking provision. It predicts the level of telecommuting for each worker.  Alternatives in the model describe the frequency of telecommuting in days per week (0 days, 1 day, 2 days, 3 days, 4 days), for workers with a regular out-of-home workplace. Note that workers who do not have a usual out-of-home workplace are not ‘telecommuters’. Explanatory variables include household and person variables, including variables such as employment category, auto ownership, variables associated with accessibility of workplace to home location and characteristics of the workplace such as parking availability and employer-provided parking choice. The model can be used for scenario planning to test potential increases in telecommuting, either by adjusting global constants or worker-specific constants such as constants for certain occupation categories represented in the synthetic population or workers who work in key employment areas.
 
-Consultant will copy the existing TM1 example and create a new example with input data revisions for testing.  Consultant will switch the existing zones to microzones, split a few microzone to create a many-to-one microzones to zone relationship for testing, and revise microzone input data such as land use and transit access and egress distances.  This new example is expected to produce similar results for verification. 
-
-Consultant will integrate the prototyped two zone system code developed for SANDAG in the activitysim code base and update all the submodels to use the new code.  Consultant will update all the submodel expression files to make use of the revised two zone system input data.  Consultant will update the multiprocessing shared data structures so two zone systems work for multiprocessing.  Consultant will add logging, tracing, and inline code documentation. 
-Consultant will run the full scale example and summarize results to ensure the results are correct.  Consultant will share results with the project team.  Consultant will add new two zone specific test methods to test the new code.  Consultant will update the user documentation and release an updated version of the package on pypi.
-
-**Deliverable(s):** *(Due 36 from NTP)*
-  - Final Design Documented in the Wiki
-  - Updated Code with Support for One and Two Zone System Models
-  - Additional Full Scale Two Zone Example Test Setup
-  - Updated Documentation, Verification of Results, and Tests
-
-[top](#table-of-contents)
-
-### Task 4: Input and Output Improvements
-The purpose of this task is to make it easier and less error prone to implement ActivitySim and to consume ActivitySim outputs.The consultant will work with the ActivitySim Project Management Committee (PMC) to identify the list of features to be added.  The final set of features implemented will not exceed task budget. The planned set of input and output improvements will:
-
-  - Allow users to specify separate input CSV tables or an HDF5 file in the initialize step
-  - Provide automatic generation of simpler and more typical activity-based model output files such as the final household, person, tour, and trip files.
-  - Include table indexes as columns in the output CSV tables to make it easier to join the tables later
-  - Whenever a logit model is solved, add the ability to get the logsum in addition to the choice
-  - Add fields to the output tables including:
-    - A sequential trip id in time and space by person in order to sort trips in chronological order for reporting and dynamic traffic assignment (DTA)
-    - Key travel data such as time, distance, and cost, which will be added to the tour and trip output tables via annotation expressions
-
-**Deliverable(s):** *(Due 18 from NTP)*
-  - Final Task Plan in the Wiki
-  - Updated Software
-  - Full Scale Example Test Setup
-  - Updated Documentation and Tests
+**Deliverable(s):** *(Due 8 weeks from NTP)*
+  - Coordination of two design meetings with SEMCOG
+  - Draft and final design memo for first meeting in cooperation with SEMCOG
+  - Draft and final design memo for second meeting in cooperation with SEMCOG
+  - Updated source code
+  - Updated examples
+  - Updated documentation
+  - Updated tests
 
 [top](#table-of-contents)
 
-### Task 5: Support for Modeling TNCs and For-Hire Vehicles
-The purpose of this task is to provide ActivitySim with sensitivity to the availability of Transportation Networking Companies (TNCs) and other for-hire vehicle alternatives. The consultant will review and summarize the existing state-of-the-practice and propose methods for enhancing ActivitySim.  These enhancements may involve inclusion of TNCs and other for-hire vehicles in the tour and trip mode choice models and inclusion of TNC availability in upper-level models such as auto ownership.  The consultant will propose to the PMC a recommended approach for completing this task, and develop all data required for implementation, such as in-vehicle time and cost coefficients, and TNC wait times.  The consultant will implement and test the changes, and will validate the revised code base to available Bay Area data provided by the PMC.  Finally, the consultant will document all changes and results on the project GitHub site and wiki.
+### Task 4: Transit Pass Ownership Model in Cooperation with SEMCOG
+Consultant will add a person level transit pass ownership model to ActivitySim.  The task will work in cooperation with SEMCOG to design and develop the transit pass ownership model as drafted below.  SEMCOG plans to add this model in the summer/fall of 2020.  Consultant and PMC will twice discuss design and coordination with the SEMCOG project team.   Consultant will coordinate the initial and final meeting and prepare draft and final design memos before and after each meeting for review.    The design will include a discussion of topics such as:
+  - The policy or investment decisions the model is intended to inform
+  - Upstream choices and downstream choices the model conditions or informs
+  - Survey data items / questions used to estimate this model for SEMCOG and their availability in other regions
+  - Ease of policy / what-if analysis, for example ability to easily test commonly understood types of passes (such as day, monthly, senior, etc.), doubling the pass ownership rate, assigning all students of a specific school/TAZ a pass
+  - Transferability between regions with significantly different transit systems
 
-**Deliverable(s):** *(Due 18 from NTP)*
-  - Final Task Plan in the Wiki
-  - Revised code base that includes sensitivity to TNCs and for hire vehicles
-  - Full Scale Example Test Setup
-  - Verification of Results
-  - Updated Documentation and Tests
+Consultant will implement an ActivitySim example version (on the Bay Area test data) of the SEMCOG example/design, reasonably calibrate/validate, and update tests and documentation.  PMC will provide validation data.
+
+Transit pass ownership is a mobility choice model and would run at the person level, after work/school location choice and auto ownership. Two primary approaches to formulate this model are discussed below, with the later more transferable and therefore suggested at this time.  The final approach will be decided upon in the design. For example, the specific type of transit pass could be modeled. However, this formulation would not be very transferable across regions and not all surveys collect this information. Furthermore, this formulation would not address cases where a worker’s transit fare is partially reimbursed by their employer. Alternatively, the amount of transit fare reimbursement available to the person could be modeled. In this case, the alternatives in the model would be full or partial, and if partial, the percent of reimbursement would be modeled. This formulation is similar to parking reimbursement models. Explanatory variables would include household and person characteristics, including accessibility information between home and the workplace for workers. Students of schools and major universities may have transit passes included in their tuition or via student ID, which can be represented in the model as well. We also suggest a variable describing the cost of transit, since increases in transit fare would likely result in increased numbers of persons who pay the full fare to switch to transit pass holding, but potentially decrease the overall numbers of transit pass holders and potentially decrease the number of employers who reimburse for transit. This would need to be explored in the data.
+
+**Deliverable(s):** *(Due 8 weeks from NTP)*
+  - Coordination of two design meetings with SEMCOG
+  - Draft and final design memo for first meeting in cooperation with SEMCOG
+  - Draft and final design memo for second meeting in cooperation with SEMCOG
+  - Updated source code
+  - Updated examples
+  - Updated documentation
+  - Updated tests
 
 [top](#table-of-contents)
 
-### Task 6: Model Developer Tutorial
-The purpose of this task is to add a tutorial on setting up, running, and analyzing the results of ActivitySim modeling scenarios. Users of ActivitySim are expected to be familiar with the basic concepts of activity-based modeling and so items will not be included in the tutorial. The tutorial will include example data for the user to use. The draft tutorial outline is below and will be finalized with the PMC before being implemented.
-  - What are the inputs, including data column descriptions for each table, to ActivitySim?
-  - What are the outputs, including data column descriptions for each table, from ActivitySim?
-  - Setting up and running a base model
-  - Setting up and running an alternative scenario
-  - Comparing results
-  - Next steps and further reading
+### Task 5: Performance Enhancements
+Consultant will make enhancements to ActivitySim to improve model runtimes and lower memory usage for single and multiprocessing setups.  Consultant will run profiling to identify low effort performance improvement issues and then resolve as task budget allows.  Likely issues include:
+  - Improve parallelization by taking advantage of updates to Python 3’s multiprocessing library since the core of ActivitySim parallelization is based on the Python 2 multiprocessing API.
+  - Reduce expression solving time and memory needs by better handling string data as pandas categorical data.
+  - Improve performance of multiple zone system related performance issues once the functionality starts to get some use and improvements are identified.
+  - Auto-calculate and/or improve chunksize calculations for more optimized multiprocessing setups.
+
+**Deliverable(s):** *(Due 16 weeks from NTP)*
+  - Updated source code
+  - Updated examples
+  - Updated documentation
+  - Updated tests
+
+[top](#table-of-contents)
+
+### Task 6: Prototype multiple models test system
+The purpose of this task is to prototype a solution to provide additional assurances that future updates to ActivitySim will more easily work for existing users.  This will be operationalized by expanding the test coverage for ActivitySim software beyond the existing MTC TM1 example.  Consultant will design and implement improvements to the ActivitySim test system to include additional agency models.  Consultant will propose a design that includes:
+  - Review of the current test system, which includes the types of tests that are run, why these tests are defined as such, the conditions under which to evaluate different test outputs, and the acceptance criteria for passing these tests
+  - The workflow and benefits for registering and testing additional agency models
+
+As examples of agency models, Consultant will add working versions of the SEMCOG and ARC models as additional examples.  SEMCOG and ARC will be responsible for providing versions of their models that work with the current software.  Consultant will add the agency models to the activitysim_resources repository.  When a contribution to ActivitySim is made, the test system will run the existing examples and the agency models.  For now, Consultant will create two tests for checking the results of the agency models.  The first will check that the model runs and produces the standard output tables.  The second test will summarize results for reasonableness and will be a data summary such as trips by mode and district.  Consultant will update the documentation to describe the updated test system.
+
+**Deliverable(s):** *(Due 16 weeks from NTP)*
+  - Draft improved test system design memo
+  - Final improved test system design memo
+  - SEMCOG and ARC example setups
+  - Updated documentation
+  - Updated tests
+
+[top](#table-of-contents)
+
+### Task 7: Input checking and error handling and pipeline improvements
+The purpose of this task is to make it easier to stand up and use an ActivitySim model by improving input checking, error handling, and data pipelining.  Consultant will draft a list of potential related improvements and discuss with PMC before finalization and execution.  The list of improvements to be considered will be informed by the Oregon DOT input checker, checks used in other agency models, and errors often encountered by model users, either when ingesting data or during model execution.  Example improvements to be considered in the design discussion include:
+  - Add checking of zone and synthetic population input data, such as each household belongs to a zone and each person belongs to a household.
+  - Add checking of expression formatting and settings formatting, such as expressions can be successfully parsed by Python.
+  - Add more error handling and smarter messages, logging, etc., such as when submodel yaml files cannot be found.
+  - Add functionality for when no alternative is found to try and figure out why, such as which terms in the utility turn off all alternatives.
+  - Make usability improvements to the pipelining, such as reduce/remove duplicate table fields and make use of categorical types to improve runtime and usability.
+  - Improve the user documentation related to using the data pipeline.
 
 **Deliverable(s):** *(Due 24 weeks from NTP)*
-  - Final Tutorial Outline in the Wiki
-  - Tutorial Added to the User Guide
-  - Tutorial Example Test Setup
-  - Updated Documentation and Tests
+  - Draft usability enhancements memo
+  - Final usability enhancements memo
+  - Updated source code
+  - Updated examples
+  - Updated documentation
+  - Updated tests
 
 [top](#table-of-contents)
 
-### Task 7: Performance Tuning
-Quick and memory efficient activity-based model runtimes are critical for model relevance in the transportation planning process. The purpose of this task is to tune runtime performance by investigating and implementing strategies to reduce runtimes and reduce memory usage across a range of hardware and deployment environments. The task includes four steps:
-  - Profiling of the single and multi-threaded implementation to identify potential issues and areas of improvement
-  - Investigating machine tuning optimizations research such as the setting used with the Intel MKL, which is used by the Anaconda pandas and numpy distribution
-  - Implementing improvements to the existing code, such as possibly replacing costly string operations with faster categorical data operations
-  - Documenting code updates
-
-The expected improvements in runtime are unknown at this time and will be better understood after completing the profiling exercise and experimenting with some ideas for improvements.
-
-**Deliverable(s):** *(Due 36 from NTP)*
-  - Final Task Plan in the Wiki
-  - Improved Source Code
-  - Full Scale Example Test Setup
-  - Updated Documentation and Tests
-
-[top](#table-of-contents)
-
-### Task 8: PopulationSim Integration
-The purpose of this task is to formally integrate [PopulationSim](https://github.com/RSGInc/populationsim) into the consortium in order to maintain the tool moving forward. Formal integration means transferring the repository to ActivitySim's GitHub account, updating the PopulationSim user guide, updating activitysim.org, and updating any other resources such as the project wiki. PopulationSim will remain a separate repository that depends on the activitysim package. The existing ActivitySim repository, which currently contains submodules for core and abm, will remain intact. The final plan for migration of PopulationSim will be decided in cooperation with the PMC.
-
-**Deliverable(s):** *(Due 18 from NTP)*
-  - Final Migration Plan in the Wiki
-  - Updated Code, Test Setup, Documentation, and Website Resources
-
-[top](#table-of-contents)
-
-### Task 9: Model Estimation Mode
-The purpose of this task is provide ActivitySim with the ability to write out all files required to estimate multinomial and nested logit models using model estimation tool(s) identified by the PMC.  ActivitySim will write an estimation data bundle consisting of the following components:
-  - Chooser table with all chooser data for each sub-model, such as household, person, and taz data.
-  - Alternatives table with available alternatives for each chooser for each sub-model.  An example includes time windows for tour departure and duration choice.
-  - Utilities table with all available attribute data for each alternative in order to construct and modify utilities during estimation.
-
-Users will have the ability to code model specifications and utility expressions within the ActivitySim framework so as to facilitate ease of use and eliminate inconsistencies and errors between the code used to estimate the models and the code used to apply the models.  
-
-The consultant will revise each submodel to support  a MODEL_ESTIMATION_MODE = True/False parameter that does the following:
-  - Reads an observed travel survey database in the activitysim pipeline datastore format
-  - Writes the estimation data bundle described above for every household in the observed data.  This is similar to the existing trace functionality except that the trace data is better formatted.
-  - Does not make choices, but instead leaves the choices intact in the observed database so the next submodel can create estimation data based on observed choices.
-
-The consultant will also revise existing expression files to ensure separation between coefficients and data so coefficients are isolated in order to be easily updated during estimation.  This includes revising all example expression files for all submodels and ensuring the same model results via the test system.  
-
-The consultant will inventory available open-source model estimation tools, such as Larch, Biogeme, pylogit, and choicemodels (specifically for fast estimation runtimes for destination choice estimation since this is a known issue with some alternative packages), evaluate their capabilities and limitations, including estimation runtimes, and document the findings.  The consultant will work with the PMC to identify preferred model estimation tools for two core activitysim models, nested work tour mode choice and work destination choice.  The consultant will create example nested work tour mode choice and work destination choice estimation scripts that take the estimation data bundle as input, prepare estimation configuration / control file(s) for the preferred model estimation tool from ActivitySim model specifications, estimate the models, and convert the estimation tool outputs such as coefficients into the form required by ActivitySim.  
-
-The consultant will use the recently completed MTC/SFCTA travel diary survey or the Bay Area component of the 2017 National Household Travel Survey (NHTS) as the observed travel survey database for verification.   The PMC will provide to the consultant the observed travel diary surveys to match the existing activitysim format, include all key input tables and fields for households, persons, tours, and trips.  If the PMC does not provide this data, a sample of existing activitysim output will be used for development.
+### Task 8: Maintenance and support
+Consultant will provide maintenance and support services to ensure ActivitySim and PopulationSim are in good working order.  Tasks include dealing with updates in dependent packages, maintaining the test system, examples, and documentation, assisting with pull requests, making improvements based on agency user feedback, supporting agency users with questions, and implementing agreed upon GitHub issues.
 
 **Deliverable(s):** *(Due 24 weeks from NTP)*
-  - Revised ActivitySim code base that includes Model Estimation Mode
-  - Updates to the Documentation and Tests
-  - Create and Document Example Nested Tour Mode Choice and Work Destination Choice Estimation Scripts with the Selected   - Estimation Package that provide user with a seamless pipeline from coding model specification in ActivitySim through   - integrating estimation outputs back into ActivitySim
-  - Verification of Results
-
-[top](#table-of-contents)
-
-### Task 10: Support for Three Zone Systems and Transit Virtual Path Building
-The purpose of this task is to add support for three zone systems and transit virtual path building (TVPB).  Three-zone system models, for example the SANDAG, ODOT, and MTC TM2 models, read stop-to-stop skims, a set of nearby stops for each microzone, and microzone to stop network impedances, in order to build microzone-to-microzone transit impedance through the best pair of access and egress stops by market segment.  The model system will be able to operate at the microzone or zone level, and it will be possible to index into zone-skims using the zone IDs or other zone attributes (such as transit stop ID if using transit stop skims as well).  Output transit tours and trips will include boarding and alighting stop in addition to origin and destination zone. 
-
-Consultant will draft a memo on software design to support three zone systems and TVPB.  This includes specifying how a user configures and make use of three zone system data and TVPB in the form of the settings (such as num_zone_systems = 1 or 2 or 3) and expressions files, revisions to the skims management system to support three zone systems, transit virtual path building, and runtime expectations.  The design will be based on the existing MTC, SANDAG, ODOT CT-RAMP design + the ActivitySim prototype already implemented for SANDAG.  Previous implementations of TVPB cache calculated path leg utilities (access utility, stop-to-stop utility, egress utility) by market segment + select N best paths for mode choice to save runtime.  The prototype developed earlier did not including caching or N best path selection.  The activitysim multiprocessing setup uses a read-only shared data structure so caching is non-trivial.  The planned implementation of TVPB will instead pre-compute path leg utilities by market segment so the shared data structure for mutiprocessing remains read-only + use pre-computed N best paths by market segment for mode choice.  Consultant will share the design with the project team and finalize the design based on comments. 
- 
-SANDAG will provide inputs for a three-zone system model setup in activitysim format that will be used for development and testing.  The inputs include network level-of-service data, synthetic population, and land use data.  Consultant will develop a new example that works with the provided data and makes use of three-zones and TVPB. 
-Starting from a code base that includes support for two zone systems, Consultant will integrate the prototyped three zone system and TVPB code developed for SANDAG in the activitysim code base and create a SANDAG example to use the new code.  The TVPB will pre-compute path leg utilities by market segment and make them accessible to submodels.  Consultant will setup submodel expression files to make use of the revised three zone system input data + new TVPB.  Consultant will update the multiprocessing shared data structures so three zone systems and TVPB works for multiprocessing.  Consultant will add logging, tracing, and inline code documentation. 
-
-Consultant will run the new example and summarize results to ensure the results are correct and runtimes are reasonable.  Consultant will share results with the project team.  Consultant will add new three zone system and TVPB specific test methods to test the new code.  Consultant will update the user documentation and release an updated version of the package on pypi.
-
-**Deliverable(s):** *(Due 36 weeks from NTP)*
-  - Final Design Documented in the Wiki
-  - Updated Code with Support for One, Two, or Three Zone System Models
-  - Updated Code including Transit Virtual Path Builder
-  - Additional New Three Zone + TVPB Example Test Setup
-  - Updated Documentation, Verification of Results, and Tests
+  - Email and online support to agency user and pull requests
+  - Updated source code
+  - Updated examples
+  - Updated documentation
+  - Updated tests
 
 [top](#table-of-contents)
