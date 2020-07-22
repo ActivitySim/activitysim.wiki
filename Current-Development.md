@@ -1,4 +1,4 @@
-ActivitySim work is done in Phases.  Phases are twelve months in length and start in the summer.  This page provides an overview of work occurring between Fall of 2019 and through most of 2020 (end date to be determined).  The current development effort is the fifth phase of work towards ActivitySim.
+ActivitySim work is done in Phases.  Phases are twelve months in length and start in the summer.  This page provides an overview of work occurring from Fall 2019 through June 2020.  The current development effort is the fifth phase of work towards ActivitySim.
 
 ## Phase V
 Phase V started in Fall 2019 and is focused on:
