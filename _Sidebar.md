@@ -1,6 +1,7 @@
 # [[ActivitySim|home]]
 
 ### Phase 6a
+- [[Scope of Work | Phase 6a Scope of Work]]
 - Coming soon
 
 ### Phase 5
