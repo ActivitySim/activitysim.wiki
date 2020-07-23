@@ -1,27 +1,3 @@
-# ActivitySim
- 
-The mission of the ActivitySim project is to create and maintain advanced, open-source, activity-based travel behavior modeling software based on best software development practices for distribution at no charge to the public.  Additional information about the software, as well as how to get started, is on our [website](http://activitysim.org).  You may also be interested in our [[Presentations]].  
-
-If you are interested in contributing to ActivitySim, please review the [Contribution Review Criteria](Contribution-Review).  [Affiliated Packages](Affiliated-Packages) are another avenue for contribution.
-
-## Project Progress and Road Map
-ActivitySim work is done in Phases.  Phases are twelve months in length and start in the summer.  The project phases are below.  In addition, the [[Future Features]] page keeps track of potential future features.
-
-### Phase V
-Phase V starting in Fall 2019 is focused on:
-   * project management
-   * strategic development and contribution plan
-   * support for two zone systems
-   * input and output improvements
-   * support for modeling TNCs and for-hire vehicles
-   * model developer tutorial
-   * performance tuning
-   * [PopulationSim](https://github.com/RSGInc/populationsim) integration
-   * model estimation mode
-   * support for three zone systems and [transit virtual path building](Multiple-Zone-Systems-Design)
-
-See the [[Phase 5 Scope of Work]] for more information.  
-
 ### Phase IV
 Phase IV in the second half of 2018 and early 2019 focused on:
  * multi-processing (parallelization)
