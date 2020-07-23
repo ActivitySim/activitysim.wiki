@@ -2,6 +2,6 @@ This page maintains the discussion around future development for the ActivitySim
 
 ## Phase Scoping
   - [Phase 6]
-    - [Scoping exercise](https://docs.google.com/spreadsheets/d/1wB_8HGpmtXL9vvysYdEItYyVMvw73r9FuRH3P-_bfEo/edit#gid=1486752204) scoping
+    - [Scoping exercise](https://docs.google.com/spreadsheets/d/1wB_8HGpmtXL9vvysYdEItYyVMvw73r9FuRH3P-_bfEo/edit#gid=1486752204)
     - [[Final Scope of Work | Phase 6a Scope of Work]]
 
