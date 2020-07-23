@@ -17,7 +17,7 @@ Phase 5 started in Fall 2019 and is focused on:
 See the [[Phase 5 Scope of Work]] for more information.  
 
 ### Meeting Notes
-The phase 5 meeting notes are on the [[Meeting Notes|Meeting-Notes]] page and Phase 5 officially started with the [11/15 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2019.11.15).
+The phase 5 meeting notes are on the [[Meeting Notes|Meeting-Notes]] page and Phase 5 officially started with the [12/06 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2019.12.06).
 
 ### Phase 5 Wiki Pages
 During phase 5, the following special topics were added to the wiki:
