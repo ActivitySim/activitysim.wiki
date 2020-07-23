@@ -1,5 +1,5 @@
+This page maintains various project administration resources:
 
-### Governance	
 - [[Governance]]	
 - [[Contribution Review]]	
 - [[Agreements]]	
