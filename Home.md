@@ -10,5 +10,4 @@ This wiki covers the following:
   - [[Current Development]] - the current on-going phase of development work
   - [[Future Development]] - work actively being scope or identified as a planned enhancement but not yet programmed into the work schedule
   - [[Past Development]] - work that has already been completed.
-  - [[Governance]] - Not all of the development towards ActivitySim falls under the official consortium project.  Multiple efforts contribute to ActivitySim and have been, or are getting worked into, the formal ActivitySim package / tool suite.
-  - [[Contribution Review]] - The rules and process on reviewing and deciding on contributions
+  - [[Administration]] - weeee
