@@ -27,7 +27,7 @@
 - [[Stop Models Design | Stop-Models-Design]]
 - [[Progress Report Phase 3]]
 
-### Phase Multiple Zone Systems Protoype
+### Phase Multiple Zone Systems Prototype
 - [[Scope of Work | Multiple Zone Systems Scope of Work]]
 - [[Meeting Notes]]
 - [[Design | Multiple Zone Systems Design]]
