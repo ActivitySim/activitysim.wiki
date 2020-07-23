@@ -1,7 +1,7 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Revised wiki based on Alex's comments
   - [Phase 6a scope](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing) being processed by AMPO
-  - Opened PR [#325](https://github.com/ActivitySim/activitysim/pull/325) from RSG develop to ActivitySim develop for recent work.  Still working on website docs, but plan to finish soon and then pull for your review
+  - Updating docs for [#325](https://github.com/ActivitySim/activitysim/pull/325)
   - SEMCOG team (Joel and others) invited for a later meeting
   - Discuss [doodle poll](https://doodle.com/poll/dkza2e9ddafd2vpu?utm_campaign=poll_added_participant_admin&utm_medium=email&utm_source=poll_transactional&utm_content=gotopoll-cta#table) for changing meeting time
 
