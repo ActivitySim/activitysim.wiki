@@ -19,8 +19,10 @@ See the [[Phase 5 Scope of Work]] for more information.
 ### Meeting Notes
 The phase 5 meeting notes are on the [[Meeting Notes|Meeting-Notes]] page and Phase 5 officially started with the [11/15 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2019.11.15).
 
-### Phase 5 Major Events
-During phase 5, the following special topics were d an ActivitySim meeting was held at the 2020 TRB Meeting.  Here is the [[2020 TRB Meeting Agenda]] and notes.
-
-The 2020 ITM meeting will also occur under Phase V.  Work towards that meeting is underway, part of which is the [[2020 ITM Tutorial]].
+### Phase 5 Wiki Pages
+During phase 5, the following special topics were added to the wiki:
+  - The annual ActivitySim meeting was held at the 2020 TRB Meeting.  Here are the [[2020 TRB Meeting Agenda]] and notes.
+  - The 2020 ITM meeting will also occur under Phase 5.  Work towards that meeting is underway, part of which is the [[2020 ITM Tutorial]].
+  - The design for the [addition of TNCs](Adding-TNCs-to-ActivitySim) was drafted and discussed at the TRB meeting.
+  - The design for the [addition of estimation mode](Estimation-Mode) was drafted and discussed with the project team.
 
