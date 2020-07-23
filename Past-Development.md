@@ -35,7 +35,7 @@
 - [[Meeting Notes]]
 - [[Progress Report Phase 2]]
 
-### Phase 1 was completed in the summer of 2015. 
+### Phase 1 was completed in the summer of 2015
 - [[Software Architecture]]
 - [[Roadmap]]
 - [[Progress Meeting|Project Meeting 2014.12.05]]
