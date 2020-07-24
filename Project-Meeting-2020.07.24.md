@@ -1,5 +1,5 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
-  - Revised wiki based on Alex's comments
+  - Revised wiki based on Alex's comments; I suggest we clean-up the governance page a bit as well
   - [Phase 6a scope](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing) being processed by AMPO
   - Updating docs for [#325](https://github.com/ActivitySim/activitysim/pull/325)
   - SEMCOG team (Joel and others) invited for a later meeting
