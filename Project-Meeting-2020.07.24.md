@@ -30,5 +30,5 @@
      - Then revise the tour mode choice expression file (first only for transit and then maybe other modes depending on LOE)
      - Then restart at tour mode choice
      - The compare utilities, results and performance (with an understanding that utilities and results will be different but hopefully similar enough)
-   - This seems better than using SANDAG since the population and network LOS between TM1 TAZs and TM2 TAZs and MAZs should be similar
-   - We're going to noodle on this idea some more and discuss / draft a plan next week
+     - This seems better than using SANDAG since the population and network LOS between TM1 TAZs and TM2 TAZs and MAZs should be similar
+     - We're going to noodle on this idea some more and discuss / draft a plan next week
