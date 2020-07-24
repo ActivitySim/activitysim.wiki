@@ -41,9 +41,10 @@
   - [[Progress Report Phase 2]]
 
 ### Phase 1 was completed in the summer of 2015
-- [[Software Architecture]]
 - [[Roadmap]]
 - [[Progress Meeting|Project Meeting 2014.12.05]]
-- [[Progress Report]]
-- [[Phase 1 Evaluation]]
-- [[Phase 1 Docs]]
+- Wiki Pages
+  - [[Software Architecture]]
+  - [[Progress Report]]
+  - [[Phase 1 Evaluation]]
+  - [[Phase 1 Docs]]
