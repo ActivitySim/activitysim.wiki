@@ -27,4 +27,5 @@
      - Then assign tours from TM1 TAZs to TM2 TAZs and MAZs
      - Then read the TM2 network LOS data (skims and other files)
      - Then revise the tour mode choice expression file (first only for transit and then maybe other modes depending on LOE)
-     - Then restart at tour mode choice 
+     - Then restart at tour mode choice
+     - The compare utilities, results and performance (with an understanding that utilities and results will be different but hopefully similar enough)
