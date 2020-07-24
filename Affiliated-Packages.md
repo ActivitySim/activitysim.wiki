@@ -2,7 +2,7 @@ An affiliated package is an activity-based modeling related Python package that 
 
 | Package Name  | Description           | Status         | Maintainer                       | PyPI | 
 | ------------- | --------------------- | -------------- | -------------------------------- | ---- |
-| [netbuffer](https://github.com/psrc/netbuffer)       | Network Buffering Measures | In-Development | [Stefan Coe](https://github.com/stefancoe)|      |
+| [netbuffer](https://github.com/RSGInc/netbuffer)       | Network Buffering Measures | In-Development | [Ben Stabler](https://github.com/bstabler) |  https://pypi.org/project/bca4abm/    |
 | [bca4abm](http://www.github.com/RSGInc/bca4abm)       | Benefit Cost Analysis | In-Development | [Ben Stabler](https://github.com/bstabler)|      |
 
 ## Becoming an Affiliated Package
