@@ -10,7 +10,7 @@
   - Meeting being moved to Thursdays at 9 am
   - Concern that the Phase 5b scope is behind schedule
      - Let's keep the pressure on for end of August
-     - It may slip a bit, but we can work into September and will make sure to incorporate feedback during that time as well
+     - It may slip a bit, but we can work into September and will make sure to incorporate feedback from the team
      - Next week let's inventory the Phase 5b work for completion
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
