@@ -10,4 +10,3 @@ This wiki covers the following:
   - [[Current Development]] - the current on-going phase of development work
   - [[Future Development]] - work actively being scope or identified as a planned enhancement but not yet executed
   - [[Past Development]] - work that has already been completed
-  - [[Administration]] - administration of the project, such as governance, affiliated work, contribution review, and agency contracting
