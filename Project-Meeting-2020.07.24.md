@@ -21,7 +21,10 @@
   - Need to work on documentation 
 
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
-  - No work this week
+  - No work this week, but still a lot to get done
   - We discussed how to develop a more useful example for testing
-     - The current idea is to run activitysim up to tour mode choice
-     - Then 
+     - The current idea is to run example_mtc (tm1) activitysim up to tour mode choice
+     - Then assign tours from TM1 TAZs to TM2 TAZs and MAZs
+     - Then read the TM2 network LOS data (skims and other files)
+     - Then revise the tour mode choice expression file (first only for transit and then maybe other modes depending on LOE)
+     - Then restart at tour mode choice 
