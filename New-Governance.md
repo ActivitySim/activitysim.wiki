@@ -5,8 +5,6 @@
   - [Project Management Committee](#project-management-committee-pmc)
   - [Decision Making](#decision-making)
   - [Communication Channels](#communication-channels)
-  - [Code Management](#code-management)
-  - [Contribution & Acknowledgement](#contribution--acknowledgement)
 
 ## Mission of ActivitySim
 
