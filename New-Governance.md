@@ -27,7 +27,7 @@ A user is someone that uses ActivitySim. They contribute by providing feedback t
 A developer is any user who contributes to a project in the form of code or documentation. They take extra steps to participate in a project, are active in the online development discussion, provide patches, documentation, suggestions, and criticism.
 
 ### Committer
-A committer is a developer that was given write access to the code repository and has a signed Contributor License Agreement (CLA) on file on the project GitHub site.  The purpose of this agreement is to clearly define the terms under which intellectual property has been contributed to ActivitySim and thereby allow us to defend the project should there be a legal dispute regarding the software at some future time. Not needing to depend on other people for the patches, Committers are actually making short-term decisions for the project. The Project Management Committee (PMC) can (even tacitly) agree and approve it into permanency, or they can reject it. 
+A committer is a developer that was given write access to the code repository. 
 
 ### Funder
 A funder is an organization who contributes at least $35,000 in the past 12 months to the ActivitySim Development Fund managed by the AMPO Research Foundation.  The Fund is used to pay for software development, including project administration and documentation as needed, and can be performed by Developers and/or Committers.  
@@ -156,74 +156,3 @@ Private discussions are discouraged.
 
 [top](#table-of-contents)  
 
-## Code Management
-
-This section of the governance document provides the overarching philosophy of coding in the ActivitySim project. This document is not intended to be a technical guide for coding standard or technique. The ActivitySim [development documentation](https://activitysim.github.io/activitysim/development.html) covers the specific details of the contributing to the ActivitySim project.
-
-### Software Philosophy
-
-ActivitySim is implemented in Python, and makes heavy use of the vectorized backend C/C++ libraries in pandas and numpy. The core design principle of the system is vectorization of for loops, and this principle is woven into the system wherever reasonable. As a result, the Python portions of the software can be thought of as more of an orchestrator, data processor, etc. that integrates a series of C/C++ vectorized data table and matrix operations. 
-
-### One Build - Many Deployments
-
-The code base is designed to be regional or geography agnostic until implemented through configuration files. The mechanics of individual model components will be the same in each deployment which may result in certain workflow dependencies. This is by design, so that each region that adopts ActivitySim will benefit from improvements made in other regions with minimal effort.
-
-### Style
-
-The ActivitySim project adheres to strict style guidelines. This adherence ensures a tidy code base that is readable and usable by the largest audience possible. These guidelines and their strict enforcement also reduces potential coding errors due to convoluted or uncommon coding styles. The ActivitySim style guidelines are covered in the ActivitySim development documentation.
-
-### Contributions
-
-ActivitySim uses the GitHub Flow methodology for working together in the code repository. All contributions to the GitHub regardless of contributor shall follow the GitHub Flow methodology. Code contributions will not be accepted by the PMC until they have been reviewed entirely by someone other than the contributor, have sufficient and robust test coverage, and pass all tests. These rules ensures a well-tested and (hopefully) error-free code base. The goal of code reviews is not to chastise the contributor or inflate the ego of the reviewer. 
-
-The responsibility for fixing errors or bugs identified in the code review is the responsibility of the contributing author. It is not the responsibility of the code reviewer.
-
-Code review is a great opportunity for new developers to learn the code base while contributing immediately to the overall project. Code review is also a great way to win the hearts and minds of the PMC and other developers on the project.
-
-A complete description of the ActivitySim Code Review and Contribution are covered in the ActivitySim Development Documentation.
-
-### Licensing
-
-Licensing conditions from contributors that go beyond the terms of the ActivitySim license may not be introduced.If such issues do arise,they must be addressed it before the next release.  The ActivitySim license is here.
-
-### Testing
-
-The PMC will conduct continuous testing of the ActivitySim software to ensure contributions do not break existing functionality, new code is well formatted and functioning, and ensure consistency with prior versions of the software.
-
-Before any deployment or code merge, the ActivitySim code must pass all tests. Any failing tests are the responsibility of the contributor to address before the pull request is deployed and merged.
-
-The PMC will also establish unit test coverage goals and enforce a minimum threshold of test coverage of each new pull request.
-
-A complete description of the ActivitySim Code Testing framework are covered in the ActivitySim Development Documentation.
-
-### Documentation
-
-All contributions must include complete documentation. If any of the documentation components are missing or deemed insufficient, the PMC will not accept the pull request. Each documentation component is intended to ensure that contributions are well understood by the community of developers, reviewers, and users.
-
-A complete description of the ActivitySim documentation guidelines are covered in the ActivitySim Development Documentation.
-
-[top](#table-of-contents)  
-
-## Contribution & Acknowledgement
-
-Each contributor should be recognised and feel a productive part of the community, and it is a goal to encourage diversity, respect, and equality. Key to this is the recognition of contributions from individuals in a manner that also recognises the community effort that made it all possible.  Contributions of actual code are supported by design discussion, oversight, testing, documentation, bug fixes and much more. No code contribution is an independent unit of work (or should not be). It is therefore impossible to credit individual contributors.
-
-However, the following methods may be used to provide recognition: 
-
-* All developers encourage other developers to participate, treat each other with respect, and openly collaborate. This enables the contributors to feel a part of the project and shows that their discussion and ideas are valuable. These discussions enhance the presence of their name in the project resource archives.
-
-* Encourage contributors to add patches via the issue tracker. This enables clear tracking of the issue and by default specifically shows who was the contributor.
-
-* When committers apply the patch, they refer to the issue number and the contributor's name. This enables linkage between the issue tracker and the repository history. It adds the contributor's name to the archives.
-
-* Committers apply patches as soon as possible. This keeps the contributor enthused and shows them that their work is valuable.
-
-* Committers add an entry for each significant contribution to the top-level changes document. This enables linkage to the relevant issue and shows the contributor's name. It also shows the initials of the committer who did the work to add the patch.
-
-* When committers are adding their own work, they similarly add entries to the "changes" documents. Their names are added to the entry.
-
-* The existing PMC will notice new contributors who are committed. It eventually invites them to become new committers/PMC members. See the notes about this topic.
-
-* Committers/PMC members are listed.
-
-There is no specific documentation which lists each contributor and their work.
