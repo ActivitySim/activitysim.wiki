@@ -1,4 +1,4 @@
-##Actionable and Measurable Progress for 2014/12/19
+##  Actionable and Measurable Progress for 2014/12/19
 
 **Improved Infrastructure for Agile Processes**
 * ActivitySim Issues
