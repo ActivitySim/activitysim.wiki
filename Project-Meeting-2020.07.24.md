@@ -5,7 +5,7 @@
   - [Phase 6a scope](https://docs.google.com/document/d/1c7HSfzKQSSyY20tYgYA-9G3xmOunYntzcmC1AzD5eyo/edit?usp=sharing) being processed by AMPO
   - Updating docs for [#325](https://github.com/ActivitySim/activitysim/pull/325)
     - Planning to finish next week for team review
-    - Will focus on documentation for two and three zone systems after that, while Jeff works on three zones / TVPB
+    - Will focus on documentation for multi zone systems after that, while Jeff works on code
   - SEMCOG team (Joel and others) invited for a later meeting
   - Meeting being moved to Thursdays at 9 am
   - Concern that the Phase 5b scope is behind schedule
