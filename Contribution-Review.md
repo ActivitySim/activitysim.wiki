@@ -1,1 +1,1 @@
-The Contribution Review Guidelines have been moved to https://activitysim.github.io/activitysim/development.html#development-guidelines
+The Contribution Review Guidelines have been moved to the [user guide](https://activitysim.github.io/activitysim/development.html#development-guidelines)
