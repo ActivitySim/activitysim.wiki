@@ -1,5 +1,4 @@
 This page maintains various project administration resources:
 
-- [[Governance]] plan	
-- [[Contribution review]] criteria
+- [[Governance]] plan
 - Agency contractual [[agreements]]
