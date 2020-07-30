@@ -3,6 +3,7 @@
   - Pulled [#325](https://github.com/ActivitySim/activitysim/pull/325) to activitysim/develop
     - Includes several updates for phase 5 work 
     - Please review when you get a chance
+    - Let's discuss our release plan - should we wait to finish estimation mode and should we wait for three zones support before releasing two zones support?
   - Quick Phase 5 tasks update
      - Task 1: Project Management - largely complete 
      - Task 2: Strategic Development and Contribution Plan - draft complete
