@@ -4,15 +4,15 @@
     - Includes several updates for phase 5 work 
     - Please review when you get a chance
   - Quick Phase 5 task status update
-     - Task 1: Project Management - on track 
-     - Task 2: Strategic Development and Contribution Plan - on track 
-     - Task 3: Support for Two Zone Systems - on track 
-     - Task 4: Input and Output Improvements - on track 
-     - Task 5: Support for Modeling TNCs and For-Hire Vehicles - on track 
-     - Task 6: Model Developer Tutorial - on track 
+     - Task 1: Project Management - largely complete 
+     - Task 2: Strategic Development and Contribution Plan - draft complete
+     - Task 3: Support for Two Zone Systems - largely complete, just documentation remaining
+     - Task 4: Input and Output Improvements - largely complete 
+     - Task 5: Support for Modeling TNCs and For-Hire Vehicles - largely complete 
+     - Task 6: Model Developer Tutorial - largely complete 
      - Task 7: Performance Tuning - funds reallocated for esimation mode / multiple zones tasks as needed
-     - Task 8: PopulationSim Integration - on track 
-     - Task 9: Model Estimation Mode - on track 
+     - Task 8: PopulationSim Integration - largely complete 
+     - Task 9: Model Estimation Mode - largely complete 
      - Task 10: Support for Three Zone Systems and Transit Virtual Path Building - still a lot of work to do
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
