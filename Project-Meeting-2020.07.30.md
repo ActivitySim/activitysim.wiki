@@ -6,7 +6,7 @@
   - Quick Phase 5 task status update
      - Task 1: Project Management - largely complete 
      - Task 2: Strategic Development and Contribution Plan - draft complete
-     - Task 3: Support for Two Zone Systems - largely complete, just documentation remaining
+     - Task 3: Support for Two Zone Systems - largely complete, need to document
      - Task 4: Input and Output Improvements - largely complete 
      - Task 5: Support for Modeling TNCs and For-Hire Vehicles - largely complete 
      - Task 6: Model Developer Tutorial - largely complete 
