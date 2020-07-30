@@ -28,7 +28,7 @@
 
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Jeff back from vacation and getting started again
-    - Basic support for calculating transit virtual path logsums is working
+    - Basic support for calculating transit virtual path logsums is working; TVPB is all on-demand
     - Plan to work of retaining the tvpb path choice (boarding tap + path skim set + alighting tap) information, including adding to the relevant pipeline tables such as tour, trip, etc.
     - And then performance / caching for most of August
   - Continued discussion on how to develop a more useful example for testing
