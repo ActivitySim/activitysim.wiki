@@ -1,7 +1,7 @@
 ActivitySim work is done in Phases.  Phases are twelve months in length and start in the summer.  This page provides an overview of work occurring from Fall 2019 through June 2020.  The current development effort is the 5th phase of work towards ActivitySim.
 
 ## Phase 5
-Phase 5 started in Fall 2019 and is focused on:
+Phase 5 started in Fall 2019 and the [[Phase 5 Scope of Work]] consists of the following tasks:
    * [project management](Phase-5-Scope-of-Work#task-1-project-management)
    * [strategic development and contribution plan](Phase-5-Scope-of-Work#task-2-strategic-development-and-contribution-plan)
    * [support for two zone systems](Phase-5-Scope-of-Work#task-3-support-for-two-zone-systems)
@@ -12,9 +12,6 @@ Phase 5 started in Fall 2019 and is focused on:
    * [PopulationSim integration](Phase-5-Scope-of-Work#task-8-populationsim-integration)
    * [model estimation mode](Phase-5-Scope-of-Work#task-9-model-estimation-mode)
    * [support for three zone systems and transit virtual path building](Phase-5-Scope-of-Work#task-10-support-for-three-zone-systems-and-transit-virtual-path-building)
-
-### Scope of Work
-See the [[Phase 5 Scope of Work]] for more information.  
 
 ### Meeting Notes
 The phase 5 meeting notes are on the [[Meeting Notes|Meeting-Notes]] page and Phase 5 officially started with the [12/06 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2019.12.06).
