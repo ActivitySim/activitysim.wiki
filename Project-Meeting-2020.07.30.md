@@ -23,12 +23,20 @@
   - Please review by next week and we'll setup a call for August 20th 10am for additional discussion
 
 ## Task 3 Two Zones ([milestone](https://github.com/ActivitySim/activitysim/milestone/25))
-  - DaySim style blending has been implemented; other types of blending will need to be done in a pre-processor that modifies the inputs to activitysim
+  - DaySim style blending has been implemented; for now, other types of blending will need to be done in an inputs pre-processor
   - With #325 done, I'll now work on documentation for two zone systems
 
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Jeff back from vacation and getting started again
-    - Plans to work of retaining the tvpb path choice (boarding tap - path skim set - alighting tap)
+    - Basic support for calculating transit virtual path logsums is working
+    - Plan to work of retaining the tvpb path choice (boarding tap + path skim set + alighting tap) information, including adding to the relevant pipeline tables such as tour, trip, etc.
     - And then performance / caching for most of August
-  - Continue discussion on how to develop a more useful example for testing
-
+  - Continued discussion on how to develop a more useful example for testing
+    - The current idea is to:
+       - Run travel model two
+       - Convert the outputs to the format required for input to activitysim tour mode choice 
+       - Convert the travel model two skims to activitysim three zone format inputs as well
+       - This becomes the three zone system / TVPB test example - just tm2 tour mode choice
+       - This gives us the benefit of comparing results, runtimes, etc. with our activitysim tm1 example
+       - @Lisa agrees to help prepare the inputs
+       - @Jeff, Ben, Lisa to chat next week
