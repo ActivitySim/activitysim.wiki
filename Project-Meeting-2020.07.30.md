@@ -16,7 +16,7 @@
      - Task 8: PopulationSim Integration - largely complete 
      - Task 9: Model Estimation Mode - largely complete 
      - Task 10: Support for Three Zone Systems and Transit Virtual Path Building - still a lot of work to do
-  - Work order period of performance extended to Sept 30 to be safe, but we're pushing for Sept 1 completion
+  - Work order period of performance extended to Sept 30, but we're still pushing for Sept 1 so we stay focused
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - Any comments on the [draft strategic development and contribution plan](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)?
