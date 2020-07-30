@@ -3,7 +3,7 @@
   - Pulled [#325](https://github.com/ActivitySim/activitysim/pull/325) to activitysim/develop
     - Includes several updates for phase 5 work 
     - Please review when you get a chance
-    - We'll plan to release at the end of Phase 5, with a feature still under development note in the user guide for features such estimation mode for trip models
+    - We'll plan to release at the end of Phase 5; we can add a "feature still under development note" in the user guide for estimation mode for trip models
     - Much of ActivitySim work will happen under different projects and timelines (i.e. concurrently) so its to be expected that some users will be using develop branch software and others master/released software
   - Quick Phase 5 tasks update
      - Task 1: Project Management - largely complete 
