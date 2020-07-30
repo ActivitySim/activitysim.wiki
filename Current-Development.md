@@ -3,15 +3,15 @@ ActivitySim work is done in Phases.  Phases are twelve months in length and star
 ## Phase 5
 Phase 5 started in Fall 2019 and is focused on:
    * [project management](Phase-5-Scope-of-Work#task-1-project-management)
-   * strategic development and contribution plan
-   * support for two zone systems
-   * input and output improvements
-   * support for modeling TNCs and for-hire vehicles
-   * model developer tutorial
-   * performance tuning
-   * [PopulationSim](https://github.com/RSGInc/populationsim) integration
-   * model estimation mode
-   * support for three zone systems and [transit virtual path building](Multiple-Zone-Systems-Design)
+   * [strategic development and contribution plan](Phase-5-Scope-of-Work#task-2-strategic-development-and-contribution-plan)
+   * [support for two zone systems](Phase-5-Scope-of-Work#task-3-support-for-two-zone-systems)
+   * [input and output improvements](Phase-5-Scope-of-Work#task-4-input-and-output-improvements)
+   * [support for modeling TNCs and for-hire vehicles](Phase-5-Scope-of-Work#task-5-support-for-modeling-tncs-and-for-hire-vehicles)
+   * [model developer tutorial](Phase-5-Scope-of-Work#task-6-model-developer-tutorial)
+   * [performance tuning](Phase-5-Scope-of-Work#task-7-performance-tuning)
+   * [PopulationSim integration](Phase-5-Scope-of-Work#task-8-populationsim-integration)
+   * [model estimation mode](Phase-5-Scope-of-Work#task-9-model-estimation-mode)
+   * [support for three zone systems and transit virtual path building](Phase-5-Scope-of-Work#task-10-support-for-three-zone-systems-and-transit-virtual-path-building)
 
 ### Scope of Work
 See the [[Phase 5 Scope of Work]] for more information.  
