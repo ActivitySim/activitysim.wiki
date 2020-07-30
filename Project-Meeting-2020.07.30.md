@@ -3,7 +3,7 @@
   - Pulled [#325](https://github.com/ActivitySim/activitysim/pull/325) to activitysim/develop
     - Includes several updates for phase 5 work 
     - Please review when you get a chance
-  - Quick Phase 5 task status update
+  - Quick Phase 5 tasks update
      - Task 1: Project Management - largely complete 
      - Task 2: Strategic Development and Contribution Plan - draft complete
      - Task 3: Support for Two Zone Systems - largely complete, need to document
