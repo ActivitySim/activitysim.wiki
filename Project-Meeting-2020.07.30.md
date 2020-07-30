@@ -31,12 +31,11 @@
     - Basic support for calculating transit virtual path logsums is working; TVPB is all on-demand
     - Plan to work of retaining the tvpb path choice (boarding tap + path skim set + alighting tap) information, including adding to the relevant pipeline tables such as tour, trip, etc.
     - And then performance / caching for most of August
-  - Continued discussion on how to develop a more useful example for testing
-    - The current idea is to:
-       - Run travel model two
-       - Convert the outputs to the format required for input to activitysim tour mode choice 
-       - Convert the travel model two skims to activitysim three zone format inputs as well
-       - This becomes the three zone system / TVPB test example - just tm2 tour mode choice
-       - This gives us the benefit of comparing results, runtimes, etc. with our activitysim tm1 example
-       - @Lisa agrees to help prepare the inputs
-       - @Jeff, Ben, Lisa to chat next week
+  - Continued discussion on how to develop a more useful example for testing; the current idea is to:
+     - Run travel model two
+     - Convert the outputs to the format required for input to activitysim tour mode choice 
+     - Convert the travel model two skims to activitysim three zone format inputs as well
+     - This becomes the three zone system / TVPB test example - just tm2 tour mode choice
+     - This gives us the benefit of comparing results, runtimes, etc. with our activitysim tm1 example
+     - @Lisa agrees to help prepare the inputs
+     - @Jeff, Ben, Lisa to chat next week
