@@ -10,7 +10,7 @@
      - Task 4: Input and Output Improvements - largely complete 
      - Task 5: Support for Modeling TNCs and For-Hire Vehicles - largely complete 
      - Task 6: Model Developer Tutorial - largely complete 
-     - Task 7: Performance Tuning - funds reallocated for esimation mode / multiple zones tasks as needed
+     - Task 7: Performance Tuning - funds reallocated to estimation mode (and maybe multiple zones) as needed
      - Task 8: PopulationSim Integration - largely complete 
      - Task 9: Model Estimation Mode - largely complete 
      - Task 10: Support for Three Zone Systems and Transit Virtual Path Building - still a lot of work to do
