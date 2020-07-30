@@ -2,8 +2,7 @@
   - Any comments on the wiki revisions?
   - Pulled [#325](https://github.com/ActivitySim/activitysim/pull/325) to activitysim/develop
     - Includes several updates for phase 5 work 
-    - Please review 
-    - Will focus on documentation for multi zone systems after that, while Jeff works on code
+    - Please review
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - Any comments on the draft strategic development and contribution plan [here](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)
