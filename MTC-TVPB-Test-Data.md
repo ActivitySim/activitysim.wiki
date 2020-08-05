@@ -1,6 +1,6 @@
 ## Overview
 
-The SANDAG CT-RAMP model has three zone systems: MAZs (microzones), TAZs, and TAPs (transit access points).  ActivitySim currently supports only one zone system, typically TAZs.  In addition, the ``skims`` object supports only TAZ to TAZ skims.  In order to support multiple zone systems, the skims object will be re-imagined as something more like a ``NetworkLOS`` object.  The NetworkLOS object will allow the user to read multiple types of network level-of-service data and then query it in vectorized form.  
+MTC travel model two (TM2) has three zone systems: MAZs (microzones), TAZs, and TAPs (transit access points).
 
 ## Input Data
 NetworkLOS will support two types of inputs: pandas DataFrames in an HDF5 file and skim matrices in OMX files.
