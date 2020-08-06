@@ -9,5 +9,5 @@ To create the MTC TVPB test example data, the following conversions are done:
     - drive_maz_taz_tap.csv  --> maz_to_tap_drive.csv ['MAZ', 'TAP', 'DIST', 'drive_time', etc.] # with data fields as needed
     - tap_data.csv --> add parking lot capacity for TAPS fields to maz_to_tap_drive.csv as needed
   - tm2 ct-ramp OMX files
-    - HWYSKM{TIME_PERIOD}_taz.tpp --> taz_skims.omx # with existing skim name + "__{TIME_PERIOD}", for example "WLK_TRN_WLK_XWAIT__PM__PM"
-    - transit_skims_{TIME_PERIOD}_{SET}.TPP  --> tap_skims_{SET}.omx # with existing skim name + "__{TIME_PERIOD}", for example "WLK_TRN_WLK_XWAIT__PM__PM"
+    - HWYSKM{TIME_PERIOD}_taz.tpp --> taz_skims.omx # with existing skim name + "__{TIME_PERIOD}", for example "TIMEDA__PM" since all skims in asim need a unique key regardless of input file, time period, etc.
+    - transit_skims_{TIME_PERIOD}_{SET}.TPP  --> tap_skims_{SET}.omx # with existing skim name + "__{SET}__{TIME_PERIOD}", for example "IWAIT__SET1__PM" since all skims in asim need a unique key regardless of input file, time period, etc.
