@@ -89,29 +89,7 @@ To make use of the new TVPB functionality, the tour mode choice expression file 
   - The line-haul specific transit submodes are replaced by simpler walk-transit and drive-transit modes consistent with the tvpb.yaml
 
 ```
-# old tour_mode_choice.yaml
-
-      - name: TRANSIT
-        coefficient:  coef_nest_TRANSIT
-        alternatives:
-            - name: WALKACCESS
-              coefficient: coef_nest_TRANSIT_WALKACCESS
-              alternatives:
-              - WALK_LOC
-              - WALK_LRF
-              - WALK_EXP
-              - WALK_HVY
-              - WALK_COM
-            - name: DRIVEACCESS
-              coefficient: coef_nest_TRANSIT_DRIVEACCESS
-              alternatives:
-              - DRIVE_LOC
-              - DRIVE_LRF
-              - DRIVE_EXP
-              - DRIVE_HVY
-              - DRIVE_COM
-
-# new tour_mode_choice.yaml
+# Revised TRANSIT entries in NESTS in tour_mode_choice.yaml and trip_mode_choice.yaml
 
       - name: TRANSIT
         coefficient:  coef_nest_TRANSIT
@@ -119,19 +97,33 @@ To make use of the new TVPB functionality, the tour mode choice expression file 
           - WALK_TRANSIT
           - DRIVE_TRANSIT
 ```
+  - The expression files are revised as well - the mode columns revised and the new expressions replace the old expressions:
 
-  - los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, PATH_SETS), for example los.get_tvpb_logsum_odt("high_income", "WTW")
-  - returns logsum of max_best_paths for all paths across all skims sets (consistent with the max_paths_for_logsum) for mode utility
-  - if mode selected, also return the path id '<access_tap>-<tap_to_tap_set>-<egress_tap>', for example '1000-fastest-1010'
+| Label                                                   | Description                                          | Expression                                                                                                    | WALK_TRANSIT               | DRIVE_TRANSIT              |
+|---------------------------------------------------------|------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|----------------------------|----------------------------|
+| #                                                       | Walk to Local                                        |                                                                                                               |                            |                            |
+| util_WALK_TRANSIT_Unavailable                           | WALK_TRANSIT - Unavailable                           | walk_local_available == False                                                                                 | -999                       |                            |
+| util_WALK_TRANSIT_Paths_logsums                         | WALK_TRANSIT - Path logsums                          | los.get_tvpb_logsum_odt(df.demographic_segment, WTW) +   los.get_tvpb_logsum_dot(df.demographic_segment, WTW) | coeff_one                  |                            |
+| util_WALK_TRANSIT_Destination_zone_densityIndex         | WALK_TRANSIT - Destination zone densityIndex         | @density_index_multiplier * df.dest_density_index                                                             | coef_ivt                   |                            |
+| util_WALK_TRANSIT_Topology                              | WALK_TRANSIT - Topology                              | @coef_topology_trn_multiplier * df.dest_topology                                                              | coef_ivt                   |                            |
+| util_WALK_TRANSIT_Person_is_less_than_10_years_old      | WALK_TRANSIT - Person is less than 10 years old      | @(df.age <= 10)                                                                                               | coef_age010_trn_multiplier |                            |
+| #                                                       | Drive to Local                                       |                                                                                                               |                            |                            |
+| util_DRIVE_TRANSIT_Unavailable                          | DRIVE_TRANSIT - Unavailable                          | drive_local_available == False                                                                                |                            | -999                       |
+| util_DRIVE_TRANSIT_Unavailable_for_zero_auto_households | DRIVE_TRANSIT - Unavailable for zero auto households | auto_ownership == 0                                                                                           |                            | -999                       |
+| util_DRIVE_TRANSIT_Unavailable_for_persons_less_than_16 | DRIVE_TRANSIT - Unavailable for persons less than 16 | age < 16                                                                                                      |                            | -999                       |
+| util_DRIVE_TRANSIT_Paths_logsums                        | DRIVE_TRANSIT - Path logsums                         | los.get_tvpb_logsum_odt(df.demographic_segment, DTW) +   los.get_tvpb_logsum_dot(df.demographic_segment, WTD) |                            | coeff_one                  |
+| util_DRIVE_TRANSIT_Destination_zone_densityIndex        | DRIVE_TRANSIT - Destination zone densityIndex        | @density_index_multiplier * df.dest_density_index                                                             |                            | coef_ivt                   |
+| util_DRIVE_TRANSIT_Topology                             | DRIVE_TRANSIT - Topology                             | @coef_topology_trn_multiplier * df.dest_topology                                                              |                            | coef_ivt                   |
+| util_DRIVE_TRANSIT_Person_is_less_than_10_years_old     | DRIVE_TRANSIT - Person is less than 10 years old     | @(df.age < 10)                                                                                                |                            | coef_age010_trn_multiplier |
 
-  - for walk in tour mode choice - los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, WTW) + los.get_tvpb_logsum_dot(DEMOGRAPHIC_SEGMENT, WTW)
-  - for drive in tour mode choice - los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, DTW) + los.get_tvpb_logsum_dot(DEMOGRAPHIC_SEGMENT, WTD)
-  - for walk in trip mode choice - los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, WTW)
-  - for drive in trip mode choice - los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, DTW)
+  - Transit LOS expressions now use ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, PATH_SETS)``, for example ``los.get_tvpb_logsum_odt("high_income", "WTW")``
+  - For walk in tour mode choice - ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, WTW) + los.get_tvpb_logsum_dot(DEMOGRAPHIC_SEGMENT, WTW)``
+  - For drive in tour mode choice - ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, DTW) + los.get_tvpb_logsum_dot(DEMOGRAPHIC_SEGMENT, WTD)``
+  - For walk in trip mode choice - ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, WTW)``
+  - For drive in trip mode choice - ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, DTW)``
 
-  - go ahead and get it working with relculating the best paths each time and then we can figure out what and when to pre-calculate, cache, etc.
+Note users should trim the set of taps for each maz to remove maz-tap pairs that serve the same transit lines.  For example, transit line 5 serves MAZ 100 via TAP 1000 and TAP 1010 and TAP 1000 is closer to MAZ 100.  The user should exclude a MAZ 100 to TAP 1010 entry from the MAZ to TAP file to avoid unnecessary calculations.
 
-  - note users should trim the set of taps for each maz to remove maz-tap pairs that serve the same transit lines
-  - for example, transit line 5 serves MAZ 100 via TAP 1000 and TAP 1010 and TAP 1000 is closer to MAZ 100.  Make
-  - sure to remove the MAZ 100 to TAP 1010 entry from the MAZ to TAP file to avoid unnecessary calculations.
+## Pre-computing / Caching
 
+To be determined soon
