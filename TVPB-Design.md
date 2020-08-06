@@ -7,9 +7,15 @@ There are two example data sets for testing:
 
 In both cases, submodel expression files need to be reconfigured to support the three zone system approach to network LOS.  To begin, the tour mode choice expression file was revised as explained below.  This allows for testing TVPB for tour mode choice.
 
-## Transit Virtual Path Builder
+## New Settings
 
-The user specifies a new file
+To enable three zone systems and TVPB, the user specifies a new file (tvpb.yaml) with the following settings:
+  - DEMOGRAPHIC_SEGMENTS - user configured list of demographic segments for TVPB path calculations.  These are like user classes in assignment, each with their own path utility.  Persons are assigned a DEMOGRAPHIC_SEGMENT using expression pre-processors.
+  - MAZ_TAP_MODES - user configured list of transit access/egress modes from MAZs to TAPs for TVPB path calculations, each with their own input data table for costs and path utility expression file.
+  - TAP_TAP_SETS - user configured list of transit TAP to TAP skims for TVPB path calculations, each with their own set of skims and path utility expression file.
+  - TVPB_SETTINGS - user configured list of path sets (which are access, tap-to-tap, egress combinations) with path utility calculation settings
+
+An example of the settings file is below.
 
 ```
 # transit virtual path builder (tvpb.yaml)
@@ -39,6 +45,7 @@ MAZ_TAP_MODES:
 
 TAP_TAP_SETS:
   skims: tap_skims.omx
+  SPEC: tvpb_tap_tap.csv
   tap_tap_sets:
     - fastest
     - cheapest
@@ -75,7 +82,8 @@ TVPB_SETTINGS:
     C_UNAVAILABLE: -999
 
 ```
-# revised tour mode choice model
+
+## Revised tour mode choice model expressions
 
   - tour mode choice expression file and trip mode choice expression file usage
   - los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, PATH_SETS), for example los.get_tvpb_logsum_odt("high_income", "WTW")
