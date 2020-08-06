@@ -97,7 +97,7 @@ To make use of the new TVPB functionality, the tour mode choice expression file 
           - WALK_TRANSIT
           - DRIVE_TRANSIT
 ```
-  - The expression files are revised as well - the mode columns revised and the new expressions replace the old expressions:
+  - Revised mode columns and expressions in tour_mode_choice.csv and trip_mode_choice.csv
 
 | Label                                                   | Description                                          | Expression                                                                                                    | WALK_TRANSIT               | DRIVE_TRANSIT              |
 |---------------------------------------------------------|------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|----------------------------|----------------------------|
