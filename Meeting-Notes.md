@@ -1,4 +1,5 @@
 ### Meeting Notes
+- [[August 6, 2020|Project Meeting 2020.08.06]]
 - [[July 30, 2020|Project Meeting 2020.07.30]]
 - [[July 24, 2020|Project Meeting 2020.07.24]]
 - [[July 17, 2020|Project Meeting 2020.07.17]]
