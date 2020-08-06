@@ -22,4 +22,4 @@ During phase 5, the following special topics were added to the wiki:
   - The 2020 ITM meeting will also occur under Phase 5.  Work towards that meeting is on the [[2020 ITM Tutorial]] page.
   - The design for the [addition of TNCs](Adding-TNCs-to-ActivitySim) was drafted and discussed at the TRB meeting.
   - The design for the [addition of estimation mode](Estimation-Mode) was drafted and discussed with the project team.
-
+  - The design for [transit virtual path building](TVPB-Design) was drafted and discussed with the project team.
