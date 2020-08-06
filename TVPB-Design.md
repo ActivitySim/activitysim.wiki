@@ -1,4 +1,4 @@
-Design specification for [Support for Three Zone Systems and Transit Virtual Path Building](Phase-5-Scope-of-Work#task-10-support-for-three-zone-systems-and-transit-virtual-path-building) (TVPB)
+Design specification for [Support for Three Zone Systems and Transit Virtual Path Building](Phase-5-Scope-of-Work#task-10-support-for-three-zone-systems-and-transit-virtual-path-building) (TVPB).  This design makes use of previous [Multiple Zone Systems Design](https://github.com/ActivitySim/activitysim/wiki/Multiple-Zone-Systems-Design) work.
 
 ## Example Data 
 There are two example data sets for testing:
