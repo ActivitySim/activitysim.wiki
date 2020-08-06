@@ -85,7 +85,41 @@ TVPB_SETTINGS:
 
 ## Revised tour mode choice model expressions
 
-  - tour mode choice expression file and trip mode choice expression file usage
+To make use of the new TVPB functionality, the tour mode choice expression file and trip mode choice setting and expression file are revised as follows:
+  - The line-haul specific transit submodes are replaced by simpler walk-transit and drive-transit modes consistent with the tvpb.yaml
+
+```
+# old tour_mode_choice.yaml
+
+      - name: TRANSIT
+        coefficient:  coef_nest_TRANSIT
+        alternatives:
+            - name: WALKACCESS
+              coefficient: coef_nest_TRANSIT_WALKACCESS
+              alternatives:
+              - WALK_LOC
+              - WALK_LRF
+              - WALK_EXP
+              - WALK_HVY
+              - WALK_COM
+            - name: DRIVEACCESS
+              coefficient: coef_nest_TRANSIT_DRIVEACCESS
+              alternatives:
+              - DRIVE_LOC
+              - DRIVE_LRF
+              - DRIVE_EXP
+              - DRIVE_HVY
+              - DRIVE_COM
+
+# new tour_mode_choice.yaml
+
+      - name: TRANSIT
+        coefficient:  coef_nest_TRANSIT
+        alternatives:
+          - WALK_TRANSIT
+          - DRIVE_TRANSIT
+```
+
   - los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, PATH_SETS), for example los.get_tvpb_logsum_odt("high_income", "WTW")
   - returns logsum of max_best_paths for all paths across all skims sets (consistent with the max_paths_for_logsum) for mode utility
   - if mode selected, also return the path id '<access_tap>-<tap_to_tap_set>-<egress_tap>', for example '1000-fastest-1010'
