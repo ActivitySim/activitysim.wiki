@@ -2,10 +2,10 @@ Design specification for [Support for Three Zone Systems and Transit Virtual Pat
 
 ## Example Data 
 There are two example data sets for testing:
-  - [ActivitySim TM1 example with a few small revisions](https://github.com/RSGInc/activitysim/blob/multi_zone/activitysim/examples/example_multiple_zone/three_zone_example_data.ipynb) for development of functionality but not performance testing since it isn't a full scale example
-    - Transform the TM1 TAZ-based model 25 zone inputs to a three-zone (MAZ, TAZ, TAP) set of inputs for software development.
-    - The 25 zones are downtown San Francisco and they are converted to 25 MAZs. Each TAZ is also converted to a TAP numbered 10000+. MAZs 1,2,3,4 are small and adjacent and assigned TAZ 2 and TAP 10002. MAZs 13,14,15 are small and adjacent and assigned TAZ 14 and TAP 10014. TAZs 1,3,4,13,15 are removed from the final data set. TAPs 10001,10003,10004,10013,10015 are removed from the final data set.
-  - [ActivitySim TM1 example with TM1 households reassigned to TM2 zones + using TM2 three zone system network LOS data](https://github.com/ActivitySim/activitysim/wiki/MTC-TVPB-Test-Data) for performance testing
+  - [ActivitySim TM1 example with a few small revisions](https://github.com/RSGInc/activitysim/blob/multi_zone/activitysim/examples/example_multiple_zone/three_zone_example_data.ipynb) for development of functionality but not performance testing since it isn't a full scale example.
+    - Transform the TM1 TAZ-based model 25 zone inputs to a three-zone (MAZ, TAZ, TAP) set of inputs for software development.  The 25 zones are downtown San Francisco and they are converted to 25 MAZs. Each TAZ is also converted to a TAP numbered 10000+. MAZs 1,2,3,4 are small and adjacent and assigned TAZ 2 and TAP 10002. MAZs 13,14,15 are small and adjacent and assigned TAZ 14 and TAP 10014. TAZs 1,3,4,13,15 are removed from the final data set. TAPs 10001,10003,10004,10013,10015 are removed from the final data set.
+  - [ActivitySim TM1 example with TM1 households reassigned to TM2 zones + using TM2 three zone system network LOS data](https://github.com/ActivitySim/activitysim/wiki/MTC-TVPB-Test-Data) for performance testing.
+    - TM1 households are stochastically assigned to 
 
 ## Transit Virtual Path Builder
 
