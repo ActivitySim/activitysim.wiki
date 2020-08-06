@@ -1,49 +1,10 @@
-## Overview
-
-MTC travel model two (TM2) has three zone systems: MAZs (microzones), TAZs, and TAPs (transit access points).
-
-## Input Data
-NetworkLOS will support two types of inputs: pandas DataFrames in an HDF5 file and skim matrices in OMX files.
-
-The inputs to the NetworkLOS object will be:
-
-  - NetworkData.HDF5
-
-| Table | Primary Key(s)        | Foreign Key(s) | Notes                          |
-|-------|-----------------------|----------------| ------------------------------ |
-| TAZ   | TAZ                  |                | All TAZs with additional optional attributes |
-| MAZ   | MAZ                  | TAZ            | All MAZs with additional optional attributes; nest within TAZs    |
-| TAP   | TAP                  | MAZ            | All TAPs with additional optional attributes; point within an MAZ |
-| MAZtoMAZ | (OMAZ, DMAZ) |                | MAZ to nearby MAZs network cost data; additional optional attributes       | 
-| MAZtoTAP | (MAZ, TAP) |                | MAZ to nearby TAPs network cost data; additional optional attributes       |
-
-  - OMX skim matrix files
-
-| Files | Primary Key(s)           | Foreign Key(s) | Notes                                 |
-|-------|--------------------------|----------------| ------------------------------------- |
-| *.omx     | (OTAZ, DTAZ, TIMEPERIOD) |                | multiple TAZ to TAZ skims per file and multiple files possible |
-| *.omx     | (OTAP, DTAP, TIMEPERIOD) |                | multiple TAP to TAP skims per file and multiple files possible; a different file for each skim set is typical, such as local_bus or premium |
-
-
-## SANDAG Specific File Conversions
-The SANDAG input files are converted via [this Python script](https://github.com/activitysim/activitysim/blob/multi-zone/example_multi/import_data.py) into the formats expected by NetworkLOS as follows:
-  - NetworkData.HDF5:
-    - bikeMgraLogsum.csv (bike logsums for OD pairs < 2mi) -> MAZtoMAZ 
-    - walkMgraTapEquivMinutes.csv -> MAZtoTAP
-    - walkMgraEquivMinutes.csv -> MAZtoMAZ
-    - mgra_based_input2012.csv -> MAZ
-    - Accessam.csv -> MAZtoTAP
-    - Tap_ptye.csv -> TAP
-    - Zone_term.csv -> TAZ
-    - Zone_park.csv -> TAZ
-    - Taps.csv (this is a new file with every TAP and its MAZ and (parking) LOTMAZ) -> TAP
-  - taz_skims.omx - TAZ to TAZ skims:
-    - bikeTazLogsum.csv (bike logsums for OD pairs > 2 mi) -> bike_logum, bike_time skims
-    - impdan_AM.omx -> various AM time period drive alone no toll skims for testing
-    - impdan_PM.omx -> various PM time period drive alone no toll skims for testing
-  - tap_skims_locl.omx - TAP to TAP skims for LOCAL BUS set:
-    - implocl_AMo.omx -> various AM time period local bus skims for testing
-    - implocl_PMo.omx -> various PM time period local bus skims for testing
-  - tap_skims_prem.omx - TAP to TAP skims for PREM BUS set:
-    - impprem_AMo.omx -> various AM time period premium service skims for testing
-    - impprem_PMo.omx -> various PM time period premium service skims for testing
+To create the MTC TVPB test example data, the following conversions are done:
+  - activitysim tm1 existing files
+    - land_use.csv - randomly assigned TM1 TAZs and shares of land use to TM2 TAZs and MAZs using MTC's existing lookup table.  The result is a new land_use.csv file with a row for each MAZ, a new MAZ column, the TAZ column set to the TM2 TAZ, and shares of land use for each existing land use field.  Each field may be calculated differently - for example each MAZ is assigned the proper COUNTY, where as TOTACRE is calculated based on MAZ acres.  
+    - households.csv - a new field MAZ is added and each household is randomly assigned to a TM2 MAZ
+  - tm2 ct-ramp network LOS files
+    - ped_distance_maz_tap.txt --> walk_maz_taps.csv ['MAZ', 'TAP', 'DISTWALK', 'TIMEWALK', etc.] # with data fields as needed
+    - ped_distance_maz_maz.txt --> maz_to_maz_walk.csv ['OMAZ', 'DMAZ', 'DISTWALK', 'TIMEWALK', etc.] # with data fields as needed
+    - bike_distance_maz_maz.txt --> maz_to_maz_bike.csv ['MAZ', 'TAP', 'DISTBIKE', 'TIMEBIKE', etc.] # with data fields as needed
+    - drive_maz_taz_tap.csv  --> maz_to_tap_drive.csv ['MAZ', 'TAP', 'DIST', 'drive_time', etc.] # with data fields as needed
+    - tap_data.csv --> add parking lot capacity for TAPS fields to maz_to_tap_drive.csv as needed
