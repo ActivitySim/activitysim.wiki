@@ -1,7 +1,7 @@
 To create the MTC TVPB test example data, the following conversions are done:
   - activitysim tm1 existing files
     - land_use.csv - randomly assign TM1 TAZs and shares of land use to TM2 TAZs and MAZs using MTC's existing lookup table.  The result is a new land_use.csv file with a row for each MAZ, a new MAZ column, the TAZ column set to the TM2 TAZ, and land use for each existing land use field.  Each land use field may be calculated differently - for example each MAZ is assigned its COUNTY, where as TOTACRE is calculated based on MAZ acres.  
-    - households.csv - a new field MAZ is added and each household is randomly assigned to a TM2 MAZ
+    - households.csv - a new field MAZ is added and each household is randomly assigned to a TM2 MAZ.
   - tm2 ct-ramp network LOS CSV files
     - ped_distance_maz_tap.txt --> walk_maz_taps.csv ['MAZ', 'TAP', 'DISTWALK', 'TIMEWALK', etc.] # with data fields as needed
     - ped_distance_maz_maz.txt --> maz_to_maz_walk.csv ['OMAZ', 'DMAZ', 'DISTWALK', 'TIMEWALK', etc.] # with data fields as needed
