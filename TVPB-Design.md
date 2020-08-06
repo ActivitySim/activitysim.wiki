@@ -12,8 +12,8 @@ In both cases, submodel expression files need to be reconfigured to support the 
 To enable three zone systems and TVPB, the user specifies a new file (tvpb.yaml) with the following settings:
   - DEMOGRAPHIC_SEGMENTS - user configured list of demographic segments for TVPB path calculations.  These are like user classes in assignment, each with their own path utility.  Persons are assigned a DEMOGRAPHIC_SEGMENT using expression pre-processors.
   - MAZ_TAP_MODES - user configured list of transit access/egress modes from MAZs to TAPs for TVPB path calculations, each with their own input data table for costs and path utility expression file.
-  - TAP_TAP_SETS - user configured list of transit TAP to TAP skims for TVPB path calculations, each with their own set of skims and path utility expression file.
-  - TVPB_SETTINGS - user configured list of path sets (which are access, tap-to-tap, egress combinations) with path utility calculation settings
+  - TAP_TAP_SETS - user configured list of transit TAP to TAP skims for TVPB path calculations, each with their own set of skims and path utility expression file.  The user can specify multiple sets of skims, known as tap_tap_sets.  These correspond to different sets of transit skims, each one created with different network skimming path weights (for example for finding the fastest route versus the cheapest route).
+  - TVPB_SETTINGS - user configured list of path sets (which are combinations of access MAZ_TAP_MODE, TAP_TAP_SET, and egress MAZ_TAP_MODE) with path utility calculation settings.  The TVPB calculates N best paths for each path set, with the ability to calculate the logsum across path sets and the ability to pick one using logit math and to retain the choice of (access-tap, tap-to-tap-skim-set, egress-tap) to write to the output files.
 
 An example of the settings file is below.
 
