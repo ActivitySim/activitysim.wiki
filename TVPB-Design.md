@@ -95,11 +95,7 @@ To make use of the new TVPB functionality, the tour mode choice expression file 
           - WALK_TRANSIT
           - DRIVE_TRANSIT
 ```
-  - Revised mode columns and expressions in tour_mode_choice.csv and trip_mode_choice.csv.  Transit LOS expressions now use ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, PATH_SETS)``, for example ``los.get_tvpb_logsum_odt("high_income", "WTW")``.  
-  - For walk in tour mode choice - ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, WTW) + los.get_tvpb_logsum_dot(DEMOGRAPHIC_SEGMENT, WTW)``
-  - For drive in tour mode choice - ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, DTW) + los.get_tvpb_logsum_dot(DEMOGRAPHIC_SEGMENT, WTD)``
-  - For walk in trip mode choice - ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, WTW)``
-  - For drive in trip mode choice - ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, DTW)``
+  - Revised mode columns and expressions in tour_mode_choice.csv and trip_mode_choice.csv.  Transit LOS expressions now use ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, PATH_SETS)``, for example ``los.get_tvpb_logsum_odt("high_income", "WTW")``.  For walk in tour mode choice, we'll have ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, WTW) + los.get_tvpb_logsum_dot(DEMOGRAPHIC_SEGMENT, WTW)``. For drive in tour mode choice, we'll have ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, DTW) + los.get_tvpb_logsum_dot(DEMOGRAPHIC_SEGMENT, WTD)``.  For walk in trip mode choice, we'll have ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, WTW)``.  For drive in trip mode choice, we'll have ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, DTW)``.
 
 | Label                                                   | Description                                          | Expression                                                                                                    | WALK_TRANSIT               | DRIVE_TRANSIT              |
 |---------------------------------------------------------|------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|----------------------------|----------------------------|
