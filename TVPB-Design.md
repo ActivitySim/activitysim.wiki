@@ -118,4 +118,4 @@ To make use of the new TVPB functionality, the tour mode choice expression file 
 
 To be determined soon
 
-Users should trim the set of taps for each maz to remove maz-tap pairs that serve the same transit lines in order to avoid unnecessary calculations.  For example, transit line 5 serves MAZ 100 via TAP 1000 and TAP 1010 and TAP 1000 is closer to MAZ 100.
+Users should trim the set of taps for each maz to remove maz-tap pairs that serve the same transit lines in order to avoid unnecessary calculations.  For example, line 5 serves MAZ 100 via TAP 1000 and TAP 1010 and TAP 1000 is closer to MAZ 100.
