@@ -12,5 +12,4 @@
   - Plan is for @Lisa to do data prep and for me to revise expressions / settings files
   - Instead of the hybrid tm1/tm2 approach outlined above, we decided to instead transform TM2 outputs into activitysim format and run just tour mode choice with three zones and TVPB for testing
   - I'll revise the [more robust test example](https://github.com/ActivitySim/activitysim/wiki/TVPB-Design) spec so @Lisa can work on data prep
-  - I'll be working on the expression file revisions
   - I'll talk with @Jeff about the best way to just run tour mode choice and any revisions we may want to make to make it more straightforward
