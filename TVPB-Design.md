@@ -83,7 +83,7 @@ TVPB_SETTINGS:
 
 ```
 
-## Revised tour mode choice model expressions
+## Revised Tour Mode Choice Model Expressions
 
 To make use of the new TVPB functionality, the tour mode choice expression file and trip mode choice setting and expression file are revised as follows:
   - The line-haul specific transit submodes in the TRANSIT entries in NESTS in tour_mode_choice.yaml and trip_mode_choice.yaml are replaced by simpler walk-transit and drive-transit modes consistent with the tvpb.yaml
