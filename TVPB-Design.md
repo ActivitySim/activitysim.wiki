@@ -95,7 +95,7 @@ To make use of the new TVPB functionality, the tour mode choice expression file 
           - WALK_TRANSIT
           - DRIVE_TRANSIT
 ```
-  - Revised mode columns and expressions in tour_mode_choice.csv and trip_mode_choice.csv.  Transit LOS expressions now use ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, PATH_SETS)``, for example ``los.get_tvpb_logsum_odt("high_income", "WTW")``.  For walk in tour mode choice, we'll have ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, WTW) + los.get_tvpb_logsum_dot(DEMOGRAPHIC_SEGMENT, WTW)``. For drive in tour mode choice, we'll have ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, DTW) + los.get_tvpb_logsum_dot(DEMOGRAPHIC_SEGMENT, WTD)``.  For walk in trip mode choice, we'll have ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, WTW)``.  For drive in trip mode choice, we'll have ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, DTW)``.
+  - Revised mode columns and expressions in tour_mode_choice.csv and trip_mode_choice.csv.  Transit LOS expressions now use ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, PATH_SETS)``, for example ``los.get_tvpb_logsum_odt("high_income", "WTW")``.  For walk in tour mode choice, we'll have ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, WTW) + los.get_tvpb_logsum_dot(DEMOGRAPHIC_SEGMENT, WTW)``. For drive in tour mode choice, we'll have ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, DTW) + los.get_tvpb_logsum_dot(DEMOGRAPHIC_SEGMENT, WTD)``.  For walk in trip mode choice, we'll have ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, WTW)``.  For drive in trip mode choice, we'll have ``los.get_tvpb_logsum_odt(DEMOGRAPHIC_SEGMENT, DTW)``.  The example used for development is shown below.
 
 | Label                                                   | Description                                          | Expression                                                                                                    | WALK_TRANSIT               | DRIVE_TRANSIT              |
 |---------------------------------------------------------|------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|----------------------------|----------------------------|
@@ -118,4 +118,4 @@ To make use of the new TVPB functionality, the tour mode choice expression file 
 
 To be determined soon
 
-Note users should trim the set of taps for each maz to remove maz-tap pairs that serve the same transit lines in order to avoid unnecessary calculations.  For example, transit line 5 serves MAZ 100 via TAP 1000 and TAP 1010 and TAP 1000 is closer to MAZ 100.
+Users should trim the set of taps for each maz to remove maz-tap pairs that serve the same transit lines in order to avoid unnecessary calculations.  For example, transit line 5 serves MAZ 100 via TAP 1000 and TAP 1010 and TAP 1000 is closer to MAZ 100.
