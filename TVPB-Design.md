@@ -5,7 +5,7 @@ There are two example data sets for testing:
   - ActivitySim TM1 test example with a few small revisions.  This data set is used to develop the functionality, but it is too small to be useful for performance testing and verification of reasonable results.  The 25 zone test example are downtown San Francisco zones and they are converted to 25 MAZs. Each TAZ is also converted to a TAP numbered 10000+. MAZs 1,2,3,4 are small and adjacent and assigned to TAZ 2 and TAP 10002. MAZs 13,14,15 are small and adjacent and assigned to TAZ 14 and TAP 10014. TAZs 1,3,4,13,15 are removed from the final data set. TAPs 10001,10003,10004,10013,10015 are removed from the final data set.  See the [Jupyter notebook](https://github.com/RSGInc/activitysim/blob/multi_zone/activitysim/examples/example_multiple_zone/three_zone_example_data.ipynb) for the data transformation steps.
   - TM2 tour mode choice inputs and outputs.  This includes the synthetic households and persons, zone land use, output tours, and three zone system network LOS data.  This data set is full scale so it can be used for performance testing and verification against TM2 results.  See [MTC TVPB test data](https://github.com/ActivitySim/activitysim/wiki/MTC-TVPB-Test-Data) for the data specification.
 
-In both cases, submodel expression files need to be reconfigured to support the three zone system approach to network LOS.  To begin, the tour mode choice expression file was revised as explained below.  This allows for testing TVPB for tour mode choice.
+In both cases, submodel expression files need to be reconfigured to support the three zone system approach to network LOS.
 
 ## New Settings
 
