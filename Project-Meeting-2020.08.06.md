@@ -3,7 +3,7 @@
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - Lots of good comments on the [draft strategic development and contribution plan](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)
-  - The section around testing multiple regional models needs the most work
+  - The section around testing multiple regional models needs the most work / maybe isn't really right
   - I'll start addressing comments now and @PMC can continue to review
   - We're planning to discuss August 20th
 
