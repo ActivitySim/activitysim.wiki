@@ -1,4 +1,4 @@
-To create the MTC TVPB tour mode choice test example data, the following conversions are done:
+The table below describes the conversions from MTC TM2 to activitysim format for testing TVPB tour mode choice.  This table was revised 08/07/20. 
 
 | Type                    | TM2 File(s)                                              | Asim File                         | Notes                                                                                                                                                                                                   |
 |-------------------------|----------------------------------------------------------|-----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
