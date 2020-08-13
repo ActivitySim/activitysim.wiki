@@ -9,5 +9,5 @@
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Revised [robust TM2 test example](https://github.com/ActivitySim/activitysim/wiki/MTC-TVPB-Test-Data)
   - @Lisa working on data prep; I'm working on expression revisions
-  - Jeff and I discussed more easily running just tour mode choice and potential improvements such as exposing creation of tour and trip tables like initialize_households and initialize_landuse (e.g. initialize_tours, initialize_trips)
+  - Jeff and I discussed more easily running just tour mode choice and potential improvements such as exposing creation of tour and trip tables like initialize_households and initialize_landuse (e.g. initialize_tours and initialize_trips)
   - @Jeff give an update on progress
