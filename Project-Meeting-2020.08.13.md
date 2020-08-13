@@ -13,7 +13,7 @@
     - I think we need to separate explicit examples for each region from the need for more generic / modular examples to test all functionality
     - We need to over time increase submodel modularity
     - @Joe to setup a call next week to discuss in more detail since this is a complex topic to sort out in short meetings
-    - @Partners to think about how much customization they need / how comfortable they would be with something more off the shelf as we move forward
+    - @Partners to think about how much customization they need as we move forward
   - We're planning to discuss August 20th
 
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
