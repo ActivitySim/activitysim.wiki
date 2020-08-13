@@ -1,5 +1,5 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
-  - Additional estimation integration improvements in PR [#328](https://github.com/ActivitySim/activitysim/pull/328) based on feedback from Jeff Newman, SEMCOG, and SFCTA
+  - Additional estimation integration improvements in PR [#328](https://github.com/ActivitySim/activitysim/pull/328) based on feedback from SEMCOG, SFCTA, and Jeff Newman
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - Working through comments on the [draft strategic development and contribution plan](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)
