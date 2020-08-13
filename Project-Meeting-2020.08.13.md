@@ -5,7 +5,7 @@
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - Working through comments on the [draft strategic development and contribution plan](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)
-  - Multiple regional models
+  - Multiple regional models test system
     - I'm going to add some additional discussion about it being a framework (in addition to a stream of submodels) based on discussion Joe and I had related to just running TM2 tour mode choice example; for example, ideas around a data contract/registry for each submodel
     - Joe suggests we list out use cases for types of regional revisions - just changing coefficients, changing modes/alternatives, adding new submodels, revising the order/sequence of submodels - and how we might manage this
     - Alex is concerned that having each agency partner update/maintain their model is unsustainable and that we need focus on version management by the partners
