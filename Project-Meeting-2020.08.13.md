@@ -8,7 +8,7 @@
   - Multiple regional models test system
     - I'm going to add some additional discussion about it being a framework (in addition to a stream of submodels) based on discussion Joe and I had related to just running TM2 tour mode choice example; for example, ideas around a data contract/registry for each submodel
     - Joe suggests we list out use cases for types of regional revisions - just changing coefficients, changing modes/alternatives, adding new submodels, revising the order/sequence of submodels - and how we might manage this
-    - Alex is concerned that having each agency partner update/maintain their model is unsustainable and that we need focus on version management by the partners
+    - Alex is concerned that having each agency partner update/maintain their model is unsustainable and that we need to focus on version management by the partners
     - Stefan thinks the additional assurances for upgrading to new versions would be helpful
     - I think we need to separate explicit examples for each region from the need for more generic / modular examples to test all functionality
     - We need to over time increase submodel modularity
