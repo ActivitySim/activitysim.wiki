@@ -7,6 +7,6 @@
   - We're planning to discuss August 20th
 
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
-  - Revised [more robust test example](https://github.com/ActivitySim/activitysim/wiki/TVPB-Design) with Lisa/MTC
+  - Revised [more robust TM2 test example](https://github.com/ActivitySim/activitysim/wiki/MTC-TVPB-Test-Data) with Lisa/MTC
   - @Lisa working on data prep; I'm working on expression revisions
   - @Jeff give an update on progress
