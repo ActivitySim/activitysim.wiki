@@ -3,7 +3,6 @@
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - Working through comments on the [draft strategic development and contribution plan](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)
-  - Any others?
   - I'm going to add some additional discussion about it being a framework (in addition to a stream of submodels) based on discussion Joe and I had related to just running TM2 tour mode choice example
   - We're planning to discuss August 20th
 
