@@ -1,6 +1,6 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Additional estimation integration improvements in PR [#328](https://github.com/ActivitySim/activitysim/pull/328) based on feedback from SEMCOG, SFCTA, and Jeff Newman
-  - Estimation mode works with existing destination choice sampling features.  Maybe we should improve our default examples to make this clearer and/or add more functionality to our existing sampling routines?
+  - Estimation mode works with existing destination choice sampling features.  Maybe we should improve our examples and/or add more functionality to our existing sampling routines?
   - As we continue to work on estimation mode, make sure the integration with larch avoids duplication
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
