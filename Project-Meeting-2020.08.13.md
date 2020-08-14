@@ -2,7 +2,7 @@
   - Additional estimation integration improvements in PR [#328](https://github.com/ActivitySim/activitysim/pull/328) based on feedback from SEMCOG, SFCTA, and Jeff Newman
   - Estimation mode works with existing destination choice sampling features.  Maybe we should improve our examples and/or add more functionality to our existing sampling routines?
   - As we continue to work on estimation mode, make sure the integration with larch avoids duplication
-
+    - Joe: Goal is that model specification coding occurs in one place only (ActivitySim) whether for application or to generate estimation files.  We want to avoid any potential for inconsistency between estimation and application  
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - Working through comments on the [draft strategic development and contribution plan](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)
   - Multiple regional models test system
