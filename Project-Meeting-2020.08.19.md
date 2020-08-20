@@ -1,5 +1,5 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
-  - Fixed a coefficients lookup [bug](https://github.com/RSGInc/activitysim/commit/e959ba76a076303d991ccd4dea9f23b58b15f03a) for university tour mode choice that was introduced when separating data from coefficients for estimation.  The meaning of school in TM1 was overloaded - sometimes it meant school (both k-12 and univ) and sometimes it meant just k-12.  We should eventually clean this up entirely throughout the system.
+  - Fixed a coefficients lookup [bug](https://github.com/RSGInc/activitysim/commit/e959ba76a076303d991ccd4dea9f23b58b15f03a) for university tour mode choice that was introduced when separating data from coefficients for estimation.  The meaning of school in TM1 was overloaded - sometimes it meant school (both k-12 and univ) and sometimes it meant just k-12.  We should eventually clean this up throughout the system.
   - Briefly discuss plan for responding to community questions like [#326](https://github.com/ActivitySim/activitysim/issues/326).  Maybe PSRC can help?
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
