@@ -1,5 +1,5 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
-  - Briefly discuss plan for responding to community questions, such as [#326](https://github.com/ActivitySim/activitysim/issues/326).  This specific thread seems like a good opportunity for PSRC help.
+  - Briefly discuss plan for responding to community questions, such as [#326](https://github.com/ActivitySim/activitysim/issues/326).  This thread seems like a good opportunity for PSRC help.
   - Fixed a [bug](https://github.com/RSGInc/activitysim/commit/e959ba76a076303d991ccd4dea9f23b58b15f03a) for university tour mode choice that was introduced in the separation of data from coefficients for estimation mode
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
