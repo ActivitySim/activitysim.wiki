@@ -12,4 +12,4 @@
   - Runner slower than one/two zone systems but this is expected at this time
   - We discussed some improvements to the design/specification and Jeff is working on those
   - Will soon be turning our attention to performance / caching needs
-  - Any updates from @Lisa on the TM1 tour mode choice data prep?
+  - Lisa and I coordinating on the TM2 tour mode choice data prep
