@@ -16,7 +16,7 @@
   - We discussed some improvements to the design/specification and Jeff is working on those - namely syncing up the accessibility calculator and the tour/trip mode choice model to use the same underlying three zone / TVPB engine so there is no (or less) duplication
   - Plan to get three zone / TVPB working through trip models next week
   - Will turn our attention to performance / caching / multiprocessing needs after that but need the better example soon
-  - Lisa and I coordinating on the TM2 tour mode choice data prep
+  - @Lisa and I coordinating on the TM2 tour mode choice data prep
     - Plan to use the Marin County version of TM2 since it is the most stable
     - Lisa and I will reach out to Marin for an official data request
   - Maybe test TM2 accessibility calculator too since it also changed from TM1 and is before tour mode choice in the model stream
