@@ -1,6 +1,6 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Fixed a coefficients lookup [bug](https://github.com/RSGInc/activitysim/commit/e959ba76a076303d991ccd4dea9f23b58b15f03a) for university tour mode choice that was introduced when separating data from coefficients for estimation.  The meaning of school in TM1 was overloaded - sometimes it meant school (both k-12 and univ) and sometimes it meant just k-12.  We should eventually clean this up throughout the system.
-  - Maybe our test system should catch this kind of stuff?
+  - Our test system should catch this kind of stuff
   - We're using a very small sample / set of zones for testing so some issues can slip through.  Maybe we should fix this?
   - @Stefan/Joe to help with community questions like [#326](https://github.com/ActivitySim/activitysim/issues/326).
 
