@@ -3,7 +3,7 @@
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - Updated principles section of the [Draft strategic development and contribution plan](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing) based on Friday's discussion
-  - Plan to discuss first section - support for models in multiple regions
+  - Plan to discuss a section each week, with the first section - support for models in multiple regions - this Thursday
 
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Trip mode choice now works with TVPB for the simple test example
