@@ -1,5 +1,6 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Discuss preparation for the Zephyr Transport ActivitySim Learning Session scheduled for 9/14
+  - Discuss ARC PR [#332](https://github.com/ActivitySim/activitysim/pull/332) related to some improvements for coefficient files
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - Updated principles section of the [Draft strategic development and contribution plan](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing) based on Friday's discussion
