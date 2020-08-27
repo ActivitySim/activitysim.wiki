@@ -8,6 +8,7 @@
 
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Trip mode choice now works with TVPB for the simple test example
+  - Currently working on testing and documentation 
   - Marin County ok with using their version of TM2 for testing
   - Lisa working on the TM2 data prep
 
