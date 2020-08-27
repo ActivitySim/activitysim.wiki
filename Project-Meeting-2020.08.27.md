@@ -18,6 +18,6 @@
   - Currently working on adding tests and code documentation
   - Marin County ok with using their version of TM2 for testing
   - Lisa working on the TM2 data prep and I'm working on expressions files
-  - I'll create an issue for us to more easily collaborate on the example creation
+  - I created [this issue](https://github.com/ActivitySim/activitysim/issues/334) for us to more easily collaborate on the example creation
   - Performance/caching still to come
 
