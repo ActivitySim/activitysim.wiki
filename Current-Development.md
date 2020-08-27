@@ -19,7 +19,7 @@ The phase 5 meeting notes are on the [[Meeting Notes|Meeting-Notes]] page and Ph
 ### Phase 5 Wiki Pages
 During phase 5, the following special topics were added to the wiki:
   - The annual ActivitySim meeting was held at the 2020 TRB Meeting.  Here are the [[2020 TRB Meeting Agenda]] and notes.
-  - The 2020 ITM meeting will also occur under Phase 5.  Work towards that meeting is on the [[2020 ITM Tutorial]] page.
+  - We drafted an ITM meeting workshop agenda on the [[2020 ITM Tutorial]] page.  This meeting was postponed.
   - The design for the [addition of TNCs](Adding-TNCs-to-ActivitySim) was drafted and discussed at the TRB meeting.
   - The design for the [addition of estimation mode](Estimation-Mode) was drafted and discussed with the project team.
   - The design for [transit virtual path building](TVPB-Design) was drafted and discussed with the project team.
