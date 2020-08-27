@@ -2,7 +2,7 @@
   - Discussed preparation for the Zephyr Transport ActivitySim Learning Session scheduled for 9/14
     - Revised agenda shared with the team (45 minute presentations, 45 minute tutorial)
     - I'll setup prep meeting for next Tuesday 11:30 pacific
-    - @Lisa create Zephyr slack channel for activitysim support ahead of the meeting
+    - @Lisa created Zephyr slack channel for activitysim support ahead of the meeting - https://zephyrtransport.slack.com/messages/activitysim
   - Discussed ARC PR [#332](https://github.com/ActivitySim/activitysim/pull/332) for some improvements related to coefficient files
     - Supporting formulas in coefficient files is a design question with respect to estimation integration so the team wants to further discuss
     - @Jeff to setup a meeting with Clint, Ben, and Joe to discuss
