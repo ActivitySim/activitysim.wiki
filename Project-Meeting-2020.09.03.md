@@ -9,5 +9,5 @@
 
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Jeff working on saving the boarding tap, path set, and alighting tap selected so the data can be written out later
-  - I drafted a Marin TM2 tour mode choice UEC to ActivitySim expression files setup plan
+  - I drafted a Marin [TM2 tour mode choice UEC](https://github.com/BayAreaMetro/travel-model-two/blob/master/model-files/model/TourModeChoice.xls) to ActivitySim expression files setup plan
   - Lisa working on the Marin TM2 data transformation
