@@ -2,7 +2,7 @@
   - Team working on the Zephyr Transport ActivitySim Learning Session scheduled for 9/14
   - Jeff and Clint discussed ARC issue [#331](https://github.com/ActivitySim/activitysim/issues/331) related to improved coefficient file management
   - Planning to setup a bi-weekly developer check-in Wed @ 10am Pacific; PMC can join if desired
-  - Plan to release v0.9.5 later today all work to date except support for multiple zone systems
+  - Plan to release v0.9.5 later today with all work to date except support for multiple zone systems
   - v1.0 to be released end of year with the completion of phase 6a
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
