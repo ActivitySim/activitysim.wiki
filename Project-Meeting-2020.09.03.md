@@ -12,4 +12,4 @@
   - I drafted a Marin [TM2 tour mode choice UEC](https://github.com/BayAreaMetro/travel-model-two/blob/master/model-files/model/TourModeChoice.xls) to ActivitySim expression files setup plan
   - Lisa working on the Marin TM2 data transformation
   - Marin TM2 transit path sets are different than MTC TM2 transit path sets and we like MTC's better so maybe we use MTC's instead?
-  - @Bill to talk with Lisa and Flavia early next week 
+  - @Bill to talk with Lisa and Flavia early next week about maybe switching the example
