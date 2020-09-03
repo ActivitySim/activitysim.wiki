@@ -1,0 +1,12 @@
+## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
+  - Team working on the Zephyr Transport ActivitySim Learning Session scheduled for 9/14
+  - Meet with Clint to discuss ARC PR [#332](https://github.com/ActivitySim/activitysim/pull/332) for some improvements related to coefficient files
+  - Plan to release all work to date except support for multiple zone systems
+
+## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
+  - Team to discuss the *support for models in multiple regions* section of the [Strategic development and contribution plan](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)
+
+## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
+  - Jeff working on saving the boarding tap, path set, and alighting tap selected so the data can be written out later
+  - I drafted a Marin TM2 tour mode choice UEC to expressions file setup plan
+  - @Lisa working on the Marin TM2 data transformation
