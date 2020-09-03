@@ -4,7 +4,7 @@
   - Plan to release all work to date except support for multiple zone systems
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
-  - Team to discuss the *support for models in multiple regions* section of the [Strategic development and contribution plan](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)
+  - Team to discuss the *support for models in multiple regions* section of the draft [strategic development and contribution plan](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)
 
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Jeff working on saving the boarding tap, path set, and alighting tap selected so the data can be written out later
