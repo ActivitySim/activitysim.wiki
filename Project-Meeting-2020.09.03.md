@@ -1,7 +1,7 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Team working on the Zephyr Transport ActivitySim Learning Session scheduled for 9/14
   - Met with Clint to discuss ARC PR [#332](https://github.com/ActivitySim/activitysim/pull/332) for some improvements related to coefficient files
-  - Plan to release all work to date except support for multiple zone systems
+  - Plan to release later today all work to date except support for multiple zone systems
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - Team to discuss the *support for models in multiple regions* section of the draft [strategic development and contribution plan](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)
