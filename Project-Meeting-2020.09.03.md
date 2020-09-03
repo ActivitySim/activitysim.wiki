@@ -1,6 +1,7 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Team working on the Zephyr Transport ActivitySim Learning Session scheduled for 9/14
   - Jeff and Clint discussed ARC PR [#332](https://github.com/ActivitySim/activitysim/pull/332) for some improvements related to coefficient files
+  - Planning to setup a bi-weekly check-in Wed @ 10am Pacific; PMC can join if desired
   - Plan to release later today all work to date except support for multiple zone systems
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
