@@ -18,4 +18,4 @@
   - Lisa working on the Marin TM2 data transformation
   - MTC doesn't have a TM2 setup so I'll check with Joel in case we do
   - In the meantime, we'll process Marin since we need to get our example together by next week
-  - If Jeff needs something to do, then we can get started on the 6a complete estimation work task, pending Bill's response
+  - If Jeff needs something to do, then we can get started on the 6a complete estimation mode task, pending Bill's response
