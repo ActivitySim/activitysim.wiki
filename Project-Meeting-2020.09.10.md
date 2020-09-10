@@ -9,4 +9,4 @@
 
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Now saving the boarding tap, path set, and alighting tap selected so the data can be written out later
-  - Lisa working on the Marin TM2 data transformation; did MTC discuss using the MTC version instead of the Marin version?
+  - Lisa working on the Marin TM2 data transformation; are we going to use MTC instead of Marin?
