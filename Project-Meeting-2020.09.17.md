@@ -1,7 +1,7 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
   - Debrief on the [Zephyr Transport ActivitySim Learning Session](https://zephyrtransport.org/events/2020-sept-activitysim/)
   - Discuss Alex's ideas for keeping tabs on outside contributions
-  - Discuss license questions
+  - Discuss [license](https://github.com/ActivitySim/activitysim/blob/master/LICENSE.txt) questions
   - Discuss PMC membership questions
   - Pulled Clint's PR [#342](https://github.com/ActivitySim/activitysim/pull/342) with some minor updates for ARC deployment
   - Update on RFP for bench procurement and Phase 6a amendment NTP
