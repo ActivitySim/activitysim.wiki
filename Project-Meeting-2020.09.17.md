@@ -8,7 +8,7 @@
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - Discussed comments on the multiple regions section of the [strategic development and contribution plan](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing) with Joe
-  - Copied doc and so we now have a draft and still-under-development final version so we can better track comments
+  - Copied doc and so we now have a draft and V2 version so we can better track comments
 
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Added tracing and now working on merging in the latest code from develop
