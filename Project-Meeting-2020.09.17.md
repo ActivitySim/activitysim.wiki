@@ -11,6 +11,7 @@
   - Copied doc and so we now have a draft and V2 version so we can better track comments
 
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
+  - Working examples [here](https://github.com/ActivitySim/activitysim/blob/multizone/activitysim/examples/example_multiple_zone/notes.txt)
   - Added tracing and now working on merging in the latest code from develop
   - Lisa working on the Marin TM2 data transformation
   - Need to get TM2 example to Jeff by early next week
