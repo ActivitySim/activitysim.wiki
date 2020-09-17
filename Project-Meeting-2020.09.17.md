@@ -1,0 +1,15 @@
+## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
+  - Debrief on the [Zephyr Transport ActivitySim Learning Session](https://zephyrtransport.org/events/2020-sept-activitysim/)
+  - Discuss license questions
+  - Discuss PMC membership questions
+  - Pulled Clint's PR [#342](https://github.com/ActivitySim/activitysim/pull/342) with some minor updates for ARC deployment
+  - Update on RFP for bench procurement and Phase 6a amendment NTP
+
+## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
+  - Discussed comments on the multiple regions section of the draft [strategic development and contribution plan](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing) with Joe
+  - Copied doc and so we now have a draft and still underdevelopment final version
+
+## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
+  - Added tracing and now working on merging in all other updates to develop branch since multi-zone branch was created for development
+  - Lisa working on the Marin TM2 data transformation
+  - Need to get TM2 example to Jeff by early next week
