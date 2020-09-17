@@ -16,7 +16,7 @@
 
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Runnable two and three zone examples working and available [here](https://github.com/ActivitySim/activitysim/blob/multizone/activitysim/examples/example_multiple_zone/notes.txt)
-  - They should be producing correct results, but are they are slow
+  - They should be producing correct results, but they are slow
   - Jeff now adding memory foot-printing, chunking, for performance tuning
   - I need to start building documentation for them
   - Lisa working on the TM2 data prep
