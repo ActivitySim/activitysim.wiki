@@ -18,7 +18,7 @@
   - Runnable two and three zone examples working and available [here](https://github.com/ActivitySim/activitysim/blob/multizone/activitysim/examples/example_multiple_zone/notes.txt)
   - They should be producing correct results, but they are slow
   - Jeff now adding memory foot-printing, chunking, for performance tuning
-  - I need to start building documentation for them
+  - I'll start on user documentation soon
   - Lisa working on the TM2 data prep
   - We'll have a meeting at 8am tomorrow to discuss the TM2 example for development
   - We need to get the example together soon so Jeff can work on performance tuning and I can work on setup/documentation/verification
