@@ -10,8 +10,9 @@
   - @Joe create an issue for voting on the PMC membership question
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
-  - Discussed comments on the multiple regions section of the draft [strategic development and contribution plan](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)
-  - Working on updated version in [this](https://docs.google.com/document/d/1Q_oOsAfX1MsGc6W5oGoF7wE2twvthA6_M__NALqBtjE/edit?usp=sharing) Google Doc so we can better track comments
+  - Discussed comments on the multiple model implementations section of the draft [strategic development and contribution plan](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)
+  - The revised version of the [strategic development and contribution plan V2](https://docs.google.com/document/d/1Q_oOsAfX1MsGc6W5oGoF7wE2twvthA6_M__NALqBtjE/edit?usp=sharing) so we can better track comments
+  - I updated the multiple model implementations section and also made some updates to the later section as we discussed 
 
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Runnable two and three zone examples working and available [here](https://github.com/ActivitySim/activitysim/blob/multizone/activitysim/examples/example_multiple_zone/notes.txt)
