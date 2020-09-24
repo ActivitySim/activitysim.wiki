@@ -1,5 +1,5 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
-  - Discuss project meeting and decision memorialization plan
+  - Discuss revised project meeting and decision memorialization plan
   - Plan to release PopulationSim for [non-binary incidence](https://github.com/ActivitySim/populationsim/pull/127) feature
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
