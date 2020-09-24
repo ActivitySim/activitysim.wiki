@@ -9,5 +9,5 @@
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Jeff working on chunking for performance tuning
   - I'm working on the Marin TM2 data and example
-  - We've discussed ideas for caching and loading of tours files
+  - We've discussed ideas for caching and easier loading of tours files
   - We'll plan to discuss these technical topics at the next technical meeting
