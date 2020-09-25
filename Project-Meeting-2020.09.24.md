@@ -3,7 +3,7 @@
     - an admin meeting + a separate technical meeting + better documenting decisions we make 
     - the technical meeting will be a revised version of the meeting setup with Clint
     - continue to make better use of GitHub for asynchronous communication
-    - assign a task champion
+    - assign a task champion, and try to schedule discussions around their calendar as well
     - I'll create a doodle poll to find a time, likely monday or tuesday morning 
   - Plan to release PopulationSim for [non-binary incidence](https://github.com/ActivitySim/populationsim/pull/127) feature
     - let's make sure to work on versioning for popsim, like we're starting to do for activitysim
