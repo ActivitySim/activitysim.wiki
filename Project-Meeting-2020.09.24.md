@@ -9,7 +9,7 @@
     - let's make sure to work on versioning for popsim, like we're starting to do for activitysim
 
 ## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
-  - Discuss comments on the multiple models section of the [updated version of the plan](https://docs.google.com/document/d/1Q_oOsAfX1MsGc6W5oGoF7wE2twvthA6_M__NALqBtjE/edit?usp=sharing)
+  - Discussed comments on the multiple models section of the [updated version of the plan](https://docs.google.com/document/d/1Q_oOsAfX1MsGc6W5oGoF7wE2twvthA6_M__NALqBtjE/edit?usp=sharing)
   - Earlier draft version with comments [here](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)
   - For the test system, we're pivoting away from saying "adding regions" to "adding features" (and as a result, we've separated testing whole regional models to testing features (and sometimes a subset of HHs or zones).  I'll clarify based on Alex's comments.
   - Additional comments on the plan will be accepted through next Thursday's meeting
