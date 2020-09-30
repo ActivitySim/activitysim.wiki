@@ -31,7 +31,7 @@
     - Clint to update build trip matrices submodel to be parking location choice aware
     - Clint to work on this and talk with Doyle as needed
   - Project admin
-    - We'll take some notes from these calls (....these notes are kinda long but oh well)
+    - We'll take some notes from these calls (....are these notes are kinda long?)
     - We're making lots of decisions as we go + it's helpful for folks not in attendance
 
 
