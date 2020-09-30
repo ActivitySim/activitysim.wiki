@@ -1,0 +1,9 @@
+## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/23))
+  - Discuss amendment end date and 6a amendment 
+  - Plan to release PopulationSim for [non-binary incidence](https://github.com/ActivitySim/populationsim/pull/127) feature
+
+## Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
+  - Discussed comments on the multiple models section of the [updated version of the plan]
+
+## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
+  - Jeff finalizing adaptive chunking and setting up the marin tm2 work tour mode choice example
