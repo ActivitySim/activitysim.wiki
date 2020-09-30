@@ -10,7 +10,7 @@
   - Three zone / TVPB example 
     - I prepared the Marin TM2 work tour mode choice setup for Jeff for development, but I cropped out SF county for more rapid development for now, but I need to instead crop out Marin since it has a more realistic maz to taz ratio
     - In the Marin model, in SF county, each MAZ is a TAZ.  In Marin county, there are 1400 mazs and 200 tazs.  I'll re-run my script for Marin.
-    - Jeff is going to implement the Marin TM2 work mode choice example so it reads households, persons, zones, and tours from CSV and sets up the tour ids as needed for random number management.  It will be an easy-to-use and repeatable example.  We'll have an activitysim style annotator as well.
+    - Jeff is going to implement the Marin TM2 work mode choice example so it reads households, persons, zones, and tours from CSV files and sets up the tour ids as needed for random number management.  It will be an easy-to-use and repeatable example.  We'll have an activitysim style annotator as well.
     - Once Jeff gets it working, I'll run the full Marin TM2 example and finalize in cooperation with Jeff as needed
     - Eventually we'll have a new example, something like example_marin_tm2_work_tour_mode_choice that starts from the CSV files
   - Joint tour participation chunking bug [#288](https://github.com/ActivitySim/activitysim/issues/288)
