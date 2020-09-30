@@ -17,7 +17,7 @@
     - Clint will soon be stuck on this bug for ARC
     - It didn't happen for MTC so there must be some sort of sorting of input data in MTC that we got lucky with
     - Jeff will fix since he's working on the chunking stuff right now
-  - Example / test distribution 
+  - Examples 
     - We're currently distributing examples via [example_manifest.yaml](https://github.com/ActivitySim/activitysim/blob/master/activitysim/examples/example_manifest.yaml)
     - Clint planning to add ARC examples in the ARC fork as a way to better organize example/data distribution
     - We don't really want to add many examples (a.k.a. model designs, pipelines, or spines) to what we have to take care of
