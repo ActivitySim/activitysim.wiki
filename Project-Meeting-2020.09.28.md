@@ -29,6 +29,7 @@
     - And then sample from the available alternatives
     - ARC basically has no unique Python code and we've accepted all PRs so they're able to stay on the official ActivitySim version
     - Clint to update build trip matrices submodel to be parking location choice aware
+    - Will get it working and then worry about how to contribute a testable example
     - Clint to work on this and talk with Doyle as needed
   - Project admin
     - We'll take some notes from these calls (....are these notes are kinda long?)
