@@ -12,7 +12,7 @@
     - In the Marin model, in SF county, each MAZ is a TAZ.  In Marin county, there are 1400 mazs and 200 tazs.  I'll re-run my script for Marin.
     - Jeff is going to implement the Marin TM2 work mode choice example so it reads households, persons, zones, and tours from CSV files and sets up the tour ids as needed for random number management.  It will be an easy-to-use and repeatable example.  We'll have an activitysim style annotator as well.
     - Once Jeff gets it working, I'll run the full Marin TM2 example and finalize in cooperation with Jeff as needed
-    - Eventually we'll have a new example, something like example_marin_tm2_work_tour_mode_choice that starts from the CSV files
+    - Eventually we'll have a new example, something like example_marin_tm2_work_tour_mode_choice that starts from the CSV files and is included in the example distribution system.
   - Joint tour participation chunking bug [#288](https://github.com/ActivitySim/activitysim/issues/288)
     - Clint will soon be stuck on this bug for ARC
     - It didn't happen for MTC so there must be some sort of sorting of input data in MTC that we got lucky with
