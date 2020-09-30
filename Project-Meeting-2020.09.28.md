@@ -1,9 +1,10 @@
 ## Technical call
   - Adaptive chunking
-    - Jeff working on calculating a chunk size for each submodel so activitysim can be smarter about allocating CPU and RAM resources
+    - Jeff working on calculating an adaptive chunk size for each submodel so activitysim can be smarter about allocating CPU and RAM resources
     - This is needed for TVPB because it's deep in some submodels and is more variable w.r.t. to memory and CPU needs than the more straightforward submodels
     - Almost done and should make all activitysim models run faster
     - Also the user won't need to figure out the chunk size, which the SEMCOG project got stuck on for a bit
+    - Also reduces developer burden to try and figure out what the chunksize should be; instead asim trys a small sample and sees what it is and then runs the whole sample with the new setting
     - This is work toward more performant three zone / TVPB functionality
     - Java is running in a VM so it has more control over memory than Python.  Numpy for example tries to be fast and do whatever it wants with memory (i.e. it isn't very transparent)
     - Python is great, but memory management is a weakness
