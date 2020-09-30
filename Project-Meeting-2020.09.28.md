@@ -27,7 +27,7 @@
     - Clint likely re-using the existing location choice code
     - Instead of school size (such as enrollment), use CBD zone indicator
     - And then sample from the available alternatives
-    - ARC basically has no unique Python code and we've accepted all PRs so they're able to stay on the official ActivitySim version!
+    - ARC basically has no unique Python code and we've accepted all PRs so they're able to stay on the official ActivitySim version
     - Clint to update build trip matrices submodel to be parking location choice aware
     - Clint to work on this and talk with Doyle as needed
   - Project admin
