@@ -11,4 +11,4 @@
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Jeff finished adaptive chunking
   - Jeff now setting up the marin tm2 work tour mode choice example
-  - After that, work caching / parallelization
+  - After that, work on caching / parallelization
