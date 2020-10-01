@@ -33,7 +33,7 @@
     - Will get it working and then worry about how to contribute a testable example
     - Clint to work on this and talk with Doyle as needed
   - Project admin
-    - We'll take some notes from these calls (....are these notes are kinda long?)
+    - We'll take some notes from these calls (....are these notes kinda long?)
     - We're making lots of decisions as we go + it's helpful for folks not in attendance
 
 
