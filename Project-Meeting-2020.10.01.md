@@ -21,4 +21,4 @@
   - Jeff finished adaptive chunking, which will speed up existing models and help with TVPB memory management
   - Jeff now setting up the marin tm2 work tour mode choice example
   - After that, work on caching / parallelization
-  - Should we do some more performance tuning and/or revisions to how we're thinking about TVPB since Jeff is into that part of the code?  Let's discuss on Tuesday.
+  - Should we do some more performance tuning (such as better manage data types) since Jeff is into that part of the code now?  Since TVPP leads to memory issues, should we maybe revise our approach?  Let's discuss on Tuesday.
