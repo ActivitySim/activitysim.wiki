@@ -4,7 +4,7 @@
     - @Bill email no cost extension of 5b to end of year
     - @Bill email NTP for 6a with an end date of June 30, 2021
     - Jeff will finish work on 5b before getting into 6a tasks
-    - I'll start on 6a - getting the SEMCOG task coordination kicked off and getting Jeff Newman under contract 
+    - I'll start on 6a - getting the SEMCOG related tasks kicked off and getting Jeff Newman under contract 
     - Let's do a better job of memorializing revisions to scope in 6a and beyond
   - Lisa helping with PopulationSim [non-binary incidence](https://github.com/ActivitySim/populationsim/pull/127) feature review
   - There's a dependency update issue that we should discuss at the next technical call [#349](https://github.com/ActivitySim/activitysim/pull/349) and [#350](https://github.com/ActivitySim/activitysim/issues/350)
