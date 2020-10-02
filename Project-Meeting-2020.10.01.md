@@ -19,7 +19,7 @@
     - It would be optional and paid for separately
     - It would be coordinated / run by the team
     - It may be run nightly/weekly instead of with each commit
-    - It would require private (paid for) data management and computing solutions on top of our existing free open source tools
+    - It would require private (paid for) data management and computing solutions on top of the existing free open source tools being used
   - I'll add a development roadmap to the contributions from others section since we want to be more explicit about the project's future
   - PMC can review the updated strategic plan next week
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
