@@ -15,7 +15,7 @@
   - Discussed comments on the multiple models section of the [updated version of the plan](https://docs.google.com/document/d/1Q_oOsAfX1MsGc6W5oGoF7wE2twvthA6_M__NALqBtjE/edit?usp=sharing)
   - Earlier draft version with comments [here](https://docs.google.com/document/d/1EJp4QSi4kbSXnxwmJYGV2NWCm4dfP5RSbE5vkDioD94/edit?usp=sharing)
   - We're going with the few core model designs / pipelines / spines approach to example/test management as opposed to adding every region
-  - In addition, I'll add a paragraph about an optional plan for testing agency contributed models as well
+  - With that being said, I'll add a paragraph about an optional plan for testing agency contributed models as well
     - It would be optional and paid for separately
     - It would be coordinated / run by the team
     - It may be run nightly/weekly instead of with each commit
