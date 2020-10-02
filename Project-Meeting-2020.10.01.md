@@ -21,7 +21,7 @@
     - It may be run nightly/weekly instead of with each commit
     - It would require private (paid for) data management and computing solutions on top of the existing free open source tools being used
   - I'll add a development roadmap to the contributions from others section since we want to be more explicit about the project's future
-  - PMC can review the updated strategic plan next week
+  - @PMC can review the updated strategic plan next week
 ## Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Jeff finished adaptive chunking, which will speed up existing models and help with TVPB memory management
   - Jeff now setting up the marin tm2 work tour mode choice example
