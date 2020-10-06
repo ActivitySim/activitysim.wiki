@@ -1,5 +1,4 @@
 ## Technical call Agenda
-  - Note participants
   - PopulationSim [non-binary incidence](https://github.com/ActivitySim/populationsim/pull/127) PR
   - Dependency update issue [#349](https://github.com/ActivitySim/activitysim/pull/349) and [#350](https://github.com/ActivitySim/activitysim/issues/350)
   - Jeff fixed the joint tour chunking issue [#288](https://github.com/ActivitySim/activitysim/issues/288) 
