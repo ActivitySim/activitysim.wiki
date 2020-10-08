@@ -20,7 +20,7 @@
     - This whole TVPB thing could be a well documented API that is modular and extensive so different versions can be built
     - The version we're building now will be an official part of activitysim based on the `zone_system: 3` setting, which if 3 activates TVPB
     - We're now engaged with the problem and have a real example so we'll work on it and talk again next week
-    - ODOT's hope/plan is to have users have specific vehicles and personal fleets with different operating costs characteristics, including individual VOTs, which would be inconsistent with the idea of a select set of demographic segments with VOTs.  Additional design on how individual VOTs may be treated with explicit vehicle tracking will be required.
+    - ODOT's hope/plan is to have users have specific vehicles and personal fleets with different operating costs characteristics, including individual VOTs, which would be inconsistent with the idea of a select set of demographic segments with VOTs.  Additional design on how individual VOTs may be treated with explicit vehicle tracking may be required.
   - ActivitySim is running at PSRC at the taz level
     - Using 256gb RAM but only 4 time periods; have 3700 zones
     - SEMCOG using 50 gb RAM for the skims, mtc around maybe 15gb?
