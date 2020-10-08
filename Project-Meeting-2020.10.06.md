@@ -9,7 +9,7 @@
     - We're trying to faithfully implement what exists today (within the constraints of the python multiprocessing paradigm)
     - May want to look at alternative approaches such network graph algorithm path building type methods as opposed to just enumerating all the options
     - This research was done as part of the mtc fast trips project
-    - It's a complex computing problem that we're dealing and we may have some inefficient ideas/methods from before
+    - It's a complex computing problem and we may have some inefficient ideas/methods from before
     - We've had some memory/threading issues in the SANDAG model so we didn't exactly get it right last time either
     - MTC taking 1 best tap pair from each skim set, but SANDAG taking 2 from local bus since 2 local bus may be the best options
     - This flexibility is already supported by our draft TVPB code
