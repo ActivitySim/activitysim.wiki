@@ -1,4 +1,4 @@
-## 5b/6a Task 1 Project Management ([5b milestone](https://github.com/ActivitySim/activitysim/milestone/23)) ([6a milestone](https://github.com/ActivitySim/activitysim/milestone/29))
+## 5b/6a Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
   - Technical calls going well, any feedback?
   - Let's discuss getting started on the [6a scope](https://github.com/ActivitySim/activitysim/wiki/Phase-6a-Scope-of-Work)
   - SEMCOG coordination plan and inviting Jeff Newman to our developer call
