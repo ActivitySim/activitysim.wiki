@@ -8,8 +8,11 @@
   - I still need to add the optional test system paragraph and development roadmap
 
 ## 5b Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
-  - Jeff finished adaptive chunking, which will speed up existing models and help with TVPB memory management
-  - Jeff now setting up the marin tm2 work tour mode choice example
-  - After that, work on caching / parallelization
-  - Should we do some more performance tuning (such as better manage data types) since Jeff is into that part of the code now?  Since TVPB leads to some memory issues, should we maybe revise our approach?  Let's discuss on Tuesday.
+  - Jeff adding filtering of unavailable path segments 
+    - no maz to tap > max distance
+    - no tap tp tap with IVT == 0 
+    - no further away taps if they don't serve new lines
+  - Moving specification of constants out of TVPB and into yaml to save creation of lots of columns (i.e. memory)
+  - All this toward a more efficient set of data in order to save RAM and computing time
+  - Jeff has example just about running
 
