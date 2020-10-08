@@ -9,11 +9,10 @@
   - I still need to add the optional test system paragraph and development roadmap
 
 ## 5b Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
-  - Jeff adding filtering of unavailable path segments 
+  - Jeff adding filtering of unavailable path segments so the systems doesn't waste time evaluating complete utilities for paths that are not possible
     - no maz to tap > max distance
     - no tap tp tap with IVT == 0 
     - no further away taps if they don't serve new lines
   - Moving specification of constants out of TVPB and into yaml to save creation of lots of columns (i.e. memory)
-  - All this toward a more efficient set of data in order to save RAM and computing time
   - Jeff has example just about running
 
