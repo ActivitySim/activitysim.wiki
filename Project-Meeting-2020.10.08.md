@@ -3,6 +3,7 @@
   - Let's discuss getting started on the [6a scope](https://github.com/ActivitySim/activitysim/wiki/Phase-6a-Scope-of-Work)
     - SEMCOG coordination plan
     - Getting Jeff Newman engaged
+  - How to support folks beyond the PMC
 
 ## 5b Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - Any comments on the [updated version of the plan](https://docs.google.com/document/d/1Q_oOsAfX1MsGc6W5oGoF7wE2twvthA6_M__NALqBtjE/edit?usp=sharing)
