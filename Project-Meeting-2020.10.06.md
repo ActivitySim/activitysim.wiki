@@ -47,5 +47,7 @@
     - Estimation mode not setup yet for trip destination so maybe Clint wait to add this until that after
     - There's lot to learn from a developer point-of-view so a developer guide / clearer API / recipe book / cook book would be really helpful
     - The strategic plan should include these ideas
-    - Clint will add a new ARC trip_scheduling_choice model soon as well that does logit TOD choice instead of a lookup table
+    - a walk trip from the park zone to the dest zone is not added in the current model design
+    - Clint will add a new ARC trip_scheduling_choice model next
+    - This model does logit TOD choice instead of using a probability lookup table - it is more like the tour scheduling submodel
   - Many folks in attendance, but I forgot to write down who
