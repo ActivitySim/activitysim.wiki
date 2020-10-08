@@ -23,7 +23,7 @@
   - ActivitySim is running at PSRC at the taz level
     - Using 256gb RAM but only 4 time periods; have 3700 zones
     - SEMCOG using 50 gb RAM for the skims, mtc around maybe 15gb?
-    - Maybe we should switch for float4s to scaled ints (* 100)
+    - Maybe we should switch from float4s to scaled ints (* 100)
     - Jeff to add to the list of potential ideas
   - Documentation
     - I'm taking notes and we can create a wiki page to better keep of track of these ideas/options
