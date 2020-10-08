@@ -4,7 +4,7 @@
     - I switched the one county test version from San Francisco county to Marin since Marin has multiple TAZs to MAZs
     - Jeff working on cleaning-up and running the Marin example
     - Doing some analytics on the data (num taps per maz, etc.) to better understand memory needs
-    - Marin 1400 mazs, 200 tazs, 200 taps fyi
+    - Marin 1400 mazs, 200 tazs, 200 taps
     - Looking into using memory map instead / in addition to shared memory (RAM) so we can get a much bigger data structure
     - We're trying to faithfully implement what exists today (within the constraints of the python multiprocessing paradigm)
     - May want to look at alternative approaches such network graph algorithm path building type methods as opposed to just enumerating all the options
