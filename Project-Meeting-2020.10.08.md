@@ -52,5 +52,5 @@
     - no tap to tap pairs with IVT == 0 
     - no further away taps if they don't serve new lines
   - Moving specification of constants out of TVPB and into yaml to save creation of lots of columns (i.e. memory)
-  - Jeff has example just about running
+  - Jeff has Marin example just about running
 
