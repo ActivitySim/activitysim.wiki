@@ -10,6 +10,7 @@
       - The other task item, larch examples for other submodels, needs more discussion before getting started
         - Before we create 25 larch estimation notebooks, let's discuss if there's a better way to do this
         - Maybe a larch example for each of the four types of models as opposed to one for each submodel?
+        - Maybe more automation and less notebook (since notebooks are good for education but not so good for automation)?
         - We'll discuss at an upcoming technical call
       - SEMCOG team also created an EDB to Alogit writer fyi
       - Add @Joel to the discussion as well
