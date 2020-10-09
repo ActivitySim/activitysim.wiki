@@ -5,14 +5,14 @@
        - Started
     - Task 2: Complete Estimation Mode
       - Getting Jeff Newman under contract and will invite him to the standing technical call
-      - Ok for Newman to start on cdap estimation data bundle (EDB) larch integration
+      - Ok for @Newman to start on cdap estimation data bundle (EDB) larch integration
       - Once done with TVPB, Doyle to start on trip model estimation mode
       - The other task item, larch examples for other submodels, needs more discussion before getting started
         - Before we create 25 larch estimation notebooks, let's discuss if there's a better way to do this
         - Maybe a larch example for each of the four types of models as opposed to one for each submodel?
         - We'll discuss at an upcoming technical call
       - SEMCOG team also created an EDB to Alogit writer fyi
-      - Add Joel to the discussion as well
+      - Add @Joel to the discussion as well
     - Task 3: Telecommute Model in Cooperation with SEMCOG
       - SEMCOG interested in essential/non-essential workers segmentation
       - Will use 2015 survey and potentially upcoming panel survey
