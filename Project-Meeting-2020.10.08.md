@@ -12,7 +12,7 @@
         - Maybe a larch example for each of the four types of models as opposed to one for each submodel?
         - Maybe more automation and less notebook (since notebooks are good for education but not so good for automation)?
         - We'll discuss at an upcoming technical call
-      - SEMCOG team also created an EDB to Alogit writer fyi
+      - SEMCOG team created an EDB to Alogit writer
       - Add @Joel to the discussion as well
     - Task 3: Telecommute Model in Cooperation with SEMCOG
       - SEMCOG interested in essential/non-essential workers segmentation
