@@ -36,7 +36,7 @@
        - Started, and targeted to agency support, such as helping Clint with ARC, etc.
        - Not so much for random grad student questions
        - In general, we need to discuss how best to support folks beyond the PMC
-         - Having them create an issue is a good idea, but do we have any other suggestions?
+       - Have them create an issue
        - How about a tiered system? 
          - PMC tier 1
          - Tier 2 support (which requires some amount of payment)
