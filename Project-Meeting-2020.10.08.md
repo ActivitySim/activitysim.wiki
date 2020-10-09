@@ -4,7 +4,7 @@
     - Task 1: Project Management
        - Started
     - Task 2: Complete Estimation Mode
-      - Getting Jeff Newman under contract and will invite him to the standing technical call
+      - Getting Jeff Newman under contract and will invite him to the technical calls
       - Ok for @Newman to start on cdap estimation data bundle (EDB) larch integration
       - Once done with TVPB, Doyle to start on trip model estimation mode
       - The other task item, larch examples for other submodels, needs more discussion before getting started
