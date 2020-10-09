@@ -14,7 +14,7 @@
       - SEMCOG team also created an EDB to Alogit writer fyi
       - Add Joel to the discussion as well
     - Task 3: Telecommute Model in Cooperation with SEMCOG
-      - SEMCOG interested in essential/non-essential workers segmentation as well
+      - SEMCOG interested in essential/non-essential workers segmentation
       - Will use 2015 survey and potentially upcoming panel survey
       - Design needs to consider three things:
          - Empirical data / today's observed patterns from the survey, etc.
