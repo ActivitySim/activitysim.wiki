@@ -32,6 +32,9 @@
       - Jeff to work on this after he gets TVPB to a good place
       - We want to do all our arithmetic in full precision though since some models have lots of choices with small utilities and probabilities
       - The scaling/unscaling of skims will happen only in the skims API/class and not in the rest of the system so it is only a storage/RAM issue
+      - Here are some good relevant links on memory and performance from Stefan:
+        - [Info of why python uses more memory than some other languages]( https://towardsdatascience.com/python-is-slowly-losing-its-charm-9ca652726492)
+        - A new feature in Python 3.8 [multiprocessing.shared_memory](https://docs.python.org/3/library/multiprocessing.shared_memory.html)
   - Welcome Jeff Newman and CDAP larch integration
       - Jeff to start on the CDAP larch integration
       - Person types are encoded 1 to 8 and so only up to 10 person types is possible (0-9)
