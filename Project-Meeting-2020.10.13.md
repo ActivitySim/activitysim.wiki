@@ -15,6 +15,7 @@
       - We should think about what activitysim publishes as its expected input skims formats/assumptions
       - For example, if we go to storing skims as 16bit unsigned ints, then the range is 0-65,000
       - We'd need to scale float values by 100 too
+      - Can we do time in seconds with this data type? 60 * 60 * 18 = 64,800, so we can only handle up to 18 hours of seconds
       - DaySim does this (see scaling [here](https://github.com/RSGInc/DaySim/wiki/docs/Daysim%20Input%20Data%20File%20Documentation.docx)) and so that means it should be acceptable for travel models in general
       - Reducing from float32 to int16 storage would mean half the memory usage for skims
       - OMX project is discussing using [Apache arrow](https://arrow.apache.org/) for faster disk-based I/O
