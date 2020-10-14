@@ -5,7 +5,7 @@
       - Needed to clean-up the draft expression files I created, add some more tracing to the TVPB, and make some chunking improvements
       - Adaptive chunking appears to be working well
     - Next steps
-      - Pre-computing/caching since they are lots of redundant calculations since the utilities are not specific to individual people
+      - Pre-computing/caching since there are lots of redundant calculations since the utilities are not specific to individual people
       - There's a lot of redundancy in the expression files currently so we may be able to make some efficiencies here as well
       - There's an interesting problem with python evaluating boolean expressions in numexpr versus regular python if on the left side of the equation
          - Python throws a warning and we should catch and notify the user since this increases runtime
