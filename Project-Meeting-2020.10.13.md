@@ -8,7 +8,7 @@
       - Pre-computing/caching since there are lots of redundant calculations since the utilities are not specific to individual people
       - There's a lot of redundancy in the new TVPB expression files too so we may be able to make some efficiencies there as well
       - There's an interesting problem with python evaluating Boolean expressions in numexpr versus regular python if on the left side of the equation
-         - Python throws a warning and we should catch and notify the user since this increases runtime
+      - Python throws a warning and we should catch and notify the user since this increases runtime
       - Plan to discuss pre-computing/caching more next week
      - After Jeff gets something working, I'll run the full example to compare against the original Marin TM2 example
   - Scaled integer skims
