@@ -6,25 +6,25 @@
       - Adaptive chunking appears to be working well
     - Next steps
       - Pre-computing/caching since there are lots of redundant calculations since the utilities are not specific to individual people
-      - There's a lot of redundancy in the expression files currently so we may be able to make some efficiencies here as well
-      - There's an interesting problem with python evaluating boolean expressions in numexpr versus regular python if on the left side of the equation
+      - There's a lot of redundancy in the new TVPB expression files too so we may be able to make some efficiencies there as well
+      - There's an interesting problem with python evaluating Boolean expressions in numexpr versus regular python if on the left side of the equation
          - Python throws a warning and we should catch and notify the user since this increases runtime
       - Plan to discuss pre-computing/caching more next week
      - After Jeff gets something working, I'll run the full example to compare against the original Marin TM2 example
   - Scaled integer skims
       - We should think about what activitysim publishes as its expected input skims formats/assumptions
       - For example, if we go to storing skims as 16bit unsigned ints, then the range is 0-65,000
-      - We'd need to float values by 100
-      - DaySim does this currently and so that means it should be acceptable for travel models in general
+      - We'd need to scale float values by 100 too
+      - DaySim does this (see scaling [here](https://github.com/RSGInc/DaySim/wiki/docs/Daysim%20Input%20Data%20File%20Documentation.docx)) and so that means it should be acceptable for travel models in general
       - Reducing from float32 to int16 storage would mean half the memory usage for skims
       - OMX project is discussing using [Apache arrow](https://arrow.apache.org/) for faster disk-based I/O
       - Maybe we could do something similar for skims in ActivitySim?  Maybe we don't need to load them into RAM.  
-      - The existing [memmap](https://numpy.org/doc/stable/reference/generated/numpy.memmap.html) reload skims from disk feature is similar
+      - The existing activitysim reload skims from disk using [memmap](https://numpy.org/doc/stable/reference/generated/numpy.memmap.html) feature is similar
       - Maybe ActivitySim adds a float_32 versus scaled_unsigned_int_16 skim setting?
       - We want to remain unit agnostic though
       - And maybe we could specify different internal data types by skim
-      - Freeing up more RAM by using thinner storage types means more RAM for chunking and multiprocessing
-      - It's a requirement that activitysim can run the PSRC model - 12 time periods * 60 skims * 4000 zones for example
+      - Freeing up more RAM by using leaner data types means more RAM for chunking and multiprocessing
+      - It's a requirement that activitysim can run the PSRC model - 12 time periods * 60 skims * 4000 zones 
       - This is a good chance to better define and publish the data model
       - How much RAM for skims does the existing example use?  We'll check
       - We may want to use more efficient data types in expressions as well - say float32 instead of float64
@@ -37,6 +37,6 @@
       - Person types are encoded 1 to 8 and so only up to 10 person types is possible (0-9)
       - Could be stored as strings (A, B, C) to expand the set of possible values
       - This is fine for this version of activitysim; later versions may support more person types but let's not solve a problem we don't have
-      - SEMCOG HH IDs were very long, say 14 digits, and ActivitySim couldn't read them.  ActivitySim needs to do a better job of publishing expected data types/ranges
+      - SEMCOG HH IDs were very long, 14 digits, and ActivitySim couldn't read them.  ActivitySim needs to do a better job of publishing expected data types/ranges
       - Jeff to work off asim/develop in a new branch within the repo so everyone can more easily participate
       - Clint can too for ARC if he wants
