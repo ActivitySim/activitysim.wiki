@@ -10,12 +10,12 @@
      - Its not a user guide though, it is more high level, so we need to strike the right balance
      - Move test system specifics afterwards since it supports the approach but isn't the approach
   - Can partners take more ownership of this document?
-  - This will be a living document and having time to think things over and improve this over time has been helpful
-  - Both partners and consultants will contribute to it over time
-  - We should be more explicit about versioning this document
-  - @Alex and @Joe to discuss the current text, partner ownership, and setup time for partners to discuss
-  - @Bill to review
-  - No major revisions by me while it sits with Alex/Joe
+    - This will be a living document and having time to think things over and improve this over time has been helpful
+    - Both partners and consultants will contribute to it over time
+    - We should be more explicit about versioning this document
+    - @Alex and @Joe to discuss the current text, partner ownership, and setup time for partners to discuss
+    - @Bill to review
+    - No major revisions by me while it sits with Alex/Joe
   - Related to Tiered Support:
     - Three tiers - explicit support task for partners, smaller support only contract through AMPO, and just a time and materials type invoice 
     - What would be routed through AMPO?
