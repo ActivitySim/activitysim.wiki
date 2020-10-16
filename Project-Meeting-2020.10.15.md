@@ -24,8 +24,8 @@
 ## 5b Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Marin example now running
   - Starting on performance tuning / pre-computing / caching
-  - We need a good description of memory usage for the example model
-  - I'll make a graphic of memory usage for the main process, the skims, for each multiprocess process, etc. to add to the user guide
+  - We need a better description of current memory usage for the example model to help understand these memory issues
+  - I'll put together a graphic of memory usage for the main process, the skims, for each multiprocess process, etc. for discussion
 
 ## 6a Task 3 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
   - Starting on CDAP estimation larch notebook
