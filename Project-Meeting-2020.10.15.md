@@ -1,5 +1,5 @@
 ## 5b/6a Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
-  - Discussed getting started of the CDAP larch integration with new team member Jeff Newman, CS
+  - Discussed getting started on the larch integration with new team member Jeff Newman, CS
   - We added Jeff to this amendment to help with the Complete Estimation Mode task
 
 ## 5b Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
