@@ -18,8 +18,8 @@
     - No major revisions by me while it sits with Alex/Joe
   - Related to Tiered Support:
     - Three tiers - explicit support task for partners, smaller support only contract through AMPO, and just a time and materials type invoice 
-    - What would be routed through AMPO?
-    - Another idea is for third-parties to provide support (like RedHat Linux for the Linux community)
+    - What would be routed through AMPO?  This may require a lot of work.  
+    - Another idea is for third-parties to provide support like RedHat Linux for the Linux community
 
 ## 5b Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Marin example now running
