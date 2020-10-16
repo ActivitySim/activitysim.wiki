@@ -7,8 +7,8 @@
   - I added the optional test system paragraph, development roadmap, and tiered support
   - Related to Maintaining support for multiple model implementations:
      - Be more specific and provide examples for the *exposing* sections; what you would do in your region; add more proof
+     - Its not a user guide though, it is more high level, so we need to strike the right balance
      - Move test system specifics afterwards since it supports the approach but isn't the approach
-     - Its not a user guide, it is more high level, so we need to strike the right balance
   - Can partners take more ownership of this document?
   - This will be a living document and having time to think things over and improve this over time has been helpful
   - Both partners and consultants will contribute to it over time
