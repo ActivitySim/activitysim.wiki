@@ -2,7 +2,7 @@
 - Need to fix https://github.com/ActivitySim/activitysim/pull/349 asap
   - SEMCOG got stuck running the example according to the website instructions
   - We'll pull and release a new version today
-  - Probably better not to lock down the version but let 
+  - Probably better not to lock down the version but let it take advantage of dependency updates and fix issues as they arise
 -  Pre-computing / caching to support the TVPB
   - Jeff making progress
     - He's working on understanding the tradeoffs of pre-computing versus on-demand
