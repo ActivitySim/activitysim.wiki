@@ -16,20 +16,20 @@
   - Discussion
     - I tried my best to explain things, but I think Doyle needs to explain next time
     - What's the dimensionality of the problem?
-      -  Marin TM2: 6000 mazs, 6200 taps, the average MAZ to TAP ratio for walk access is 114, the average for drive is 7.  Note that this does not include trimming of MAZ to TAP pairs based on if the TAP is further away and doesn't serve new lines.  If we cropped to the 1.2 miles used for the tap_serves_new_lines function (aka tapLines) then we get 63 taps per maz
+      -  Marin TM2: 6000 mazs, 6200 taps, the average MAZ to TAP ratio for walk access is 114, the average for drive is 7.  Note that this does not include the tap_serves_new_lines function (aka tapLines), which trims MAZ to TAP pairs based on if TAPs further away do not serve new lines.  If we cropped to the 1.2 miles used for the tap_serves_new_lines function then we get 63 taps per maz.
      - We think it makes sense to pre-compute the path components, but we're not sure about the N-best tap pairs
-     - Pre-computing seems like a reasonable/understandable/simple solution - just compute the components, save them, and look them up later.  It may not be completely optimal, but it also might be easier for code maintenance and developer use than something a bit better and fancier
-     - So the question becomes does pre-computing create too big a file and how sparse is the data set and therefore is the tradeoff not worth it
+     - Pre-computing seems like a reasonable/understandable/simple solution - just compute the components (in parallel by omaz), save them, and look them up later.  It may not be completely optimal, but it also might be easier for code maintenance and developer use than something a bit better but more complex
+     - So the question becomes does pre-computing create too big a file and how sparse is the data set and therefore is the tradeoff not worth it?
      - This depends a bit on the settings we spec'd that are consistent with TM2:
-       - max_paths_across_tap_sets: 3, which is the number of N-best tap pairs in total to keep for each  omaz,dmaz,tod,demographic_segment 
+       - max_paths_across_tap_sets: 3, which is the number of N-best tap pairs in total to keep for each omaz,dmaz,tod,demographic_segment 
        - max_paths_per_tap_set: 1, which is the number of N-best tap pairs to keep within each skim set (premium, local, etc.)
-     - 6000 mazs * 63 taps * 63 taps * 6000 mazs * 5 time periods * 3 demographic segments = 2,143,260,000,000 (2 trillion)
+     - Marin TM2 has 6000 mazs * 63 taps * 63 taps * 6000 mazs * 5 time periods * 3 demographic segments = 2,143,260,000,000 (2 trillion)
      - This is a big number so we want to implement a solution that considers the tradeoffs between pre-computing and caching and may use an efficient disk-based storage solution and/or on-demand functionality
      - Jeff to give us an update next week
 - Profiling of memory usage:
    - MTC skims 6.7gb in memory, 826 skims * 5 time periods * 1475 zones
    - SEMCOG skims 47gb 1480 skims * 5 time periods * 2900 zones
    - @Stefan to add PSRC numbers
-   - Next time discuss stats on pipeline table sizes
    - Multiprocessing creates lots of table using chunksize and so this uses lots of memory as well
+   - Next time discuss stats on pipeline table sizes
 - Discuss estimation feature completion progress and [#354](https://github.com/ActivitySim/activitysim/issues/354) next time
