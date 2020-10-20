@@ -14,7 +14,7 @@
     - For a full sample, pre-compute might be better, but for a 100 HH sample, maybe on-demand is better
     - It depends on how sparse the data is
   - Discussion
-    - I tried my best to explain things, but I think Doyle needs to help explain next time
+    - I tried my best to explain things, but I think Doyle needs to explain next time
     - What's the dimensionality of the problem?
       -  Marin TM2: 6000 mazs, 6200 taps, the average MAZ to TAP ratio for walk access is 114, the average for drive is 7.  Note that this does not include trimming of MAZ to TAP pairs based on if the TAP is further away and doesn't serve new lines.  If we cropped to the 1.2 miles used for the tap_serves_new_lines function (aka tapLines) then we get 63 taps per maz
      - We think it makes sense to pre-compute the path components, but we're not sure about the N-best tap pairs
