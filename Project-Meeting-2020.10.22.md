@@ -17,7 +17,7 @@
      - makes use of data agencies can produce
      - etc.
    - SANDAG has about 60 taps per maz as well
-   - But not all maz-tap pairs are fully evaluated because some taps further away and have duplicate service, some tap-tap pairs have no in-vehicle time, etc.
+   - But not all maz-tap pairs are fully evaluated because some taps are further away and have duplicate service, some tap-tap pairs have no in-vehicle time, etc.
    - We pre-compute the path components and then pick N best paths for omaz, dmaz, tod, demographic segment
    - It's important the user builds a reasonable maz-tap network or otherwise there are major performance issues
    - Need to sharpen up our focus, describe tradeoffs, unknowns, etc.  We're spending a lot on this task and we need to make sure we have a good plan.  
