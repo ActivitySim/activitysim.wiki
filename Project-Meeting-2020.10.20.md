@@ -27,9 +27,9 @@
      - This is a big number so we want to implement a solution that considers the tradeoffs between pre-computing and caching and may use an efficient disk-based storage solution and/or on-demand functionality
      - Jeff to give us an update next week
 - Profiling of memory usage:
-   - MTC skims 6.7gb in memory, 826 skims * 5 time periods * 1475 zones
-   - SEMCOG skims 47gb 1480 skims * 5 time periods * 2900 zones
-   - @Stefan to add PSRC numbers
+   - MTC skims 6.7gb in memory, 826 skims for 5 time periods * 1475 zones
+   - SEMCOG skims 47gb 1480 skims for 5 time periods * 2900 zones
+   - @Stefan to add PSRC numbers - would be 60gb for 870 skims for 12 * 3900 zones
    - Multiprocessing creates lots of table using chunksize and so this uses lots of memory as well
    - Next time discuss stats on pipeline table sizes
 - Discuss estimation feature completion progress and [#354](https://github.com/ActivitySim/activitysim/issues/354) next time
