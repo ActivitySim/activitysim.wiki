@@ -5,7 +5,7 @@
   - Partners discussing this afternoon
 
 ## 5b Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
-  - Nothing new since Tuesday since Jeff back to work today
+  - Nothing new since Tuesday since Jeff back to work tomorrow
   - Discussed some Marin MAZ, TAP stats added to the [Tuesday call notes](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2020.10.20)
   - We need to talk more with Jeff and Joel about the approach
   - There's some concern about inefficiencies in the approach and maybe we should revise the design a bit
