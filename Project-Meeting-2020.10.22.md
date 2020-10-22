@@ -13,7 +13,7 @@
 
 ## 6a Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
   - Joel started on the design
-  - We should schedule for an upcoming technical call
+  - We should schedule a discussion for an upcoming technical call
 
 ## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
   - Released https://github.com/ActivitySim/activitysim/releases/tag/0.9.5.2
