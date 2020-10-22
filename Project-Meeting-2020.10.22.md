@@ -16,4 +16,5 @@
   - We should schedule for an upcoming technical call
 
 ## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
-  - Released 
+  - Released https://github.com/ActivitySim/activitysim/releases/tag/0.9.5.2
+  - Released https://github.com/ActivitySim/populationsim/releases/tag/0.4.3
