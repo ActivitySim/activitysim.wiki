@@ -12,8 +12,9 @@
   - It's more difficult to interpret the EDB for CDAP and may have some questions for Doyle 
 
 ## 6a Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
-  - Joel started on the design
-  - We should schedule a discussion for an upcoming technical call
+  - Joel started on the design based on what was done for SANDAG
+  - Mobility model that predicts days per week typically telecommute and then downstream models 
+  - Plans to talk with Jilan next week and then the ActivitySim team the week after
 
 ## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
   - Released https://github.com/ActivitySim/activitysim/releases/tag/0.9.5.2
