@@ -8,7 +8,7 @@
     - He's working on understanding the tradeoffs of pre-computing versus on-demand
     - He implemented not re-calculating duplicate tap-to-tap utilities and this sped up Marin by 4x
     - He implemented caching for tap-to-tap utilities, but this was less advantageous
-    - He thinks we need to cache the n-best-paths list for omaz,dmaz,tod,demographic_segment like CT-RAMP
+    - He thinks we may need to cache the n-best-paths list for omaz,dmaz,tod,demographic_segment
     - So maybe we cache it using a fast and multi-process friendly technology such as [arrow/feather](https://arrow.apache.org/docs/python/feather.html)
     - And then we either pre-compute or possibly update on-demand
     - For a full sample, pre-compute might be better, but for a 100 HH sample, maybe on-demand is better
