@@ -14,6 +14,8 @@
 ## 6a Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
   - Joel started on the design based on what was done for SANDAG
   - Mobility model that predicts days per week typically telecommute
+  - Based on SEMCOG's 2018 data
+  - Still need to work on COVID period telecommuting considerations
   - Plans to talk with Jilan next week and then the ActivitySim team the week after
 
 ## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
