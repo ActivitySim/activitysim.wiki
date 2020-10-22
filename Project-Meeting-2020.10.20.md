@@ -25,7 +25,7 @@
        - max_paths_across_tap_sets: 3, which is the number of N-best tap pairs in total to keep for each omaz,dmaz,tod,demographic_segment 
        - max_paths_per_tap_set: 1, which is the number of N-best tap pairs to keep within each skim set (premium, local, etc.)
      - Marin TM2 has 6000 mazs * 63 taps * 63 taps * 6000 mazs * 5 time periods * 3 demographic segments = 2,143,260,000,000 (2 trillion) but not all evaluated since many not needed and some tap-tap pairs not available (including in all time periods, etc)
-     - This is a big number so we want to implement a solution that considers the tradeoffs between pre-computing and caching and may use an efficient disk-based storage solution and/or on-demand functionality
+     - This is a big number so we want to implement a solution that considers tradeoffs of runtime, ram, disk space, behavioral design, etc.
      - Jeff to give us an update next week
 - Profiling of memory usage:
    - MTC skims 6.7gb in memory, 826 skims for 5 time periods * 1475 zones
