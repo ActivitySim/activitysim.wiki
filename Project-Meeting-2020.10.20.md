@@ -16,7 +16,7 @@
   - Discussion
     - I tried my best to explain things, but I think Doyle needs to explain next time
     - What's the dimensionality of the problem?
-      -  Marin TM2: 6000 mazs, 6200 taps, the average MAZ to TAP ratio for walk access is 114, the average for drive is 7.  Note that this does not include the tap_serves_new_lines function (aka tapLines), which trims MAZ to TAP pairs based on if TAPs further away do not serve new lines.  If we cropped to the 1.2 miles used for the tap_serves_new_lines function then we get 63 taps per maz.
+      -  Marin TM2: 6000 mazs, 6200 taps, the average TAP to MAZ ratio for walk access is 114, the average for drive is 7.  Note that this does not include the tap_serves_new_lines function (aka tapLines), which trims MAZ to TAP pairs based on if TAPs further away do not serve new lines.  If we cropped to the 1.2 miles used for the tap_serves_new_lines function then we get 63 taps per maz.
      - We think it makes sense to pre-compute the path components, but we're not sure about the N-best tap pairs
      - Pre-computing seems like a reasonable/understandable/simple solution - just compute the components (in parallel by omaz), save them, and look them up later.  It may not be completely optimal, but it also might be easier for code maintenance and developer use than something a bit better but more complex
      - So the question becomes does pre-computing create too big a file and how sparse is the data set and therefore is the tradeoff not worth it?
