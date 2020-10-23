@@ -14,7 +14,7 @@
      - built with good technology
      - manageable
      - affordable
-     - makes use of data agencies can produce
+     - makes use of reasonable input data
      - etc.
    - SANDAG has about 60 taps per maz as well
    - But not all maz-tap pairs are fully evaluated because some taps are further away and have duplicate service, some tap-tap pairs have no in-vehicle time, etc.
