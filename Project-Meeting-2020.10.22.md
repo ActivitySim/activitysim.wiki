@@ -20,6 +20,7 @@
    - But not all maz-tap pairs are fully evaluated because some taps are further away and have duplicate service, some tap-tap pairs have no in-vehicle time, etc.
    - We pre-compute the path components and then select N best paths for omaz, dmaz, tod, demographic segment
    - It's important the user builds a reasonable maz-tap network or otherwise there are major performance issues
+   - We're still working on the pre-compute/on-demand cache question
    - Need to sharpen up our focus, describe tradeoffs, unknowns, etc.  We're spending a lot on this task and we need to make sure we have a good plan.  
    - So let's pause for a sec and discuss the design some more
    - Another feature we could add is label taps by mode, sort by distance, and then make sure we get at least one tap for each mode up to a max distance 
