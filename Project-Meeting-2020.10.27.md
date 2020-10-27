@@ -35,9 +35,9 @@
     - Testing on both Marin and SF county since they have different maz-tap ratios
     - Currently implemented optimizations with runtimes
       - Test example - 18 minutes
-      - + Remove redundant calcs within chunks - 7 minutes
-      - + tap-tap caching - 4 minutes
-      - + tap line pruning - 45 seconds
+      - plus Remove redundant calcs within chunks - 7 minutes
+      - plus tap-tap caching - 4 minutes
+      - plus tap line pruning - 45 seconds
       - All together - 23 secs
     - Arrow/feather being used for the caching
     - Saves a lot of memory and runs super fast
