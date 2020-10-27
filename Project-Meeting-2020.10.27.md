@@ -32,7 +32,7 @@
     - Maybe we add a tap-tap utility filter expression file; like a constraint matrix in EMME
     - This would be a good generic improvement that applies to all activitysim expression solving
     - TM2 has a pre-processor to turn off duplicate tap pairs across skim sets as well
-    - Testing on both Marin and SF county since they have much different maz-tap ratios
+    - Testing on both Marin and SF county since they have different maz-tap ratios
     - Currently implemented optimizations with runtimes
       - Test example - 18 minutes
       - + Remove redundant calcs within chunks - 7 minutes
