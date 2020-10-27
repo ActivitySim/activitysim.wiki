@@ -73,7 +73,7 @@
     - This is beyond this exercise, but its a good idea since it means consistent mode choice models for accessibility and actual mode choice, and planned for semcog 
     - Jeff to soon share example with me so I can start comparing results to Marin TM2 and Jeff can continue with performance tuning
   - Discuss CDAP larch integration progress
-    - EDB transforming working and [notebook drafted](https://github.com/ActivitySim/activitysim/blob/8366e768e6e42187eafd0e800726bfd0f1912a01/activitysim/examples/example_estimation/notebooks/estimating_cdap.ipynb)
+    - EDB larch reader working and [notebook drafted](https://github.com/ActivitySim/activitysim/blob/8366e768e6e42187eafd0e800726bfd0f1912a01/activitysim/examples/example_estimation/notebooks/estimating_cdap.ipynb)
     - Doyle to update the cdap coefficient files and code so we have named coefficients as opposed to just values
     - Do this after TVPB is in a good place 
     - Will do our best to transform duplicate values into one coefficient so estimation is more stable
