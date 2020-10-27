@@ -71,7 +71,7 @@
     - TM2 disaggregate accessibilities will eventually use this code as well
     - Basic idea - create a small carefully controlled synpop that covers the markets, run the models to get the destination choice logsums, and then use these instead of the aggregate accessibilities
     - This is beyond this exercise, but its a good idea since it means consistent mode choice models for accessibility and actual mode choice, and planned for semcog 
-    - Jeff share example with me so I can start comparing results to Marin TM2 and Jeff can continue with performance tuning
+    - Jeff to soon share example with me so I can start comparing results to Marin TM2 and Jeff can continue with performance tuning
   - Discuss CDAP larch integration progress
     - EDB transforming working and [notebook drafted](https://github.com/ActivitySim/activitysim/blob/8366e768e6e42187eafd0e800726bfd0f1912a01/activitysim/examples/example_estimation/notebooks/estimating_cdap.ipynb)
     - Doyle to update the cdap coefficient files and code so we have named coefficients as opposed to just values
