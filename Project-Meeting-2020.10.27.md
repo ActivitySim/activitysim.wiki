@@ -78,7 +78,7 @@
     - Do this after TVPB is in a good place 
     - Will do our best to transform duplicate values into one coefficient so estimation is more stable
     - Joel share an example of the CDAP model since its complicated; thanks Joel for sharing the slides via email
-    - Still need to write out the updated coefficient file; waiting on Doyle to update the format and then will implement that last step
+    - Still need to write out the updated coefficient file; waiting on Doyle to update the format and then will implement 
     - Now turn to the non-mandatory tour frequency model, which is the only model that implements the interaction_simulate EDB
   - Discuss ARC progress, questions, etc.
     - Everything stood-up, including new trip scheduling choice submodel, trip departure choice submodel, and cbd parking location submodel
