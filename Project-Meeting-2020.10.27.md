@@ -52,7 +52,7 @@
     - arrow includes things like native support for null values, better support for columns of different types, etc; its basically a better pandas backend
     - arrow in-memory like pandas, for tables, but no helper functions
     - feather is the file format and is super smart and uses memory mapped 
-    - arrow is 1D arrays to wrap with numpy by reshaping on-demand
+    - arrow is 1D arrays so to wrap with numpy you reshape on-demand
     - This would add new dependencies to activitysim, which we need to be mindful of
     - Next steps
       - ct-ramp behavior has been replicated
