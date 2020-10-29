@@ -19,4 +19,5 @@
   - Plans to talk with Jilan this week and then the ActivitySim team next week
 
 ## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
-  - Not much to report, but have had a couple emails with BYU
+  - Only a couple quick emails with BYU about their Salt Lake model
+  - They had a running model but updated to latest version and ran into a couple issues that I'm helping them resolve
