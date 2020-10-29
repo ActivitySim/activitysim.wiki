@@ -32,7 +32,7 @@
     - basically maz to maz transit assignment
     - greater level of spatial detail / precision for integration with land use modeling 
     - slower but worth it in some cases and hopefully will get faster over time through improvements 
-  - Once software in place, we could actually do a comparison of with and without, assuming we build two data sets as well
+  - Once software in place, we could actually do a comparison of with and without, assuming we build the two data sets required
 
 ## 6a Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
   - Newman starting on non-mandatory tour frequency EDB larch reader 
