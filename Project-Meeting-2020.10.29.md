@@ -18,7 +18,7 @@
   - Can we compare detailed logging between the two setups?
   - Results will be a little different, but the general distributions - taps chosen, mode share, district-to-district flows, etc. should be similar
   - Let's be clear eyed about adding new dependencies
-  - Unlike ct-ramp, which does generic calculations and then individual level calculations, we're instead just doing all calculations for a user defined set of market segments
+  - Unlike ct-ramp, which does generic calculations and then individual level calculations, we're instead just doing all calculations for a user defined set of market segments for consistency and ease-of-use
   - Questions remain about how/when to pre-compute versus on-demand/cache and we're still working toward doing full runs to help us answer these questions
   - More task design would have been good
   - Let's make sure the documentation includes:
