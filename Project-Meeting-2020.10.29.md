@@ -13,7 +13,7 @@
   - Jeff checked in latest examples so I'm going to start on QA/QC/verification
   - My plan is to:
     - 1) make sure it runs for me and all the settings/inputs make sense
-    - 2) do some simple test runs, trace results, visually check results for reasonable transit paths compared to Google
+    - 2) do some simple test runs, trace results, visually check results for reasonable transit paths
     - 3) do a full run and check results against Marin TM2
   - Can we compare detailed logging between the two setups?
   - Results will be a little different, but the general distributions - taps chosen, mode share, district-to-district flows, etc. should be similar
