@@ -13,7 +13,7 @@ Joel's [proposed design presentation](presentations/telecommute.pptx) for SEMCOG
 
 ## Key outstanding issues
   - Should we include person occupation and work industry since these are key determinants of telecommuting but not in every synthetic population?  
-    - Probably since these are just data items and so no revisions to the code are anticipated
+    - Probably since the code should work in either case - with or without these additional person table columns 
   - Should we revise the usual work location model to include a nest - work from home, work away from home, and then if work away from home, select a work zone?  
     - Probably since we want to differentiate usually working from home from telecommuting as a replacement for travel
 
