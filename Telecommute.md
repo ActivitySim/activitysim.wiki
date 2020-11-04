@@ -2,7 +2,7 @@
 
 In response to [Phase 6a Task 3 Telecommute Model in Cooperation with SEMCOG](Phase-6a-Scope-of-Work#task-3-telecommute-model-in-cooperation-with-SEMCOG)
 
-## Background from @wusun2 at SANDAG
+## Background from Wu
  - On [SANDAG’s ABM wiki site](https://github.com/SANDAG/ABM/wiki/Reports-and-Documents), please find SANDAG ABM2+ Enhancements to support 2021 RTP (2020).  The telework methodology section starts on page 10.
   - Additionally, we have done some interesting telework testing by varying telework rates, the report and results can be found here: SANDAG ABM2+ Sensitivity Testing Report (2020).  The telework section starts at page 74.
   - You are welcome to check out other parts of our wiki site.  The sensitivity testing reports might be useful to some of you.  
