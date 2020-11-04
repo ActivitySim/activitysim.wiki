@@ -12,7 +12,9 @@ In response to [Phase 6a Task 3 Telecommute Model in Cooperation with SEMCOG](Ph
 Joel's [proposed design presentation](presentations/telecommute.pptx) for SEMCOG based on the previous SANDAG work.
 
 ## Key outstanding issues
-  - Should we include person occupation and work industry since these are key determinants of telecommuting but not in every synthetic population?  Probably since these are just data items and so no revisions to the code are anticipated
-  - Should we revise the usual work location model to include a nest - work from home, work away from home, and then if work away from home, select a work zone?  Probably since we want to differentiate usually working from home from telecommuting as a replacement for travel
+  - Should we include person occupation and work industry since these are key determinants of telecommuting but not in every synthetic population?  
+    - Probably since these are just data items and so no revisions to the code are anticipated
+  - Should we revise the usual work location model to include a nest - work from home, work away from home, and then if work away from home, select a work zone?  
+    - Probably since we want to differentiate usually working from home from telecommuting as a replacement for travel
 
 
