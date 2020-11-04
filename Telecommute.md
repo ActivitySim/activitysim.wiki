@@ -9,7 +9,12 @@ In response to [Phase 6a Task 3 Telecommute Model in Cooperation with SEMCOG](Ph
 
 ## Proposed Design
 
-Joel's [proposed design presentation](presentations/telecommute.pptx) for SEMCOG based on the previous SANDAG work.
+Joel's [proposed design presentation](presentations/telecommute.pptx) for SEMCOG based on the previous SANDAG work.  In summary:
+  - Informed by SANDAG and MAG models
+  - Add a person worker telecommute frequency model
+  - Add this telecommute freq variable to cdap, indiv non-man tour freq, non-mand tour stop freq
+  - Add "Work from home" extension to work location choice model 
+  - Only apply telecommute freq model to workers with regular workplace outside home
 
 ## Key outstanding issues
   - Should we include person occupation and work industry since these are key determinants of telecommuting but not in every synthetic population?  
