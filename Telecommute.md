@@ -14,7 +14,7 @@ Joel's [proposed design presentation](presentations/telecommute.pptx) for SEMCOG
   - Add a person worker telecommute frequency model
   - Add this telecommute freq variable to cdap, indiv non-man tour freq, non-mand tour stop freq
   - Add "Work from home" extension to work location choice model 
-  - Only apply telecommute freq model to workers with regular workplace outside home
+  - Only apply telecommute freq model to workers with usual workplace outside home
 
 ## Key outstanding issues
   - Should we include person occupation and work industry since these are key determinants of telecommuting but not in every synthetic population?  
