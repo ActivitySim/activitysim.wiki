@@ -4,7 +4,7 @@
     - What exactly is telecommuting?  It is the replacement of travel
     - Day of the week matters a lot in telecommute modeling
     - The model is based on the sandag model spec
-    - What about worker occupation?  Since its not in many synpops, but it's important for telecommute prediction
+    - What about worker occupation?  It is not in many synpops, but it is important for telecommute prediction
     - What are the policy knobs for what-if analysis?  Both pre and post COVID
     - Income also an important variables
     - Telecommute frequency model affects CDAP, INMTF, and NMTSF submodels
