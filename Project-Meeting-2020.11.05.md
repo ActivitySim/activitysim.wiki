@@ -16,5 +16,5 @@
   - Any additional items to discuss?  Comments due next week
 
 ## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
-  - Any progress on setting up a call with users to learn more?
+  - Joe setting up a call with users to learn more about their experience
   - Jeff and Clint discussing ARC performance issues
