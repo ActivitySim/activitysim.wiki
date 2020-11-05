@@ -6,7 +6,7 @@
 
 ## 5b Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Jeff working on multiprocessing performance and caching strategies
-  - I'm now running the Marin TM2 example and reviewing results for correctness
+  - I'm now running the Marin TM2 full scale example and reviewing results for correctness
 
 ## 6a Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
   - Newman starting on non-mandatory tour frequency EDB larch reader 
