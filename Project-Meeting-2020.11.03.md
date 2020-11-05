@@ -70,5 +70,5 @@
      - But no drive transit, which is 6% in Marin TM2
      - Also the tap count distribution looks pretty good, but there are some outliers that need review, such as tap 5117
      - There's lots of good logging/tracing to review for debugging
-     - Plan to trace a couple HHs to find the issues - no drive transit and tap 5117 being extremely popular in TM2 but not asim
+     - Plan to trace a couple HHs to find the issues - no drive transit and tap 5117 being popular in TM2 but not in asim
   - Clint and Jeff to discuss ARC runtimes and improvements
