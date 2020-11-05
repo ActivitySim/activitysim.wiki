@@ -45,7 +45,7 @@
     - This could replace the need for scaled int skims
     - Could still store scaled int skims in the cache too in order to reduce it
     - With memmapped designs, you need to organize the data in continuous blocks for how the data will be accessed in order to get good performance
-    - So making the first index in the existing ODT (Origin, Destination, TimeOfDay) queries, the TimeOfDay makes the queries much faster
+    - So making the first index in the existing ODT (Origin, Destination, TimeOfDay) queries, the TimeOfDay dimension makes the queries much faster
     - This means rearranging the skims after reading them from the OMX files but before putting them in the cache
     - So may be able to avoid the existing multiprocessing shared memory setup that currently handles skims and needs to be extended for multiple zones and TVPB data
     - SANDAG has 4D skims, with VOT bin as well, is that a problem?  It can either be collapsed to a 3rd dimension or support can be extended with a little work
