@@ -60,7 +60,7 @@
     - TOD is stored as 8 bytes for example
     - CT-RAMP has this issue as well
     - Freeing up more RAM to give to the chunks/threads would provide more throughput as well
-    - Expect to focus on tvpb data as opposed to simply skims later this week
+    - Expect to focus on tvpb data in addition to just skims later this week
   - Discuss progress on running the full scale TM2 Marin work tour mode choice example with me
      - I've got the full scale Marin TM2 work tour mode choice example running on my development machine
      - It's just running single threaded for now since Jeff working on the multiprocessing/performance stuff
