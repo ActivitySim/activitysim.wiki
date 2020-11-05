@@ -9,7 +9,7 @@
   - I'm now running the Marin TM2 full scale example and reviewing results for correctness
 
 ## 6a Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
-  - Newman starting on non-mandatory tour frequency EDB larch reader 
+  - Newman starting on non-mandatory tour frequency interaction_simulate estimation recipe larch reader 
 
 ## 6a Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
   - [Telecommute design and links to background docs](Telecommute) posted
