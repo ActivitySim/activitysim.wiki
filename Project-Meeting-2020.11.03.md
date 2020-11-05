@@ -24,8 +24,8 @@
        - Use SEMCOG data to estimate
     - Work from home model includes an employment accessibility term
     - SANDAG work from home model doesn't have occupation/industry since estimated from old survey
-    - Person occupation/industry can be supported by activitysim since its just additional data on the person table
-    - The location choice size term selector is user defineable but can be just one person variable and its currently income
+    - Person occupation/industry can be supported by activitysim since it is just additional data on the person table
+    - The location choice size term selector is user defineable but can be just one person variable and it is currently income
     - Person occupation is important for COVID analysis
     - We won't implement downstream effects for all models, just some to illustrate that it works; we don't want to bit off too much at once
     - SEMCOG wants to get going so comments due next week
