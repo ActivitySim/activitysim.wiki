@@ -6,7 +6,7 @@
     - The model is based on the sandag model spec
     - What about worker occupation?  It is not in many synpops, but it is important for telecommute prediction
     - What are the policy knobs for what-if analysis?  Both pre and post COVID
-    - Income also an important variables
+    - Income also an important variable
     - Telecommute frequency model affects CDAP, INMTF, and NMTSF submodels
     - How is usually work at home modeled?
     - Add a work from home or work out of the home model as well
