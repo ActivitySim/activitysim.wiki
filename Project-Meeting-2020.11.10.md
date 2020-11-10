@@ -1,6 +1,5 @@
 ## Technical call
-  - Current issues with the ARC implementation
-  - Update from Doyle on multiprocessing/caching for TVPB
-  - Update from me on TVPB verification
+  - Discuss current issues with the ARC implementation with Clint
+  - Update on multiprocessing/caching for TVPB with Doyle and verification of results with me
   - Update from Newman on non-mandatory tour frequency by person type estimation integration 
-  - Additional discussion of telecommute model enhancements 
+  - Additional discussion with Joel on telecommute model enhancements 
