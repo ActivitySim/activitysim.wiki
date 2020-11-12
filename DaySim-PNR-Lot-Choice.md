@@ -64,9 +64,4 @@ TRANSIT_VIRTUAL_PATH_SETTINGS:
       drive:
         SPEC: tvpb_utility_drive_maz_tap.csv # can write user expressions as opposed to 
                                              # use DaySim's hard coded equations
-        CHOOSER_COLUMNS:
-          #- demographic_segment
-          - DDIST
-          - DTIME
-          - WDIST
 ```
