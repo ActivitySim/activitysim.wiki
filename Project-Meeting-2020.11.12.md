@@ -9,7 +9,7 @@
   - For the full scale Marin TM2 example, I corrected the drive transit issue and have traced a couple ODs to check results
   - Added ability to re-trace tap-tap calcs when pre-computed
   - I'm working through the set of review summaries we discussed
-  - Jeff added a new submodel step - initialize_los - that pre-computes the tvpb data
+  - Jeff added a new submodel step - initialize_los - that pre-computes the tap-to-tap data
   - He's working on the shared memory data structures/access revisions for multiprocessing now
   - In response to Stefan's question last week, I drafted a [DaySim PNR lot choice with ActivitySim](https://github.com/ActivitySim/activitysim/wiki/DaySim-PNR-Lot-Choice) page for discussion
 
