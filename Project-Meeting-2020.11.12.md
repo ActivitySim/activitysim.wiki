@@ -14,7 +14,8 @@
   - I drafted guidance on doing DaySim taz pnr lot choice with ActivitySim
 
 ## 6a Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
-  - Newman working on the run_all improvement for the [non-mandatory tour frequency interaction_simulate estimation] example 
+  - Newman drafted the non-mandatory tour frequency interaction_simulate larch notebook
+  - Newman working on wrapping it with a run_all_steps feature and also revising how the 8 EDBs by person type should be merged into 1 EDB like the other submodels
 
 ## 6a Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
   - [Telecommute design and links to background docs](Telecommute) posted
