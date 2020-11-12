@@ -7,7 +7,7 @@ DaySim can be setup to support 1, 2, or 3 zone systems.  See the [users guide](h
 
 The following configuration for TVPB can be used to model DaySim PNR lot choice.
 
-## Basic Configuration
+## Basic Configuration Example
 
 ```
 zone_system: 3
