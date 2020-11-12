@@ -33,11 +33,11 @@ maz_to_tap:
   drive:
     table: maz_taz_tap_drive.csv
     # Provide a pre-processed accessible PNR lots/zones/TAPs for each origin zone to 
-    # replace the DaySim PNR lot/zone file and max distance filter.  Include transit access time in this file.
+    # replace the DaySim PNR lot/zone file and max distance filter.  Include drive transit access time in this file.
   walk:
     table: maz_tap_walk.csv
     # Provide one maz for each tap since DaySim just gets the transit access time 
-    # from the zone file.  Include transit access time in this file.
+    # from the zone file.  Include transit walk egress time in this file.
 
 TRANSIT_VIRTUAL_PATH_SETTINGS:
 
