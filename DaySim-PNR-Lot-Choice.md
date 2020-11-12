@@ -1,6 +1,6 @@
  
  
-_This spec is a work-in-progress.  PSRC uses this feature in DaySim so let's plan to test it and get feedback once their version of ActivitySim is up and running._
+_This spec is a work-in-progress for discussion.  PSRC uses this feature in DaySim so let's plan to test it and get feedback once their version of ActivitySim is up and running._
 
 ## Overview
 DaySim can be setup to support 1, 2, or 3 zone systems.  See the [users guide](https://github.com/RSGInc/DaySim/wiki#users-guide) for more information.  A 1 zone system uses only TAZs, a 2 zone system uses MAZs and TAZs, and a 3 zone system uses MAZs, TAZs, and Stop Areas.  Stop Areas are essentially the same as transit access points (TAPs) in CT-RAMP and ActivitySim.  In addition to the zone system setup, DaySim also has a park and ride (PNR) lot choice feature, where the user inputs a list of PNR lots/zones for DaySim to calculate drive transit path cost through the best lot for each OD pair.  DaySim calculates the best lot for access and looks up the zone walk transit access time for egress.  This feature is essentially a version of transit virtual path building (TVPB) as constructed for ActivitySim.  
