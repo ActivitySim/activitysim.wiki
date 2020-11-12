@@ -4,9 +4,9 @@
     - The statewide model runs multiple years into the future and runs for 50 to 60 PUMAs
     - Plan to multiprocess by PUMA
     - MetCouncil used seed sharing to add additional nearby PUMS samples to rural areas with not enough records in small markets
+    - How do we decide how to share seeds - use neighboring PUMAs?
     - What's the process for rogue contributions like this?  How do they align with our roadmap and the managing contributions section of the Strategic Plan?
     - These contributions sound good and are from trusted sources
-    - How do we decide how to share seeds - for now just used neighboring PUMAs
     - Folks interested in the project should reach out to Alex
     - Let's use this as a test case for a more formal review process
   - Discuss a few ActivitySim happenings - support for international users, commercial users, and potential new members
