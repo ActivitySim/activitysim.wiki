@@ -19,6 +19,7 @@
 ## 5b Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - For the full scale Marin TM2 example, I corrected the drive transit issue and have traced a couple ODs to check results
   - We added ability to re-trace tap-tap calcs when pre-computed since otherwise they do not get traced
+  - I mapped the selected TAPs for the trace and they look good; also the trace calculations look good
   - I'm working through the set of review summaries we discussed
   - TM2 TVPB coefficients were estimated by assigning the onboard survey and comparing paths
   - Can we add a total utility column to the tracing?  Maybe we add multiple levels of tracing for general and then detailed analysis
