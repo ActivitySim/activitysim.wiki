@@ -1,6 +1,6 @@
 ## 5b/6a Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
   - Oregon DOT is planning to multithread populationsim for their statewide model and contribute the improvement
-  - ActivitySim happenings - support for international users and commercial users + potential new members
+  - Discuss a few ActivitySim happenings - support for international users, commercial users, and potential new members
 
 ## 5b Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - Joe working on revisions
