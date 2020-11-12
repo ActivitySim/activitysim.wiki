@@ -11,7 +11,7 @@
   - I'm working through the set of review summaries we discussed
   - Jeff added a new submodel step - initialize_los - that pre-computes the tvpb data
   - He's working on the shared memory data structures/access revisions for multiprocessing now
-  - I drafted [guidance on doing DaySim taz pnr lot choice with ActivitySim](https://github.com/ActivitySim/activitysim/wiki/DaySim-PNR-Lot-Choice)
+  - In response to Stefan's comments last week, I drafted [guidance on doing DaySim taz pnr lot choice with ActivitySim](https://github.com/ActivitySim/activitysim/wiki/DaySim-PNR-Lot-Choice) for discussion
 
 ## 6a Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
   - Newman drafted the non-mandatory tour frequency interaction_simulate larch notebook
