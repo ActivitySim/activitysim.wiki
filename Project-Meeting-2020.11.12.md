@@ -10,9 +10,10 @@
     - Folks interested in the project should reach out to Alex
     - Let's use this as a test case for a more formal review process
   - Discuss a few ActivitySim happenings - support for international users, commercial users, and potential new members
+    
 
 ## 5b Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
-  - Joe working on revisions
+  - Joe working on revisions in a new version and will share with the team soon
 
 ## 5b Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - For the full scale Marin TM2 example, I corrected the drive transit issue and have traced a couple ODs to check results
