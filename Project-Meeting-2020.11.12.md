@@ -22,7 +22,8 @@
   - I mapped the selected TAPs for the trace and they look good; also the trace calculations look good
   - I'm working through the set of review summaries we discussed
   - TM2 TVPB coefficients were estimated by assigning the onboard survey and comparing paths
-  - Can we add a total utility column to the tracing?  Maybe we add multiple levels of tracing for general and then detailed analysis
+  - Can we add a total utility column to the tracing?  Maybe we add multiple levels of tracing for general and then detailed analysis.  Should all time periods be in the tap-to-tap trace or just the relevant one?  
+  - Maybe we exponentiate ahead of time to save runtime
   - Jeff added a new submodel step - initialize_los - that pre-computes the tap-to-tap data
   - He's working on the shared memory data structures/access revisions for multiprocessing now
   - Inside mode choice we'll just be ranking best paths - not calculating all the detailed path utilities again and again
@@ -35,7 +36,7 @@
 ## 6a Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
   - [Telecommute design and links to background docs](Telecommute) posted
   - Generally looks good
-  - Can we make it any easier for the user to do what-if analysis? Maybe some kind of smart constant calculator for target telecommute shares or something like that?
+  - Can we make it any easier for the user to do what-if analysis? Maybe some kind of smart constant calculator for target telecommute shares or something like that?  
   - I plan to draft spec/example for Blake to start programming
   - Any additional comments due next week
 
