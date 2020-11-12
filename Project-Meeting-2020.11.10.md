@@ -1,21 +1,22 @@
 ## Technical call
   - Discuss performance related to the scheduling submodels, what to contribute to test the new sub models, and hard coded person types for ARC with Clint
     - Performance
-      - Its time to start trying multiprocessing
+      - Some models, especially scheduling, are running slow due to many alts
+      - Have been running single threaded so its now time to start trying multiprocessing
       - Clint to setup the mtc full scale example on his machine to benchmark performance
       - The command line tool will download the full scale example
-      - Jeff described the multiprocessing configuration
+      - Jeff described the multiprocessing configuration setup
       - The multiprocessing steps tag model steps that are single threaded and which are multithreaded
       - The slice argument knows how to slice households, persons, tours, trips based on common primary keys / indexes in the data model
       - It does cascading dependencies when it slices the data across processes
-      - Numpy does some multithreading on its own and we want to override so we can control how best to maximize multi processor use
+      - Numpy does some multithreading on its own and we want to override so we can control how best to maximize multiprocessor use
       - So on Windows we override it with SET MKL_NUM_THREADS=1, which overrides the Intel MKL library setting used on Anaconda
       - See our [presentation](presentations/ActivitySim_Parallel_TRBPA.pptx) from last year
-      - So try the same setup for ARC to get started
-      - Yes, you can add pre-processors for all the new scheduling submodels so you can avoid making many duplicate calculations
+      - Clint try the same setup for ARC to get started and report back
+      - Yes, you can add pre-processors for all the new scheduling submodels to avoid making many duplicate calculations
       - In general, we want to add pre-processors to every model over time
       - What's the right pattern for adding pre-processors, estimators, etc?  Maybe a decorator pattern to make it easier on the developer to add them?
-      - In general, you don't want to too many annotations on the tables or otherwise the tables get too big for memory.  Need to balance what gets saved to the tables and what is calculated on demand and then dropped
+      - In general, you don't want too many annotations on the tables or otherwise the tables get too big for memory.  Need to balance what gets saved to the tables and what is calculated on demand and then dropped
       - This is especially true for time-of-day models because there are many alts
       - Also typically want to write expressions with numpy rather than pandas since its faster
     - New submodels testings/examples
@@ -24,22 +25,22 @@
       - In general we're managing all input data in inputs files; the input files are the data contract
       - Once these new submodels are in the repo, how do we illustrate them, provide examples, update the documentation for them?
       - Basically what's our expectation for what we provide new users for new features?
-      - And we prefer to include examples that have good / reasonable / understandable results as opposed to fake/dummy data so they're intuitive
+      - And we prefer to include examples that have good / reasonable / understandable results as opposed to dummy data so they're intuitive
       - This speaks again to the need for a better defined data contract
-      - For now we decided Clint will move his test data out of the Python classes and instead into input CSV files so its more obvious this is input data
+      - Clint will move his test data out of the Python classes and instead into input CSV files so its more obvious this is input data
       - Why this is tricky is because of how injectables work
-      - Folks don't like the injectables and we've been reducing their role in the system from the start
+      - Folks don't like the injectables
       - We want runnable examples in the repo for each submodel
       - Can the new ARC park location choice submodel example be completely stand alone or do we need the whole ARC model in the test system?
       - Stand alone is ok, but we still need ARC data in the repo as opposed to MTC data
       - Do we want to maintain different region data sets? 
       - Maybe we need a new example - example_mtc_arc_extensions - that inherits from the example mtc example and adds Clint's new stuff and is runnable
-      - This means Clints creates fake/dummy data for MTC to exercise the new submodels
+      - This means Clints creates dummy data for the MTC region to exercise the new submodels
       - The deployer (the CLI) is somewhat rigid and could be improved to make adding examples easier
       - What we maintain to support models in multiple regions/instances is a key strategic plan question
       - Supporting TM2 transit capacity, crowding, and reliability will raise these questions as well
       - It's not entirely evident what the best way forward is on this topic
-      - Bigger picture - do we want to encourage or discourage multiple different submodels?  This a strategic / policy question in addition to a technical one
+      - Do we want to encourage or discourage multiple different submodels?  This a strategic / policy question in addition to a technical one
       - ARC is 90% the same as MTC 
       - We have this idea of "spines" and so let's keep ARC on the MTC spine
       - TM2 is a different spine due to TVPB
@@ -60,15 +61,15 @@
       - But we probably also want to be able to automatically run_all in addition to manually step through
       - So we'll add a run_all function that calls the manual steps
       - And to make this submodel EDB like others, Newman will restructure it and send back to Doyle to revise the EDB writer to write one EDB
-      - And then Newman will update the notebook so it illustrates both - manual step through and run_all
+      - And then Newman will update the notebook so it illustrates both cases - manual step through and run_all
       - Users will need both setups - one for debugging/developing and one for production mode
   - Update on multiprocessing/caching for TVPB with Doyle and verification of results with me
     - Now precomputing tap to tap utilities
     - Created a single key across time-of-day, market segment, path type, etc for faster lookups and smarter data storage
     - All single types so can be stored in big numpy arrays for easier shared memory storage
     - Still all single threaded so no timing statements yet
-    - Left calculate on demand code in there for now as well since is good for small sample size runs and less memory machines
+    - Left calculate on demand code in there for now since it is good for small sample size runs and less memory machines
     - Turning to multiprocessing now, including the best way to expose the new shared data across processes for efficient access
-    - Tap to tap utilities know access mode too, as coded in the Marin example - a different transfer penalty for drive transit for example
-    - I fixed the drive transit issue so now we have drive transit trips
+    - Tap to tap utilities know access mode too- in the Marin example there is a different transfer penalty for drive transit
+    - I fixed the drive transit expression issue so now we have many drive transit trips
     - I'm still working through the verification / QA/QC stuff
