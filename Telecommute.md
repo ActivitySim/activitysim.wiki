@@ -21,5 +21,4 @@ Joel's [proposed design presentation](presentations/telecommute.pptx) for SEMCOG
     - Probably since the code should work in either case - with or without these additional person table columns 
   - Should we revise the usual work location model to include a nest - work from home, work away from home, and then if work away from home, select a work zone?  
     - Probably since we want to differentiate usually working from home from telecommuting as a replacement for travel
-  - Others?
-
+  - Can we make it any easier for the user to do what-if analysis?  Maybe some kind of smart constant calculator for target telecommute shares or something like that?
