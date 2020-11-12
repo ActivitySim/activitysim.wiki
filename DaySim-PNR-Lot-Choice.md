@@ -29,10 +29,12 @@ tap: maz_taz.csv # each zone is also a tap
 maz_to_tap:
   drive:
     table: maz_taz_tap_drive.csv
-    # Provide a pre-processed accessible PNR lots/zones/TAPs for each origin zone to replace the DaySim PNR lot/zone file and max distance filter.  Include transit access time in this file.
+    # Provide a pre-processed accessible PNR lots/zones/TAPs for each origin zone to 
+    # replace the DaySim PNR lot/zone file and max distance filter.  Include transit access time in this file.
   walk:
     table: maz_tap_walk.csv
-    # Provide one maz for each tap since DaySim just gets the transit access time from the zone file.  Include transit access time in this file.
+    # Provide one maz for each tap since DaySim just gets the transit access time 
+    # from the zone file.  Include transit access time in this file.
 
 TRANSIT_VIRTUAL_PATH_SETTINGS:
 
@@ -50,13 +52,15 @@ TRANSIT_VIRTUAL_PATH_SETTINGS:
         max_paths_across_tap_sets: 1 # only best and only 1 skim set provided
         max_paths_per_tap_set: 1
     tap_tap_expressions:
-      SPEC: tvpb_utility_tap_tap.csv # can write user expressions as opposed to use DaySim's hard coded equations
+      SPEC: tvpb_utility_tap_tap.csv # can write user expressions as opposed to use 
+                                     # DaySim's hard coded equations
       PREPROCESSOR:
         SPEC: tvpb_utility_tap_tap_annotate_choosers_preprocessor.csv
         DF: df
     maz_tap_expressions:
       drive:
-        SPEC: tvpb_utility_drive_maz_tap.csv # can write user expressions as opposed to use DaySim's hard coded equations
+        SPEC: tvpb_utility_drive_maz_tap.csv # can write user expressions as opposed to 
+                                             # use DaySim's hard coded equations
         CHOOSER_COLUMNS:
           #- demographic_segment
           - DDIST
