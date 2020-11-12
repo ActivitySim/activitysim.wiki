@@ -66,5 +66,10 @@
   - Update on multiprocessing/caching for TVPB with Doyle and verification of results with me
     - Now precomputing tap to tap utilities
     - Created a single key across time-of-day, market segment, path type, etc for faster lookups and smarter data storage
-    - Still all single threaded so timing statements yet
-    - All single types so can be stored in big numpy arrays
+    - All single types so can be stored in big numpy arrays for easier shared memory storage
+    - Still all single threaded so no timing statements yet
+    - Left calculate on demand code in there for now as well since is good for small sample size runs and less memory machines
+    - Turning to multiprocessing now, including the best way to expose the new shared data across processes for efficient access
+    - Tap to tap utilities know access mode too, as coded in the Marin example - a different transfer penalty for drive transit for example
+    - I fixed the drive transit issue so now we have drive transit trips
+    - I'm still working through the verification / QA/QC stuff
