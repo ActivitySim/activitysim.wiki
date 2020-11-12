@@ -65,4 +65,6 @@
       - Users will need both setups - one for debugging/developing and one for production mode
   - Update on multiprocessing/caching for TVPB with Doyle and verification of results with me
     - Now precomputing tap to tap utilities
-    - 
+    - Created a single key across time-of-day, market segment, path type, etc for faster lookups and smarter data storage
+    - Still all single threaded so timing statements yet
+    - All single types so can be stored in big numpy arrays
