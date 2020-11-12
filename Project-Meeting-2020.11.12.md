@@ -1,5 +1,14 @@
 ## 5b/6a Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
-  - Oregon DOT is planning to multithread populationsim for their statewide model and contribute the improvement
+  - Oregon DOT is planning to multiprocess populationsim and add seed sharing for their statewide model and contribute the improvement
+    - Stefan reminded the team to say multiprocessing instead of multithreading and shared a [link](https://techdifferences.com/difference-between-multiprocessing-and-multithreading.html)
+    - The statewide model runs multiple years into the future and runs for 50 to 60 PUMAs
+    - Plan to multiprocess by PUMA
+    - MetCouncil used seed sharing to add additional nearby PUMS samples to rural areas with not enough records in small markets
+    - What's the process for rogue contributions like this?  How do they align with our roadmap and the managing contributions section of the Strategic Plan?
+    - These contributions sound good and are from trusted sources
+    - How do we decide how to share seeds - for now just used neighboring PUMAs
+    - Folks interested in the project should reach out to Alex
+    - Let's use this as a test case for a more formal review process
   - Discuss a few ActivitySim happenings - support for international users, commercial users, and potential new members
 
 ## 5b Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
