@@ -1,6 +1,5 @@
 ## Technical call
-  - Discuss current issues with the ARC implementation with Clint
-    - Three topics - performance related to the scheduling submodels, what to contribute to test the new sub models, and hard coded person types
+  - Discuss performance related to the scheduling submodels, what to contribute to test the new sub models, and hard coded person types for ARC with Clint
     - Performance
       - Its time to start trying multiprocessing
       - Clint to setup the mtc full scale example on his machine to benchmark performance
