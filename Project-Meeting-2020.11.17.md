@@ -24,7 +24,7 @@
     - The important thing to do is to avoid as much duplication of calculations as we can
     - TVPB does a lot more calculations than one or two zone approaches so runtimes will be longer
     - Of course runtimes, and acceptable performance, depends on a number of things - input data, RAM, processors, network coding settings, etc.
-    - TM2 is certainly slower than TM1 because of TVPB but also for other reasons.  Yet you also get much more detailed transit modeling capabilities
+    - TM2 is slower than TM1 because of TVPB but also for other reasons.  Yet you also get much more detailed transit modeling capabilities
     - I'll test the full scale example soon and then we can discuss performance with more information
     - There's also interest in simplifying the design to save runtimes
     - We're building it with flexibility/ease of revisions in mind as well
