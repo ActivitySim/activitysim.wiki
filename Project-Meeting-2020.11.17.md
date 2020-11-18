@@ -26,7 +26,7 @@
     - Of course runtimes, and acceptable performance, depends on a number of things - input data, RAM, processors, network coding settings, etc.
     - TM2 is slower than TM1 because of TVPB but also for other reasons.  Yet you also get much more detailed transit modeling capabilities
     - I'll test the full scale example soon and then we can discuss performance with more information
-    - There's also interest in simplifying the design to save runtimes
+    - There's also interest in simplifying the design to save runtime
     - We're building it with flexibility/ease of revisions in mind as well
     - Let's stand up a solid version 1, get it in use, get feedback, and plan to make some improvements later as it makes sense
     - Maybe, implementing the scalars/factor data types stuff we've discussed will be good once we're done with TVPB
