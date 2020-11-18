@@ -4,7 +4,7 @@
     - Dynamic computes on demand and is good for small samples, single threaded development, etc.
     - This works well single process
     - Static, or precomputed, which pre-computes tap-to-tap total utls for the 20 segments (time-of-day, demographic segment, access mode) and stores them in skim like data structures for later use
-    - This is one in a new initialize_los submodel
+    - This is done in a new initialize_los submodel
     - Also works single process
     - But works better multiprocessed since shared memory usage becomes read only
     - Static / pre-compute is working multiprocessed now using shared memory arrays
