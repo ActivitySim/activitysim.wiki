@@ -13,7 +13,7 @@
     - Should have working later this week
     - We will then see how fast it is
     - Could possibly reduce data types to ints/scalars like we've discussed a few times to save memory and maybe speed it up
-    - Jeff will wrap up this week and send me to run the full scale Marin work tour mode choice example
+    - Jeff will wrap up this week and then I'll run the full scale Marin work tour mode choice example
     - We're keeping the little 3 zone toy example working too, which exercises the functionality for a complete model run
     - We're still doing the maz to maz best path ranking in tour mode choice...can we pre-compute/cache that as well?
     - CT-RAMP doesn't do that, but maybe we can and then we can get it to run even faster
