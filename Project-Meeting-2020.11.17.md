@@ -27,7 +27,7 @@
     - TM2 is slower than TM1 because of TVPB but also for other reasons.  Yet you also get much more detailed transit modeling capabilities
     - I'll test the full scale example soon and then we can discuss performance with more information
     - There's also interest in simplifying the design to save runtime
-    - We're building it with flexibility/ease of revisions in mind as well
+    - We're building it with flexibility/ease of revisions in mind as well for future updates/improvements/revisions
     - Let's stand up a solid version 1, get it in use, get feedback, and plan to make some improvements later as it makes sense
     - Maybe, implementing the scalars/factor data types stuff we've discussed will be good once we're done with TVPB
     - MTC plans to take TVPB even further - to add tap / parking lot capacity constraint 
