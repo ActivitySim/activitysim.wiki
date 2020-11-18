@@ -53,6 +53,6 @@
     - It's in the multizone branch so need to wait until that's released later this year
     - ActivitySim runs faster on Linux and so PSRC is looking into a Linux EMME/Asim setup
     - Linux machines also cheaper on AWS than Windows machines
-  - We can discuss the [DaySim PNR lot choice with ActivitySim](https://github.com/ActivitySim/activitysim/wiki/DaySim-PNR-Lot-Choice) page I drafted 
+  - We discussed the [DaySim PNR lot choice with ActivitySim](https://github.com/ActivitySim/activitysim/wiki/DaySim-PNR-Lot-Choice) page I drafted 
     - PSRC is interested in trying it once they get their ActivitySim model working
     - Let's let this idea simmer for a bit and come back to it when we have an example to work with
