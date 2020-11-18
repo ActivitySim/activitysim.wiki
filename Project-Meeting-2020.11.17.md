@@ -36,7 +36,7 @@
   - Update from Ben on telecommute model spec
     - I shared an example settings/configs file setup for work_away_from_home and telecommute_frequency models
     - This is based on the ActivitySim TM1 example + the existing SANDAG model expressions
-    - Need to think some more about how to get an origin based accessibility measure - multimodal accessibility to total employment - available to the work_away_from_home model that is run before work location choice
+    - Need to think some more about how to get an origin based accessibility measure - multimodal accessibility to total employment - available to the work_away_from_home model
     - Can we just use the existing auto accessibility to total employment measure we already have in the example?  
     - All things being equal, the multimodal accessibility measure would be better
     - The TM1 example has a simpler aggregate accessibility model than SANDAG's more feature rich accessibility calculator
