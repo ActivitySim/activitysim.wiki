@@ -42,7 +42,7 @@
   - Update from Jeff Newman on interaction_simulate estimation recipe
     - Proposed revised design here - https://github.com/ActivitySim/activitysim/issues/352
     - Seems straightforward and Doyle to implement after TVPB
-    - Only file level changes so that good - we don't have change what's in the files
+    - Only file level changes so we don't have to change what's inside the files
     - Newman not waiting on Jeff since he modified the example for testing
   - Update from Clint on ARC model via email:
     - We got the ARC multi-processor setup last week, and the run times came down from about 18 hours for the scheduling models to around 4 hours. We still haven’t tested the MTC multiprocessor run on a the same machine.
