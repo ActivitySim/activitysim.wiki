@@ -32,7 +32,7 @@
     - Maybe, implementing the scalars/factor data types stuff we've discussed will be good once we're done with TVPB
     - MTC plans to take TVPB even further - to add tap / parking lot capacity constraint 
     - And we can use the time dimension of an ABM to watch the lots fill up and then shut them off / reduce their attractiveness
-    - This is planned for down the line
+    - This is planned for later down the road
   - Update from Ben on telecommute model spec
     - I shared an example settings/configs file setup for work_away_from_home and telecommute_frequency models
     - This is based on the ActivitySim TM1 example + the existing SANDAG model expressions
