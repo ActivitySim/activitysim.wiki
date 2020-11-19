@@ -18,11 +18,9 @@ models:
   - initialize_landuse
   - initialize_households
   - initialize_tours
-  # --- STATIC cache prebuild steps
-  # single-process step to create attribute_combination list
+  # --- single-process STATIC cache prebuild steps
   - initialize_los
   # multi-processable step to build STATIC cache
-  # (this step is a NOP if cache already exists and network_los.rebuild_tvpb_cache setting is False)
   - initialize_tvpb
   # ---
   - tour_mode_choice_simulate
@@ -40,7 +38,7 @@ multiprocess_steps:
     chunk_size: 0
     slice:
       tables:
-        - attribute_combinations
+        - attribute_combinations # time-of-day, demographic segment, access mode combinations
   - name: mp_mode_choice
     begin: tour_mode_choice_simulate
     #num_processes: 2
