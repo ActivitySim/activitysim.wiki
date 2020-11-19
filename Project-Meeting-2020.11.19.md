@@ -3,7 +3,7 @@
 
 ## 5b Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - Discuss Joe's revisions to [V3](https://docs.google.com/document/d/1Ox5sv9ZmrMnOisByk0c1v5NTDttECWzxmw5o3-bzJS0/edit)
-  - Adding a bunch of comments that request: 1) a more complete articulation of the set of changes that people may wish to make; and 2) a more complete description of how the ActivitySim methods ("exposing settings, etc) facilitate making these changes.
+  - Adding a bunch of comments that request: 1) a more complete articulation of the set of changes that people may wish to make; and 2) a more complete description of how the ActivitySim methods (exposing settings, etc) facilitate making these changes.
   - Reordering the sections to move "Managing contributions from others" above "Maintaining support for multiple model implementations"
   - Moving the test system discussion to the end of the "Maintaining support for multiple model implementations" section
   - Adding an example that starts to illustrate the types of changes that people would need to make to implement a significant enhancement
