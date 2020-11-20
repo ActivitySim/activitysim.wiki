@@ -66,19 +66,22 @@ multiprocess_steps:
 ## 6a Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
   - [Telecommute design and links to background docs](Telecommute) posted
   - Drafted example shared Tuesday, which had two new models - work_away_from_home and telecommute_frequency
-  - Currently thinking about how/where to do the work_away_from_home model in the model steps
-  - We'll use the name work_at_home instead or work_away_from_home (which is the other alt in the binary logit model)
+  - We'll use the name work_at_home instead of work_away_from_home (which is the other alt in the binary logit model)
+  - Currently thinking about how/where to do the work_at_home model in the model steps.  There are three ideas currently:
+    - before work location with an aggregate accessibility measure for employment access
+    - within work location with an extension model so we can get the mode choice logsum for employment access
+    - after work location since the mode choice logsum will have been calculated, saved, and therefore available
   - SANDAG has a binary logit model before work location
   - DaySim has a couple ways of doing it - a separate model and a nested work location model with a work_at_home nest
   - PSRC ran into shadow pricing issues with the nested option
   - Separating it out may provide more flexibility/clarity to users
   - Should we use a simpler aggregate employment accessibility term or multimodal logsums?  It's both a model design and plumbing question
-  - The bay area TNC survey suggests Uber drivers have a more complex day pattern than work_at_home or work_away_from_home so maybe separating this model from the work location model provides more flexibility for future revisions
-  - Could also run work_at_home after work location since work location saves the mode choice logsum and then set the selected work location to 0 for workers who work from home
+  - The bay area TNC survey suggests Uber drivers have a more complex day pattern than a combined work_at_home/location model so maybe separating this model from the work location model provides more flexibility for future revisions
+  - If run work_at_home after work location, then set the work location to 0 for workers who work_at_home
   - I'll talk with Mark and Joel and they can join the next call to talk about this submodel, but also the overall project goals/challenges with adding new submodels/example data/etc
   - Its important that we be clear about exactly what we mean by telecommute, work_at_home, etc.
   - Maybe just implement the SANDAG version for now and make it better later?
-  - Once we get this working, do we extend the existing tm1 example or create a new stand alone example with dummy data?  This is basically the same issue we discussed with Clint related to new models being built and tested with ARC data
+  - Once we get this working, do we extend the existing tm1 example with dummy data?  Do we want to maintain that data into the future?  This is basically the same issue we discussed with Clint related to new models being built and tested with ARC data.
 
 ## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
   - Meetings setup with Beam/LBL and BYU
