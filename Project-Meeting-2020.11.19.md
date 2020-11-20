@@ -10,7 +10,7 @@
   - This is a living doc but we need to wrap up this version from a contractual point of view 
   - So me, Joe, and others to setup a 2 call hour to go through the todos and get them done
   - @Joe setup doodle poll
-  - Would be good to have new partners review as part of their onboarding/welcome session
+  - Would be good to have new partners review as part of their onboarding/welcome
 
 ## 5b Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Multiprocessing working with both initialize_tvpb (which builds the tap_tap_utility ‘skims’) and tour_mode_choice (and with all models for the little 3-zone test dataset)
