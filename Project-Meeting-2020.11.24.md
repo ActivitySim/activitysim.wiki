@@ -1,0 +1,11 @@
+# Technical Call
+  - Update from Jeff Doyle on TVPB multiprocessing/performance, see [example](https://github.com/ActivitySim/activitysim/tree/multizone/activitysim/examples/example_multiple_zone/configs_3_zone_marin)
+  - Update from Jeff Newman on interaction_simulate estimation recipe and notebook example for larch, see [issue](https://github.com/ActivitySim/activitysim/issues/352#issuecomment-732505747)
+  - Update from Clint on ARC progress
+  - Update from me on work_at_home model integration based on discussion with Mark
+    - DaySim has it always available in work loocation, rather than sampled
+    - Makes shadow pricing and estimation complicated
+    - Better for parcel level since work_at_home means home, whereas people could work in the same maz but not work_at_home
+    - Best to split these variables out - work_at_home = T/F, work_zone = XXXXX - and implement as separate models
+    - So then decision is either before with simpler accessibility term or after work location with mode choice logsum
+    - Let's do after since SEMCOG wants to use the mode choice logsum
