@@ -3,7 +3,7 @@
     - Running multiprocessed all the way through now on Mac
     - Performance testing mostly linear - ~16 min 1 process, ~8 min 2 process, ~4 min 4 process
     - Fixing a waiting for other processes to complete issue on Windows
-    - Adding chunking to initialize_tvpb as well to speed it up
+    - Adding chunking to initialize_tvpb as well to better manage memory
     - We will review timing statements once we have the full scale Windows example run
     - The tool has run modes for develop and application mode - the former uses dynamic calcs and the later uses static/pre-compute
     - Could probably speed up best path calc method even more if we spend some time on it
