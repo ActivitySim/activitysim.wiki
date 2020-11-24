@@ -3,7 +3,7 @@
   - Update from Jeff Newman on interaction_simulate estimation recipe and notebook example for larch, see [issue](https://github.com/ActivitySim/activitysim/issues/352#issuecomment-732505747)
   - Update from Clint on ARC progress
   - Update from me on work_at_home model integration based on discussion with Mark
-    - DaySim has it as an oddball always available alternative in work loocation, rather than sampled
+    - DaySim has it as an oddball always available alternative in work location, rather than sampled
     - Makes shadow pricing and estimation complicated
     - Better for parcel level modeling since work_at_home means home, whereas for maz level modeling, people could work in the same maz but not work_at_home
     - Best to split these models out, including storing results in separate person variables - work_at_home = T/F, work_zone = XXXXX
