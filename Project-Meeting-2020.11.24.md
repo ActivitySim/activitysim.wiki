@@ -1,5 +1,5 @@
 # Technical Call
-  - Update from Jeff Doyle on TVPB multiprocessing/performance, see [example](https://github.com/ActivitySim/activitysim/tree/multizone/activitysim/examples/example_multiple_zone/configs_3_zone_marin)
+  - Update from Jeff Doyle on TVPB multiprocessing/performance, see working [example](https://github.com/ActivitySim/activitysim/tree/multizone/activitysim/examples/example_multiple_zone/configs_3_zone_marin)
   - Update from Jeff Newman on interaction_simulate estimation recipe and notebook example for larch, see [issue](https://github.com/ActivitySim/activitysim/issues/352#issuecomment-732505747)
   - Update from Clint on ARC progress
   - Update from me on work_at_home model integration based on discussion with Mark
