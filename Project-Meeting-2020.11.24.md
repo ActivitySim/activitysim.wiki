@@ -8,4 +8,4 @@
     - Better for parcel level modeling since work_at_home means home, whereas for maz level modeling, people could work in the same maz but not work_at_home
     - Best to split these models out, including storing results in separate variables - work_at_home = T/F, work_zone = XXXXX
     - So then decision is either before with simpler accessibility term or after work location with mode choice logsum
-    - Let's do after since SEMCOG wants to use the mode choice logsum
+    - Let's do after since SEMCOG wants to use the mode choice logsum and its a more complete measure
