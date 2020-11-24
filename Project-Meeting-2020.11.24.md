@@ -5,8 +5,8 @@
     - Fixing a waiting for other processes to complete issue on Windows
     - Adding chunking to initialize_tvpb as well to better manage memory
     - We will review timing statements once we have the full scale Windows example run
-    - The tool has run modes for develop and application mode - the former uses dynamic calcs and the later uses static/pre-compute
-    - Could probably speed up best path calc method even more if we spend some time on it
+    - During model development, probably want to use dynamic calcs since operating on a small sample, but during application, probably want to use static/pre-compute calcs to save runtime
+    - Could probably speed up best path calc method even more if we spend more time on it
     - Feature is important to SANDAG, MTC, ODOT so faster the better
     - Let's get the full scale Windows run working, review timing statements, and discuss next steps
     - @Jeff fix issue and then work on estimation mode and then I'll re-run
@@ -26,7 +26,7 @@
     - Mandatory tour scheduling is the slowest module at 7 hours.  Uses 30 minute time periods and logsums.  Could be sped up a pre-processor, which ARC may do in the next round of work
     - WSP just about done; plans to tidy up, write a verification memo, and then hand back to ARC
     - ARC planning transition in mid/late 2021
-    - Great to see the same code base - MTC, SEMCOG, and ARC all working together
+    - Great to see the same code base working for MTC, SEMCOG, and ARC.  That's the mission of ActivitySim.
   - Update from me on work_at_home model integration based on discussion with Mark
     - DaySim has it as an oddball always available alternative in work location, rather than sampled
     - Makes shadow pricing and estimation complicated
