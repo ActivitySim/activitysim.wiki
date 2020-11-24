@@ -1,7 +1,7 @@
 # Technical Call
   - Update from Jeff Doyle on TVPB multiprocessing/performance, see working [example](https://github.com/ActivitySim/activitysim/tree/multizone/activitysim/examples/example_multiple_zone/configs_3_zone_marin)
     - Running multiprocessed all the way through now on Mac
-    - Performance testing mostly linear - 16 min 1 process, 8 min 2 process, 4 min 4 process
+    - Performance testing mostly linear - ~16 min 1 process, ~8 min 2 process, ~4 min 4 process
     - Fixing a waiting for other processes to complete issue on Windows
     - Adding chunking to initialize_tvpb as well to speed it up
     - We will review timing statements once we have the full scale Windows example run
