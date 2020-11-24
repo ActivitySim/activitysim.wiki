@@ -32,7 +32,7 @@
     - Makes shadow pricing and estimation complicated
     - Better for parcel level modeling since work_at_home means home, whereas for maz level modeling, people could work in the same maz but not work_at_home
     - Best to split these models out, including storing results in separate person variables - work_at_home = T/F, work_zone = XXXXX
-    - The decision is then either before with simpler accessibility term or after work location with mode choice logsum
+    - The decision is then either before with simpler accessibility term or after with mode choice logsum
     - Let's do after since SEMCOG wants to use the mode choice logsum and its a more complete measure
     - The person work_at_home and telecommute_frequency attributes can be added to any downstream model without any code changes
     - Can we sensitivity test the simpler accessibility term versus the mode choice logsum?
