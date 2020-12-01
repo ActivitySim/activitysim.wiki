@@ -2,11 +2,12 @@
   - TVPB
     - Update from Jeff Doyle on transit virtual path building performance improvements
     - TVPB Pre-computer and mode choice now running multiprocessed on Windows
+    - The existing TM1 example, toy 2 zone and toy3 zone complete model runs also running on Windows 
     - Below are some settings and results for discussion
     - Note previous single threaded on-demand / redo calculations runtime was 3 hours
     - We don't have a comparable runtime for a 775k work tours mode choice from Marin TM2
     - Result confirmed to be the same as before the multiprocessing work
-    - Now working on verification summaries and user documentation
+    - Now working on verification summaries, cleaning up the examples for distribution, and user documentation
 ```
 set MKL_NUM_THREADS=1
 
