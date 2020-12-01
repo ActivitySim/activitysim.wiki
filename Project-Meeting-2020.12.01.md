@@ -1,6 +1,6 @@
 ## Technical Call
   - Update from Jeff Doyle on transit virtual path building performance improvements
-  - Now pre-computer and mode choice running multiprocessed on Windows
+  - TVPB Pre-computer and mode choice now running multiprocessed on Windows
   - Here's some settings and results for discussion
   
 ```
