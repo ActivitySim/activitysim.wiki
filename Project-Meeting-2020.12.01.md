@@ -1,7 +1,8 @@
 ## Technical Call
-  - Update from Jeff Doyle on transit virtual path building performance improvements
-  - TVPB Pre-computer and mode choice now running multiprocessed on Windows
-  - Here's some settings and results for discussion
+  - TVPB
+    - Update from Jeff Doyle on transit virtual path building performance improvements
+    - TVPB Pre-computer and mode choice now running multiprocessed on Windows
+    - Here's some settings and results for discussion
   
 ```
 set MKL_NUM_THREADS=1
@@ -21,7 +22,10 @@ Time to execute run_sub_simulations step mp_mode_choice : 327.657 seconds (5.5 m
 Time to execute all models : 1333.193 seconds (22.2 minutes)
 ```
 
-  - Note previous single threaded on-demand / redo calculations runtime was 3 hours
-  - We don't have a comparable runtime for a 775k work tours mode choice from Marin TM2
-  - Result confirmed to be the same as before the multiprocessing work
-  - Now working on verification summaries and user documentation
+    - Note previous single threaded on-demand / redo calculations runtime was 3 hours
+    - We don't have a comparable runtime for a 775k work tours mode choice from Marin TM2
+    - Result confirmed to be the same as before the multiprocessing work
+    - Now working on verification summaries and user documentation
+  - Update from Jeff Newman on estimation integration
+  - Update from Clint on ARC improvements
+  - Plan to wrap up [TVPB pull request](https://github.com/ActivitySim/activitysim/pull/362) and then merge/reconcile all the PRs for a release later this month
