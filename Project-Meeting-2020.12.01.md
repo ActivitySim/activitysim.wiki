@@ -16,8 +16,6 @@ begin: tour_mode_choice_simulate
 num_processes: 32
 chunk_size: 0
 
-num_processes: 32
-
 Time to execute run_sub_simulations step mp_tvpb : 670.767 seconds (11.2 minutes)
 Time to execute run_sub_simulations step mp_mode_choice : 327.657 seconds (5.5 minutes)
 Time to execute all models : 1333.193 seconds (22.2 minutes)
