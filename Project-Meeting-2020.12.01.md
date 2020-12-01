@@ -22,6 +22,6 @@ Time to execute all models : 1333.193 seconds (22.2 minutes)
 ```
 
   - Note previous single threaded on-demand / redo calculations runtime was 3 hours
-  - There isn't a comparable runtime for a 775k work tours mode choice from Marin TM2
-  - Results the same as before 
+  - We don't have a comparable runtime for a 775k work tours mode choice from Marin TM2
+  - Result confirmed to be the same as before the multiprocessing work
   - Now working on verification summaries and user documentation
