@@ -28,5 +28,5 @@ Time to execute all models : 1333.193 seconds (22.2 minutes)
 
 
   - Update from Jeff Newman on estimation integration
-  - Update from Clint on ARC improvements
+  - Update from Clint on ARC related improvements
   - Plan to wrap up [TVPB pull request](https://github.com/ActivitySim/activitysim/pull/362) and then merge/reconcile all the PRs for a release later this month
