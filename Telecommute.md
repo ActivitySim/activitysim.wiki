@@ -13,7 +13,7 @@ Joel's [proposed design presentation](presentations/telecommute.pptx) for SEMCOG
   - Informed by SANDAG and MAG models
   - Add a person worker telecommute frequency model
   - Add this telecommute freq variable to cdap, indiv non-man tour freq, non-mand tour stop freq
-  - Add "Work from home" extension to work location choice model 
+  - Add work from home extension to work location choice model 
   - Only apply telecommute freq model to workers with usual workplace outside home
 
 ## Key outstanding issues
