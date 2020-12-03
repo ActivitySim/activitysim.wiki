@@ -1,7 +1,7 @@
 ## 5b/6a Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
   - ActivitySim.org domain renewal is up - should we pass it to AMPO to maintain?
   - Is it a good time to invite new partners to the calls?
-  - FYI, started on the SANDAG cross border model ActivitySim implementation and will be using 3 zones and TVPB
+  - FYI, RSG started on the SANDAG cross border model ActivitySim implementation and will be using 3 zones and TVPB
 
 ## 5b Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - @Joe setup doodle poll to discuss latest revisions
