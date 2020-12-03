@@ -1,5 +1,6 @@
 ## 5b/6a Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
-  -  Is it a good time to invite new partners to the calls?
+  - ActivitySim.org domain renewal is up - can I pass that to AMPO to maintain?
+  - Is it a good time to invite new partners to the calls?
   - FYI, started on the SANDAG cross border model ActivitySim implementation and will be using the three zone code and TVPB
 
 ## 5b Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
