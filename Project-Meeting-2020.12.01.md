@@ -75,7 +75,7 @@ Time to execute all models : 1333.193 seconds (22.2 minutes)
     - Currently have models in Detroit, Austin, and SF with 6 more regions planned
     - They would like a more generic/simpler model to be included with asim so its easier to setup in new regions
     - Also too many detailed skims in the current example - something simpler to start would be good
-    - Better than to take away / hack up the TM1 example
+    - This approach is better than to take away / hack up the TM1 example
     - Also like the idea of model design templates so new users can simply select a template and configure it
     - Reduced barriers to entry is key
     - Let's discuss these ideas in more detail at the next call
