@@ -18,7 +18,9 @@ Joel's [proposed design presentation](presentations/telecommute.pptx) for SEMCOG
 
 ## Key outstanding issues
   - Should we include person occupation and work industry since these are key determinants of telecommuting but not in every synthetic population?  
-    - Probably since the code should work in either case - with or without these additional person table columns 
+    - Probably since the code should work in either case - with or without these additional person table columns --> yes
   - Should we revise the usual work location model to include a work from home, work away from home extension?
-    - Probably since we want to differentiate usually working from home from telecommuting as a replacement for travel
-  - Can we make it any easier for the user to do what-if analysis?  Maybe some kind of smart constant calculator for target telecommute shares or something like that?
+    - Probably since we want to differentiate usually working from home from telecommuting as a replacement for travel --> yes
+    - However, we plan to add a person work_from_home submodel after work location choice that makes use of the already output work_location_choice_mode_choice_logsum for accessibility and overrides the work_zone field
+    - This is cleaner since it separately the work from home model from the work location model, which has benefits for shadow pricing, estimation, model design flexibility, and software implementation flexibility
+  - Can we make it any easier for the user to do what-if analysis?  Maybe some kind of smart constant calculator for target telecommute shares or something like that?  --> we'll add this to the issues for a potential future improvement
