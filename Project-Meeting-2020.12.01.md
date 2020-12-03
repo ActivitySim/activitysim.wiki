@@ -66,7 +66,7 @@ Time to execute all models : 1333.193 seconds (22.2 minutes)
     - I'll deal with the other smaller PRs
     - Multizone code works for both spines
   - Oregon coordinated move to ActivitySim 
-    - Thinking about a coordinate move to Asim by all the Oregon agencies so each doesn't have to do it on their own
+    - Thinking about a coordinated move to Asim by all the Oregon agencies so each doesn't have to do it on their own
     - Alex shared guidance memo drafted by Joel
     - Some good thoughts in the memo on the multizone system features for the user guide
     - For multizone approach, make sure to include network coding implications
