@@ -9,6 +9,7 @@
 ## 5b Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Multiprocessing working well
   - Now working on updating the documentation, example, verification
+  - Here are some max maz-tap walk distances threshold tests for discussion
 
 ```
 ###### tap to maz distance cutoff sensitivity
