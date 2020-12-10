@@ -42,4 +42,5 @@
     - It needs an owner / maintainer, maybe Oregon DOT?
     - Promising owners are Oregon DOT, Ohio DOT, Caliper/Central Coast, a University
     - Consortium will help and should maybe add to our scoping effort next time around
+    - There are partnership costs to setup a new spine and maintain
     - Will talk with Greg Macfarlane at BYU next week during this time
