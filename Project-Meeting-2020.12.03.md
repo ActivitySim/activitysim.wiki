@@ -8,7 +8,7 @@
     - They also get the opportunity to participate in the project leadership
     - Meetings are totally optional and many folks only participate occasionally
   - SANDAG cross border model
-    - RSG has now started on the SANDAG cross border model ActivitySim model coding which will use the 3 zone code and TVPB
+    - RSG has now started on the model coding, which will use the 3 zone code and TVPB
     - We'll get it working and let the consortium know how it goes
     - We may end up making some improvements / pull requests as well, let's see
     - Project needs to be done by end of 2021 but we plan for a running example early 2021
