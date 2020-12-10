@@ -19,7 +19,7 @@ This page contains planned versions, or releases, of ActivitySim.  It is intende
 
   - PopulationSim v0.5 Spring 2021
     - Multiprocessing (in cooperation with the Oregon DOT statewide model project)
-    - Seed sharing across seed geographies (in cooperation with the Oregon DOT statewide model project)
+    - Seed sample sharing across seed geographies (in cooperation with the Oregon DOT statewide model project)
 
   - ActivitySim v1.1 Summer 2021
     - Work orders from the bench?
