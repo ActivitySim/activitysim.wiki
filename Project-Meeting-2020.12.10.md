@@ -2,7 +2,7 @@
   - Discuss draft [Roadmap](Roadmap) page and continue _contributions from other discussion_ if needed
 
 ## 5b Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
-  - Any update?
+  - Any updates?
 
 ## 5b Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Successfully ran TM1 full scale example with latest code
