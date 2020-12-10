@@ -1,15 +1,29 @@
 ## 5b/6a Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
-  - ActivitySim.org domain renewal is up - should we pass it to AMPO to maintain?
-  - Is it a good time to invite new partners to the calls?
-  - FYI, RSG started on the SANDAG cross border model ActivitySim implementation and will be using 3 zones and TVPB
+  - ActivitySim.org domain renewal is up and we're going to ask AMPO to take this over.  @Ben to forward email.
+  - New members
+    - MWCOG and Ohio DOT both invited to meetings
+    - Both expressed some concern with the amount of meeting time
+    - MWCOG may wait to join until they have a model up and running
+    - There's interest in ensuring agency users join the consortium to help ensure a high quality and consistent product for everyone involved
+    - They also get the opportunity to participate in the project leadership
+    - Meetings are totally optional and many folks only participate occasionally
+  - SANDAG cross border model
+    - RSG has now started on the SANDAG cross border model ActivitySim model coding which will use the 3 zone code and TVPB
+    - We'll get it working and let the consortium know how it goes
+    - We may end up making some improvements / pull requests as well, let's see
+    - Project needs to be done by end of 2021 but we plan for a running example early 2021
+    - Plan to use estimation mode as well
 
 ## 5b Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
-  - @Joe setup doodle poll to discuss latest revisions
+  - Joe setup doodle poll for agency partners to discuss latest revisions
+  - Plan to get comments back to RSG later next week
 
 ## 5b Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
   - Multiprocessing working well
   - Now working on updating the documentation, example, verification
-  - Here are some max maz-tap walk distance threshold tests for discussion
+  - Below are some max maz-tap walk distance threshold tests with expected results that we discussed
+  - We'll include a discussion of results like this in the documentation since it's important for understanding how to setup the model and how to code the network
+  - Can use the household travel survey to determine a good max walk cutoff
 
 ```
 ###### tap to maz distance cutoff sensitivity
@@ -66,3 +80,17 @@ INFO - Time to execute all models : 1077.644 seconds (18.0 minutes)
 
 ## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
   - Discussed plan earlier this week for reconciling the various pull requests in order to release an updated version
+  - Will release a new version before end of 2020 for the 5b work (and some of the 6a work too)
+  - PSRC testing code and will try using the multizone code (and dynamic chunking capabilities)
+  - SFCTA is going to work on an activitysim setup and this could replace the toy 2 zone example that we have 
+  - PSRC has a couple support questions that they will email us about
+  - We really need to setup a roadmap on the wiki that includes all work being done by this project, the ARC project, and the SEMCOG project
+  - This roadmap will become even more important once the bench is setup
+  - I'll create a roadmap wiki page to seed this.  We'll include a 6 month look out
+  - It's a bit difficult for us to say with any certainty when features will be contributed and then released from other projects since we don't have control over them
+  - Just to confirm, ARC will make MTC data examples for the new features they are adding
+  - Its important we be a good gatekeeper w.r.t. design, software, examples, documentation, etc.
+  - The SEMCOG telecommute exercise is a good example of making cooperation an explicit part of our scope
+  - If there's no coordination with the contributor then there's a good chance the contribution will get turned down
+  - New big features, such as transit capacity, crowding, and reliability need a switch to turn off or on depending on interest
+  - This is an important topic that we need to continue to discuss
