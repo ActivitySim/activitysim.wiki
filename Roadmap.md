@@ -27,3 +27,4 @@ This page contains planned versions, or releases, of ActivitySim.  It is intende
 
   - Further Out
     - Support for transit capacity, crowding, and reliability (in cooperation with MTC travel model two project)
+    - Long distance person travel model components (in cooperation with Oregon DOT and Ohio DOT statewide model projects)
