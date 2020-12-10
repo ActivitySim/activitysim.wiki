@@ -1,5 +1,5 @@
 ## 5b/6a Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
-  - Discuss roadmap page and continue contributions from other discussion if needed
+  - Discuss roadmap page and continue _contributions from other discussion_ if needed
 
 ## 5b Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - Any update?
