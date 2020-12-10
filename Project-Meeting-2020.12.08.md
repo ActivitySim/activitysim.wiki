@@ -33,7 +33,7 @@
     - Templating model designs sounds cool, but it's probably too much for this project at this point
     - We want a model that is super tight and fast
     - We need to be strategic with our resources and exploratory work isn't core to the mission currently
-    - A simpler example is probably a super useful for the growing community
+    - A simpler example is probably super useful for the growing community
     - Divergence (fracturing) in model design/software has been our industry's issue so let's keep it focused
     - Can a university create the simpler ABM example for contribution?
     - This is a good opportunity for a pull request
