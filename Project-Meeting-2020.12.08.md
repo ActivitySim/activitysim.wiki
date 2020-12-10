@@ -7,7 +7,7 @@
     - the CDAP model has a different configs file organization and we're going to match it up better with the others, like tour mode choice
     - Basically replace the coefficient numbers with named strings for larch integration
     - larch not reading the processed files - it is reading the input files since it needs to create the input files too after re-estimation
-    - Should wrap up these soon and then on to the trip model improvements 
+    - Should wrap these up soon and then on to the trip model improvements 
   - Update from Doyle and me on verification of TVPB
     - Tidied up some loose ends in the chunking calculations 
     - Cleaned up some documentation
