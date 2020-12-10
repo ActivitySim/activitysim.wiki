@@ -16,5 +16,5 @@
   - Example spec committed
 
 ## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
-  - Fixed a small bug identified by PSRC
-  - Providing support to PSRC for their testing
+  - Fixed a small bug in TM1 expressions identified by PSRC
+  - Providing support to PSRC for their implementation testing
