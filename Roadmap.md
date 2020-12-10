@@ -25,7 +25,10 @@ This page contains planned versions, or releases, of ActivitySim.  It is intende
     - Seed sample sharing across seed geographies (in cooperation with the Oregon DOT statewide model project)
 
   - ActivitySim v1.1 Summer 2021
-    - Work orders from the bench?
+    - Vehicle types model
+    - Data management / pipeline / visualization improvements
+    - Model calibration - partial automation
+    - Version 2 design (time of day, vehicle tracking, AV/TNC, escorting, modeling pricing)
     - Various other items
 
   - Further Out
