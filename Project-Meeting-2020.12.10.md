@@ -1,0 +1,20 @@
+## 5b/6a Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
+  - Discuss roadmap page and continue contributions from other discussion if needed
+
+## 5b Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
+  - Any update?
+
+## 5b Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
+  - Successfully ran TM1 full scale example with latest code
+  - Nothing else to report since Tuesday
+
+## 6a Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
+  - CDAP improvements and non_mandatory_tour_frequencey EDB update done
+  - Now turning to refactoring the trip models
+
+## 6a Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
+  - Example spec committed
+
+## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
+  - Fixed a small bug identified by PSRC
+  - Providing support to PSRC for their testing
