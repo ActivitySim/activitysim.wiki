@@ -9,7 +9,7 @@
   - Nothing else to report since Tuesday
 
 ## 6a Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
-  - CDAP improvements and non_mandatory_tour_frequencey EDB update done
+  - [CDAP and non_mandatory_tour_frequencey EDB improvements](https://github.com/ActivitySim/activitysim/tree/cdap_est_mode) done
   - Newman to finish the larch side now
   - Now turning to refactoring the trip models
 
