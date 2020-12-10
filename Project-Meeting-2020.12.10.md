@@ -14,7 +14,7 @@
   - Now turning to refactoring the trip models
 
 ## 6a Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
-  - [Example spec](https://github.com/ActivitySim/activitysim/tree/telecommute/activitysim/examples/example_telecommute) committed
+  - [Example draft spec](https://github.com/ActivitySim/activitysim/tree/telecommute/activitysim/examples/example_telecommute) committed so folks can see the plan
 
 ## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
   - Fixed a small bug in TM1 expressions identified by PSRC
