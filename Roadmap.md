@@ -5,6 +5,9 @@ This page contains planned versions, or releases, of ActivitySim.  It is intende
   - ActivitySim v0.9.5.5 December 2020
     - Support for multiple zone system and transit virtual path building
     - Dynamic chunking
+    - Various other items
+
+  - ActivitySim v0.9.6 late December 2020
     - Trip time-of-day choice model (in cooperation with the ARC ABM project)
     - Trip CBD parking choice model (in cooperation with the ARC ABM project)
     - Various other items
