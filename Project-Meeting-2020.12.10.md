@@ -10,6 +10,7 @@
 
 ## 6a Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
   - CDAP improvements and non_mandatory_tour_frequencey EDB update done
+  - Newman to finish the larch side now
   - Now turning to refactoring the trip models
 
 ## 6a Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
