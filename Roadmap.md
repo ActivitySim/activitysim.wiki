@@ -24,3 +24,6 @@ This page contains planned versions, or releases, of ActivitySim.  It is intende
   - ActivitySim v1.1 Summer 2021
     - Work orders from the bench?
     - Various other items
+
+  - Further Out
+    - Support for transit capacity, crowding, and reliability (in cooperation with MTC travel model two project)
