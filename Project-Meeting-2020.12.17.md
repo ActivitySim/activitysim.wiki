@@ -14,4 +14,4 @@
   - No update
 
 ## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
-  - Discuss ARC implementation support 
+  - Discuss ARC implementation support
