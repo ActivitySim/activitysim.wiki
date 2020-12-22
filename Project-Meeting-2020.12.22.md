@@ -4,4 +4,4 @@
   - Discuss TVPB validation
   - Discuss ARC progress
   - Discuss licensing / copyright
-  - Discuss Estimation integration progress
+  - Discuss estimation integration progress
