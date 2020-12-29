@@ -38,7 +38,7 @@
     - Not many, but a few, and for example two preschoolers going shopping
     - So this makes testing estimation a bit difficult because our data set is a bit funny
     - CDAP model is already pretty complex so let's not add more to it
-    - Basically it seems there some leakage in the downstream logic
+    - Basically it seems there is some leakage in the downstream logic
     - Would be good to know how rare this is?
     - It is the users responsibility to supply a well formed survey for estimation
     - Would be good to explicitly call this out in the documentation and how it relates to spines
