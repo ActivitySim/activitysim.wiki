@@ -30,7 +30,7 @@
 
 ## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
   - Providing a bit of support to Stefan as he works on getting the model running at PSRC
-   -Working on some memory issues for his parcel/maz setup
+  - Working on some memory issues for his parcel/maz setup
   - We don't have a complete 40k maz TM2 activitysim test setup, but we are setting up the SANDAG cross border model, which uses 3 zones and TVPB and may require some improvements, which we will make
   - Stefan to keep working on it and RSG to support
   - Clint's efforts would be easier if we did a better job with backwards compatibility
