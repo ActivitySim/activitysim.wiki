@@ -18,7 +18,8 @@
   - Debugged and corrected a few more expressions/configs related to drive transit so results looking better
   - Having the real full scale example is so helpful for verification of the code / example 
   - There's certainly a balance between perfecting this example we're using for testing versus project resources
-  - I feel confident the code is working as expected
+  - The code is working as expected
+  - Would be good to version the validation results so its easier to see the changes with each iteration
   - Being able to debug/run just tour mode choice in 8 minutes and reload the cached TVPB utilities is super helpful
 
 ## 6a Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
