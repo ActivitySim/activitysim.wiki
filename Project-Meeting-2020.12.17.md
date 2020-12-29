@@ -3,7 +3,7 @@
   - Still working on getting the multizone work released by end of year
   - BYU meeting went well
   - They also expressed interest in a simpler / more generic example model for typical MPOs
-  - Using the new dynamic chunking feature should help their runtimes too
+  - Using the new dynamic chunking feature should help their runtimes
   - Oregon DOT is a promising option to contribute the simpler / more generic example model to the consortium
 
 ## 5b Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
