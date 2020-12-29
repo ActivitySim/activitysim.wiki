@@ -1,6 +1,23 @@
 ## Technical Call
-  - Discuss release preparation
-  - Discuss TravisCI, our test system, [no longer being free](https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing) 
+  - Travis
+    - Our test system, TravisCI is [no longer being free](https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing)
+    - We'll sign up for the paid version, $70/month and expense the project moving forward
+    - Easier and cheaper to do that than to switch to another free option
+    - Check contract for billing expenses
+  - Release preparation
+    - Working to finish pulling / reconciling various contributions to develop
+    - Will release multizone and wait on estimation until everything done and QA/QC'd in Jan
+    - I checked out Clint's PR to my fork and then resolved conflicts and merged to ActivitySim since I don't have write access to Clint's fork
+    - Newman and Doyle to work on estimation branch moving forward
+  - ARC update
+    - ARC not using the coefficient files - just a dummy file for now since that's easier for translating CT-RAMP UECs
+    - Would be good to note things to watch out for in release notes
+    - Updated to pandas 1.1.0 required
+    - Dynamic chunking for ARC dropped runtimes from 16 hours to 8 hours!
+    - Clint to share his activitysim presentation to ARC with the team at a later time
+    - Clint tried the scheduling model improvement of just O,D pairs and not O,D,duration but didn't help
+    - We still think it would be good to de-duplicate within chunks the logsums alternatives to improve runtimes
+
   - Discuss TVPB validation
   - Discuss ARC progress
   - Discuss licensing / copyright
