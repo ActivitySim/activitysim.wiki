@@ -48,7 +48,7 @@
     - Just about have all the expressions coded and debugged
     - Something not right still with drive transit that I'm investigating
   - Update from Stefan on PSRC testing
-    - Ran into a memory issue with parcel to parcel OD accessibilities and so switching to maz to maz
-    - The TM1 aggregate accessibilities calculator was TAZ level
-    - We don't have a 40k zone example for testing and DaySim doesn't do aggregate accessibility calculations since users use a separate tool or script
-    - Stefan to work on it a bit more and talk with us as needed
+    - Ran into a memory issue trying parcel to parcel aggregate accessibilities and so switching to maz to maz
+    - The TM1 aggregate accessibilities calculator was TAZ level and we don't have a TM2 40k mazs test example, but Marin works ok
+    - DaySim doesn't do aggregate accessibility calculations since users use a separate tool or script
+    - Stefan to work on this a bit more and talk with us as needed
