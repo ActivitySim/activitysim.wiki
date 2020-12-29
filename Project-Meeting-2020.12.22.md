@@ -41,7 +41,7 @@
     - Basically it seems there is some leakage in the downstream logic
     - Would be good to know how rare this is?
     - It is the users responsibility to supply a well formed survey for estimation
-    - Would be good to explicitly call this out in the documentation and how it relates to spines
+    - Would be good to be very explicit in the docs about the survey data expectations, which of course vary by the submodels/spines
     - I'll create an issue so we don't forget
     - Let's talk with Doyle next time we chat
-    - We could add the re-simulate feature like DaySim, which is really helpful
+    - We could add re-simulating a household like DaySim does, if the household is determined to have bad results or can't complete
