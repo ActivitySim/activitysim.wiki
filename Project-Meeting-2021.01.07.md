@@ -17,4 +17,4 @@
   - No update
 
 ## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
-  - Discuss expectations for Clint's PR
+  - I reviewed Clint's PR and would like to discuss a couple questions I have related to completeness of examples
