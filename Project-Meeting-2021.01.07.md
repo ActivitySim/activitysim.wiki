@@ -1,6 +1,7 @@
 ## 5b/6a Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
   - Any update on the licensing issues?
   - Should we go back to one meeting a week, or two one hour meetings now that the pace has slowed a bit?
+  - Phase 6a scope review
 
 ## 5b Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - I still need to review [V3](https://docs.google.com/document/d/1Ox5sv9ZmrMnOisByk0c1v5NTDttECWzxmw5o3-bzJS0/edit)
