@@ -10,7 +10,7 @@
   - Will release once we get Clint's contributions in
 
 ## 6a Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
-  - Finishing up improvements for trip mode choice - adding estimation data bundle writer and separation of coefficients and data
+  - Finishing up improvements for trip mode choice - separation of coefficients and data and EDB writer
   - CDAP estimation example [drafted](https://github.com/ActivitySim/activitysim/commit/08fcbe8f49fd593fa0a2f596ebeaabe040fa7d91)
 
 ## 6a Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
