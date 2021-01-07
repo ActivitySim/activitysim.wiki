@@ -6,6 +6,7 @@
   - I still need to review [V3](https://docs.google.com/document/d/1Ox5sv9ZmrMnOisByk0c1v5NTDttECWzxmw5o3-bzJS0/edit)
 
 ## 5b Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
+  - Share additional examples created for release - [activitysim_resources](https://github.com/rsginc/activitysim_resources)
   - Will release once we get Clint's contributions in
 
 ## 6a Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
