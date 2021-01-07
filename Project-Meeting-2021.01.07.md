@@ -1,0 +1,19 @@
+## 5b/6a Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
+  - Maybe we go back to one meeting a week?  Or two one hour meetings?
+  - Any updates on the licensing issues?
+
+## 5b Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
+  - I still need to review [V3](https://docs.google.com/document/d/1Ox5sv9ZmrMnOisByk0c1v5NTDttECWzxmw5o3-bzJS0/edit)
+
+## 5b Task 10 Support for Three Zone Systems and TVPB ([milestone](https://github.com/ActivitySim/activitysim/milestone/28))
+  - Will release once we get Clint's contributions in
+
+## 6a Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
+  - Finishing up improvements for trip mode choice - adding estimation data bundle writer and separation of coefficients and data
+  - CDAP estimation example [drafted](https://github.com/ActivitySim/activitysim/commit/08fcbe8f49fd593fa0a2f596ebeaabe040fa7d91)
+
+## 6a Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
+  - No update
+
+## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
+  - Discuss expectations for Clint's PR
