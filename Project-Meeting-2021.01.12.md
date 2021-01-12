@@ -15,5 +15,5 @@
       - improve control over checkpointing (pipeline footprint and read/write time)
     - run arc and optimize where appropriate
     - run psrc and optimize where appropriate
-  - Discuss PSRC version and need for location sampling improvements
+  - Discuss PSRC progress and need for location sampling improvements
   - Discuss Jeff Newman's nmtf estimation notebook
