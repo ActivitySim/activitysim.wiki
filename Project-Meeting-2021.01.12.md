@@ -4,4 +4,3 @@
   - Discuss Doyle's list of performance improvements
   - Discuss PSRC version and need for location sampling improvements
   - Discuss Jeff Newman's nmtf estimation notebook
-  -
