@@ -1,6 +1,19 @@
 ## Technical Call
   - Discuss Joe's licensing history file
   - Discuss Doyle completing estimation mode for trip mode choice
-  - Discuss Doyle's list of performance improvements
+  - Discuss Doyle's list of potential performance improvements
+    - expression file optimization
+    - finish adaptive chunking
+      - automatically determine chunksize based on available memory
+      - explore adaptive chunking based on actual memory usage rather than ‘registered’ data objects
+    - deduplicate alternatives
+    - cache logsums
+    - data format and size optimization.
+      - (e.g. rightsize numbers and convert strings to factors)
+    - pipeline optimization
+      - alternative pipeline file format (e.g. feather)
+      - improve control over checkpointing (pipeline footprint and read/write time)
+    - run arc and optimize where appropriate
+    - run psrc and optimize where appropriate
   - Discuss PSRC version and need for location sampling improvements
   - Discuss Jeff Newman's nmtf estimation notebook
