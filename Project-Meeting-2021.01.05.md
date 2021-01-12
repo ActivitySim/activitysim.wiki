@@ -25,7 +25,7 @@
 
   - Discuss release and ARC
     - Test system now using Travis [build matrix](https://travis-ci.com/github/ActivitySim/activitysim) so jobs are better separated and the platform can more easily be extended with new code and tests
-    - Updated and extended maintained examples, see (example_manifest.yaml)[https://github.com/ActivitySim/activitysim/blob/develop/activitysim/examples/example_manifest.yaml] and [activitysim_resources](https://github.com/rsginc/activitysim_resources)
+    - Updated and extended maintained examples, see [example_manifest.yaml](https://github.com/ActivitySim/activitysim/blob/develop/activitysim/examples/example_manifest.yaml) and [activitysim_resources](https://github.com/rsginc/activitysim_resources)
     - This is also a good way for us to grow the system with confidence and stability
     - Clint's ARC extensions are in, but tests are failing
     - Clint to review and reach out for help if needed
