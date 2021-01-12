@@ -21,11 +21,12 @@
     - SEMCOG shared that their shadow pricing testing showed that it didn't help all that much and so they may turn it off
     - We can talk with Joel next time to learn more
     - We should think about a good way to memorialize online findings like this
-    - This is a body of knowledge, a library, a forum
+    - Maybe a library, a forum, or something for the ActivitySim body of knowledge
 
   - Discuss release and ARC
     - Test system now using Travis [build matrix](https://travis-ci.com/github/ActivitySim/activitysim) so jobs are better separated and the platform can more easily be extended with new code and tests
-    - Maintained examples, see (example_manifest.yaml)[https://github.com/ActivitySim/activitysim/blob/develop/activitysim/examples/example_manifest.yaml] and [activitysim_resources](https://github.com/rsginc/activitysim_resources) updated and growing.  This is also a good way for us to grow the system with confidence and stability
-    - Updated tests, examples, notebooks, documentation
-    - Clint to review tests since ARC failing
-    - I'll help get it working if needed since we're close to releasing 
+    - Updated and extended maintained examples, see (example_manifest.yaml)[https://github.com/ActivitySim/activitysim/blob/develop/activitysim/examples/example_manifest.yaml] and [activitysim_resources](https://github.com/rsginc/activitysim_resources)
+    - This is also a good way for us to grow the system with confidence and stability
+    - Clint's ARC extensions are in, but tests are failing
+    - Clint to review and reach out for help if needed
+    - We're close to releasing 
