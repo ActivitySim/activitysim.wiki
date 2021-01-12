@@ -25,7 +25,7 @@
     - What did we do at PTV?  We accepted any setup out in the wild into the nightly test/build system since it should work.  Maybe this is the answer.  The test system should test any example we want to include.  This is inline with the idea to expand the test system to formally include the [example_manifest.yaml](https://github.com/ActivitySim/activitysim/blob/develop/activitysim/examples/example_manifest.yaml) and [activitysim_resources](https://github.com/rsginc/activitysim_resources)
     - task 7, inputs, outputs, etc., we'll review ODOT's input checker and the team will brainstorm a list of potential todos
     - We'll work on this later
-    - We're ok on project schedule since the contract ends June
+    - We're ok with project schedule since the contract ends June
     - SANDAG has an inputs checker we can review as well
   - AMPO likely to get the bench contract out for signature in a couple weeks; still working on the licensing issue
 
