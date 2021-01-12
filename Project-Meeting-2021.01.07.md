@@ -2,7 +2,7 @@
   - We're going to make the technical call one hour so we'll have two one hour calls a week
     - The bench will be at both meetings
     - And we need to be mindful of PM task burn
-  - Let's keep up the pace though, things slowed a little during the holidays and we have a lot of work to do
+    - Let's keep up the pace though, things slowed a little during the holidays and we have a lot of work to do
   - We reviewed the [Phase 6a scope review](https://github.com/ActivitySim/activitysim/wiki/Phase-6a-Scope-of-Work) 
     - We need to get going on the telecommute and transit pass tasks
     - I'll talk with Blake about the telecommute model programming
