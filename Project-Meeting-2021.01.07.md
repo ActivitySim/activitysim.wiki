@@ -1,5 +1,5 @@
 ## 5b/6a Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
-  - We're going to make the technical call one hour so we'll have two one hour calls a week - one technical and one administrative
+  - We're going to make the technical call one hour so we'll have two one hour calls a week
     - The bench will be at both meetings
     - And we need to be mindful of PM task burn
   - Let's keep up the pace though, things slowed a little during the holidays and we have a lot of work to do
