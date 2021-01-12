@@ -1,6 +1,7 @@
 ## Technical Call
   - Discuss Joe's licensing history file
   - Discuss Doyle completing estimation mode for trip mode choice
+  - Discuss Jeff Newman's nmtf estimation notebook
   - Discuss Doyle's list of potential performance improvements
     - expression file optimization
     - finish adaptive chunking
@@ -16,4 +17,3 @@
     - run arc and optimize where appropriate
     - run psrc and optimize where appropriate
   - Discuss PSRC progress and need for location sampling improvements
-  - Discuss Jeff Newman's nmtf estimation notebook
