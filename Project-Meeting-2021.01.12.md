@@ -2,6 +2,10 @@
   - Discuss Joe's licensing history file
   - Discuss Doyle completing estimation mode for trip mode choice
   - Discuss Jeff Newman's nmtf estimation notebook
+  - Discuss PSRC progress and need for location sampling improvements
+    - 40k MAZ model with 100k HHs is up and running
+    - Ran into issues with location sampling since it's considering all 40k alternatives everytime
+    - Would be good to do something like DaySim's two stage sampling approach - basically do it at the taz level and then pick an maz within each taz based on the maz's share of the size term
   - Discuss Doyle's list of potential performance improvements
     - expression file optimization
     - finish adaptive chunking
@@ -16,4 +20,4 @@
       - improve control over checkpointing (pipeline footprint and read/write time)
     - run arc and optimize where appropriate
     - run psrc and optimize where appropriate
-  - Discuss PSRC progress and need for location sampling improvements
+
