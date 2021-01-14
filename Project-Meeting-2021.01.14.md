@@ -1,4 +1,5 @@
 ## 5b/6a Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
+  - Bench contract going out next week
   - Partner MOU/payment agreement
   - Released code, see [releases](https://github.com/ActivitySim/activitysim/releases)
 
@@ -10,6 +11,7 @@
 
 ## 6a Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
   - Telecommute (work_from_home and telecommute_frequency) model programmed, see [example](https://github.com/albabnoor/activitysim/tree/develop)
+  - Need to add docs and pull
 
 ## 6a Task 4: Transit Pass Ownership Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/32))
   - Joel working on the design for presentation next Tuesday
