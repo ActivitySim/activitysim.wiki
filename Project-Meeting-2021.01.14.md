@@ -1,1 +1,3 @@
-Partner MOU/payment agreement
+  - Partner MOU/payment agreement
+  - Telecommute model example
+  - Release
