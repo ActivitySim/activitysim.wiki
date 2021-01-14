@@ -1,4 +1,4 @@
   - Partner MOU/payment agreement
-  - Telecommute model example
+  - Telecommute (work_from_home and telecommute_frequency) model programmed
   - Transit pass model design
   - Release
