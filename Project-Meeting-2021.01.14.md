@@ -13,10 +13,10 @@
   - Telecommute (work_from_home and telecommute_frequency) model programmed, see [example](https://github.com/albabnoor/activitysim/tree/develop)
   - Need to add docs and pull
 
-## 6a Task 4: Transit Pass Ownership Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/32))
+## 6a Task 4 Transit Pass Ownership Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/32))
   - Joel working on the design for presentation next Tuesday
 
-## 6a Task 5: Performance Enhancements ([milestone](https://github.com/ActivitySim/activitysim/milestone/33))
+## 6a Task 5 Performance Enhancements ([milestone](https://github.com/ActivitySim/activitysim/milestone/33))
   - Jeff profile the existing examples to identify useful areas for improvement
   - @Stefen and @Guy share examples for testing 
 
