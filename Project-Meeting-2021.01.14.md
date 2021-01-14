@@ -1,6 +1,6 @@
 ## 5b/6a Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
   - Bench contract going out next week
-  - Partner MOU/payment agreement
+  - Partner MOA/payment agreement
   - Released code, see [releases](https://github.com/ActivitySim/activitysim/releases)
 
 ## 5b Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
