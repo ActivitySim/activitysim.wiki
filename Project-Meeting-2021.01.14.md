@@ -16,4 +16,3 @@
 
 ## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
   - Nothing to report
-  - Transit pass model design
