@@ -7,7 +7,7 @@ In response to [Phase 6a Task 4 Transit Pass Ownership in Cooperation with SEMCO
 
 ## Proposed Design
 
-Joel's [proposed design presentation](presentations/telecommute.pptx) for SEMCOG based on the previous SANDAG work.  In summary:
+Joel's proposed design presentation.  In summary:
   - xxxx
 
 ## Key outstanding issues
