@@ -41,6 +41,7 @@
     - Do we want to support parcels?  It may have a different design than just microzones
     - Can we create a MAZ version of TM2 for testing?  
     - Let's keep discussing a good solution and Stefan to share more thoughts via email
+    - I'll talk with Doyle about design / improvements ideas
 
 ## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
   - Nothing to report
