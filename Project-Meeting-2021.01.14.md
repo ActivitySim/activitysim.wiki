@@ -31,7 +31,7 @@
 
 
 ## 6a Task 4 Transit Pass Ownership Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/32))
-  - Joel working on the design for presentation next Tuesday
+  - Joel working on the design to share next Tuesday
 
 ## 6a Task 5 Performance Enhancements ([milestone](https://github.com/ActivitySim/activitysim/milestone/33))
   - Jeff profile the existing examples to identify useful areas for improvement
