@@ -18,7 +18,7 @@
     - Chooser approach and matrix approach 
     - For chooser, location_sample always runs at the TAZ level
       - And size terms are aggregated to TAZ level when first calculated
-      - N TAZs are picked (say 30) and then an MAZ for each TAZ is picked based on the MAZ's share of TAZ size term
+      - n TAZs are picked (say 30) and then an MAZ for each TAZ is picked based on the MAZ's share of TAZ size term
       - In addition, we de-duplicate the calculation within chunks to save on runtimes and we also sort by origin zone to increase the amount of de-duplicate
       - Fits well with existing design and hopefully is fast enough
     - For matrix, we do the calculation as a pre-computed probability matrix by market segment
