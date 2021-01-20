@@ -30,7 +30,13 @@
       - For estimation integration, we'd need to convert the outputs to a chooser like format or update the larch code to handle the matrix
     - We're still thinking it through, but we're hoping the chooser approach will be ok
     - Stefan drafted a quick chooser style approach and its runs quite fast so this approach may work just fine
-    - For ActivitySim, we're often charting a course that draws from the hard-coded/fast DaySim approach and the UEC/slower/but more flexible CT-RAMP approach.  This is a good example of such a moment,
+    - For ActivitySim, we're often charting a course that draws from the hard-coded/fast DaySim approach and the UEC/slower/but more flexible CT-RAMP approach.  This is a good example.
+    - All software moving forward should support:
+      - estimation
+      - documentation
+      - tracing
+      - multiprocessing
+      - multiple zone systems
   - Update from Newman on estimation enhancements
     - Plan to work on it this week
 
