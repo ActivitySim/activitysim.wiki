@@ -7,7 +7,7 @@
     - Includes removal of orca and other draft 6b work items
 
   - Update from Doyle on performance issues profiling and PSRC support
-    - Setup and ran ARC example
+    - Setup and ran PSRC example
     - Multiprocessed accessibility since it was quite slow for PSRC
     - Run times went from something like 5 or 6 hours to 20 minutes
     - PSRC to test and the code on the develop branch
