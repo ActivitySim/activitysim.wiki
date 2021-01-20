@@ -23,7 +23,7 @@
       - Fits well with existing design and hopefully is fast enough
     - For matrix, we do the calculation as a pre-computed probability matrix by market segment
       - Users need to configure ahead of time and then reference in expression files
-      - We also need to build new data structures that are persisted? and referenced through the system
+      - We need to build new data structures that are persisted? and referenced through the system
       - Expression files are OD level rather than chooser
       - May require more code changes and may not be as flexible moving forward
       - For estimation integration, we'd need to convert the outputs to a chooser like format or update the larch code to handle the matrix
