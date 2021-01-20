@@ -25,6 +25,7 @@
       - Users need to configure ahead of time and then reference in expression files
       - We need to build new data structures that are persisted? and referenced through the system
       - Expression files are OD level rather than chooser
+      - Is just the number of calculations that are required + probability lookups with random numbers to make choices
       - May require more code changes and may not be as flexible moving forward
       - For estimation integration, we'd need to convert the outputs to a chooser like format or update the larch code to handle the matrix
     - We're still thinking it through, but we're hoping the chooser approach will be ok
