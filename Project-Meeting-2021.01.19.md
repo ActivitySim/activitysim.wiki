@@ -10,7 +10,7 @@
     - Setup and ran PSRC example
     - Went ahead and multiprocessed accessibility since it was quite slow for PSRC and it was sort of already working 
     - Run times went from something like 5 or 6 hours to 20 minutes
-    - PSRC to test and the code on the develop branch
+    - PSRC to test; code on the develop branch
     - Need to setup and run ARC next and then profile
 
   - Update from me on location sampling improvements design ideas
