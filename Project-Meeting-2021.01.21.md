@@ -14,7 +14,7 @@
   - Joel working on design to share next week
 
 ## 6a Task 5 Performance Enhancements ([milestone](https://github.com/ActivitySim/activitysim/milestone/33))
-  - Jeff setting up ARC model
+  - Jeff setting up ARC model to get timing statements
 
 ## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
   - Nothing to report
