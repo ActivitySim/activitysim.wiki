@@ -1,6 +1,6 @@
 ## 5b/6a Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
   - Toll transponder ownership model 
-    - not currently prioritized for development but would be good to add for equity considerations
+    - Not currently prioritized for development but would be good to add for equity considerations
     - SANDAG has a model that could be implemented
     - Long term transponders may go away with advances in payment technology via cars and/or apps
   - Discuss draft contracts
