@@ -2,7 +2,7 @@
   - Toll transponder ownership model 
     - Not currently prioritized for development but would be good to add for equity considerations
     - SANDAG has a model that could be implemented
-    - Long term transponders may go away with advances in payment technology via cars and/or apps
+    - In the long run, transponders may go away with advances in payment technology via cars and/or apps
   - Discuss draft contracts
     - Will revise language so agencies sound less helpless
     - Need to add supersedes language
