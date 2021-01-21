@@ -17,7 +17,7 @@
     - Partners are having a partners only scoping and planning session soon
     - Plan will be for bench to compete for task orders by writing a short 1 to 2 page response with scope, schedule, and budget
     - When task orders assigned, contractor contract will be amended in an appendix
-    - New task orders since 6b scoping exercise include more inclusive overall project management and factoring-out orca
+    - There are new task orders since the 6b scoping exercise: more inclusive overall project management and factoring-out orca
     - Likely release task orders mid Feb with selection early March
     - There are no guarantees for work - work will be contracted based on responsiveness to task order requirements
     - The tech and admin call will be open to all bench members.  We'll invite them to this call once under contract.
