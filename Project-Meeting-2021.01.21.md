@@ -13,7 +13,7 @@
     - MetCouncil may transition from Jan to Jan by doing a Jan to July transition agreement
     - Please review when you get a chance
   - Bench contracts
-    - Should be coming soon, @Joe to check on status
+    - Should be coming soon as Joe approved earlier this week
     - Partners are having a partners only scoping and planning session soon
     - Plan will be for bench to compete for task orders by writing short (1 to 2 page responses with scopes, schedules, and budgets)
     - When task orders assigned, contractor contract will be amended in an appendix
