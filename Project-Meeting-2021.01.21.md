@@ -5,7 +5,7 @@
   - Reviewed [V3](https://docs.google.com/document/d/1Ox5sv9ZmrMnOisByk0c1v5NTDttECWzxmw5o3-bzJS0/edit) and still need to revise
 
 ## 6a Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
-  - I'm reviewing the updated [estimation](https://github.com/ActivitySim/activitysim/tree/estimation/activitysim/examples) examples
+  - I'm reviewing and finishing the updated [estimation](https://github.com/ActivitySim/activitysim/tree/estimation/activitysim/examples) examples
 
 ## 6a Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
   - SEMCOG working on setting it up
