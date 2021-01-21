@@ -15,7 +15,7 @@
   - Bench contracts
     - Should be coming soon as Joe approved earlier this week
     - Partners are having a partners only scoping and planning session soon
-    - Plan will be for bench to compete for task orders by writing short 1 to 2 page responses with scopes, schedules, and budgets
+    - Plan will be for bench to compete for task orders by writing a short 1 to 2 page response with scope, schedule, and budget
     - When task orders assigned, contractor contract will be amended in an appendix
     - New task orders since 6b scoping exercise include more inclusive overall project management and factoring-out orca
     - Likely release task orders mid Feb with selection early March
