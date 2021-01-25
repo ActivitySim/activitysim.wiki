@@ -3,3 +3,4 @@
   - Discuss estimation integration improvements
   - Discuss performance profiling
   - Discuss PRs and additional ARC extensions example data
+  - I updated the Strategic Plan, but let's discuss on Thursday's call
