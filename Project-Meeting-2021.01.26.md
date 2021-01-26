@@ -5,3 +5,4 @@
   - Discuss performance profiling results, see [asim_timing](https://github.com/ActivitySim/activitysim/wiki/other_docs/asim_timing.xlsx)
   - Discuss [PRs](https://github.com/ActivitySim/activitysim/pulls)
   - I updated the Strategic Plan as well, but let's discuss on Thursday's call
+  - Let's discuss SEMCGOG's planned university travel model updates next week
