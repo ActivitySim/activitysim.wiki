@@ -17,4 +17,4 @@
   - Discuss prioritization and next steps
 
 ## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
-  - Need to incorporate PRs and then release again (with updated estimation functionality and accessibility multiprocessing as well)
+  - Need to incorporate PRs and then release again (with updated estimation functionality and accessibility improvements too)
