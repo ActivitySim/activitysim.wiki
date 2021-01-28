@@ -1,8 +1,26 @@
 # Technical call
   - Add a reoccurring agenda item for issues review
   - Discuss [transit pass model draft design](presentations/transit_pass_ownership.pptx) with Joel
+    - 
   - Discuss estimation integration improvements, including ability to [test estimation code](https://github.com/ActivitySim/activitysim/blob/estimation_larch/.travis.yml#L16), [updated streamlined notebooks](https://github.com/ActivitySim/activitysim/blob/estimation_larch/activitysim/examples/example_estimation/notebooks/estimating_auto_ownership.ipynb), and [more encapsulated model code](https://github.com/jpn--/larch/blob/master/larch/util/activitysim/auto_ownership.py)
+    - Refactored estimation integration so it is now testable
+    - Added test suite for estimation, which adds a dependency on larch
+    - Consolidated code so it is more runnable
+    - Updated example notebooks so much more streamlined
+    - Should we roll larch code officially into activitysim now?  It seems we should, but let's discuss more
+    - PSRC says updates look great and are now using the larch notebooks too
+    - Maybe we make the larch asim integration a separate package under the activitysim org account as a compromise between in asim or in larch?
+    - Jeff tidying up and then I'll review in more detail 
   - Discuss performance profiling results, see [asim_timing](https://github.com/ActivitySim/activitysim/wiki/other_docs/asim_timing.xlsx)
-  - Discuss [PRs](https://github.com/ActivitySim/activitysim/pulls)
-  - I updated the Strategic Plan as well, but let's discuss on Thursday's call
-  - Let's discuss SEMCOG's planned university travel model updates next week
+    - Ran 100k sample of MTC, PSRC, and SEMCOG (with 30 minute time period setup like ARC)
+    - Clint to post ARC setup for us to download and run
+    - Three areas for performance improvements noted:
+      - A representative time period for calculating logsums (for the scheduling modeling) + de-duplication to cut down the number of time period combinations to calculate for each tour and trip.  This is shown in the SEMCOG example.  Each TOD alt gets mapped to a representative skim period and representative 30 minute period.  Could be done with annotation pre-processor.  Only the parking cost/duration really gets impacted by this approach.
+      - TAZ location sampling for PSRC like we discussed last week
+      - Trip purpose/destination failing a lot for PSRC?  Often transit trips or no HHs in the size terms data/simulation inconsistency issues.  We could add a report of a crosstab of failure by purpose and mode to help see what's the issue.  
+     - Also ARC model not using mode choice logsums for non-mandatory travel and so runtimes will be even higher for models that do
+     - Joel to email Clint some things they found when implementing some of the ARC extensions
+  - For next time,
+    - Discuss [PRs](https://github.com/ActivitySim/activitysim/pulls)
+    - I updated the Strategic Plan as well, but let's discuss on Thursday's call
+    - Discuss SEMCOG's planned university travel model updates
