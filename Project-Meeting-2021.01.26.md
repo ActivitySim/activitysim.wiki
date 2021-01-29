@@ -1,7 +1,7 @@
 # Technical call
   - Add a reoccurring agenda item for issues review
   - Discuss [transit pass model draft design](presentations/transit_pass_ownership.pptx) with Joel
-    - Bill liked that it is after work/school location choice, before auto ownership, by person type, and thinks we should predict a subsidy ratio rather than an absolute
+    - Bill liked that it is after work/school location choice, before auto ownership, by person type, and thinks we should predict a subsidy ratio rather than an absolute value
     - Important to include pass purchase cost in model too since some folks can't afford the monthly pass purchase even if it benefits them throughout the month
     - We don't want to just assume fares are 50% off with a pass
     - Access to transit passes are often tied to your employer as well so maybe we should include person occupation/industry
