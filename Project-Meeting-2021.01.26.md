@@ -1,10 +1,14 @@
 # Technical call
   - Add a reoccurring agenda item for issues review
   - Discuss [transit pass model draft design](presentations/transit_pass_ownership.pptx) with Joel
-    - Next steps are to do a little data analysis and report back what we're seeing
-    - I'll also post the PPT and update the design wiki page with the draft design from the presentation
     - Bill liked that it is after work/school location choice, before auto ownership, by person type, and thinks we should predict a subsidy ratio rather than an absolute
-    - Important to include pass purchase cost in model too
+    - Important to include pass purchase cost in model too since some folks can't afford the monthly pass purchase even if it benefits them throughout the month
+    - We don't want to just assume fares are 50% off with a pass
+    - Access to transit passes are often tied to your employer as well so maybe we should include person occupation/industry
+    - Still lots of outstanding questions
+    - Next steps are to do some data analysis and report back what we're seeing
+    - I'll also post the PPT and update the design wiki page with the draft design from the presentation
+    - Alex would like something more formal to react to / review
   - Discuss estimation integration improvements, including ability to [test estimation code](https://github.com/ActivitySim/activitysim/blob/estimation_larch/.travis.yml#L16), [updated streamlined notebooks](https://github.com/ActivitySim/activitysim/blob/estimation_larch/activitysim/examples/example_estimation/notebooks/estimating_auto_ownership.ipynb), and [more encapsulated model code](https://github.com/jpn--/larch/blob/master/larch/util/activitysim/auto_ownership.py)
     - Refactored estimation integration so it is now testable
     - Added test suite for estimation, which adds a dependency on larch
