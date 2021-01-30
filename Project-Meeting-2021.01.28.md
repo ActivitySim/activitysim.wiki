@@ -25,7 +25,7 @@
   - Certainly don't want a simple 50% discount assumption like some other models
   - @Joel going to look into the data and produce some summaries to help answer questions
   - Let's try to do data summaries across multiple regions as well
-  - Can we look into the bay area data as well, @Bill to investigate
+  - Can we look into the bay area data? @Bill to investigate
   - Caltrain, bart, muni all have different pass programs, and your employer is a big part of your likelihood of having a pass
 
 ## 6a Task 5 Performance Enhancements ([milestone](https://github.com/ActivitySim/activitysim/milestone/33))
