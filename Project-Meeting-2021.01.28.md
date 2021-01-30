@@ -12,7 +12,7 @@
   - Lots of progress discussed on Tuesday
   - Should the larch code live in the asim repo or larch repo?
   - We decided on the asim repo, with the idea that we'll be able to support multiple estimation tool integrations one day, with larch being the first
-  - We're open to having ALOGIT estimators in the repo too if some one wants to contribute them
+  - We're open to having ALOGIT estimators in the repo for example as well
   - It's also difficult for testing code revisions across repos and we want the estimation functionality to have test coverage
   - @Newman to build out the remaining notebooks 
   - PMC ok with shifting hours between RSG and CS as long as there are no cost or scope revisions
