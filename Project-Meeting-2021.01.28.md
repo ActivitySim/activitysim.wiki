@@ -30,7 +30,7 @@
 
 ## 6a Task 5 Performance Enhancements ([milestone](https://github.com/ActivitySim/activitysim/milestone/33))
   - Discussed some profiling results on Tuesday
-  - We think the PSRC trip purpose and destination issue is likely data related, @RSG to continue to help PSRC resolve under Task 8
+  - We think the PSRC trip purpose and destination issue is likely data related, @RSG to help PSRC resolve under support task 
   - The taz/maz sampling speedup seems like a no-brainer
   - But we need more info to understand the representative logsum idea, including LOE
   - What about other ideas?  Strings to factors, etc?  Let's make sure to consider those too
