@@ -26,7 +26,7 @@
      - We decided to do just these topics - taz/map location sampling and representative logsums - with the task
      - And we'll create an [issue](https://github.com/ActivitySim/activitysim/issues/377) to keep track of potential performance enhancements
   - Discuss new [activitysim.estimation.larch sub-package](https://github.com/ActivitySim/activitysim/tree/estimation_larch/activitysim/estimation/larch) within ActivitySim
-     - larch subpackage added and potential for other estimation tool integration (like ALOGIT) also possible in the future
+     - larch subpackage added to asim and potential for other estimation tool integration (like ALOGIT) also possible in the future
      - Tests not working since the latest numpy/pyarrow packages are inconsistent but the open source community will likely soon fix this so we'll wait
      - Jeff to keeping working on cleaning up larch notebooks
      - I'll work on merging estimation, estimation_larch, and develop branches + merge Doyle's mp PR for populationsim
