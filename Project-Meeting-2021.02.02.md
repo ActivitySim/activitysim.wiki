@@ -31,3 +31,4 @@
      - Jeff to keeping working on larch notebooks
      - I'll work on merging estimation, estimation_larch, and develop branches + merge Doyle's mp PR for populationsim
   - Discuss adding test coverage for [ALTS_PREPROCESSOR](https://github.com/wsp-sag/client_arc_activitysim/blob/master/configs/mandatory_tour_scheduling.yaml#L30) added for ARC next time
+  - Also let's review issues for any hot topics
