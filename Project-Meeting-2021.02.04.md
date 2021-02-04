@@ -1,5 +1,5 @@
 ## 5b/6a Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
-  - Welcome Caitlin, AMPO technical programs director
+  - Welcome Caitlin Cook, AMPO technical programs director
   - Discuss any updates on contracting topics
   - Discuss Xuesong's DTALite integration email
   - Discuss Greg Macfarlane's UTRAC research grant email
