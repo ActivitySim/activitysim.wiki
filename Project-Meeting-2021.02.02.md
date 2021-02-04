@@ -28,6 +28,6 @@
   - Discuss new [activitysim.estimation.larch sub-package](https://github.com/ActivitySim/activitysim/tree/estimation_larch/activitysim/estimation/larch) within ActivitySim
      - larch subpackage added to asim and potential for other estimation tool integration (like ALOGIT) also possible in the future
      - Tests not working since the latest numpy/pyarrow packages are inconsistent but the open source community will likely soon fix this so we'll wait
-     - Jeff to keeping working on cleaning up larch notebooks
+     - Jeff to keeping working on larch notebooks
      - I'll work on merging estimation, estimation_larch, and develop branches + merge Doyle's mp PR for populationsim
   - Discuss adding test coverage for [ALTS_PREPROCESSOR](https://github.com/wsp-sag/client_arc_activitysim/blob/master/configs/mandatory_tour_scheduling.yaml#L30) added for ARC next time
