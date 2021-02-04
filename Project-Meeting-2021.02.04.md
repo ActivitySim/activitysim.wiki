@@ -15,7 +15,7 @@
   - SEMCOG working on setting it up
 
 ## 6a Task 4 Transit Pass Ownership Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/32))
-  - Discuss Bill's research on OBS data
+  - Discuss Bill's research on bay area data
 
 ## 6a Task 5 Performance Enhancements ([milestone](https://github.com/ActivitySim/activitysim/milestone/33))
   - Doyle working on taz/maz location sampling
