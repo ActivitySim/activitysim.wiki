@@ -15,14 +15,14 @@
       - Maybe want to implement by mode since auto uses taz data but walk uses maz data
       - Need to double check on the shadow pricing math
      - representative logsums mini-spec makes sense
-      - probably need a week or some more to implement
-      - will really speed up the model and will help everyone
-      - current activitysim model deployments by RSG can help fund if needed
-      - for scheduling models, should be 10x speed up for MTC and 100x speed up for ARC
-      - some lose in parking duration precision, but typically worth it, and feature will be optional
-      - it better aligns demand and network model precision
-      - suggest coding these settings in the network_los.yaml for one-stop-shopping of skim/time period related settings
-      - also check when settings read in so end is after start and start and end are valid for the skim time periods
+       - probably need a week or some more to implement
+       - will really speed up the model and will help everyone
+       - current activitysim model deployments by RSG can help fund if needed
+       - for scheduling models, should be 10x speed up for MTC and 100x speed up for ARC
+       - some lose in parking duration precision, but typically worth it, and feature will be optional
+       - it better aligns demand and network model precision
+       - suggest coding these settings in the network_los.yaml for one-stop-shopping of skim/time period related settings
+       - also check when settings read in so end is after start and start and end are valid for the skim time periods
      - We decided to do just these topics - taz/map location sampling and representative logsums - with the task
      - And we'll create an [issue](https://github.com/ActivitySim/activitysim/issues/377) to keep track of potential performance enhancements
   - Discuss new [activitysim.estimation.larch sub-package](https://github.com/ActivitySim/activitysim/tree/estimation_larch/activitysim/estimation/larch) within ActivitySim
