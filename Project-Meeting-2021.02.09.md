@@ -1,5 +1,5 @@
 ## Technical Call
-  - Issues review
+  - Recent issues review and PRs
   - Discuss location sampling progress for PSRC
   - Discuss estimation enhancements
   - Discuss ARC extensions additions and improvements
