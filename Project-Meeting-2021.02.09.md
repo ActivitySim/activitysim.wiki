@@ -14,8 +14,9 @@
       - Jeff has ARC example running and will turn to representative logsums next
   - Discuss ARC extensions additions and improvements
       - Joel to share list of improvements/fixes from SEMCOG application of the trip TOD choice model
-      - I asked for an example of the ALTS_PREPROCESSOR in the [ARC mandatory_tour_scheduling](https://github.com/wsp-sag/client_arc_activitysim/blob/master/configs/mandatory_tour_scheduling.yaml) model for the test system so we have a documented example
-      - However, we think upcoming [Task 6](Phase-6a-Scope-of-Work#task-6-prototype-multiple-models-test-system) is a better
+      - I asked for an example of the ALTS_PREPROCESSOR used in the [ARC mandatory_tour_scheduling](https://github.com/wsp-sag/client_arc_activitysim/blob/master/configs/mandatory_tour_scheduling.yaml) model for the test system so we have a documented example
+      - However, we think upcoming [Task 6](Phase-6a-Scope-of-Work#task-6-prototype-multiple-models-test-system) will help us solve this problem so Clint to wait on contributions until we get into that task 
+      - ARC also thinking about how to write trip matrices...either with Cube scripts that read trip files or with ActivitySim's write trip matrices function
   - Discuss next time
     - Discuss estimation enhancements  
     - SANDAG accessibility testing memory issues
