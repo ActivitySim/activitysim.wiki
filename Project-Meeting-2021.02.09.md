@@ -1,6 +1,6 @@
 ## Technical Call
   - Recent issues review and PRs
-    - Re: #377, including Newman's idea to disable trip-level processing for tours based on tour mode
+    - Re: #377, including Newman's idea to temporarily disable trip-level processing for tours based on tour mode
     - Lots of discussion around Newman's idea, which we can discuss in more depth later.  We want to make sure to implement features like this in a way that are transparent, optional, and do good modeling.
     - Stefan suggested add reading skim data from disk on-demand as opposed to reading every skim into RAM at the start as a way to trade runtime for RAM. Jeff implemented an undocumented version of this during the TVPB caching research and it runs slower but uses a lot less RAM. We may want to complete this feature for general use.
      - Re: #376, the number of work tours could be configurable but it may be difficult to maintain/manage the code as a result.  You need to be careful coding work trips for commercial work trips (like plumbers, etc. that travel each day as part of work)
