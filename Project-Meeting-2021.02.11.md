@@ -24,7 +24,7 @@
   - This would help us with task 5 (PSRC) and task 8 (ARC)
 
 ## 6a Task 7 Input checking and error handling and pipeline improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/35))
-  - Not yet started
+  - Not yet started, but PSRC data fixing script starts to get at this
 
 ## 6a Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
   - Some discussion between Joel and Clint about improved ways to work together that we can discuss
