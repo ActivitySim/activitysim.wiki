@@ -1,20 +1,6 @@
 ## 5b/6a Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
-  - AMPO update
-    - Welcome Caitlin Cook, AMPO technical programs director
-    - AMPO starting back up the modeling working group
-  - Contracting topics
-    - Any final feedback on the partner agreement or funding agreement send in this week
-    - RSG needs to return the bench contract
-  - Academic cooperation
-    - @Joe to reach out to Xuesong about his DTALite integration email
-    - @Joe to reach out to Greg Macfarlane about his UTRAC research grant email
-  - Some potential PRs possibly coming soon from the SANDAG cross border model project:
-     - make scheduling probability lookup model generic for trips and tours
-     - ability to run trip mode choice within tour mode choice to get trip model choice logsums for inbound and outbound trips assuming a chosen tour mode
-     - ActivitySim wants to support SANDAG's use of the platform for the cross border model
-     - New functionality would be optional and needs to include a test example
-     - We'll talk more about it on a technical call with Wu
-     - Would be good to share materials ahead of time for review since its not a straightforward topic
+  - Discuss contracting updates
+  - Can I bill out for Phase 5b now?  Any additional comments on the Strategic Plan I can do under 6a PM
 
 ## 5b Task 2 Strategic Planning ([milestone](https://github.com/ActivitySim/activitysim/milestone/24))
   - Discuss updated [V3](https://docs.google.com/document/d/1Ox5sv9ZmrMnOisByk0c1v5NTDttECWzxmw5o3-bzJS0/edit) of the plan
