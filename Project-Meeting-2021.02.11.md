@@ -21,7 +21,7 @@
   - Representative logsums next
 
 ## 6a Task 6 Prototype multiple models test system ([milestone](https://github.com/ActivitySim/activitysim/milestone/34))
-  - We should soon start this as we need to get our tested/maintained examples system across implementations up and running
+  - We should soon start this as we need to get our system to maintain examples across implementations up and running
   - This would help us with task 5 (PSRC) and task 8 (ARC)
 
 ## 6a Task 7 Input checking and error handling and pipeline improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/35))
