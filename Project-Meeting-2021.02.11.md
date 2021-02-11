@@ -16,11 +16,13 @@
   - Joel/team to review data
 
 ## 6a Task 5 Performance Enhancements ([milestone](https://github.com/ActivitySim/activitysim/milestone/33))
-  - Doyle wrapping up taz/maz location sampling
+  - Doyle wrapping up taz/maz location sampling and will share with PSRC
+  - PSRC example will be added to our test system + PSRC testing required some small data fixes
   - Representative logsums next
 
 ## 6a Task 6 Prototype multiple models test system ([milestone](https://github.com/ActivitySim/activitysim/milestone/34))
-  - We should start soon as we need to get our tested/maintained examples system across regions up and running - MTC, ARC, PSRC, SEMCOG - which relates to task 8 below
+  - We should soon start this as we need to get our tested/maintained examples system across implementations up and running
+  - This would help us with task 5 (PSRC) and task 8 (ARC)
 
 ## 6a Task 7 Input checking and error handling and pipeline improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/35))
   - Not yet started
