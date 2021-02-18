@@ -16,8 +16,6 @@ The phase 6a meeting notes are on the [[Meeting Notes|Meeting-Notes]] page.
 
 ### Phase 6a Wiki Pages
 During phase 6a, the following special topics were added to the wiki:
-  - The annual ActivitySim meeting was held at the 2020 TRB Meeting.  Here are the [[2020 TRB Meeting Agenda]] and notes.
-  - We drafted an ITM meeting workshop agenda on the [[2020 ITM Tutorial]] page.  This meeting was postponed.
-  - The design for the [addition of TNCs](Adding-TNCs-to-ActivitySim) was drafted and discussed at the TRB meeting.
-  - The design for the [addition of estimation mode](Estimation-Mode) was drafted and discussed with the project team.
-  - The design for [transit virtual path building](TVPB-Design) was drafted and discussed with the project team.
+  - [[Telecommute]] model 
+  - [[Transit-Pass-Ownership]] model
+  - [Representative logsums mini-spec | https://github.com/ActivitySim/activitysim/wiki/other_docs/tour_departure_and_duration_alternatives_rep_logsums.xlsx]]
