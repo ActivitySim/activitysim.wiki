@@ -1,23 +1,21 @@
-ActivitySim work is done in Phases.  Phases are twelve months in length and start in the summer.  This page provides an overview of work occurring from Fall 2019 through June 2020.  The current development effort is the 5th phase of work towards ActivitySim.
+ActivitySim work is done in Phases.  Phases are six or twelve months in length and start in the summer.  This page provides an overview of work occurring in 2021.  The current development effort is the 6th phase of work towards ActivitySim.
 
-## Phase 5
-Phase 5 started in Fall 2019 and the [[Phase 5 Scope of Work]] consists of the following tasks:
-   * [project management](Phase-5-Scope-of-Work#task-1-project-management)
-   * [strategic development and contribution plan](Phase-5-Scope-of-Work#task-2-strategic-development-and-contribution-plan)
-   * [support for two zone systems](Phase-5-Scope-of-Work#task-3-support-for-two-zone-systems)
-   * [input and output improvements](Phase-5-Scope-of-Work#task-4-input-and-output-improvements)
-   * [support for modeling TNCs and for-hire vehicles](Phase-5-Scope-of-Work#task-5-support-for-modeling-tncs-and-for-hire-vehicles)
-   * [model developer tutorial](Phase-5-Scope-of-Work#task-6-model-developer-tutorial)
-   * [performance tuning](Phase-5-Scope-of-Work#task-7-performance-tuning)
-   * [PopulationSim integration](Phase-5-Scope-of-Work#task-8-populationsim-integration)
-   * [model estimation mode](Phase-5-Scope-of-Work#task-9-model-estimation-mode)
-   * [support for three zone systems and transit virtual path building](Phase-5-Scope-of-Work#task-10-support-for-three-zone-systems-and-transit-virtual-path-building)
+## Phase 6a
+Phase 6 started in late Fall 2020 and the [[Phase 6a Scope of Work]] consists of the following tasks:
+  - [Task 1: Project Management](#task-1-project-management)  
+  - [Task 2: Complete Estimation Mode](#task-2-complete-estimation-mode)  
+  - [Task 3: Telecommute Model in Cooperation with SEMCOG](#task-3-telecommute-model-in-cooperation-with-SEMCOG)  
+  - [Task 4: Transit Pass Ownership Model in Cooperation with SEMCOG](#task-4-transit-pass-ownership-model-in-cooperation-with-SEMCOG)  
+  - [Task 5: Performance Enhancements](#task-5-performance-enhancements)  
+  - [Task 6: Prototype multiple models test system](#task-6-prototype-multiple-models-test-system)  
+  - [Task 7: Input checking and error handling and pipeline improvements](#task-7-input-checking-and-error-handling-and-pipeline-improvements)  
+  - [Task 8: Maintenance and support](#task-8-maintenance-and-support)  
 
 ### Meeting Notes
-The phase 5 meeting notes are on the [[Meeting Notes|Meeting-Notes]] page and Phase 5 officially started with the [12/06 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2019.12.06).
+The phase 6a meeting notes are on the [[Meeting Notes|Meeting-Notes]] page.
 
-### Phase 5 Wiki Pages
-During phase 5, the following special topics were added to the wiki:
+### Phase 6a Wiki Pages
+During phase 6a, the following special topics were added to the wiki:
   - The annual ActivitySim meeting was held at the 2020 TRB Meeting.  Here are the [[2020 TRB Meeting Agenda]] and notes.
   - We drafted an ITM meeting workshop agenda on the [[2020 ITM Tutorial]] page.  This meeting was postponed.
   - The design for the [addition of TNCs](Adding-TNCs-to-ActivitySim) was drafted and discussed at the TRB meeting.
