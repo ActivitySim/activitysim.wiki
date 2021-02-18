@@ -5,4 +5,5 @@ In response to [Phase 6a Task 4 Transit Pass Ownership in Cooperation with SEMCO
 Joel's [proposed design presentation](presentations/transit_pass_ownership.pptx)
 
 ## Key outstanding issues
-  - xxxx
+  - lack of data on transit fare subsidy 
+  - difficult to develop a model that is transferable / generic 
