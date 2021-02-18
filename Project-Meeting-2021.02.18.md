@@ -11,6 +11,8 @@
 
 ## Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
   - Plan to circle back with consortium once SEMCOG project has results to share
+  - Work from home looks fine, but telecommute freq looks funny because occupations not available
+  - SEMCOG won't have person occupation but has industry so planning to revise/re-estimate
 
 ## Task 4 Transit Pass Ownership Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/32))
   - Joel/team to review data
