@@ -1,7 +1,7 @@
 ActivitySim work is done in Phases.  Phases are six or twelve months in length and start in the summer.  This page provides an overview of work occurring in 2021.  The current development effort is the 6th phase of work towards ActivitySim.
 
 ## Phase 6a
-Phase 6 started in late Fall 2020 and the [[Phase 6a Scope of Work]] consists of the following tasks:
+Phase 6a started in late Fall 2020 and the [[Phase 6a Scope of Work]] consists of the following tasks:
   - [Task 1: Project Management](#task-1-project-management)  
   - [Task 2: Complete Estimation Mode](#task-2-complete-estimation-mode)  
   - [Task 3: Telecommute Model in Cooperation with SEMCOG](#task-3-telecommute-model-in-cooperation-with-SEMCOG)  
