@@ -3,6 +3,8 @@
   - Discuss issue [#379](https://github.com/ActivitySim/activitysim/issues/379)
   - Updated wiki a bit and added [multi-region-timing](https://docs.google.com/spreadsheets/d/1rYC5xiX9MXQwBk7j_FxHQ_wZX84MZQs8XVqvppCgSvk/edit?usp=sharing) google sheet
   - Doyle merged all the latest branches to develop2 and I need to review and then we'll PR to develop
+  - Debrief of meeting with Greg about small urban area model
+  - Debrief of meeting with Xuesong about DTALite improvements 
 
 ## 6a Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
   - Newman working on notebooks with support from Doyle for improvements as needed
