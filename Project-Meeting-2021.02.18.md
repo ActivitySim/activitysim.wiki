@@ -21,7 +21,7 @@
     - CMAP encouraged to join the consortium
     - I'll connect CMAP with the PMC and they are invited to join the meeting if they want
     - As the community grows, so does the management effort so let's encourage agency membership
-  - @Joe to email AMPO about setting up an AWS machine setup for testing our examples with a consistent accessible machine
+  - @Joe to email AMPO about setting up an AWS machine setup for testing our examples with a consistent accessible solution
 
 ## Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
   - Newman working on notebooks with support from Doyle for improvements as needed
