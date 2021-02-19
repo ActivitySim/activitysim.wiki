@@ -46,7 +46,7 @@
   - We're getting the [examples](https://github.com/ActivitySim/activitysim/tree/develop2/activitysim/examples) in order for the improved test system
   - I need to draft the proposed plan and one topic to discus is the level of detail required when validating/verifying model results with PRs
   - The document will discuss possible tiers of completeness
-  - And we can build an inventory of issues/topics/ideas to help inform everyone's understanding of the need and solution
+  - And we can build an inventory of issues/topics/ideas to help inform everyone's understanding of the needs and possible solutions
 
 ## Task 7 Input checking and error handling and pipeline improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/35))
   - Nothing to report
