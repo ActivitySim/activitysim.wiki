@@ -30,7 +30,7 @@
   - Plan to circle back with consortium once SEMCOG project has results to share
   - Work from home looks fine, but telecommute freq looks funny because occupations not available
   - SEMCOG won't have person occupation but has industry so planning to revise/re-estimate
-  - Should the official ActivitySim example be the SEMCOG example or something else (i.e. with occupations)?  We're thinking it be the SEMCOG example since its probably too much to maintain two examples (and especially one with no clear owner/input data)
+  - Should the official ActivitySim example be the SEMCOG example or something else (i.e. with occupations)?  We're thinking it should be the SEMCOG example since its probably too much to maintain two examples (and especially one with no clear owner/input data)
   - This relates to our plan to support/maintain multiple examples 
   - Need to get working on the task 6 memo to help facilitate the conversation
 
