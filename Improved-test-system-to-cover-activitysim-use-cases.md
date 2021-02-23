@@ -37,7 +37,7 @@ When an agency wants to update their example:
   - The full scale version is run elsewhere and must pass the validation script.
 
 ## Running the System
-The system is currently run by hand - i.e. manually - since it may involve getting and running several large examples that take many hours to run.  The system could be fully automated, and either run in the cloud (on AWS for example) or on a local server (on a bench contractor server).
+The system is currently run by hand - i.e. manually - since it may involve getting and running several large examples that take many hours to run.  The system could be fully automated, and either run in the cloud (on AWS for example) or on a local server (on a bench contractor server for example).
 
 ## System Costs
 There are non-trivial costs associated with multiple aspects of developing and supporting agency examples:
