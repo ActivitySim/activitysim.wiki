@@ -22,10 +22,10 @@
     - AWS has an instance scheduler that PSRC is investing
     - We run mini/cropped version often and full version less often but at least with agency update
     - How much does the consortium want to be in the model correctness business?
-    - There's multiple levels to this - does it run, is it perfectly correct, but also how's performance/scaling, and other inbetween states
+    - There's multiple levels to this - does it run, is it perfectly correct, but also how's performance/scaling, and other in-between states
     - What's the use case to get new features into the core?
     - Let's discuss/add the ARC example to help explore the ideas
-    - Goal is so a different agency can more easily adopt new methods
+    - An additional goal is to make it easier for additional agencies to more easily adopt new methods
   - Update from Newman on estimation work
     - See progress on issue #382
   - Clint will share the ARC implementation next week
