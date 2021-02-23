@@ -1,3 +1,5 @@
+## Purpose and Need
+The purpose of this improvement to ActivitySim is to develop a solution that provides additional assurances that future updates to ActivitySim will more easily work for existing users.
 
 ## Examples
 There are two types of examples:
