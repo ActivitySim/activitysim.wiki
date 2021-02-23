@@ -1,24 +1,47 @@
-Example_ registered_implementations folders (e.g. example_psrc)
-               with change_loc and running test example
 
-Full data on lft installable
+## Examples
+There are two types of examples:
+  - Test examples - these are official ActivitySim maintained and tested examples.  The current test examples are mtc, estimation, and multizone.
+  - Agency examples - these are agency partner model implementations registered with ActivitySim as examples.  The current agency examples are psrc, arc, semcog.  There are two versions of agency examples:
+    - Cropped - a subset of households and zones for efficient / portable running.  This setup can really only be used to test the software since model results are difficult to compare to observed/known answers.  
+    - Full - the full scale data setup.  This setup can be used to test the model since model results can be compared to observed/known answers.
 
-Summary script: trips by mode
-                Needs validation PASS/FAIL criteria
+## Testing
+The testing plan for test examples versus agency examples is different:
+  - Test examples test ActivitySim features, stability, components, etc.  This set of tests is run by our TravisCI system and is a central feature of our software development process.  
+  - Agency examples include two simple tests:
+    - Run the cropped version from start to finish to ensure it runs and the results are the same (a regression test).
+    - Run the full scale example and produce summary statistics of model results to validate the model.  A good starting point for the summary statistics validation script is trips by mode and zone district.
 
-By hand:
-full run mp for each mpo with summaries
+## Storage
+Both types of examples are stored in GitHub repositories for version control and collaborative maintenance.  There are two storage locations:
+  - The [activitysim package example folder](https://github.com/ActivitySim/activitysim/tree/develop/activitysim/examples) - this stores the example setup files, cropped data, regression test script, expected results, example cropping script, change log, etc.
+  - The [activitysim_resources repository](https://github.com/rsginc/activitysim_resources) - this stores just the full scale example data inputs using [Git LFS](https://git-lfs.github.com/).
+This two-part solution allows for the main activitysim repo to remain relatively lightweight, while providing an organized and accessible storage solution for the full scale example data.  The [example_manifest.yaml](https://github.com/ActivitySim/activitysim/blob/develop2/activitysim/examples/example_manifest.yaml) maintains a dictionary of all the examples and how to get them and run them.
 
-when we push a new version
-                will ensure all registered_implementations that previous ran without future warning still work but may throw future warning
-                registered_implementations that previously threw future warning may break
+## Updates
+When a new version of the code is pushed to develop:
+  - The core test system is run and code/examples updated as needed to ensure the tests pass
+  - If an agency example previous ran without future warnings (i.e. is up-to-date) then we will ensure it remains up-to-date
+  - If an agency example previously threw future warnings (i.e. is not up-to-date) then we will not update it
 
-They have some time (like 3-6 months) to update their registered_implementation
-                They could issue a pull request that changes NOTHING outside their example folder
-                The test example should run without warnings
-                We run the full data version elsewhere and it should pass validation
-                If so, we can accept their pull request
+When an agency wants to update their example:
+  - It is important to keep the agency examples up to date to minimize the cost/effort of updating to new versions of ActivitySim
+  - Agencies have some time (like 3-6 months) to update their example through a pull request.  
+  - This pull request changes nothing outside their example folder.  
+  - The test/cropped example must run without warnings.
+  - The full scale version is run elsewhere and must pass the validation script.
 
-There are non-trivial costs associated with multiple aspects of supporting a registered_implementation
-                Should there be a charge for this?
-                In any case, the consortium will pay somebody to do this
+## Running the System
+The system is currently run by hand - i.e. manually - since it may involve getting and running several large examples that take many hours to run.  The system can be fully automated at a later time, and be implemented in either the cloud or on a local server.  
+
+## System Costs
+There are non-trivial costs associated with multiple aspects of developing and supporting agency examples:
+  - Computing time and persistent storage costs
+  - Labor costs to develop the automated system
+  - Labor costs to manually run the system until an automated version has been deployed
+
+How should support for agency examples be paid for?  Some options are:
+  - Included with ActivitySim membership
+  - An additional optional fee beyond ActivitySim membership
+  - A third-party vendor supplies the service
