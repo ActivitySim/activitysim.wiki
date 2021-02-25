@@ -5,7 +5,7 @@
   - Newman working through submodel examples
 
 ## Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
-  - Joel/Albab working on occupation/industry approach based on available data
+  - Joel/Albab working on person occupation/industry approach based on available data
 
 ## Task 4 Transit Pass Ownership Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/32))
   - No updates
