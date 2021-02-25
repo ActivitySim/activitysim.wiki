@@ -2,7 +2,7 @@
   - Contracting updates
 
 ## Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
-  - Newman working through models
+  - Newman working through submodel examples
 
 ## Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
   - SEMCOG team working on occupation/industry approach based on available data
