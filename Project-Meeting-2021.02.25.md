@@ -1,6 +1,6 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
   - Contracting / bench update
-  - AMPO computing setup update - GitHub account, Travis account, modeling server, AWS, website, etc.
+  - AMPO resources update - GitHub account, Travis account, modeling server, AWS, website, etc.
 
 ## Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
   - Newman working through submodel examples
