@@ -1,6 +1,6 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
   - Contracting / bench update
-  - AMPO resources update - GitHub account, TravisCI test system account, modeling server, AWS, website, etc.
+  - AMPO resources update - GitHub account, TravisCI test system account, modeling server/AWS, website, etc.
   - Joel share some university travel related enhancements for SEMCOG on next Tuesday's call
 
 ## Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
