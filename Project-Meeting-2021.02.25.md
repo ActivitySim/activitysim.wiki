@@ -13,7 +13,7 @@
   - No updates
 
 ## Task 5 Performance Enhancements ([milestone](https://github.com/ActivitySim/activitysim/milestone/33))
-  - Presampling pushed for PSRC testing
+  - Presampling pushed to develop2 for PSRC testing
   - Jeff finishing up tracing and then I'll review again for the merge to develop
 
 ## Task 6 Prototype multiple models test system ([milestone](https://github.com/ActivitySim/activitysim/milestone/34))
@@ -24,4 +24,4 @@
   - No updates
 
 ## Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
-  - Accessibility chunking pushed for SANDAG testing
+  - Accessibility chunking pushed to develop2 for SANDAG testing
