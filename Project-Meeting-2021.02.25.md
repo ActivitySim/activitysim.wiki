@@ -8,7 +8,7 @@
   - SEMCOG team working on occupation/industry approach based on available data
 
 ## Task 4 Transit Pass Ownership Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/32))
-  - SEMCOG team to work on soon
+  - No updates
 
 ## Task 5 Performance Enhancements ([milestone](https://github.com/ActivitySim/activitysim/milestone/33))
   - Presampling pushed for PSRC testing
@@ -17,7 +17,7 @@
   - Jeff and I further discussed and I need to update the draft plan
 
 ## Task 7 Input checking and error handling and pipeline improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/35))
-  - Not yet started
+  - No updates
 
 ## Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
   - Accessibility chunking pushed for SANDAG testing
