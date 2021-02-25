@@ -12,9 +12,11 @@
 
 ## Task 5 Performance Enhancements ([milestone](https://github.com/ActivitySim/activitysim/milestone/33))
   - Presampling pushed for PSRC testing
+  - Jeff finishing up tracing and then I'll review again for the merge to develop
 
 ## Task 6 Prototype multiple models test system ([milestone](https://github.com/ActivitySim/activitysim/milestone/34))
   - Jeff and I further discussed and I need to update the draft plan
+  - Jeff continuing to get agency examples in order for the test system improvements
 
 ## Task 7 Input checking and error handling and pipeline improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/35))
   - No updates
