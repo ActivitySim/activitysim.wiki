@@ -1,4 +1,5 @@
 ## Technical Call
   - Issues review
-  - Clint's presentation of ARC implementation
+  - Clint share ARC implementation
+  - Joel share SEMCOG university related travel improvements
   - Continue discussion of [improved test system](https://github.com/ActivitySim/activitysim/wiki/Improved-test-system-to-cover-activitysim-use-cases)
