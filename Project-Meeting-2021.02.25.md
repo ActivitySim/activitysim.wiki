@@ -3,7 +3,7 @@
     - Paid GitHub organization account, see https://github.com/organizations/ActivitySim/settings/billing.  This is needed for storing the large files at https://github.com/rsginc/activitysim_resources.  This account is currently $5/month and paid by RSG.
     - Paid TravisCI test system account, see https://travis-ci.com/organizations/ActivitySim/plan.  This is needed for the test system and is currently $69/month and paid by RSG.  
     - The website, see http://www.activitysim.org/.  The domain name is now owned by AMPO and there is a cost to maintain the name and the site.  
-    - A large Windows server with ~48 cores and ~512GB RAM to run full scale model runs for testing.  This is currently done using RSG servers.  This could be an AMPO owned computer or Amazon AWS cloud service / Microsoft Azure cloud service resource.  The costs depend on usage, but the cost are substantial.  
+    - A large Windows server with ~48 cores and ~512GB RAM to run full scale model runs for testing.  This is currently done using RSG servers.  This could be an AMPO owned computer or Amazon AWS cloud service / Microsoft Azure cloud service resource.  The costs depend on usage, but the cost is substantial.  
     - AMPO recently purchased the trademark for ActivitySim as well
     - Joe/Caitlin to discuss
   - Contracting / bench update
