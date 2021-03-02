@@ -2,4 +2,4 @@
   - Issues review
   - Clint share ARC implementation
   - Joel share SEMCOG university related travel improvements
-  - Continue discussion of [improved test system](https://github.com/ActivitySim/activitysim/wiki/Improved-test-system-to-cover-activitysim-use-cases)
+  - Continue discussion of [improved test system](https://github.com/ActivitySim/activitysim/wiki/Improved-test-system-to-cover-activitysim-use-cases) if we have time
