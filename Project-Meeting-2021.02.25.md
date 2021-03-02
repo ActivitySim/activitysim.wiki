@@ -1,16 +1,30 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
+  - Should we establish AMPO resources for this project:
+    - Paid GitHub organization account, see https://github.com/organizations/ActivitySim/settings/billing.  This is needed for storing the large files at https://github.com/rsginc/activitysim_resources.  This account is currently $5/month and paid by RSG.
+    - Paid TravisCI test system account, see https://travis-ci.com/organizations/ActivitySim/plan.  This is needed for the test system and is currently $69/month and paid by RSG.  
+    - The website, see http://www.activitysim.org/.  The domain name is now owned by AMPO and there is a cost to maintain the name and the site.  
+    - A large Windows server with ~48 cores and ~512GB RAM to run full scale model runs for testing.  This is currently done using RSG servers.  This could be an AMPO owned computer or Amazon AWS cloud service / Microsoft Azure cloud service resource.  The costs depend on usage, but the cost are substantial.  
+    - AMPO recently purchased the trademark for ActivitySim as well
+    - @Joe/@Caitlin to discuss
   - Contracting / bench update
-  - AMPO resources update - GitHub account, TravisCI test system account, modeling server/AWS, website, etc.
-  - Joel share some university travel related enhancements for SEMCOG on next Tuesday's call
+    - Partners meet to discuss bench setup and future work orders
+    - Plan to get Informal RFPs (IRFPs), which are like task orders on an on-call going in a few weeks
+    - @Partners follow-up with Joe if you missed the call
+    - IRFPs will require a 3-5 page response
+  - Agenda next week
+    - Clint and Joel share recent work for ARC and SEMCOG
 
 ## Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
-  - Newman working through submodel examples
+  - Newman working through submodel examples and coordinated with Doyle on improvements as needed
+  - We plan to circle back and discuss potential additional improvements once through all the submodels
 
 ## Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
   - Joel/Albab working on person occupation/industry approach based on available data
+  - I'll add more depth to the [design](https://github.com/ActivitySim/activitysim/wiki/Telecommute) page
 
 ## Task 4 Transit Pass Ownership Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/32))
   - No updates
+  - I'll add more depth to the [design](https://github.com/ActivitySim/activitysim/wiki/Transit-Pass-Ownership) page
 
 ## Task 5 Performance Enhancements ([milestone](https://github.com/ActivitySim/activitysim/milestone/33))
   - Presampling pushed to develop2 for PSRC testing
