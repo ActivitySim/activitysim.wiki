@@ -8,7 +8,8 @@
     - Joe/Caitlin to discuss
   - Contracting / bench update
     - Partners meet to discuss bench setup and future work orders
-    - Plan to get Informal RFPs (IRFPs), which are like task orders on an on-call going in a few weeks
+    - Plan to get Informal RFPs (IRFPs), which are like task orders on an on-call 
+    - Planning to get going in a few weeks
     - Partners follow-up with Joe if you missed the call
     - IRFPs will require a 3-5 page response
   - Agenda next week
