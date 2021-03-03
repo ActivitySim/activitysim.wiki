@@ -12,7 +12,7 @@
   - Update from me on development progress
     - The examples are all cleaned up for the prototype test system
     - PSRC has successfully run their two zone system model for a full sample from start to finish!
-    - Ran in 5 hours with multiprocessing 
+    - Stefan reports 5 hour runtimes with multiprocessing 
     - Jeff to start on representative logsums Wednesday-ish
   - SANDAG ran the MTC model design with their three zone model system inputs and with multiprocessing in 40 hours
     - Wu plans to share runtimes by submodel next time and look into validation of results
