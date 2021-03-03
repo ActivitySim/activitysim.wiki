@@ -16,3 +16,4 @@
     - Jeff to start on representative logsums Wednesday-ish
   - SANDAG ran the MTC model design with their three zone model system inputs and a 100% percent sample multiprocessed in 40 hours
     - Wu plans to share runtimes by submodel next time and look into validation of results
+    - Doesn't include location presampling, also accessibilities work
