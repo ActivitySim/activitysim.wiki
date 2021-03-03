@@ -1,9 +1,18 @@
 ## Technical Call
   - Issues review...new issue #387 fixed by Jeff
-  - Clint share [ARC implementation presentation](presentations/2020_12_17_ARC_ActivitySim_Prototype_Review_Rev.pptx)
-  - Joel share [SEMCOG university related travel improvements](presentations/Model_enhancements_for_major_university_students.pptx)
+  - Clint shared [ARC implementation presentation](presentations/2020_12_17_ARC_ActivitySim_Prototype_Review_Rev.pptx)
+  - Would be good to better document who the chooser is for each submodel and how the skim handling works
+  - ARC will be continuing to work on the transition to ActivitySim again later this year
+  - Joel shared [SEMCOG university related travel improvements](presentations/Model_enhancements_for_major_university_students.pptx)
+  - The model is now up and running and the team plans to work on calibration/validation next
+  - Team plans to share an update in maybe a month
+  - The enhancements includes new submodels and also some improvements to the core for random number management, which have yet to be implemented
+  - Is insertion / deletion of trips, and therefore random number management that works with this idea, a generic feature that is needed or more a one off?
+  - Approach is pretty modular and would be useful for other large universities like UCSD
   - Update from me on development progress
     - The examples are all cleaned up for the prototype test system
     - PSRC has successfully run their two zone system model for a full sample from start to finish!
+    - Ran in 5 hours with multiprocessing 
     - Jeff to start on representative logsums Wednesday-ish
-  - Continue discussion of [improved test system](https://github.com/ActivitySim/activitysim/wiki/Improved-test-system-to-cover-activitysim-use-cases) if we have time
+  - SANDAG ran the MTC model design with their three zone model system inputs and with multiprocessing in 40 hours
+    - Wu plans to share runtimes by submodel next time and look into validation of results
