@@ -1,0 +1,1 @@
+ See [multi-region-timing](https://docs.google.com/spreadsheets/d/1rYC5xiX9MXQwBk7j_FxHQ_wZX84MZQs8XVqvppCgSvk/edit?usp=sharing) google sheet
