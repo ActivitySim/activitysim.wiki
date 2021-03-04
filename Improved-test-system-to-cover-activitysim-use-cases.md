@@ -36,6 +36,15 @@ When an agency wants to update their example:
   - The test/cropped example must run without warnings.
   - The full scale version is run elsewhere and must pass the validation script.
 
+When an agency example includes new submodels and/or contributions to the core that need to be pulled/accepted:
+  - The agency example must be up-to-date with the latest develop version of the code
+  - The agency example must include a test/cropped example that implements the two tests and the tests must pass
+  - The full scale version must be run elsewhere and must pass the validation script
+  - The new submodels and/or contributions to the core will be reviewed by the repository manager (and it's likely some revisions will be required for acceptance)
+  - Key items in the review include python code, documentation, and testable examples for all new components
+
+_ARC example in more detail_
+
 ## Running the System
 The system is currently run by hand - i.e. manually - since it may involve getting and running several large examples that take many hours to run.  The system could be fully automated, and either run in the cloud (on AWS for example) or on a local server (on a bench contractor server for example).
 
