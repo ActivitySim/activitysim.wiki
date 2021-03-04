@@ -20,13 +20,14 @@
   - Reviewed [ODOT's input checker](https://github.com/RSGInc/SOABM/wiki/inputChecker) (including the list of checks [here](https://github.com/RSGInc/SOABM/blob/master/template/inputChecker/config/inputs_checks.csv))
   - The ODOT checker reminds me of the task 7 work below
   - I need to work on the [plan](https://github.com/ActivitySim/activitysim/wiki/Improved-test-system-to-cover-activitysim-use-cases) some more
-  - Added similar simple regression test to example_mtc (like arc and psrc now have) and fixed a bug in multiprocessing repeatability related to zone sequencing as a result
+  - Added similar simple regression test to example_mtc (like arc and psrc now have)
 
 ## Task 7 Input checking and error handling and pipeline improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/35))
   - No updates
 
 ## Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
   - Continued to help PSRC get their example working, which it now does
+  - Due to example_mtc regression test above, found and fixed a bug in multiprocessing repeatability related to zone sequencing
   - [PopulationSim multiprocessing PR](https://github.com/ActivitySim/populationsim/pull/130) getting close to pullable (is that a word?)
 
 
