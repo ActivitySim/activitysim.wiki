@@ -2,6 +2,7 @@
   - Update from Joe on contracting/bench
   - Update from Joe on AMPO technical resources discussion with Caitlin
   - Further discuss any thoughts related Clint or Joel's Tuesday presentation
+  - Further discuss PSRC/SANDAG experimentation and add runtimes to [multi-region timing](https://github.com/ActivitySim/activitysim/wiki/Multi-region-Timing) runtimes by submodel
   - [PopulationSim multiprocessing PR](https://github.com/ActivitySim/populationsim/pull/130) getting close to pullable (is that a word?)
 
 ## Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
