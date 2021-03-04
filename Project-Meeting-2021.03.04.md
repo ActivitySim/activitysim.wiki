@@ -2,6 +2,7 @@
   - Update from Joe on contracting/bench
   - Update from Joe on AMPO technical resources discussion with Caitlin
   - Further discuss any thoughts related Clint or Joel's Tuesday presentation
+  - [PopulationSim multiprocessing PR](https://github.com/ActivitySim/populationsim/pull/130) getting close to pullable (is that a word?)
 
 ## Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
   - Nothing new to report
@@ -29,6 +30,6 @@
 ## Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
   - Continued to help PSRC get their example working, which it now does
   - Due to example_mtc regression test above, found and fixed a bug in multiprocessing repeatability related to zone sequencing
-  - [PopulationSim multiprocessing PR](https://github.com/ActivitySim/populationsim/pull/130) getting close to pullable (is that a word?)
+
 
 
