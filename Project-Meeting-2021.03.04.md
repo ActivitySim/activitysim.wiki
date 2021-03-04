@@ -1,7 +1,7 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
   - Update from Joe on contracting/bench
   - Update from Joe on AMPO technical resources discussion with Caitlin
-  - Further discuss any thoughts related Clint or Joel's Tuesday
+  - Further discuss any thoughts related Clint or Joel's Tuesday presentation
 
 ## Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
   - Nothing new to report
