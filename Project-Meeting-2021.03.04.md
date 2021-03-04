@@ -21,7 +21,7 @@
   - Reviewed [ODOT's input checker](https://github.com/RSGInc/SOABM/wiki/inputChecker) (including the list of checks [here](https://github.com/RSGInc/SOABM/blob/master/template/inputChecker/config/inputs_checks.csv))
   - The ODOT checker reminds me of the task 7 work below
   - I need to work on the [plan](https://github.com/ActivitySim/activitysim/wiki/Improved-test-system-to-cover-activitysim-use-cases) some more
-  - Like example psrc and arc, added similar simple regression test to check overall results to our core example_mtc example
+  - Like the new agency examples, added a simple regression test to check overall results to our core example example_mtc 
 
 ## Task 7 Input checking and error handling and pipeline improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/35))
   - No updates
