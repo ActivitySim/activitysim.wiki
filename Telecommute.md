@@ -12,7 +12,7 @@ The purpose of the model is to represent effects of telecommute program particip
 
 ## Model Overview 
 
-The telecommute model is made of two submodels - a person work from home model and a person telecommute frequency model.  
+The telecommute model consists of two submodels - a person work from home model and a person telecommute frequency model.  
   - The work from home model would be run after usual work/school location choice and before the coordinated daily activity pattern (CDAP) model. It predicts for all workers whether they usually work from home.  
   - For all workers that work out of the home, the telecommute models predicts the level of telecommuting. The model alternatives are the frequency of telecommuting in days per week (0 days, 1 day, 2  to 3 days, 4+ days).
 
