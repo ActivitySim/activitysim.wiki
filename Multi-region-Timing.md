@@ -1,1 +1,1 @@
- See [multi-region-timing](https://docs.google.com/spreadsheets/d/1rYC5xiX9MXQwBk7j_FxHQ_wZX84MZQs8XVqvppCgSvk/edit?usp=sharing) google sheet
+The [multi-region-timing](https://docs.google.com/spreadsheets/d/1rYC5xiX9MXQwBk7j_FxHQ_wZX84MZQs8XVqvppCgSvk/edit?usp=sharing) google sheets workbook is a place for the project to track runtime improvements across submodels and implementations.  New runtime improvements/features are added as new tabs with a date so we can remember when we created the results.  
