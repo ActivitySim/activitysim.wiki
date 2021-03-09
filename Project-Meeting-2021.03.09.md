@@ -1,5 +1,5 @@
 ## Technical Call
-  - Discuss issues and PRs
+  - Discuss [issues](https://github.com/ActivitySim/activitysim/issues) and [PRs](https://github.com/ActivitySim/activitysim/pulls)
   - Discuss representative logsums improvement
   - Discuss PSRC/SANDAG testing progress
   - Discuss [estimation notebook examples](https://github.com/ActivitySim/activitysim/issues/382)
