@@ -25,7 +25,7 @@ The model design is largely inspired by the SANDAG model design, see the telewor
 More information on the model design is in Joel's [proposed design presentation](presentations/telecommute.pptx).
 
 ## Data Needs
-Beyond the typical data required to estimate an ABM, person industry/occupation is also needed since these are key determinants of telecommuting.  This data is not always available in a household travel survey, or not disaggregate enough, and so it is optional.  It is of course preferred to have this information in the synthetic population, but if it is not available, then it can be also be omitted from the model expression files.  
+Beyond the typical data required to estimate an ABM, person industry/occupation is also needed since these are key determinants of telecommuting.  This data is not always available in a household travel survey, or not disaggregate enough, and so it is optional.  It is preferred to have this information in the synthetic population, but if it is not available, then these person variables can also be omitted from the model expressions.  
 
 ## Additional Discussion Topics
   - Should we include person occupation and work industry since these are key determinants of telecommuting but not in every synthetic population?  
