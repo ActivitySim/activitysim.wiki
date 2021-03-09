@@ -27,9 +27,9 @@ More information on the model design is in Joel's [proposed design presentation]
 ## Data Needs
 Beyond the typical data required to estimate an ABM, person industry/occupation is also needed since these are key determinants of telecommuting.  This data is not always available in a household travel survey, or not disaggregate enough, and so it is optional.  It is preferred to have this information in the synthetic population, but if it is not available, then these person variables can also be omitted from the model expressions.  
 
-## Additional Discussion Topics
+## Additional Considerations
   - Should we include person occupation and work industry since these are key determinants of telecommuting but not in every synthetic population?  
     - Probably yes since the code should work in either case - with or without these additional person table columns
   - Should we revise the usual work location model to include work from home or add a separate submodel for work from home?
-    - We decided to add a person work_from_home submodel after work location choice that makes use of the already output work_location_choice_mode_choice_logsum for the accessibility measures, which also overrides the work_zone field since it is no longer valid.  This is cleaner since it separates the work from home model from the work location model, which has benefits for shadow pricing, estimation, model design flexibility, and software implementation flexibility.
+    - We decided to add a person work_from_home submodel after work location choice that makes use of the already output work_location_choice_mode_choice_logsum for the accessibility measure and also overrides the work_zone field since it is no longer valid.  This is cleaner since it separates the work from home model from the work location model, which has benefits for shadow pricing, estimation, model design flexibility, and software implementation flexibility.
   - Can we make it any easier for the user to do what-if analysis?  Maybe some kind of smart constant calculator for target telecommute shares or something like that? We decided to add this to the issues for a potential future improvement since it's principally about automating calculating smart constants rather than manually coding them, which is what is currently supported by the existing ActivitySim core.
