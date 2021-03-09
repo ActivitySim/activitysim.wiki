@@ -5,7 +5,7 @@ The purpose of this improvement to ActivitySim is to develop a solution that pro
 
 ## Examples
 There are two types of examples:
-  - Test examples - these are official ActivitySim maintained and tested examples.  The current test examples are mtc, estimation, and multizone.
+  - Test examples - these are the core ActivitySim maintained and tested examples.  The current test examples are mtc, estimation, and multizone, which all pivot off the original MTC TM1 model design.  
   - Agency examples - these are agency partner model implementations registered with ActivitySim as examples.  The current agency examples are psrc, arc, semcog.  There are two versions of agency examples:
     - Cropped - a subset of households and zones for efficient / portable running.  This setup can really only be used to test the software since model results are difficult to compare to observed/known answers.  
     - Full - the full scale data setup.  This setup can be used to test the model since model results can be compared to observed/known answers.
