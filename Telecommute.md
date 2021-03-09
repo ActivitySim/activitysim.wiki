@@ -1,5 +1,3 @@
-_Work-in-progress_
-
 # Telecommute Model Plan
 
 This plan is for a person level telecommute model that will be developed in cooperation with SEMCOG.  See [Phase 6a Task 3](Phase-6a-Scope-of-Work#task-3-telecommute-model-in-cooperation-with-SEMCOG) for more information on the task scope.
