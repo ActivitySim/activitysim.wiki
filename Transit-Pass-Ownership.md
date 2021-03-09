@@ -30,7 +30,7 @@ There is limited transit pass data in the 2015 SEMCOG household survey and the t
 
 Thus, the availability of data to estimate model parameters varies by region.  There is no good information on reasonable elasticities to the cost of transit passes and it is probably not possible estimate cost coefficient due to cross sectional data.
 
-_The limited data on fare discount/subsidy means Joel will do some further analysis / investigation of available data to inform a later discussion of the  design._
+_The limited data on fare discount/subsidy means Joel will do some further analysis / investigation of available data to inform a future discussion on the submodel design._
 
 ## Additional Considerations
   - Assume transit owning persons are insensitive to cost at the trip level? 
