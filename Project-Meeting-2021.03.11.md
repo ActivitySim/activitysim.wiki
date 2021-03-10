@@ -14,7 +14,8 @@
 
 ## Task 5 Performance Enhancements ([milestone](https://github.com/ActivitySim/activitysim/milestone/33))
   - Representative logsums implemented and tested with MTC and SEMCOG
-  - I need to validate
+  - I need to validate rep logsums results
+  - PSRC testing pre-sampling improvements
 
 ## Task 6 Prototype multiple models test system ([milestone](https://github.com/ActivitySim/activitysim/milestone/34))
   - [Plan](https://github.com/ActivitySim/activitysim/wiki/Improved-test-system-to-cover-activitysim-use-cases) updated
