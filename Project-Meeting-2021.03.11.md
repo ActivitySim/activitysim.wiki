@@ -4,6 +4,7 @@
 
 ## Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
   - Fixed mandatory tour scheduling issue so Newman can proceed
+  - Newman continuing to work through implementations of examples
 
 ## Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
   - [Design](https://github.com/ActivitySim/activitysim/wiki/Telecommute) page updated
