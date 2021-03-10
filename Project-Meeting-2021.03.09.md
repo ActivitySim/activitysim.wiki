@@ -14,6 +14,7 @@
     - Need to add a config setting to enable/disable rep-logsums
     - Will run with and without and compare resulting time-of-day distributions
     - Mandatory tour scheduling was also the high water mark and so by using less memory, maybe we can get more throughput and faster overall runtimes
+    - We should think more about how to manage the multi-region timing workbook since its for benchmarking and we don't want to lose the context of each entry after we move on to the next topic.  Basically, what's our plan for maintaining/using this new resource?
   - Discuss [estimation notebook examples](https://github.com/ActivitySim/activitysim/issues/382)
     - All submodels working except mandatory_tour_scheduling and stop_frequency
     - We're looking into the mandatory_tour_scheduling issue/bug
