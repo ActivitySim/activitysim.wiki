@@ -5,8 +5,8 @@ The purpose of this improvement to ActivitySim is to develop a solution that pro
 
 ## Examples
 Generally speaking, there are two types of ActivitySim examples: test examples and agency examples.  
-  - Test examples - these are the core ActivitySim maintained and tested examples developed to date.  The current test examples are mtc, estimation, marin (tour mode choice for TVPB), and multizone (both a two and three zone simple version of example_mtc for exercising support for multiple zone systems).
-  - Agency examples - these are agency partner model implementations currently being setup.  The current agency examples are PSRC, SEMCOG, ARC, and soon SANDAG.  
+  - Test examples - these are the core ActivitySim maintained and tested examples developed to date.  The current test examples are mtc, estimation, marin (tour mode choice for TVPB), and multizone (both a two and three zone simple version of example_mtc for exercising support for multiple zone systems).  These examples are owned by the project.  
+  - Agency examples - these are agency partner model implementations currently being setup.  The current agency examples are PSRC, SEMCOG, ARC, and soon SANDAG.  These examples can be configured in whatever way imagined by the agency to meet their modeling needs and may include new planned software components for contribution to ActivitySim.  These examples are owned by the agency.
 
 There exist multiple versions of these examples, which are used for various testing purposes:
   - Full scale - a full scale data setup, including all households, zones, skims, time periods, etc.  This is a "typical" model setup used for application.  This setup can be used to test the model results and performance since model results can be compared to observed/known answers and runtimes can be compared to industry experience.  
@@ -14,6 +14,8 @@ There exist multiple versions of these examples, which are used for various test
   - Other - a specific route/path through the code for testing.  For example, the estimation example tests the estimation mode functionality and the marin example tests running just tour mode choice.  
 
 ## Testing
+As of writing, the test system includes only test examples.  Agency examples are not formally included in the test system and therefore there are no formal assurances that future updates to ActivitySim will work for the agency examples.  However, the test examples have many similarities to the agency examples and so it is very likely that revisions to the code based checked/verified against the test examples will work.  The purpose of this plan is to go a step further to providing assurances, and to do so by establishing a framework for testing agency examples as well.  
+
 The testing plan for test examples versus agency examples is different:
   - Test examples test ActivitySim features, stability, components, etc.  This set of tests is run by our TravisCI system and is a central feature of our software development process.  
   - Agency examples include two simple tests:
