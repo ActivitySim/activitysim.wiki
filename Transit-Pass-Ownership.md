@@ -34,4 +34,4 @@ _The limited data on fare discount/subsidy means Joel will do some further analy
 
 ## Additional Considerations
   - Assume transit owning persons are insensitive to cost at the trip level? 
-  - Some transit passes are only good for certain systems\operators, which could be problematic in regions with multiple operators.
+  - Some transit passes are only good for certain systems\operators, which could be problematic in regions with multiple operators, which means different discount/subsidy schemes.
