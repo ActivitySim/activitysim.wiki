@@ -16,7 +16,7 @@ There exist multiple versions of these examples, which are used for various test
 ## Testing
 As of writing, the test system includes only test examples.  Agency examples are not formally included in the test system and therefore there are no formal assurances that future updates to ActivitySim will work for the agency examples.  However, the test examples have many similarities to the agency examples and so it is very likely that revisions to the code based checked/verified against the test examples will work.  The purpose of this plan is to go a step further to providing assurances, and to do so by establishing a framework for testing agency examples as well.  
 
-The testing plan for test examples versus agency examples is different:
+The proposed test plan for test examples versus agency examples will be different:
   - Test examples test ActivitySim features, stability, components, etc.  This set of tests is run by our TravisCI system and is a central feature of our software development process.  
   - Agency examples include two simple tests:
     - Run the cropped version from start to finish to ensure it runs and the results are the same (a regression test).
