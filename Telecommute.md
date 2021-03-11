@@ -29,7 +29,7 @@ Beyond the typical data required to estimate an ABM, person industry/occupation 
 
 ## Additional Considerations
   - Should we include person occupation and work industry since these are key determinants of telecommuting but not in every synthetic population?  
-    - Probably yes since the code should work in either case - with or without these additional person table columns
+    - Probably yes since the code can be built to work in either case - with or without these additional person table columns
   - Should we revise the usual work location model to include work from home or add a separate submodel for work from home?
     - We decided to add a person work_from_home submodel after work location choice that makes use of the already output work_location_choice_mode_choice_logsum for the accessibility measure and also overrides the work_zone field since it is no longer valid.  This is cleaner since it separates the work from home model from the work location model, which has benefits for shadow pricing, estimation, model design flexibility, and software implementation flexibility.
   - Can we make it easier for the user to do what-if analysis?  Maybe some kind of smart constant calculator for target telecommute shares or something like that? 
