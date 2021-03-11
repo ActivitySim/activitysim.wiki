@@ -1,14 +1,17 @@
 _Work-in-progress_
 
 ## Purpose and Need
-The purpose of this improvement to ActivitySim is to develop a solution that provides additional assurances that future updates to ActivitySim will more easily work for existing users and their use cases.  This is in response to [task 6 prototype multiple models test system](https://github.com/ActivitySim/activitysim/wiki/Phase-6a-Scope-of-Work#task-6-prototype-multiple-models-test-system).
+The purpose of this improvement to ActivitySim is to develop a solution that provides additional assurances that future updates to ActivitySim will more easily work for existing users and their use cases.  Now that ActivitySim is beginning to be used in multiple regions, the need for additional test coverage and processes for updating the test coverage has increased.  This increased need for test coverage pertains to several situations, including when setting up a new model, with differences in inputs and configurations, when adding new model components (and/or revisions to the core) in order to implement new features, and when implementing model components at a scale previously untested.  This improved test system plan is in response to [task 6 prototype multiple models test system](https://github.com/ActivitySim/activitysim/wiki/Phase-6a-Scope-of-Work#task-6-prototype-multiple-models-test-system).
 
 ## Examples
-There are two types of examples:
-  - Test examples - these are the core ActivitySim maintained and tested examples.  The current test examples are mtc, estimation, and multizone, which all pivot off the original MTC TM1 model design.  
-  - Agency examples - these are agency partner model implementations registered with ActivitySim as examples.  The current agency examples are psrc, arc, semcog.  There are two versions of agency examples:
-    - Cropped - a subset of households and zones for efficient / portable running.  This setup can really only be used to test the software since model results are difficult to compare to observed/known answers.  
-    - Full - the full scale data setup.  This setup can be used to test the model since model results can be compared to observed/known answers.
+Generally speaking, there are two types of ActivitySim examples: test examples and agency examples.  
+  - Test examples - these are the core ActivitySim maintained and tested examples developed to date.  The current test examples are mtc, estimation, marin (tour mode choice for TVPB), and multizone (both a two and three zone simple version of example_mtc for exercising support for multiple zone systems).
+  - Agency examples - these are agency partner model implementations currently being setup.  The current agency examples are PSRC, SEMCOG, ARC, and soon SANDAG.  
+
+There exist multiple versions of these examples, which are used for various testing purposes:
+  - Full scale - a full scale data setup, including all households, zones, skims, time periods, etc.  This is a "typical" model setup used for application.  This setup can be used to test the model results and performance since model results can be compared to observed/known answers and runtimes can be compared to industry experience.  
+  - Cropped - a subset of households and zones for efficient / portable running for testing.  This setup can really only be used to test the software since model results are difficult to compare to observed/known answers.  Depending on the question, this setup may be able to answer questions related to runtime.  
+  - Other - a specific route/path through the code for testing.  For example, the estimation example tests the estimation mode functionality and the marin example tests running just tour mode choice.  
 
 ## Testing
 The testing plan for test examples versus agency examples is different:
