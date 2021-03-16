@@ -31,8 +31,8 @@ This two-part solution allows for the main activitysim repo to remain relatively
 ## Running the System
 The automatic TravisCI test system will continue to run the test examples and now also the cropped agency examples.  For the time being, running the full scale examples will be done manually since it involves getting and running several large examples that take many hours to run.  The entire system could be fully automated, and either run in the cloud or on a local server.  More discussion on the costs of maintaining the system are below.
 
-## Update Examples
-To better illustrate the improved test system, a series of examples is discussed.
+## Update Use Cases
+To better illustrate the improved test system, a series of use cases is discussed.
 
 When a new version of the code is pushed to develop:
   - The automatic test system is run to ensure the tests associated with the test examples pass.  If any of the tests do not pass, then either the code or the expected test results are updated until the tests pass.
@@ -40,7 +40,7 @@ When a new version of the code is pushed to develop:
     - If the agency example previous ran without error or future warnings (i.e. deprecation warnings and is therefore up-to-date), then the developer will be responsible for updating the agency example so it passes the tests
     - If the agency example previously threw errors or future warnings (i.e. is not up-to-date), then the developer will not update the example and the responsibility will fall to the agency to update it when they have time.  This will not preclude development from advancing since the agency specific test can fail while the other tests continue to pass.  If the agency example is not updated within an agreed upon time frame, then the example is removed from the test system.
 
-_Add MTC representative logsums example_
+  - To help understand this case, the addition of representative logsums to example_mtc is discussed.  Example_mtc was selected as the test case for development of this feature because its the core example and because this feature could be implemented and tested with this example.  With the new feature, the automatic test system was run to ensure all existing test examples passed.  The automatic test system was also run to ensure all cropped agency examples passed, but since not of them include the new feature, the test results were the same and therefore the tests passed.  
 
 When an agency wants to update their example:
   - It is recommended that agencies keep their examples up-to-date to minimize the cost/effort of updating to new versions of ActivitySim.  However, the frequency with which to make that update is really the key issue here.  The recommended frequency of ensuring the agency example is up-to-date depends on the ActivitySim development roadmap/phasing and the current features being developed.  Based on past project experience, it probably makes sense to not let agency examples fall more than a few months behind schedule, or else updates can get more onerous.  
