@@ -21,7 +21,8 @@
 
 ## Task 7 Input checking and error handling and pipeline improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/35))
   - Let's now start and discuss/pick some specific todos, possible from the [task scope](https://github.com/ActivitySim/activitysim/wiki/Phase-6a-Scope-of-Work#task-7-input-checking-and-error-handling-and-pipeline-improvements)
-  - I'd also like to discuss pain points with users
+  - I'd also like to discuss pain points with users 
+  - I'll build a list of items for discussion next time
 
 ## Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
   - Continuing to help PSRC and SANDAG with their testing and fitting in improvements as we can
