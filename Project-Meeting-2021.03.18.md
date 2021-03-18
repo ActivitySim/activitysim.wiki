@@ -4,7 +4,7 @@
   - Continue performance testing discussion
 
 ## Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
-  - Newman continuing to work through implementations of examples
+  - Newman nearing completion of all examples and code updates
 
 ## Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
   - Need to merge to develop and finish todos from last call
