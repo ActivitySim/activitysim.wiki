@@ -17,7 +17,7 @@
 
 ## Task 6 Prototype multiple models test system ([milestone](https://github.com/ActivitySim/activitysim/milestone/34))
   - [Plan](https://github.com/ActivitySim/activitysim/wiki/Improved-test-system-to-cover-activitysim-use-cases) updated for discussion
-  - SANDAG to add example for future testing
+  - SANDAG to add example for future testing like the others being built, see [examples](https://github.com/ActivitySim/activitysim/tree/develop/activitysim/examples)
 
 ## Task 7 Input checking and error handling and pipeline improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/35))
   - Let's now start and discuss/pick some specific todos, possible from the [task scope](https://github.com/ActivitySim/activitysim/wiki/Phase-6a-Scope-of-Work#task-7-input-checking-and-error-handling-and-pipeline-improvements)
