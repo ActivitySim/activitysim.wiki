@@ -15,7 +15,7 @@
     - SANDAG will engage RSG separately to help understand performance issues and so this may pull Jeff away for a bit, but 
 that's ok since performance tuning is important to everyone 
   - Each phase of work should have an administration TO, performance TO, and maintenance TO, plus whatever else is desired
-  - We should think about designing a better accessibility calculator - i.e. the disaggregate accessibility calculator discussed during scope
+  - We should think about designing a better accessibility calculator - i.e. the disaggregate accessibility calculator discussed during the last round of scoping 
 
 ## Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
   - Newman nearing completion of all examples and code updates
