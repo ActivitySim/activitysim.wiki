@@ -12,7 +12,7 @@
     - RSG also added de-duplication for the TVPB to the accessibility calculator so this will help with SANDAG runtimes
     - SANDAG trip purpose and destination failure rate is low so that's not the issue
     - We can investigate and fix the slow trip destination performance with the MTC example too
-    - SANDAG will engage RSG on their separate on-call contract to help understand the performance issue and so this may pull Jeff away for a bit, but 
+    - SANDAG will engage RSG separately to help understand performance issues and so this may pull Jeff away for a bit, but 
 that's ok since performance tuning is important to everyone 
   - Each phase of work should have an administration TO, performance TO, and maintenance TO, plus whatever else is desired
   - We should think about designing a better accessibility calculator - i.e. the disaggregate accessibility calculator discussed during scope
