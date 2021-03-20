@@ -2,7 +2,7 @@
   - Updated bench contract coming soon
   - Partners only chat after this call
   - Merged develop2 to develop and need to work on documentation/user guide
-  - Continue SANDAG performance testing discussion
+  - Continued SANDAG performance testing discussion
     - Its really good the 3 zone system code is working for a full population run at SANDAG
     - But runtimes are too slow
     - Now running 22 hours, including 16 hours for destination choice models
