@@ -2,7 +2,7 @@ _Work-in-progress_
 
 # Transit Pass Ownership Model Plan
 
-This plan is for a person level transit pass ownership model that will be developed in cooperation with SEMCOG.  See [Phase 6a Task 4](Phase-6a-Scope-of-Work#task-4-transit-pass-ownership-model-in-cooperation-with-semcog) for more information on the task scope.
+This plan is for a person level transit pass ownership model that will be developed in cooperation with SEMCOG.  The general model is first described before the SEMCOG specific model is later described.  See [Phase 6a Task 4](Phase-6a-Scope-of-Work#task-4-transit-pass-ownership-model-in-cooperation-with-semcog) for more information on the task scope.
 
 ## What Is Transit Pass Ownership?
 
@@ -32,6 +32,8 @@ Thus, the availability of data to estimate model parameters varies by region.  T
 
 _The limited data on fare discount/subsidy means Joel will do some further analysis / investigation of available data to inform a future discussion on the submodel design._
 
-## Additional Considerations
-  - Assume transit owning persons are insensitive to cost at the trip level? 
-  - Some transit passes are only good for certain systems\operators, which could be problematic in regions with multiple operators, which means different discount/subsidy schemes.
+## What-If Type Analysis
+The new submodel will support what-if type analysis by allowing the user to specify constants to override/assert transit pass ownership shares.  User defined expressions for the submodel means users can add alternative specific constants for whatever dimensions of the outcomes they would like to override - for example, 100% of persons age 65+ have a fully subsidized transit pass.  These constants will be manually added as needed for now.  The automatic calculation of an asserted share could be done through a semi-automatic calibration add-on that runs the submodel, compares the outcomes to the desired target, adjusts the constant up or down, re-runs the model with the new constant, and repeats the process until the desired target is met.
+
+## SEMCOG Specifics
+The SEMCOG implementation is yet to be finalized due to the data issues noted above.  
