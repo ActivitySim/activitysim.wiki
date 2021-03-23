@@ -1,6 +1,6 @@
 # Telecommute Model Plan
 
-This plan is for a person level telecommute model that will be developed in cooperation with SEMCOG.  The general model is first described below and then SEMCOG specifics are also discussed.  See [Phase 6a Task 3](Phase-6a-Scope-of-Work#task-3-telecommute-model-in-cooperation-with-SEMCOG) for more information on the task scope.
+This plan is for a person level telecommute model that will be developed in cooperation with SEMCOG.  The general model is first described before the SEMCOG specific model is later described.  See [Phase 6a Task 3](Phase-6a-Scope-of-Work#task-3-telecommute-model-in-cooperation-with-SEMCOG) for more information on the task scope.
 
 ## What Is Telecommuting?
 
@@ -29,3 +29,6 @@ Beyond the typical data required to estimate an ABM, person industry/occupation 
 
 ## What-If Type Analysis
 The two new submodels will support what-if type analysis by allowing the user to specify constants to override/assert work from home and telecommute frequency shares.  User defined expressions for both submodels means users can add alternative specific constants for whatever dimensions of the outcomes they would like to override - for example, a 50% share of occupation group XXXXX will work from home.  These constants will be manually added as needed for now.  The automatic calculation of an asserted share could be done through a semi-automatic calibration add-on that runs the submodel, compares the outcomes to the desired target, adjusts the constant up or down, re-runs the model with the new constant, and repeats the process until the desired target is met.
+
+## SEMCOG Specifics
+The SEMCOG implementation follows the design discussed above, with one notable exception.  The SEMCOG synthetic population does not include person occupation, but does include person work industry.  As a result, the person work industry will be used as an explanatory variable in predicting work from home.  The rest of the model is unchanged.  
