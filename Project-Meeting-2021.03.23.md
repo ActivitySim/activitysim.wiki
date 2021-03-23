@@ -5,7 +5,7 @@
     - RSG has setup and run SANDAG's setup now.  Accessibility calculator ran in under 2 hours.  Our machine has 32 cores and 512 GB ram
     - We will review the setup and likely help optimize the num processors and chunking settings
     - Best to target a num processors that is about 80% of the physical processors instead of the logical processors (at least on Windows)
-    - Jeff now setting up a cropped version for testing/debugging and will add example_sandag to the repo
+    - Jeff now setting up a cropped version for testing/debugging and will add example_sandag to the repo and then start profiling
     - SANDAG's current model runs in 6 hrs
     - Chunking can be configured for each step so can use different sizes for different submodels
   - Discuss [potential input checking and error handling improvements](https://github.com/ActivitySim/activitysim/issues/397)
