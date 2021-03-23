@@ -18,3 +18,4 @@ The purpose of the following potential improvements is to make it easier to stan
 | Clean up command prompt logging | Hours depending on LOE | Be more intentional about what is logged to the console vs. log file since there's a lot of info currently. | Medium |
 | Avoid long trace file names | Hours | Reduce filenames (especially in estimation mode) because of Windows filename limits. | Low |
 | Tidy up documentation related to settings file inheritance | Hours | Settings file inheritance is used by several examples, but it can be confusing to new users.  | Low | 
+| Log dependent package versions | Hours | This is useful for debugging | Low | 
