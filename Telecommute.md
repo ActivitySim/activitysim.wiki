@@ -1,6 +1,6 @@
 # Telecommute Model Plan
 
-This plan is for a person level telecommute model that will be developed in cooperation with SEMCOG.  See [Phase 6a Task 3](Phase-6a-Scope-of-Work#task-3-telecommute-model-in-cooperation-with-SEMCOG) for more information on the task scope.
+This plan is for a person level telecommute model that will be developed in cooperation with SEMCOG.  The general model is first described below and then SEMCOG specifics are also discussed.  See [Phase 6a Task 3](Phase-6a-Scope-of-Work#task-3-telecommute-model-in-cooperation-with-SEMCOG) for more information on the task scope.
 
 ## What Is Telecommuting?
 
@@ -10,7 +10,7 @@ Telecommuting is defined as workers who work from home instead of going to work.
 
 The purpose of the model is to represent effects of telecommute program participation on model outcomes, to test implications of changes in telecommute program availability and participation, to account for likelihood of different worker characteristics, to model COVID and post-COVID scenarios, and to test telecommute program participation versus telecommuting on simulation day.
 
-## Model Overview 
+## General Model Overview 
 
 The telecommute model consists of two submodels - a person work from home model and a person telecommute frequency model.  
   - The work from home model would be run after usual work location choice and before the coordinated daily activity pattern (CDAP) model. It predicts for all workers whether they usually work from home.  A separate work from home model is proposed instead of adding a work from home alternative to the the usual work location choice model since someone can work out of home but in their home zone, it makes it easier to estimate, and so shadow pricing applies only to working outside of home.  An additional reason for running work from home after usual work location choice is so the work accessibility term calculated by usual work location choice can be re-used by the work from home model.  If work from home is choosen, then the work from home model overrides the previously calculated work_zone field since it is no longer valid.
