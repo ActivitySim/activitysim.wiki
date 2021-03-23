@@ -7,7 +7,7 @@ The purpose of the following potential improvements is to make it easier to stan
 
 | Idea          | Level-of-effort | Notes |  Priority | 
 | ------------- | ------------- |   ------------- | ---- |
-| Check input data consistency.   | Days  | Plan to check all the key relationships. Check primary key table joins across input tables - HH home zone vs. TAZ/MAZ land use file, MAZtoTAP file TAPs vs. TAP skims, TAZs in the land use file vs. TAZ skims, etc.  | High |
+| Check input data consistency   | Days  | Plan to check all the key relationships. Check primary key table joins across input tables - HH home zone vs. TAZ/MAZ land use file, MAZtoTAP file TAPs vs. TAP skims, TAZs in the land use file vs. TAZ skims, etc.  | High |
 | Check for well formed config files.  | Days  | Check settings files, expression files, and config files | Low  |
 | Better describe silly errors. | Days depending on LOE  | For example, when a submodel yaml files cannot be found | Low  |
 | Print info about no alternative found. | Hours | When no alternative is found in a choice model, log which terms in the utility turn off all alternatives since this is really helpful info | High  |
