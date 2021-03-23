@@ -12,6 +12,6 @@
     - I reviewed the potential list of input checking and error handling items and asked folks to review and comment
     - Will change the pipeline table persistence item to a "add an optional global switch to turn off restarting" for application mode
     - I built the list based on feedback from the SEMCOG development team as well
-    - Let's try to at least pick a few of these within the next couple of weeks since Jeff will plan to work on these after we help Wu with the performance issues 
+    - Let's try to at least pick a few of these items within the next couple of weeks since Jeff will plan to work on these after we help Wu with the performance issues 
   - Discuss [updated improved test system plan](https://github.com/ActivitySim/activitysim/issues/385)
   - Discuss also writing samples for location choice models for estimation data bundles 
