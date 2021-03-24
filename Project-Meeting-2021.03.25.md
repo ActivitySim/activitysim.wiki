@@ -1,5 +1,6 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
   - Any updates on the bench getting started
+  - Update on SANDAG performance work
 
 ## Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
   - Newman nearing completion of his tasks
