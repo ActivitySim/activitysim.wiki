@@ -18,4 +18,4 @@ The purpose of the following potential improvements is to make it easier to stan
 | Avoid long trace file names | Hours | Reduce filenames (especially in estimation mode) because of Windows filename limits. | Low |
 | Tidy up documentation related to settings file inheritance | Hours | Settings file inheritance is used by several examples, but it can be confusing to new users.  | Low | 
 | Log dependent package versions | Hours | This is useful for debugging, especially since different versions of pytables (for hdf5) behave a little bit differently between versions and OSes | Low | 
-| Log time to solve each expression | Hours | To identify which expressions take a long time to run in order to hopefully rewrite them | Low | 
+| Log time to solve each expression | Hours | To identify which expressions take a long time to run in order to hopefully rewrite them in faster form | Low | 
