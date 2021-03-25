@@ -3,7 +3,8 @@
   - Update on SANDAG performance work
 
 ## Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
-  - Newman nearing completion of his tasks
+  - Newman planning PR next week
+  - I'll then review and integrate as needed
 
 ## Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
   - Example now in example_semcog on develop 
