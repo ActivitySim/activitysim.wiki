@@ -1,6 +1,6 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
   - Any updates on the bench getting started
-  - Update on SANDAG performance work
+  - Update on SANDAG performance work, see [multi-region timing](https://github.com/ActivitySim/activitysim/wiki/Multi-region-Timing)
 
 ## Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
   - Newman planning PR next week
