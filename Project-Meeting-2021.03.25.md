@@ -23,6 +23,7 @@
 
 ## Task 7 Input checking and error handling and pipeline improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/35))
   - Discuss [potential improvements list](https://github.com/ActivitySim/activitysim/wiki/Potential-input-checking-and-error-handling-improvements)
+  - Should we move the plan to Google Docs so it’s easier to comment/review and also set a deadline for comments?
 
 ## Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
   - Continuing to help agencies with their testing and fitting in improvements as we can
