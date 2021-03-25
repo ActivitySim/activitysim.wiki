@@ -8,9 +8,11 @@
 
 ## Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
   - Example now in example_semcog on develop 
+  - Should we move the plan to Google Docs so it’s easier to comment/review and also set a deadline for comments?
 
 ## Task 4 Transit Pass Ownership Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/32))
   - Joel to report back on data analysis
+  - Should we move the plan to Google Docs so it’s easier to comment/review and also set a deadline for comments?
 
 ## Task 5 Performance Enhancements ([milestone](https://github.com/ActivitySim/activitysim/milestone/33))
   - Need to work on documentation of new features as part of the upcoming release
