@@ -43,4 +43,4 @@
   - We'll link to the issues from the [wiki page](https://github.com/ActivitySim/activitysim/wiki/Potential-input-checking-and-error-handling-improvements)
 
 ## Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
-  - Continuing to help agencies with their testing and fitting in improvements as we can
+  - Nearing the end of the support budget
