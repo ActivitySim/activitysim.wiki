@@ -20,7 +20,7 @@
 
 ## Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
   - Example now in example_semcog on develop 
-  - I'll move to Google Doc so it’s easier to comment/review
+  - I'll move to Google Doc so it’s easier to comment/review, see [Google doc here](https://docs.google.com/document/d/15qBaZeeN87lBfdyt-HDJTn3Oc3PCvwJqPSlsqtd7eXY/edit?usp=sharing)
   - Comments due 4/8
 
 ## Task 4 Transit Pass Ownership Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/32))
