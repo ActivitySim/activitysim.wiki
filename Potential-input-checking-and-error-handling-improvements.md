@@ -7,6 +7,15 @@ The purpose of the following potential improvements is to make it easier to stan
 
 | Issue | Votes | 
 | ------------- | ------------- |
-| [#412](https://github.com/ActivitySim/activitysim/issues/412) | |
-| [#412](https://github.com/ActivitySim/activitysim/issues/412) | |
+| [#401](https://github.com/ActivitySim/activitysim/issues/401) | |
+| [#402](https://github.com/ActivitySim/activitysim/issues/402) | |
+| [#403](https://github.com/ActivitySim/activitysim/issues/403) | |
+| [#404](https://github.com/ActivitySim/activitysim/issues/404) | |
+| [#405](https://github.com/ActivitySim/activitysim/issues/405) | |
+| [#406](https://github.com/ActivitySim/activitysim/issues/406) | |
+| [#407](https://github.com/ActivitySim/activitysim/issues/407) | |
+| [#408](https://github.com/ActivitySim/activitysim/issues/408 | |
+| [#409](https://github.com/ActivitySim/activitysim/issues/409) | |
+| [#410](https://github.com/ActivitySim/activitysim/issues/410) | |
+| [#411](https://github.com/ActivitySim/activitysim/issues/411) | |
 | [#412](https://github.com/ActivitySim/activitysim/issues/412) | |
