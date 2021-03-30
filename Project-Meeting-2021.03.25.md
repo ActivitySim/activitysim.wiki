@@ -25,7 +25,7 @@
 
 ## Task 4 Transit Pass Ownership Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/32))
   - Joel to report back on data analysis
-  - I'll move to Google Doc so it’s easier to comment/review
+  - I'll move to Google Doc so it’s easier to comment/review, see [Google doc here](https://docs.google.com/document/d/1pUs2lknXvAmMg1c4_JqKhxEYgzbQ02OKM2qzOxp5-5M/edit?usp=sharing)
   - We're waiting for Joel's analysis before setting a two week review period
 
 ## Task 5 Performance Enhancements ([milestone](https://github.com/ActivitySim/activitysim/milestone/33))
