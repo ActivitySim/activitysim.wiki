@@ -43,4 +43,4 @@
   - We'll link to the issues from the page
 
 ## Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
-  - Nearing the end of the support budget
+  - Budget mostly spent and need to save some funds for getting the upcoming release done
