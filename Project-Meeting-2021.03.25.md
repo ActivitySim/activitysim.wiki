@@ -43,4 +43,5 @@
   - We'll link to the issues from the page
 
 ## Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
+  - Made some improvements to non-mandatory tour scheduling to speed it up
   - Budget mostly spent and need to save some funds for getting the upcoming release done
