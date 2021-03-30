@@ -28,7 +28,7 @@ More information on the model design is in Joel's [proposed design presentation]
 
 There is limited transit pass data in the 2015 SEMCOG household survey and the transit on-board survey "tour-based" person sample.  There is limited transit pass data in the MWCOG household survey and the SANDAG household survey.  Both surveys do not collect the amount of benefit / subsidy.  The MWCOG transit on-board survey collects the type of subsidy but not the amount.  
 
-Thus, the availability of data to estimate model parameters varies by region.  There is no good information on reasonable elasticities to the cost of transit passes and it is probably not possible estimate cost coefficient due to cross sectional data.
+Thus, the availability of data to estimate model parameters varies by region.  There is no good information on reasonable elasticities to the cost of transit passes and it is probably not possible to estimate cost coefficient due to cross sectional data.
 
 _The limited data on fare discount/subsidy means Joel will do some further analysis / investigation of available data to inform a future discussion on the submodel design._
 
