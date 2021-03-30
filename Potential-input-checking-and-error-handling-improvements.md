@@ -7,4 +7,4 @@ The purpose of the following potential improvements is to make it easier to stan
 
 | Issue | Votes | 
 | ------------- | ------------- |
-| https://github.com/ActivitySim/activitysim/issues/412 | |
+| [#412](https://github.com/ActivitySim/activitysim/issues/412) | |
