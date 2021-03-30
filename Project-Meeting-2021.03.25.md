@@ -37,10 +37,10 @@
   - Will be updating the user guide example materials to support multiple examples since we now have several
 
 ## Task 7 Input checking and error handling and pipeline improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/35))
-  - Discussed [potential improvements list](https://github.com/ActivitySim/activitysim/wiki/Potential-input-checking-and-error-handling-improvements)
+  - Discussed [potential improvements list](https://github.com/ActivitySim/activitysim/wiki/Potential-input-checking-and-error-handling-improvements) wiki page
   - We will create issues for each and then folks can vote for their favorite three
   - We'll then work through the list, implementing what we can with the task budget
-  - We'll link to the issues from the [wiki page](https://github.com/ActivitySim/activitysim/wiki/Potential-input-checking-and-error-handling-improvements)
+  - We'll link to the issues from the page
 
 ## Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
   - Nearing the end of the support budget
