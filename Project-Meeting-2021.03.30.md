@@ -40,5 +40,4 @@
     - Pull Request [#400](https://github.com/ActivitySim/activitysim/pull/400) is just about ready
     - Need to finish the last few notebooks and re-implement the regression testing on Travis to make sure these tools don’t break due to future updates (or at least notify us if they do break, so they can be maintained).
     - PR addresses issue 398 fixed as well
-    - I'll review and soon pull
-
+    - I'll review and soon integrate for the upcoming release 
