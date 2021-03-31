@@ -25,7 +25,7 @@
       - Buy a bigger / faster server and test ahead of time in the cloud what’s possible with respect to runtime reductions
   - Update on usability issue voting and Google docs for telecommute and transit pass models
     - [Potential improvements list](https://github.com/ActivitySim/activitysim/wiki/Potential-input-checking-and-error-handling-improvements) wiki page now linked to issues
-    - Folks thumbs-up favorite 3 
+    - Folks vote (thumbs-up) favorite 3 by 4/8
     - We'll then work through the list, implementing what we can with the task budget
     - [telecommute google doc here](https://docs.google.com/document/d/15qBaZeeN87lBfdyt-HDJTn3Oc3PCvwJqPSlsqtd7eXY/edit?usp=sharing)
     - Comments due 4/8
