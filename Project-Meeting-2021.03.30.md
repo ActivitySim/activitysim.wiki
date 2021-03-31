@@ -29,7 +29,7 @@
     - We'll then work through the list, implementing what we can with the task budget
     - [Telecommute google doc here](https://docs.google.com/document/d/15qBaZeeN87lBfdyt-HDJTn3Oc3PCvwJqPSlsqtd7eXY/edit?usp=sharing) and comments due 4/8
     - Joel to work on transit pass data analysis soon
-    - [Transit pass google doc here](https://docs.google.com/document/d/1pUs2lknXvAmMg1c4_JqKhxEYgzbQ02OKM2qzOxp5-5M/edit?usp=sharing) and will set review data once we get more info from Joel on the data analysis and next steps
+    - [Transit pass google doc here](https://docs.google.com/document/d/1pUs2lknXvAmMg1c4_JqKhxEYgzbQ02OKM2qzOxp5-5M/edit?usp=sharing) and will set review data once we get more info from Joel on the data analysis 
   - Update on non-mandatory tour scheduling enhancements to speed it up
     - Segmented by tour purpose to reduce redundant calculations
     - Added support for ALTS PREPROCESSOR to calculated shift variables to reduce redundant calculations
