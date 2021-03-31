@@ -27,10 +27,9 @@
     - [Potential improvements list](https://github.com/ActivitySim/activitysim/wiki/Potential-input-checking-and-error-handling-improvements) wiki page now linked to issues
     - Folks vote (thumbs-up) favorite 3 by 4/8
     - We'll then work through the list, implementing what we can with the task budget
-    - [telecommute google doc here](https://docs.google.com/document/d/15qBaZeeN87lBfdyt-HDJTn3Oc3PCvwJqPSlsqtd7eXY/edit?usp=sharing)
-    - Comments due 4/8
+    - [Telecommute google doc here](https://docs.google.com/document/d/15qBaZeeN87lBfdyt-HDJTn3Oc3PCvwJqPSlsqtd7eXY/edit?usp=sharing) and comments due 4/8
     - Joel to work on transit pass data analysis soon
-    - [transit pass google doc here](https://docs.google.com/document/d/1pUs2lknXvAmMg1c4_JqKhxEYgzbQ02OKM2qzOxp5-5M/edit?usp=sharing)
+    - [Transit pass google doc here](https://docs.google.com/document/d/1pUs2lknXvAmMg1c4_JqKhxEYgzbQ02OKM2qzOxp5-5M/edit?usp=sharing) and will set review data once we get more info from Joel on the data analysis and next steps
   - Update on non-mandatory tour scheduling enhancements to speed it up
     - Segmented by tour purpose to reduce redundant calculations
     - Added support for ALTS PREPROCESSOR to calculated shift variables to reduce redundant calculations
