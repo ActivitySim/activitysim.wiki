@@ -3,7 +3,7 @@
   - Task budget exhausted
 
 ## Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
-  - Merged Newman's estimation integration work - improved interface, example notebooks for each submodel, tests
+  - Merged Newman's estimation integration work - improved interface, example for each submodel, tests
   - Task budget exhausted
 
 ## Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
