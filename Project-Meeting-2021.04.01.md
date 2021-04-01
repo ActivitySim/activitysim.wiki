@@ -1,6 +1,7 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
   - Contracting/bench update from Joe/Caitlin
   - Working on documentation/examples/tidying-up for upcoming release v0.99
+  - updated PopulationSim release with multiprocessing that depends on the latest activitysim will also be released soon
   - Task budget exhausted
 
 ## Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
