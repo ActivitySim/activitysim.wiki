@@ -24,7 +24,7 @@
   - Working on documentation/examples/tidying-up for upcoming release v0.99
 
 ## Task 7 Input checking and error handling and pipeline improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/35))
-  - Folks to vote on [potential improvements list](https://github.com/ActivitySim/activitysim/wiki/Potential-input-checking-and-error-handling-improvements) wiki page
+  - Folks to vote on [potential improvements list](https://github.com/ActivitySim/activitysim/wiki/Potential-input-checking-and-error-handling-improvements) by next Thursday
   - For the budget, we can probably do 1 of 3: inputs checker, chunking improvements, or basically all the other stuff
   - Will be in next release, v1.0
 
