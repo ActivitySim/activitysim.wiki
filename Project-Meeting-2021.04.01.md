@@ -1,5 +1,5 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
-  - Contracting/bench update from Joe/Caitlin
+  - Joe/Caitlin working on some contract/IRFP revisions based on partner feedback
   - Working on documentation/examples/tidying-up for upcoming release v0.99
   - Beyond documentation/examples/tidying-up for release, just tasks 3, 4, and 7 remain
   - PopulationSim with support for multiprocessing will also be released soon (and depends on the latest activitysim)
@@ -9,8 +9,8 @@
   - Working on documentation/examples/tidying-up for upcoming release v0.99
 
 ## Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
-  - SEMCOG to finalize model and folks to review design
-  - Folks please review by next Thursday 
+  - SEMCOG to finalize model 
+  - Folks please review design by next Thursday 
   - Working on draft documentation/examples/tidying-up for upcoming release v0.99
   - Final version will be in next release, v1.0
 
@@ -26,7 +26,8 @@
 
 ## Task 7 Input checking and error handling and pipeline improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/35))
   - Folks to vote on [potential improvements list](https://github.com/ActivitySim/activitysim/wiki/Potential-input-checking-and-error-handling-improvements) by next Thursday
-  - For the budget, we can probably do 1 of 3: inputs checker, chunking improvements, or basically all the other stuff
+  - We can probably do 1 of 3: inputs checker, chunking improvements, or basically all the other stuff with the budget, but let's see how the voting shakes out
+  - Please comment on issue as well if you want 
   - Will be in next release, v1.0
 
 ## Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
