@@ -10,6 +10,7 @@
 
 ## Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
   - SEMCOG to finalize model and folks to review design
+  - Folks please review by next Thursday 
   - Working on draft documentation/examples/tidying-up for upcoming release v0.99
   - Final version will be in next release, v1.0
 
