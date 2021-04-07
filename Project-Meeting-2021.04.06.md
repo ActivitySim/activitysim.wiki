@@ -1,7 +1,7 @@
 ## Technical Call
   - [Issues](https://github.com/ActivitySim/activitysim/issues) review
-    - just the new issue [#414](https://github.com/ActivitySim/activitysim/issues/414) that I created
-    - I'll investigate if AMD chips are as fast at Intel for the Intel MKL library underlying numpy/pandas
+    - Just the new issue [#414](https://github.com/ActivitySim/activitysim/issues/414) that I created
+    - I'll investigate if AMD chips are as fast as Intel for the Intel MKL library underlying numpy/pandas
   - Update on tests / documentation / examples tidying up for release
     - When we do the release, I'll tag and close relevant issues
     - We'll have all the new examples, including the PSRC and SANDAG in-development examples, available for download and linked to the documentation
