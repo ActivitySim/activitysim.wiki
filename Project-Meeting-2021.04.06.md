@@ -1,5 +1,12 @@
 ## Technical Call
   - [Issues](https://github.com/ActivitySim/activitysim/issues) review
+    - just the new issue [#414](https://github.com/ActivitySim/activitysim/issues/414) that I created
+    - I'll investigate if AMD chips are as fast at Intel for the Intel MKL library underlying numpy/pandas
   - Update on tests / documentation / examples tidying up for release
+    - When we do the release, I'll tag and close relevant issues
+    - We'll have all the new examples, including the PSRC and SANDAG in-development examples, available for download and linked to the documentation
+    - I'll email Joe/Caitlin about moving https://github.com/RSGInc/activitysim_resources to the activitysim org account
   - Joel share progress on the transit pass ownership next Tuesday
-  - Any questions, comments on the [possible usability improvements](https://github.com/ActivitySim/activitysim/milestone/35)?
+  - Please vote on the [possible usability improvements](https://github.com/ActivitySim/activitysim/milestone/35) by adding a thumbs-up (+1) via the smiley face  for discussion Thursday
+  - Please comment on the [telecommute model design](https://docs.google.com/document/d/15qBaZeeN87lBfdyt-HDJTn3Oc3PCvwJqPSlsqtd7eXY/edit#heading=h.6prkqfcledh5) for discussion Thursday 
+  - PSRC investigating the many failed trip destinations via a combination of crosstab summaries and hh tracing
