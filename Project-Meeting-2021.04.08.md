@@ -10,17 +10,6 @@
 ## Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
   - Discuss [Telecommute google doc here](https://docs.google.com/document/d/15qBaZeeN87lBfdyt-HDJTn3Oc3PCvwJqPSlsqtd7eXY/edit?usp=sharing)
 
-| feature                                          | votes | LOE                                          |
-|--------------------------------------------------|-------|----------------------------------------------|
-| when no alt found print   expressions turned off | 7     | easy                                         |
-| chunking                                         | 6     | modest to involved                           |
-| input checking                                   | 5     | wide open                                    |
-| parsing configs                                  | 4     | wide open                                    |
-| turn off restart                                 | 2     | easy                                         |
-| expression timing                                | 2     |                                              |
-| long trace file names                            | 1     |                                              |
-| better inheritance file   documentation          |       | I'll do as part of the documentation updates |
-
 ## Task 4 Transit Pass Ownership Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/32))
   - Joel to report back on data analysis on Tuesday
 
@@ -32,6 +21,19 @@
 
 ## Task 7 Input checking and error handling and pipeline improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/35))
   - Discuss [potential improvements list](https://github.com/ActivitySim/activitysim/wiki/Potential-input-checking-and-error-handling-improvements)
+  - Here's the votes
+
+| feature                                          | votes | LOE                                          |
+|--------------------------------------------------|-------|----------------------------------------------|
+| when no alt found print   expressions turned off | 7     | easy                                         |
+| chunking                                         | 6     | modest to involved                           |
+| input checking                                   | 5     | wide open                                    |
+| parsing configs                                  | 4     | wide open                                    |
+| turn off restart                                 | 2     | easy                                         |
+| expression timing                                | 2     |                                              |
+| long trace file names                            | 1     |                                              |
+| better inheritance file   documentation          |       | I'll do as part of the documentation updates |
+
 
 ## Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
   - See task 1
