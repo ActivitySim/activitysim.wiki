@@ -24,7 +24,7 @@
   - Here's the votes
   - We're tentatively going to try to do 
 
-| feature                                        |    | votes | LOE                                          |
+| feature                                        | issue    | votes | LOE                                          |
 |------------------------------------------------|----|-------|----------------------------------------------|
 | when no alt found print expressions turned off |[#404](https://github.com/ActivitySim/activitysim/issues/404)    | 7     | easy                                         |
 | chunking                                       |[#406](https://github.com/ActivitySim/activitysim/issues/406)    | 6     | modest to involved                           |
