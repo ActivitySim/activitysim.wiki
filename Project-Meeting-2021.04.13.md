@@ -1,6 +1,6 @@
 ## Technical Meeting
   - Issues review
-  - Should we present at the [TRB Planning Applications](https://trb.secure-platform.com/a/page/trbapplications) and/or [AMPO Annual conference](https://ampo.org/news-events/ampo-annual-conference/)?
+  - Should we present or are there any ActivitySim related presentations at the [TRB Planning Applications](https://trb.secure-platform.com/a/page/trbapplications) and/or [AMPO Annual conference](https://ampo.org/news-events/ampo-annual-conference/)?
   - Discuss updated [transit pass ownership model ](presentations/transit_pass_estimation_results_2021_04_12.pptx)
   - Release just about ready to go, still need to document pre-sampling feature and settings file inheritance, [#411](https://github.com/ActivitySim/activitysim/issues/411)
   - Task 7 usability issues plan:
