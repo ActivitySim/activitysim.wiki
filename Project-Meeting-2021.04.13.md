@@ -1,6 +1,6 @@
 ## Technical Meeting
   - Issues review
-  - TRB Planning Applications and AMPO Annual conference....should we present?
+  - TRB Planning Applications and [AMPO Annual conference](https://ampo.org/news-events/ampo-annual-conference/)....should we present?
   - Discuss updated [transit pass ownership model ](presentations/transit_pass_estimation_results_2021_04_12.pptx)
   - Release just about ready to go, still need to document pre-sampling feature and settings file inheritance, [#411](https://github.com/ActivitySim/activitysim/issues/411)
   - Task 7 usability issues plan:
