@@ -22,17 +22,18 @@
 ## Task 7 Input checking and error handling and pipeline improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/35))
   - Discuss [potential improvements list](https://github.com/ActivitySim/activitysim/wiki/Potential-input-checking-and-error-handling-improvements)
   - Here's the votes
+  - We're tentatively going to try to do 
 
-| feature                                          | votes | LOE                                          |
-|--------------------------------------------------|-------|----------------------------------------------|
-| when no alt found print   expressions turned off | 7     | easy                                         |
-| chunking                                         | 6     | modest to involved                           |
-| input checking                                   | 5     | wide open                                    |
-| parsing configs                                  | 4     | wide open                                    |
-| turn off restart                                 | 2     | easy                                         |
-| expression timing                                | 2     |                                              |
-| long trace file names                            | 1     |                                              |
-| better inheritance file   documentation          |       | I'll do as part of the documentation updates |
+| feature                                        |    | votes | LOE                                          |
+|------------------------------------------------|----|-------|----------------------------------------------|
+| when no alt found print expressions turned off |[#404](https://github.com/ActivitySim/activitysim/issues/404)    | 7     | easy                                         |
+| chunking                                       |[#406](https://github.com/ActivitySim/activitysim/issues/406)    | 6     | modest to involved                           |
+| input checking                                 |[#401](https://github.com/ActivitySim/activitysim/issues/401)    | 5     | wide open                                    |
+| parsing configs                                | [#402](https://github.com/ActivitySim/activitysim/issues/402)   | 4     | wide open                                    |
+| turn off restart                               |[#405](https://github.com/ActivitySim/activitysim/issues/405)    | 2     | easy                                         |
+| expression timing                              |[#412](https://github.com/ActivitySim/activitysim/issues/412)    | 2     |                                              |
+| long trace file names                          |[#409](https://github.com/ActivitySim/activitysim/issues/409)    | 1     |                                              |
+| better inheritance file documentation        |[#411](https://github.com/ActivitySim/activitysim/issues/411)    |       | I'll do as part of the documentation updates |
 
 
 ## Task 8 Maintenance and Support ([milestone](https://github.com/ActivitySim/activitysim/milestone/36))
