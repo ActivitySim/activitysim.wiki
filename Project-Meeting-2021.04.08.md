@@ -21,10 +21,10 @@
 
 ## Task 7 Input checking and error handling and pipeline improvements ([milestone](https://github.com/ActivitySim/activitysim/milestone/35))
   - Discuss [potential improvements list](https://github.com/ActivitySim/activitysim/wiki/Potential-input-checking-and-error-handling-improvements)
-  - Here's the votes
-  - We're tentatively going to try to do 
+  - Votes below
+  - We're tentatively going to try to do 407, 406, 405, and 411
 
-| feature                                        | issue    | votes | LOE                                          |
+| feature                                        | issue    | votes | LOE estimate                                         |
 |------------------------------------------------|----|-------|----------------------------------------------|
 | when no alt found print expressions turned off |[#404](https://github.com/ActivitySim/activitysim/issues/404)    | 7     | easy                                         |
 | chunking                                       |[#406](https://github.com/ActivitySim/activitysim/issues/406)    | 6     | modest to involved                           |
