@@ -1,7 +1,7 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
   - Still working on documentation/examples/tidying-up for upcoming release v0.99
   - I'm going to get the release out this week!
-  - Should we present or are there any ActivitySim related presentations at the [TRB Planning Applications](https://trb.secure-platform.com/a/page/trbapplications) and/or [AMPO Annual conference](https://ampo.org/news-events/ampo-annual-conference/)?
+  - Should we present, or are there any ActivitySim related presentations, at the [TRB Planning Applications](https://trb.secure-platform.com/a/page/trbapplications) and/or [AMPO Annual conference](https://ampo.org/news-events/ampo-annual-conference/)?
 
 ## Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
   - See task 1
