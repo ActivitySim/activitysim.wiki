@@ -1,5 +1,6 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
   - Still working on documentation/examples/tidying-up for upcoming release v0.99
+  - Improved handling of long filenames, [#409](https://github.com/ActivitySim/activitysim/issues/409)
   - I'm going to get the release out this week!
   - Should we present, or are there any ActivitySim related presentations, at the [TRB Planning Apps](https://trb.secure-platform.com/a/page/trbapplications) or [AMPO conference](https://ampo.org/news-events/ampo-annual-conference/)?
 
