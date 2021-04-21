@@ -19,4 +19,4 @@ During phase 6a, the following special topics were added to the wiki:
   - [[Telecommute]] model 
   - [[Transit-Pass-Ownership]] model
   - [[Representative logsums mini-spec | https://github.com/ActivitySim/activitysim/wiki/other_docs/tour_departure_and_duration_alternatives_rep_logsums.xlsx]]
-  - [Improved-test-system-to-cover-activitysim-use-cases]
+  - [[Improved-test-system-to-cover-activitysim-use-cases]]
