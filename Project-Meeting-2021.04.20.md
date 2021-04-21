@@ -30,12 +30,12 @@
     - They are essentially designed with unlimited RAM in mind
     - And for problems where you just need a ton of RAM for a sec; not for hours like we need with ABMs
   - Discuss work from home iterative what-if feature
-    - # new settings
+    - new settings
       - WORK_FROM_HOME_ITERATIONS: 10
       - WORK_FROM_HOME_TARGET_PERCENT: 0.25
       - WORK_FROM_HOME_TARGET_PERCENT_TOLERANCE: 0.01
       - WORK_FROM_HOME_COEFFICIENT_CONSTANT: coef_work_from_home_constant
-    - # iterate
+    - iterate
       - 1) make choices
       - 2) calculate current work from home percent and compare to target
       - 3) if current percent not within target tolerance, calculate new constant
