@@ -1,6 +1,6 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
   - Anything to discuss related to contracting, AMPO workshop, transfer of GitHub resources, etc?  
-  - Release pushed to master, next step post to pypi once all tests pass
+  - Release pushed to master, next step post to pypi later today, and also release popsim update
 
 ## Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
   - See task 1
