@@ -35,5 +35,10 @@ _The limited data on fare discount/subsidy means Joel will do some further analy
 ## What-If Type Analysis
 The new submodel will support what-if type analysis by allowing the user to specify constants to override/assert transit pass ownership shares.  User defined expressions for the submodel means users can add alternative specific constants for whatever dimensions of the outcomes they would like to override - for example, 100% of persons age 65+ have a fully subsidized transit pass.  These constants will be manually added as needed for now.  The automatic calculation of an asserted share could be done through a semi-automatic calibration add-on that runs the submodel, compares the outcomes to the desired target, adjusts the constant up or down, re-runs the model with the new constant, and repeats the process until the desired target is met.
 
+Transit pass analysis needs (how do these fit within the framework? what needs to be "calibrated" vs "asserted"?)
+ - Discounted transit for particular market segments (eg. grade/high school students, univ students, seniors)
+ - Free transit pass for all people for a specific operator
+ - Discounted transit pass for particular market segments for specific operators
+
 ## SEMCOG Specifics
 The SEMCOG implementation is yet to be finalized due to the data issues noted above.  
