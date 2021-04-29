@@ -1,5 +1,5 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
-  - Bench IRFP released for phase 6b work, which four months of work
+  - Bench IRFP released for phase 6b work, which is four months of work
   - Let's get started scoping phase 7 now
   - Meeting with AMPO tomorrow to talk through some admin issues
   - Plan to circulate final MOU for review
