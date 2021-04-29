@@ -5,10 +5,10 @@
   - Done
 
 ## Task 3 Telecommute Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/31))
-  - Finalized the [telecommute model doc](https://docs.google.com/document/d/15qBaZeeN87lBfdyt-HDJTn3Oc3PCvwJqPSlsqtd7eXY/edit?usp=sharing) 
+  - Finalized the [telecommute model doc](Telecommute) 
 
 ## Task 4 Transit Pass Ownership Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/32))
-  - Need to create example treatments in mode choice next and create transit pass model design doc
+  - Need to create example treatments in mode choice next and update/finalize [transit pass model design doc](Transit-Pass-Ownership)
 
 ## Task 5 Performance Enhancements ([milestone](https://github.com/ActivitySim/activitysim/milestone/33))
   - Done
