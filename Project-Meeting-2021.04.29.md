@@ -1,6 +1,8 @@
 ## Task 1 Project Management ([milestone](https://github.com/ActivitySim/activitysim/milestone/29))
-  - Any admin updates?
-  - Bench IRFP released 
+  - Bench IRFP released for phase 6b work
+  - Let's get started scoping phase 7 now
+  - Meeting with AMPO tomorrow to talk through some admin issues
+  - Plan to circulate final MOU 
 
 ## Task 2 Complete Estimation Mode ([milestone](https://github.com/ActivitySim/activitysim/milestone/30))
   - Done
