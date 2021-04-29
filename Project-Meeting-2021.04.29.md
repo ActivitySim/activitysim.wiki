@@ -17,7 +17,7 @@
   - Even though we're using Google docs for collaborative editing/comments, I think we should create wiki pages for design docs/memos that link to the Google doc so we can organize/keep track of all our documents with the wiki.  Linking just to the Google doc makes it tricky to find stuff later.
 
 ## Task 4 Transit Pass Ownership Model in Cooperation with SEMCOG ([milestone](https://github.com/ActivitySim/activitysim/milestone/32))
-  - Need to create example treatments in mode choice next and update and include them in the [transit pass model design doc](Transit-Pass-Ownership)
+  - Need to create example treatments in mode choice and update and include them in the [transit pass model design doc](Transit-Pass-Ownership)
 
 ## Task 5 Performance Enhancements ([milestone](https://github.com/ActivitySim/activitysim/milestone/33))
   - Done
