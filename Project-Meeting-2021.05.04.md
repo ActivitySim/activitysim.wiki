@@ -27,8 +27,4 @@
     - Typically the machine is dedicated to just running the model
     - As the model progresses through the submodels, more stuff is in RAM and therefore the headroom is reduced
     - The tour and trip tables for example include strings which are inefficient memory hogs and slow
-    - Jeff plan to wrap up this week and then I'll test and document
-    - Also created little notebook to track/graph memory usage through a run
-
-
-
+    - Jeff plans to wrap up this week and then I'll test and document
