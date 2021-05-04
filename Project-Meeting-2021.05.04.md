@@ -22,9 +22,8 @@
     - It is working well and should have numbers to share next week
     - There's lots of new settings to help instrument it and we'll need to write some documentation on how to use it
     - Run times should improve as well
-    - What if there just isn't enough RAM for the number of processors?  
-    - What's a typical server config?
-    - Can agencies share their machine specs?
+    - What if there just isn't enough RAM for the number of processors?  Can we provide some info to the user about this?
+    - What's a typical server config?  Agencies to share machine specs
     - Typically the machine is dedicated to just running the model
     - As the model progresses through the submodels, more stuff is in RAM and therefore the headroom is reduced
     - The tour and trip tables for example include strings which are inefficient memory hogs and slow
