@@ -20,7 +20,7 @@
     - The exploratory (dynamic) chunking takes 10 to 20% overhead so saving and re-using improves runtime 10 to 20% 
     - User will want to specify machine RAM, run with exploratory chunking, see usage, and adjust settings, and then re-run with cached settings
     - It is working well and should have numbers to share next week
-    - There's lots of new settings to help instrument the features and we'll need to write some documentation on how to use it
+    - There's lots of new settings to help instrument it and we'll need to write some documentation on how to use it
     - Run times should improve as well
     - What if there just isn't enough RAM for the number of processors?  
     - What's a typical server config?
