@@ -17,8 +17,8 @@
     - And remember we need across processes as well for mp
     - Currently testing a hybrid bytes allocated + USS approach
     - Need to test 1 zone mtc and 3 zone sandag examples a number of times and each run takes 1 to 3 hours
-    - The exploratory (dynamic/adaptive) chunking takes 10 to 20% overhead so saving and re-using improves runtime 10 to 20% 
-    - So, user will want to specify machine RAM, run with exploratory chunking, see usage, and adjust settings, and then re-run with cached settings
+    - The exploratory (dynamic) chunking takes 10 to 20% overhead so saving and re-using improves runtime 10 to 20% 
+    - User will want to specify machine RAM, run with exploratory chunking, see usage, and adjust settings, and then re-run with cached settings
     - It is working well and should have numbers to share next week
     - There's lots of new settings to help instrument the features and we'll need to write some documentation on how to use it
     - Run times should improve as well
