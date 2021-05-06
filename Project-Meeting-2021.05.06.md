@@ -7,7 +7,7 @@
   - Will be talking later today with AMPO about transferring over the GitHub and Travis accounts
 
 ## Phase 6b planning
-  - Discuss IRFP questions, ideas with bench contractors
+  - Discussed IRFP questions, ideas with bench contractors
   - Start phase 7 scoping in July
   - $10k time and materials for support for each contractor for task 5
   - Task 1 PM will be time and materials as well and there's some overlap with task 5
