@@ -1,6 +1,5 @@
 ## Phase 6a work
-  - Wrapping up task 7, chunking improvements
-  - Wrapping up task 4, transit pass ownership model
+  - Finishing up task 7, chunking improvements and task 4, transit pass ownership model
 
-## Phase 6b IRFP
-  - Discuss IRFP with bench
+## Phase 6b planning
+  - Discuss IRFP with bench contractors
