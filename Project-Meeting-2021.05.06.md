@@ -2,4 +2,4 @@
   - Finishing up task 7, chunking improvements and task 4, transit pass ownership model
 
 ## Phase 6b planning
-  - Discuss IRFP with bench contractors
+  - Discuss IRFP questions, ideas with bench contractors
