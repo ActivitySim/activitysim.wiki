@@ -1,3 +1,4 @@
 ## Technical Call
   - Issues / PR review
-  - Update from Jeff on chunking improvement
+  - Discuss chunking improvement results
+  - Addressed telecommute memo comments
