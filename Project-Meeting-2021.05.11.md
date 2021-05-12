@@ -11,7 +11,7 @@
     - Let's not make decisions because of convenience, either in the software or the model design
     - Partners review memo and add comments, especially use cases, like we did for transit pass ownership
     - I planned to add a switch to the work from home so it's easy to place before or after work location - same code, separate configs
-    - Default, and SEMCOG, example is after so uses work location mode choice logsum
+    - Default, and SEMCOG, example is after so uses work location mode choice logsum and can use the same model parameters as SANDAG
     - I'll add some more about the accessibilities plumbing needs and improvements to the memo since it's part of the discussion
   - Chunking improvement progress and results
     - We should rename the chunksize setting to something like target_ram_utilization
