@@ -22,7 +22,7 @@
     - Three modes
         - training - figures out best chunking settings and saves settings for reuse; doubles runtimes
         - production - loads settings and uses for production runs
-        - additive - reads saves settings and does more training (but not sure if we'll keep this mode)
+        - additive - reads saved settings and does more training (but not sure if we'll keep this mode)
     - This feature helps figure out the chunksize setting and how best to set it for environments with constrained RAM
     - Improving memory headroom for processing choosers would help even more
         - So converting from strings to factors would help with runtime
