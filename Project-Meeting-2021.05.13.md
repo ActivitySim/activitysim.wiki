@@ -14,9 +14,8 @@
   - GitHub and Travis accounts transferred to AMPO
   - MTC migrating to EMME and ActivitySim
     - Phase 1 is the EMME migration and Phase 2 is ActivitySim
-    - Also currently looking at visualization tools
+    - Also currently looking at visualization tools, including CityPhi
     - And planning a 2 zone versus 3 zone system comparison task which several folks are interested in
-    - Already had a CityPhi demo too
   - ARC interested in issues [#414](https://github.com/ActivitySim/activitysim/issues/414) and [#409](https://github.com/ActivitySim/activitysim/issues/409)
 
 ## Phase 6a work
