@@ -22,11 +22,11 @@
 ## Phase 6a work
   - Further discuss comments on task 3, telecommute model
     - Discussed where to put the work from home model and how it relates to what accessibilities are available to use
-    - SANDAG model is inside usual work location 
-    - SANDAG model doesn't use the usual work location destination choice mode choice logsum, but a very similar measure computed ahead of time by SANDAG's accessibility calculator
+    - SANDAG work from home model is programmed within the usual work location model
+    - SANDAG model doesn't use the usual work location destination choice mode choice logsum, but a similar measure computed ahead of time by SANDAG's accessibility calculator
     - Asim idea was to put after work location in order to use the destination choice mode choice logsum, but this is funny sequencing
-    - The Asim aggregate accessibilities calculator from TM1 doesn't have the same accessibility measure from SANDAG so we probably need to use something similar
-    - Let's review some of the implementations in practice - TM1, SANDAG, DaySim, and others
+    - The Asim aggregate accessibilities calculator from TM1 doesn't have the same accessibility measures as SANDAG so we probably need to use something similar
+    - Let's review some of the implementations in practice - TM1, SANDAG, DaySim, and others - and then finalize the plan with something practical
   - Joel working on task 4, transit pass ownership model use case examples
   - I'm now testing the chunking improvements for task 7, usability enhancements
     - Improvements won't necessary make the model run faster, but it should help with figuring out the optimal chunksize, which can help make more efficient use of available resources, which can help free up more resources, which can then be utilized to help reduce runtimes
