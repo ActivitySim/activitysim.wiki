@@ -29,5 +29,5 @@
   - Joel working on task 4, transit pass ownership model use case examples
   - I'm now testing the chunking improvements for task 7, usability enhancements
     - Improvements won't necessary make the model run faster, but it should help with figuring out the optimal chunksize, which can help make more efficient use of available resources, which can help free up more resources, which can then be utilized to help reduce runtimes
-    - I'll test a 128gb and 256gb example for example to help us understand the new feature
+    - I'll test a 128gb versus 256gb setup for example to help us understand the new feature
   - Will do a release when these features are ready, this will be version 1.0
