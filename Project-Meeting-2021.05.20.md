@@ -1,5 +1,5 @@
 ## Project admin
-  - Any admin, PMC updates?
+  - Partners only meeting right after this, please join!
 
 ## Phase 6a work
   - Task 3 telecommute model
