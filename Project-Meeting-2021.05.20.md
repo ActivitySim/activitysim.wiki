@@ -1,5 +1,6 @@
 ## Project admin
   - Partners only meeting right after this, please join!
+  - Add [server specs page](https://github.com/ActivitySim/activitysim/wiki/Server-Specs)
 
 ## Phase 6a work
   - Task 3 telecommute model
