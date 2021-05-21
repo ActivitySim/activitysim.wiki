@@ -1,0 +1,5 @@
+The purpose of this page is to document hardware configurations used to run ActivitySim models.  
+
+| Machine |  OS     |  Physical Processors  |  Logical Processors  |  Processor Speed                 |  RAM   (GB) |  Disk   Type  |  Disk   Size  |  Zone   System Type (1 \| 2 \| 3)  |  Number of households  |  Number of TAZs | Number of MAZs | Number of TAPs |  Number of TAZ skims  |  Number   of TAP skims  |
+|---------|---------|-----------------------|----------------------|----------------------------------|-------------|---------------|---------------|------------------------------------|------------------------|-----------------|----------------|----------------|-----------------------|-------------------------|
+| RSG     | Windows | 32                    | 64                   | Intel Xeon Silver 4216 @ 2.1 Ghz | 512         |               | 900 GB        |                                    |                        |                 |                |                |                       |                         |
