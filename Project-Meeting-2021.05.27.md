@@ -1,2 +1,2 @@
-# Transit pass ownership
-  - Joel share fare discounts analysis
+# Phase 6a
+  - Joel share SEMCOG transit fare discounts analysis 
