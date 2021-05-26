@@ -3,7 +3,7 @@
     - No new issues
   - New page added for [Server Specs](https://github.com/ActivitySim/activitysim/wiki/Server-Specs)
   - Reviewed [auto-chunking calculation improvements and results](https://docs.google.com/spreadsheets/d/1W9Sa1sSfKzDQKh_jU5gMbLlBFnay100OWUPEJ5FQybk/edit?usp=sharing)
-    - Feature is working well and I'm working on updating the user's guide to describe the change
+    - Feature is working well and I'm working on updating the user's guide to describe the new settings
     - Also need to update the examples 
     - Some discussion about running the model massively parallel to get really fast runtimes and the architectural challenges for such a setup
     - Will add times for the single process start up and shutdown steps that are similar across the different scenarios
