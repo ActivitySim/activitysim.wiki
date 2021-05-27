@@ -10,4 +10,4 @@
     - SANDAG shared the aggregate accessibility model results for comparison
     - Need to discuss with SEMCOG team how best to update/approximate for the SEMCOG example
   - Release
-    - Working toward tidying these items up for release as version 1.0
+    - Working on tidying these items up for release as version 1.0
