@@ -1,6 +1,6 @@
 # Phase 6a Update
   - Transit pass
-    - Joel share SEMCOG transit fare discounts analysis 
+    - Joel share SEMCOG transit fare discounts [analysis](presentation/transit%20pass%20estimation%20results%202021-05-25.pptx)
     - Will code into SEMCOG example next
   - Chunking
     - I ran a few more chunking improvement [scenarios](https://docs.google.com/spreadsheets/d/1W9Sa1sSfKzDQKh_jU5gMbLlBFnay100OWUPEJ5FQybk/edit#gid=1765556992) for discussion
