@@ -1,9 +1,11 @@
 # Phase 6a Update
   - Transit pass
     - Joel share SEMCOG transit fare discounts analysis 
+    - Will code into SEMCOG example next
   - Chunking
-    - I ran a few more chunking improvement scenarios for discussion
+    - I ran a few more chunking improvement [scenarios](https://docs.google.com/spreadsheets/d/1W9Sa1sSfKzDQKh_jU5gMbLlBFnay100OWUPEJ5FQybk/edit#gid=1765556992) for discussion
     - I'm working on updating the documentation for the improved chunking settings
     - Jeff to soon work on the additional two usability features
   - Work from home
     - SANDAG shared the aggregate accessibility model results for comparison
+    - Need to update the SEMCOG example
