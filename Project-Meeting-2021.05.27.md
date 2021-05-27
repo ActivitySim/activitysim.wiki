@@ -8,6 +8,6 @@
     - Jeff to soon work on the additional two usability features
   - Work from home
     - SANDAG shared the aggregate accessibility model results for comparison
-    - Need to update the SEMCOG example with the revised model
+    - Need to review in detail and discuss with SEMCOG team how best to update/approximate for the SEMCOG example
   - Release
-    - Working toward tidying these items up to merge to develop and then to master for release as version 1.0
+    - Working toward tidying these items up for release as version 1.0
