@@ -4,8 +4,10 @@
     - Will code into SEMCOG example next
   - Chunking
     - I ran a few more chunking improvement [scenarios](https://docs.google.com/spreadsheets/d/1W9Sa1sSfKzDQKh_jU5gMbLlBFnay100OWUPEJ5FQybk/edit#gid=1765556992) for discussion
-    - I'm working on updating the documentation for the improved chunking settings
+    - I'm working on updating the documentation and examples for release
     - Jeff to soon work on the additional two usability features
   - Work from home
     - SANDAG shared the aggregate accessibility model results for comparison
-    - Need to update the SEMCOG example
+    - Need to update the SEMCOG example with the revised model
+  - Release
+    - Working toward tidying these items up to merge to develop and then to master for release as version 1.0
