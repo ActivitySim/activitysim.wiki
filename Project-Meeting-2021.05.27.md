@@ -5,7 +5,7 @@
     - Chunking batch processes chunks of choosers when there's not enough RAM to solve the entire problem at once across all processes
     - Other components constrain the runtimes as well, like the cache
     - CPU processing speed mattered a lot for ODOT so ODOT to try their machine and report back
-    - Let's try a couple more runs and then add share of time for the HH submodels since this part is the key part of the runtime
+    - Let's try a couple more runs and then add the share of time for the HH submodels since this is the key part of the multiprocessed runtime
     - It's not part of the current work effort, but it would be great to do a more systematic analysis to inform agency needs about how much hardware to buy
     - I'm working on updating the documentation and examples for release
     - Matrix load times can be slow for big models so a multithreaded loader could be helpful
