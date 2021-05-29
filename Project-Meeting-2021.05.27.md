@@ -9,7 +9,7 @@
     - It's not part of the current work effort, but it would be great to do a more systematic analysis to inform agency needs about how much hardware to buy
     - I'm working on updating the documentation and examples for release
     - Matrix load times can be slow for big models so a multithreaded loader would be helpful
-    - It runs faster on Linux so using a virtual machine (like docker) on Windows is another option
+    - It runs faster on Linux so one can use a virtual machine (like docker) on Windows as well
     - Jeff to soon work on the additional two usability features
   - Work from home
     - SANDAG shared the aggregate accessibility model results for comparison
