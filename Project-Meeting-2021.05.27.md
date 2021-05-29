@@ -16,7 +16,7 @@
     - Need to discuss with SEMCOG team how best to update/approximate for the SEMCOG example
   - Transit pass
     - Joel shared SEMCOG transit fare discounts [analysis](presentations/transit_pass_estimation_results_2021_05_25.pptx)
-    - Will code into SEMCOG example next.  Person type and operator skimmed fare discount percents will be added as user defined constants in the yaml files and then activated in the expression files if needed
+    - Will code into SEMCOG example next.  Person type and operator skimmed fare discount percents will be added as user defined constants in the yaml files and then referenced in the expression files
     - Interesting to note that almost all subsidy was either 100% (free) or not at all (full fare)
     - Will share scripts if interested in doing this in another region + MTC is talking with Joel about doing the work in the Bay area as well
   - Release
