@@ -1,0 +1,13 @@
+# Phase 6a
+  - Working on tidying up for the v1 release:
+    - Work from home and telecommute frequency submodels
+    - Transit pass ownership and pass subsidy submodels
+    - Autocalculation of chunking 
+    - Improved checkpointing of tables
+    - Smarter logging when no alternative found
+    - Additional items for release
+      - Update to conda forge for environment setup
+      - Fix full scale example downloads for skims*.omx issue
+      - Update docs and notebook for improvements
+    - Soon merge all to develop
+  - SEMCOG team working on implementing the new submodels
