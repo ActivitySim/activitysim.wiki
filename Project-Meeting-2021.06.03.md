@@ -5,10 +5,10 @@
     - Autocalculation of chunking 
     - Improved checkpointing of tables
     - Smarter logging when no alternative found
+    - Update docs and notebook for improvements
     - Additional items for release
       - Update to conda forge for environment setup
       - Fix full scale example downloads for skims*.omx issue
-      - Update docs and notebook for improvements
     - Soon merge all to develop
     - Need to update the transit pass model google doc
   - SEMCOG team working on implementing the full scale new submodels
