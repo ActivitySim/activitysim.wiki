@@ -4,7 +4,7 @@
 
 # Phase 6a
   - Working on tidying up for the v1 release:
-    - Update docs and notebook for improvements
+    - Update docs and notebooks for improvements
       - Work from home and telecommute frequency submodels
       - Transit pass ownership and pass subsidy submodels
       - Autocalculation of chunking 
