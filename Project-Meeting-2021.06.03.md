@@ -10,4 +10,5 @@
       - Fix full scale example downloads for skims*.omx issue
       - Update docs and notebook for improvements
     - Soon merge all to develop
+    - Need to update the transit pass model google doc
   - SEMCOG team working on implementing the new submodels
