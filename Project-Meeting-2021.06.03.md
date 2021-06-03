@@ -11,4 +11,4 @@
       - Update docs and notebook for improvements
     - Soon merge all to develop
     - Need to update the transit pass model google doc
-  - SEMCOG team working on implementing the new submodels
+  - SEMCOG team working on implementing the full scale new submodels
