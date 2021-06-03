@@ -1,3 +1,7 @@
+# Admin
+  - Anything to discuss on the partners' side?
+  - Phase 6b, marketing, etc?
+
 # Phase 6a
   - Working on tidying up for the v1 release:
     - Update docs and notebook for improvements
@@ -12,3 +16,4 @@
     - Soon merge all to develop
     - Need to update the transit pass model google doc
   - SEMCOG team working on implementing the full scale new submodels
+
