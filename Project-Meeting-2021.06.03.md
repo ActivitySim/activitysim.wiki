@@ -22,4 +22,4 @@
     - Soon merge all to develop
     - Need to update the transit pass model google doc
   - SEMCOG team working on implementing the full scale new submodels
-  - Next week Wu share SANDAG's 1, 2, and 3 zone testing progress
+  - Next week Wu share SANDAG's 1, 2, and 3 zone system testing progress
