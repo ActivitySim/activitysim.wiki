@@ -10,7 +10,7 @@
       - Autocalculation of chunking ([#406](https://github.com/ActivitySim/activitysim/issues/406))
         - Jeff Newman proposed a more systematic approach to benchmarking for Phase 6b that would be good to implement for future work such as this
       - Improved checkpointing of tables ([#405](https://github.com/ActivitySim/activitysim/issues/405))
-        - This is a good feature and something that could have been improved in DaySim
+        - This is a useful feature and something that could have been improved in DaySim
         - Agencies likely to just use an ActivitySim example as a starting point rather than translate their DaySim setup
       - Smarter logging when no alternative found ([#404](https://github.com/ActivitySim/activitysim/issues/404))
         - This 
