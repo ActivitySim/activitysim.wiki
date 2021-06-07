@@ -13,7 +13,6 @@
         - This is a useful feature and something that could have been improved in DaySim
         - Agencies likely to just use an ActivitySim example as a starting point rather than directly translate their CT-RAMP or DaySim setup
       - Smarter logging when no alternative found ([#404](https://github.com/ActivitySim/activitysim/issues/404))
-        - This 
     - Additional items for release
       - Update to conda forge for environment setup? ([#424](https://github.com/ActivitySim/activitysim/issues/424))
         - Jeff Newman to work on after this release; for now it seems to work well enough as is
