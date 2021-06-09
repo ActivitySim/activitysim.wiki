@@ -22,3 +22,4 @@
     - I'll test with and without checkpointing to see runtime differences
   - v1.0 release just about ready
     - Wrapping up doc updates, all code merged to develop and passing tests
+    - Plan to release later this week
