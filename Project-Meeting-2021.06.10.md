@@ -2,7 +2,7 @@
   - Making a few small doc updates for [v1 release](https://github.com/ActivitySim/activitysim/pull/426) with the plan to release this week
      - Will accept the PR, push to master, create the GitHub release, and post to pypi
      - Will tag and close relevant issues once release published
-  - Share logging of zero probs [runtimes](https://docs.google.com/spreadsheets/d/1W9Sa1sSfKzDQKh_jU5gMbLlBFnay100OWUPEJ5FQybk/edit#gid=1787395030)
+  - Shared runtimes with logging of zero probs turned on and off in [this workbook](https://docs.google.com/spreadsheets/d/1W9Sa1sSfKzDQKh_jU5gMbLlBFnay100OWUPEJ5FQybk/edit#gid=1787395030)
      - Increases runtimes, especially for the tour scheduling models, and so it's off by default but good for debugging
   - Still need to update transit subsidy and pass [google doc](https://github.com/ActivitySim/activitysim/wiki/Transit-Pass-Ownership) documentation
      - Add examples of expressions for person industry, geographic destination, and operator via an IVT indicator skim
