@@ -1,0 +1,11 @@
+## Agenda
+  - Transit pass model documentation review
+  - SANDAG performance improvements 
+    - compare model specifications
+    - pre-sampling performance
+    - tour mode choice
+    - controlling for hardware configuration
+  - conda forge improvements
+  - project management plan improvements
+    - look ahead, Tuesday meetings with specific topics being planned ahead of time
+    - keep Thursday admin meeting
