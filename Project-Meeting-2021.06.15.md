@@ -1,11 +1,16 @@
 ## Agenda
   - [Transit pass model documentation](https://github.com/ActivitySim/activitysim/wiki/Transit-Pass-Ownership) review
-  - SANDAG performance improvements 
-    - compare model specifications
-    - pre-sampling performance
-    - tour mode choice
-    - controlling for hardware configuration
-  - conda forge improvements
-  - project management plan improvements
-    - look ahead, Tuesday meetings with specific topics being planned ahead of time
-    - keep Thursday admin meeting
+    - Document updated, please review 
+  - Getting started on SANDAG performance improvements review
+    - Compare model specifications
+    - Pre-sampling performance
+    - Tour mode choice
+    - Controlling for hardware configuration
+    - Additional ideas?
+  - Getting started on conda forge improvements
+    - Jeff Newman share overview and then get started
+    - Additional ideas?
+  - Rebooting our project management plan moving forward
+    - Tuesday meetings from now on have specific topics planned ahead of time
+    - Thursday remains an admin meeting
+    - Additional ideas?
