@@ -1,5 +1,5 @@
 ## Agenda
-  - Transit pass model documentation review
+  - [Transit pass model documentation](https://github.com/ActivitySim/activitysim/wiki/Transit-Pass-Ownership) review
   - SANDAG performance improvements 
     - compare model specifications
     - pre-sampling performance
