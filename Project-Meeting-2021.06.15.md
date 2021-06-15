@@ -1,4 +1,8 @@
 ## Agenda
+  - Rebooting our project management plan moving forward
+    - Tuesday meetings from now on have specific topics planned ahead of time
+    - Thursday remains an admin meeting
+    - Additional ideas?
   - Issues review
     - Updating the ARC model to v1.0
   - [Transit pass model documentation](https://github.com/ActivitySim/activitysim/wiki/Transit-Pass-Ownership) review
@@ -11,8 +15,4 @@
     - Additional ideas?
   - Getting started on conda forge improvements
     - Jeff Newman share overview and then get started
-    - Additional ideas?
-  - Rebooting our project management plan moving forward
-    - Tuesday meetings from now on have specific topics planned ahead of time
-    - Thursday remains an admin meeting
     - Additional ideas?
