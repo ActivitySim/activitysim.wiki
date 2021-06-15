@@ -33,7 +33,7 @@
     - Ran into a couple issues updating the ARC model to v1.0, [#428](https://github.com/ActivitySim/activitysim/issues/428) and [#429](https://github.com/ActivitySim/activitysim/issues/429)
     - Can we do a PR of changes back to the original repo?
     - Let's improve communication of revisions to agency examples to get the tests working
-    - Let's try to make small, separable pull requests labeled with the agency name - ARC - to help better notify agency partners
+    - Let's try to make small, separable pull requests labeled with the agency name to better notify partners
     - Try to run tests on the real example
     - Periodically it's good to update the agency examples used in the test system
     - ARC memory issue likely due to need to reconfigure for chunking improvements
