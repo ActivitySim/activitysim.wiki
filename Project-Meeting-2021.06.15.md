@@ -37,5 +37,5 @@
     - Periodically it's good to update the agency examples used in the test system
     - ARC memory issue likely due to need to reconfigure for chunking improvements
     - @Clint to test and let me know if he runs into issues
-    - Travis test machines are small, like 4GB RAM, and so it's difficult for us to automatically test bigger/better/full scale implementations
-    - This is a good area of improvement 
+    - Small ARC test example passed tests but bigger/better/full scale example not part of Travis since the machines are small, like 4GB RAM
+    - We need to keep working on improvements to our test system
