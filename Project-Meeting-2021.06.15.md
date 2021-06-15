@@ -11,12 +11,13 @@
   - Getting started on SANDAG performance improvements review
     - Goal is to understand performance differences from 1 zone to 2 zone
     - Compare model specifications for model implementations
-    - Tour mode choice slows a lot from 1 zone to 2 zone, why?
+    - Tour mode choice slows from 1 zone to 2 zone, why?
     - Trip destination submodel slows down as well 
     - Want to control hardware configuration as well
     - Maybe some stuff from [#377](https://github.com/ActivitySim/activitysim/issues/377) could be helpful as well
     - @Ben and Jeff Newman compare specs and review logging
     - @SANDAG share logfiles, run with same specs across runs, and update example_sandag (by testing on a fork)
+    - Created issue [#431](https://github.com/ActivitySim/activitysim/issues/431) for this
   - Getting started on conda forge improvements
     - Conda forge is volunteer run and they do quality checks / build process QA/QC
     - Takes a day to a week to get a response from conda forge
