@@ -36,7 +36,7 @@
     - Let's try to make small, separable pull requests labeled with the agency name to better notify partners
     - Try to run tests on the real example
     - Periodically it's good to update the agency examples used in the test system
-    - ARC memory issue likely due to need to reconfigure for chunking improvements
+    - ARC memory issue likely due to need to reconfigure for chunking improvements, i.e. training
     - @Clint to test and let me know if he runs into issues
     - Small ARC test example passed tests but bigger/better/full scale example not part of Travis since the machines are small, like 4GB RAM
     - We need to keep working on improvements to our test system
