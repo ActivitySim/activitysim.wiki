@@ -3,17 +3,39 @@
     - AMPO working on contract routing / NTPs
     - Tuesday meetings from now on have specific topics planned ahead of time
     - Thursday remains an admin meeting
-    - Additional ideas?
-  - Support / issues review
-    - Updating the ARC model to v1.0
-  - [Transit pass model documentation](https://github.com/ActivitySim/activitysim/wiki/Transit-Pass-Ownership) review
-    - Document updated, please review 
+    - Will discuss project admin plan some more on Thursday
+  - [Transit pass model documentation](https://github.com/ActivitySim/activitysim/wiki/Transit-Pass-Ownership) updated
+    - Document updated, please @Review
+    - We can update doc once SEMCOG finalizes the implementation
+    - MTC and Joel will be doing this for TM2 as well
   - Getting started on SANDAG performance improvements review
-    - Compare model specifications
-    - Pre-sampling performance
-    - Tour mode choice
-    - Controlling for hardware configuration
-    - Additional ideas?
+    - Goal is to understand performance differences from 1 zone to 2 zone
+    - Compare model specifications for model implementations
+    - Tour mode choice slows a lot from 1 zone to 2 zone, why?
+    - Trip destination submodel slows down as well 
+    - Want to control hardware configuration as well
+    - Maybe some stuff from [#377](https://github.com/ActivitySim/activitysim/issues/377) could be helpful as well
+    - @Ben and Jeff Newman compare specs and review logging
+    - @SANDAG share logfiles, run with same specs across runs, and update example_sandag (by testing on a fork)
   - Getting started on conda forge improvements
-    - Jeff Newman share overview and then get started
-    - Additional ideas?
+    - Conda forge is volunteer run and they do quality checks / build process QA/QC
+    - Takes a day to a week to get a response from conda forge
+    - Need to create conda forge automation script (yaml file kinda like travis) for build process
+    - Will need to first create for openmatrix as well
+    - Once you tag a release then conda forge does the rest
+    - Will do a PR to update the activitysim install and software dev process docs as well
+    - Will continue to support pip as well so we have a non-conda compatible version as well
+    - Will add folks to conda forge resource owners
+    - Will put a copy of the conda forge yaml in the asim repo (and openmatrix repo) so we don't lose track of it
+    - @Jeff get started on [#424](https://github.com/ActivitySim/activitysim/issues/424)
+  - Support / issues review
+    - Ran into a couple issues updating the ARC model to v1.0, [#428](https://github.com/ActivitySim/activitysim/issues/428) and [#429](https://github.com/ActivitySim/activitysim/issues/429)
+    - Can we do a PR of changes back to the original repo?
+    - Let's improve communication of revisions to agency examples to get the tests working
+    - Let's try to make small, separable pull requests labeled with the agency name - ARC - to help better notify agency partners
+    - Try to run tests on the real example
+    - Periodically it's good to update the agency examples used in the test system
+    - ARC memory issue likely due to need to reconfigure for chunking improvements
+    - @Clint to test and let me know if he runs into issues
+    - Travis test machines are small, like 4GB RAM, and so it's difficult for us to automatically test bigger/better/full scale implementations
+    - This is a good area of improvement 
