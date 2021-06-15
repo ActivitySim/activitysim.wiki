@@ -1,4 +1,6 @@
 ## Agenda
+  - Issues review
+    - Updating the ARC model to v1.0
   - [Transit pass model documentation](https://github.com/ActivitySim/activitysim/wiki/Transit-Pass-Ownership) review
     - Document updated, please review 
   - Getting started on SANDAG performance improvements review
