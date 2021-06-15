@@ -1,5 +1,6 @@
 ## Agenda
   - Rebooting our project management plan moving forward
+    - AMPO working on contract routing / NTPs
     - Tuesday meetings from now on have specific topics planned ahead of time
     - Thursday remains an admin meeting
     - Additional ideas?
