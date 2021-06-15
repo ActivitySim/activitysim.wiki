@@ -28,7 +28,7 @@
     - Will add folks to conda forge resource owners
     - Will put a copy of the conda forge yaml in the asim repo (and openmatrix repo) so we don't lose track of it
     - @Jeff get started on [#424](https://github.com/ActivitySim/activitysim/issues/424)
-  - Support / issues review
+  - ARC update issues
     - Ran into a couple issues updating the ARC model to v1.0, [#428](https://github.com/ActivitySim/activitysim/issues/428) and [#429](https://github.com/ActivitySim/activitysim/issues/429)
     - Can we do a PR of changes back to the original repo?
     - Let's improve communication of revisions to agency examples to get the tests working
