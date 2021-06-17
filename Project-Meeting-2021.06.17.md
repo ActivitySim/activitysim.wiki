@@ -6,3 +6,4 @@
     - Setup Phase 6b scoped tasks as [Milestones](https://github.com/ActivitySim/activitysim/milestones?state=closed) with issues like before?
     - Encourage agencies to update their in-development examples
   - Cancel next Tuesday's call due to TRB Planning Applications
+    - Set topics for upcoming Tuesday meetings based on the 6b scoped tasks?
