@@ -1,7 +1,7 @@
 ## Project admin
   - Contract / NTP status
   - Approach to PM discussion
-    - Manage todos through issues and assignments?
+    - Manage todos through [issues](https://github.com/ActivitySim/activitysim/issues) and assignments?
     - Share [JOSS](https://joss.theoj.org/) approach
     - Setup Phase 6b scope as [Milestones](https://github.com/ActivitySim/activitysim/milestones?state=closed) with issues like before 
     - Encourage agency example updates - SEMCOG, ARC, SANDAG all coming soon I believe
