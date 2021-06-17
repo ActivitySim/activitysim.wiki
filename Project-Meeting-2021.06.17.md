@@ -3,6 +3,6 @@
   - Approach to PM discussion
     - Manage todos through [issues](https://github.com/ActivitySim/activitysim/issues) and assignments?
     - Share [JOSS](https://joss.theoj.org/) approach, which is managed through GitHub as well
-    - Setup Phase 6b scope as [Milestones](https://github.com/ActivitySim/activitysim/milestones?state=closed) with issues like before 
-    - Encourage agency example updates - SEMCOG, ARC, SANDAG all coming soon I believe
+    - Setup Phase 6b scoped tasks as [Milestones](https://github.com/ActivitySim/activitysim/milestones?state=closed) with issues like before?
+    - Encourage agencies to update their in-development examples
   - Cancel next Tuesday's call due to TRB Planning Applications 
