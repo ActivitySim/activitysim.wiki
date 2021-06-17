@@ -1,4 +1,4 @@
-## Phase 6b admin
+## Project admin
   - Contract / NTP status
   - Approach to PM discussion
     - Manage todos through issues and assignments?
