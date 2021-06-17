@@ -1,4 +1,4 @@
-## Project admin
+## Project admin discussion
   - Contract / NTP status
   - Approach to PM discussion
     - Manage todos through [issues](https://github.com/ActivitySim/activitysim/issues) and assignments?
