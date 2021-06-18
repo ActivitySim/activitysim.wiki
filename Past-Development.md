@@ -1,3 +1,13 @@
+###  Phase 6a from Fall 2020 through June 2021
+  - [[Scope of Work | Phase-6a-Scope-of-Work]]
+  - [[Meeting Notes]]
+- Wiki Pages
+  - [[Telecommute]] model 
+  - [[Transit-Pass-Ownership]] model
+  - [[Representative logsums mini-spec | other_docs/tour_departure_and_duration_alternatives_rep_logsums.xlsx]]
+  - [[Improved test system to cover activitysim use cases | Improved-test-system-to-cover-activitysim-use-cases]]
+  - [[Multi-region timing Google Sheets | Multi-region-Timing]]
+
 ###  Phase 5 from Fall 2019 through 2020
   - [[Scope of Work | Phase 5 Scope of Work]]
   - [[Meeting Notes]]
