@@ -20,3 +20,4 @@ During phase 6a, the following special topics were added to the wiki:
   - [[Transit-Pass-Ownership]] model
   - [[Representative logsums mini-spec | other_docs/tour_departure_and_duration_alternatives_rep_logsums.xlsx]]
   - [[Improved test system to cover activitysim use cases | Improved-test-system-to-cover-activitysim-use-cases]]
+  - [[Multi-region timing Google Sheets | Multi-region-Timing]]
