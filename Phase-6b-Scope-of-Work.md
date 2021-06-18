@@ -18,14 +18,20 @@
 **Deliverable(s):**
 - ...
 
+[top](#table-of-contents)
+
 ### Task 3: Software Development Tools
 ...
 
 **Deliverable(s):**
 - ...
 
+[top](#table-of-contents)
+
 ### Task 4: Visualizer
 ...
+
+[top](#table-of-contents)
 
 **Deliverable(s):**
 - ...
