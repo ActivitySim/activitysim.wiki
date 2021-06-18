@@ -1,10 +1,28 @@
 ## Project admin discussion
-  - Contract / NTP status
+  - Phase 6b NTP coming soon
   - Approach to PM discussion
-    - Manage todos through [issues](https://github.com/ActivitySim/activitysim/issues) and assignments?
-    - Setup Phase 6b scoped tasks as [Milestones](https://github.com/ActivitySim/activitysim/milestones?state=closed) with issues like before?
-    - Share [JOSS](https://joss.theoj.org/) approach, which is managed through GitHub as well
-    - Encourage agencies to update their in-development examples
-    - Possibly try to get into a more asynchronous online management approach
-  - Cancel next Tuesday's call due to TRB Planning Applications
-    - Set topics for upcoming Tuesday meetings based on the 6b scoped tasks?
+    - I shared the "all in GitHub" approach for editing for [JOSS](https://joss.theoj.org/)
+    - It's a somewhat different scope, but the basic idea is to do as much asynchronous online as possible using GitHub
+    - Folks like this idea - basically everything becomes an issue 
+    - We'll still have our meetings, but Tuesday meetings will be scheduled for specific 6b tasks:
+      - vehicle type model
+      - conda forge update
+      - airspeed velocity benchmarking update
+      - visualizer
+      - orca becomes an official dependency
+    - And leftover time can be for issue resolution / support
+    - Thursday meeting will remain for project admin as well
+    - We will self assign issues - Jeff, Clint, me - and manage our support budgets
+    - Issue assignment on a first come first serve basis
+    - We'll check in periodically on budget
+    - And if issue responses are more than a couple hours, then we'll comment and pause and discuss with the partners before proceeding with more LOE
+    - Each contractor will add their phase 6b scoped tasks to the wiki
+    - We'll drop use of Milestones since they haven't been very useful
+    - We're going to try this approach for a few months and see how it goes
+    - We'll want to create a few more issue labels for the various issue statuses
+    - We decided each issue has one owner so we need to revise [#431](https://github.com/ActivitySim/activitysim/issues/431)
+  - Upcoming calls
+    - Cancel next Tuesday's call due to TRB Planning Applications
+    - Joe to send invite for 7/1
+    - Ok to cancel 8/12 meeting
+    - We'll create a schedule for upcoming Tuesday calls based on the scoped 6b tasks
