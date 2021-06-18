@@ -11,5 +11,6 @@ Phase 6b started in June 2021 and the [[Phase 6b Scope of Work]] consists of the
 The phase 6b meeting notes are on the [[Meeting Notes|Meeting-Notes]] page.
 
 ### Phase 6b Wiki Pages
-During phase 6b, the following special topics will be added to the wiki:
+During phase 6b, the following special topics will be added as new pages to the wiki:
+  - ...
   - ...
