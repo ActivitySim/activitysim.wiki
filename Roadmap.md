@@ -2,7 +2,7 @@
 
 This page contains planned versions, or releases, of ActivitySim.  It is intended to be collaboratively created and edited by the partners in this project.  Below are the planned versions and planned features and/or improvements.  Existing releases of ActivitySim are [here](https://github.com/ActivitySim/activitysim/releases) and also on [PyPI](https://pypi.org/project/activitysim/).  Existing releases of PopulationSim are [here](https://github.com/ActivitySim/populationsim/releases) and also on [PyPI](https://pypi.org/project/populationsim/).  
 
-  - ActivitySim v1.0 Early 2021
+  - ActivitySim v1.0 June 2021
     - [Completion of estimation integration through trip models](Phase-6a-Scope-of-Work)
     - [Work from home and telecommute frequency models](Phase-6a-Scope-of-Work) (in cooperation with the SEMCOG ABM project) 
     - [Transit pass ownership model](Phase-6a-Scope-of-Work) (in cooperation with the SEMCOG ABM project)
