@@ -21,6 +21,7 @@
     - We're going to try this approach for a few months and see how it goes
     - We'll want to create a few more issue labels for the various issue statuses
     - We decided each issue has one owner so we need to revise [#431](https://github.com/ActivitySim/activitysim/issues/431)
+    - I'll tidy up the issues, wiki, etc. to get this approach started
   - Upcoming calls
     - Cancel next Tuesday's call due to TRB Planning Applications
     - Joe to send invite for 7/1
