@@ -24,5 +24,5 @@
   - Upcoming calls
     - Cancel next Tuesday's call due to TRB Planning Applications
     - Joe to send invite for 7/1
-    - Ok to cancel 8/12 meeting
+    - Cancelled 8/12 meeting
     - We'll create a schedule for upcoming Tuesday calls based on the scoped 6b tasks
