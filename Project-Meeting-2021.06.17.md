@@ -5,11 +5,11 @@
     - It's a somewhat different scope, but the basic idea is to do as much asynchronous online as possible using GitHub
     - Folks like this idea - basically everything becomes an issue 
     - We'll still have our meetings, but Tuesday meetings will be scheduled for specific 6b tasks:
-      - vehicle type model
-      - conda forge update
-      - airspeed velocity benchmarking update
-      - visualizer
-      - orca becomes an official dependency
+      - vehicle type model [#438](https://github.com/ActivitySim/activitysim/issues/438)
+      - conda forge update [#424](https://github.com/ActivitySim/activitysim/issues/424)
+      - airspeed velocity benchmarking update (Newman)
+      - visualizer (Clint)
+      - orca becomes an official dependency [#437](https://github.com/ActivitySim/activitysim/issues/437)
     - And leftover time can be for issue resolution / support
     - Thursday meeting will remain for project admin as well
     - We will self assign issues - Jeff, Clint, me - and manage our support budgets
