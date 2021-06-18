@@ -1,7 +1,7 @@
 ActivitySim work is done in Phases.  Phases are typically six or twelve months in length and often start in the summer.  This page provides an overview of the current phase of work.
 
 ## Phase 6b
-Phase 6a started in late Fall 2020 and the [[Phase 6a Scope of Work]] consists of the following tasks:
+Phase 6b started in June 2021 and the [[Phase 6b Scope of Work]] consists of the following tasks:
   - [[task 1 project management | Phase-6b-Scope-of-Work#task-1-project-management]]
   - [[task 2 vehicle type model | Phase-6b-Scope-of-Work#task-2-vehicle-type-model]]
   - [[task 3 software development tools | Phase-6b-Scope-of-Work#task-3-software-development-tools]]
