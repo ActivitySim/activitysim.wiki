@@ -5,18 +5,34 @@
   - [Task 4: Visualization](#task-4-visualization)  
 
 ### Task 1: Project Management
-...
+Consultant will provide management support for the overall project, including conference call management with the project team, coordination with the ActivitySim Project Management Committee (PMC). Consultant will provide maintenance and support services to ensure ActivitySim and PopulationSim are in good working order. Tasks include dealing with updates in dependent packages, maintaining the test system, examples, and documentation, assisting with pull requests, making improvements based on agency user feedback, supporting agency users with questions, and implementing agreed upon GitHub issues.  Consultant will also provide code review, software development support, and support performance enhancement activities of project team members. All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.
 
 **Deliverable(s):**
-- ...
+  - Co-management of ActivitySim Project Management Committee Weekly Meetings
+  - Pre-and Post-Meeting Notes
+  - Email and online support to contributor and agency user and pull requests
+  - Updated source code as necessary
+  - Updated examples as necessary
+  - Updated documentation as necessary
+  - Updated tests as necessary
+  - Updated issues as necessary
 
 [top](#table-of-contents)
 
 ### Task 2: Vehicle Type Model
-...
+Consultant will draft an initial design for household-level vehicle modeling and meet with the ActivitySim agency partners to discuss. We will revise the draft design based on ActivitySim partner feedback and deliver a final revised design and discuss with the partners. The draft design will include a discussion and review of methods and requirements, proposed revisions to the software platform, the example to use for testing and verification, the verification plan, and the documentation plan. Consideration of CAVs will also be discussed.
+
+A new vehicle type submodel will be added that attributes household vehicles with characteristics such as vehicle type (like auto and light truck chassis), vehicle capacity (number of people the vehicle can carry), power train type (ICE / Hybrid EV/Plug-in EV), vehicle range and vehicle age. It is anticipated Consultant will estimate the vehicle type model based on the 5,000 household Bay Area TNC survey data, but other recent household travel diary survey may be used if the Bay Area data is insufficient.  RSG will run the submodel with the existing example model and reasonably verify goodness-of-fit across key dimensions such as socio-demographics and geography.
+
+Consultant will implement a method for allocating household-generated VMT to household vehicles to support more detailed emissions estimates, as well as to potentially refine travel costs.  Consultant will work with ActivitySim partners to identify where and how information from the vehicle type model will be integrated into the ActivitySim run stream, using information such as travel purpose, travel party size and distance. Within the scope of this project, which does not request a full-featured vehicle allocation model, RSG will implement a relatively simple model that assigns the most likely vehicle type in the household to each auto tour as a function of household and person characteristics, tour characteristics, and attributes of all household vehicles.  This initial implementation will allocate a  vehicle to each tour independently at this stage, without scheduling each household vehicle to be used for only one tour at a time, The scheduling feature, which will require more extensive (re)programming, should be carried out in a subsequent phase of ActivitySim development, and that approach will also provide time to evaluate any other ways in which these initial vehicle choice and allocation models could be enhanced.
+
+RSG will update related components of the software to take advantage of the new vehicle submodel and table. If the user desires to read an input vehicle table, as opposed to create one during a model run, an initialize_vehicles submodel will be added that can read a vehicle table from CSV file, annotate it with custom expressions, ensure table keys are consistent with household IDs, and add it to the pipeline. Depending on the ultimate specification and location of the vehicle type and vehicle tour allocation (mid-stream or post-processor), consultant may provide an example updated downstream submodel, such as tour mode choice, to include household vehicle types to illustrate use of the new data.   Consultant will provide detailed technical documentation of all vehicle type and allocation models or methods.  Consultant will update the online users guide to include the new submodels and will add the new example and tests to the repository. The consultant will work with the ActivitySim partners to identify a limited number of sensitivity tests, informed by the ultimate model specification and implementation. 
 
 **Deliverable(s):**
-- ...
+ - Draft and final vehicle type model design and implementation plan, in project repository Wiki
+ - Pull request to ActivitySim repo with vehicle type model source code, documentation and tests
+ - Full scale vehicle type model and vehicle allocation model (either mid-stream or post-processor) implementation verified in an existing ActivitySim test implementation
+ - Sensitivity test documentation, in the project repository Wiki
 
 [top](#table-of-contents)
 
