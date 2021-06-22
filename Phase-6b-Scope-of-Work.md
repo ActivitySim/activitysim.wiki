@@ -2,7 +2,7 @@
   - [Task 1: Project Management](#task-1-project-management)  
   - [Task 2: Vehicle Type Model](#task-2-vehicle-type-model)  
   - [Task 3: Software Development Tools](#task-3-software-development-tools)  
-  - [Task 4: Visualizer](#task-4-visualizer)  
+  - [Task 4: Visualization](#task-4-visualization)  
 
 ### Task 1: Project Management
 ...
@@ -41,12 +41,20 @@ Consultant will submit a pull request to remove the “orca.py” file from the 
 
 [top](#table-of-contents)
 
-### Task 4: Visualizer
-...
+### Task 4: Visualization
+Consultant will work with the ActivitySim partners to develop a long-term roadmap documenting the vision, purpose, and priorities for visualization tools within the ActivitySim product. Consultant will document ActivitySim stakeholders’ purposes and needs for visualization tool, focusing on concrete visualization use cases within the partner agencies. Consultant will identify a common set of workflows and visualization needs that meets the needs of the broadest number of existing, and potential future, stakeholders. This long-term road map will identify specific tasks that can be executed sequentially or in parallel to develop a complete suite of visualization tools, and will define priority and level of effort for each item
+Consultant will scan the market for potential visualization frameworks that address the identified requirements including resources already deployed within the partner agencies. This scan will include both open-source tools, as well as proprietary technologies, and will review the identified solutions for fitness to purpose, extensibility, and implementation. Consultant will work with the ActivitySim partner agencies to recommend a preferred framework or solution.
+
+Informed by the identified preferred solution, Consultant will assess ActivitySim’s existing data pipeline architecture and identify revisions and modifications required to support users’ ability to organize, run, store, analyze, and visualize the ActivitySim outputs in an automated way, considering the different contexts in which model data is used, such as model debugging, model calibration/validation, project analysis and scenario comparisons. Consultant will implement any necessary data pipeline tasks (e.g., data naming conventions, data schemas) to support automated visualization covered under this scope of work.
+
+Consultant will implement an initial version of a visualization platform that can be used to support detailed model development, debugging/calibration/validation, and results presentation. At a minimum this platform will present the user with a way to organize and access their model run outputs - show a “topsheet” of essential statistics, charts, and summaries that provide a run overview. Consultant will test, iterate, document, and deploy the tool as part of the ActivitySim repository, and will identify a small subset of ActivitySim partners to do the initial iterations and then roll out to the larger consortium as the feature set gets more compelling.
 
 [top](#table-of-contents)
 
 **Deliverable(s):**
-- ...
+- GitHub Wiki: Agency visualization requirements
+- GitHub Wiki: Roadmap for model data pipeline improvements and data visualization development
+- Pull Request: Code reflecting data pipeline improvements to support visualization tool and documentation
+- Pull Request: Visualization tool, deployed for an existing ActivitySim implementation
 
 [top](#table-of-contents)
