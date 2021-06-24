@@ -1,5 +1,14 @@
 ## Project Admin
-  - [6b Scope Review](Current-Development) and getting started
+  - [6b Scope](Current-Development) posted
   - Scheduling tasks / Tuesday meetings
+    - Visualization task will be discussed at the Tuesday 6/29 meeting
+      - It will be good to get early feedback
+      - Billy to present since Clint out
+      - Three stages to this work - agency tools inventory, uses cases/requirements, build something
+      - Billy/Clint create wiki page linked to Google doc for collecting partner feedback
+      - Invite Billy to meeting
+    - No meeting Tuesday 7/6 meeting
+    - Jeff Newman's software improvements task will be discussed at the Tuesday 7/13 meeting
+    - Vehicle type model task will be discussed at the Tuesday 7/20 meeting
   - [Issues](https://github.com/ActivitySim/activitysim/issues) update
-  - Additional topics for today?  Anything from the Planning Applications to discuss?
+    - I'll post comments on the issues
