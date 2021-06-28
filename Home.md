@@ -8,5 +8,5 @@ ActivitySim also has a [website](https://activitysim.github.io/) where you can g
 ## Wiki Overview
 This wiki covers the following:
   - [[Current Development]] - the current on-going phase of development work
-  - [[Future Development]] - work actively being scope or identified as a planned enhancement but not yet executed
+  - [[Future Development]] - work being scope or identified as a planned enhancement
   - [[Past Development]] - work that has already been completed
