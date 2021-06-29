@@ -6,7 +6,7 @@ This is part of [Task 4 of the Phase 6B](Phase-6b-Scope-of-Work#task-4-visualiza
 
 ## Visualization subtasks
 
-- Survey: [Viz: Viz tools and run management at each agency](Viz-tools-and-run-management-at-each-agency)
+- Survey: [Viz tools and run management at each agency](Viz-tools-and-run-management-at-each-agency)
 - Identify common workflows and needs that meet the broadest number of existing/future stakeholders
 - Document stakeholders purposes, needs, and use cases for visualization: long-term road map
 - Identify potential visualization frameworks & review for fitness, extensibility, implementation
