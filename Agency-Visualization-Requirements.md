@@ -1,21 +1,59 @@
-[Future Home of Agency Visualization Requirements]
+# Agency Visualization Requirements
 
 This is part of [Task 4 of the Phase 6B](Phase-6b-Scope-of-Work#task-4-visualization) work plan.
 
 ---
 
-## Visualization subtasks
+_**Stakeholders:** Please fill out this survey of the existing tools and workflows in use at your agency. We are interested in how you manage your model runs, what tools you use when analyze the results of those runs, and what capabilities you particularly like or particularly feel are missing/need improvement._
 
-- Survey: [Viz: Viz tools and run management at each agency](Viz-tools-and-run-management-at-each-agency)
-- Identify common workflows and needs that meet the broadest number of existing/future stakeholders
-- Document stakeholders purposes, needs, and use cases for visualization: long-term road map
-- Identify potential visualization frameworks & review for fitness, extensibility, implementation
-- Recommend preferred frameworks and solutions
-- Assess existing data pipeline architecture
-  - Identify revisions to support organization, storage, analysis
-  - Consider different contexts: debugging, calibration/validation, project analysis, scenario comparisons
-- Implement data pipeline modifications
-- Implement initial viz platform which supports the above use cases
-- Test, iterate, document, deploy tool(s) inside the ActivitySim repository
-  - A subset of agency partners will be involved in initial iterations, then roll out to larger consortium
+_After your agency has filled out the document, we will follow up with each of you for a brief interview or "show and tell" so we can better understand what is working and what is missing._
+
+_This is all going into one Wiki document so you can all see each other's responses: but **PLEASE** only edit the section for your own agency! Thanks!_ ✨
+
+## AGENCY SURVEY 
+
+---
+### ARC
+
+**1. Run management. How do you currently manage model run inputs and outputs?** Think about the different contexts such as model development, calibration/validation, and project-based model application work.
+
+
+**2. Visualization now: which tools do you _currently use_ for visualizing model outputs?** Do you have proprietary packages, agency-written scripts/tools, etc. Is any of it web-based? 
+
+
+**3. Analysis needs: what do you feel is currently missing from your analyst visualization toolkit?** Are there things you can't do at all that you need? Are there things you _can_ do, but they are onerous or annoying or difficult?
+
+
+**4. Outward facing visualization: Stepping away from an internal analyst role and thinking about outward presentation, what would you need to help convey model outputs?** What tools do you use to get from model outputs to Board and TRB presentations?
+
+
+**5. At your agency, is a common viz toolkit something that would be added on top of existing tools that you already love, or more likely to be something that replaces existing workflows (if any)?** We ask because the task clearly states that the consortium _will coalesce_ around a common set of tools, and that will require changes for all of you!
+
+
+---
+### MET COUNCIL
+
+---
+### MTC
+
+---
+### MWCOG
+
+---
+### OHIO DOT
+
+---
+### OREGON DOT
+
+---
+### PSRC
+
+---
+### SANDAG
+
+---
+### SEMCOG
+
+---
+### SFCTA
 
