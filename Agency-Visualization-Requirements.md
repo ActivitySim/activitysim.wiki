@@ -8,6 +8,15 @@ _**Stakeholders:** Please fill out this survey of the existing tools and workflo
 
 _After your agency has filled out the document, we will follow up with each of you for a brief interview or "show and tell" so we can better understand what is working and what is missing._
 
+_Please consider the use cases mentioned in the task order when you are answering:_
+
+- Organize/access model results
+- Model debugging
+- Calibration/validation
+- Project analysis
+- Scenario comparisons
+- Results presentation
+
 _This is all going into one Wiki document so you can all see each other's responses: but **PLEASE** only edit the section for your own agency! Thanks!_ ✨
 
 ## AGENCY SURVEY 
