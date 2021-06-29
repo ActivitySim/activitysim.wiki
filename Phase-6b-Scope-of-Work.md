@@ -68,8 +68,10 @@ Consultant will implement an initial version of a visualization platform that ca
 [top](#table-of-contents)
 
 **Deliverable(s):**
-- GitHub Wiki: [[Viz: Roadmap for model data pipeline improvements and data visualization development | Visualization-and-Data-Pipelining-Roadmap]]
-- GitHub Wiki: [[Viz: SURVEY Agency visualization requirements | Agency-Visualization-Requirements]]
+- Memo documenting agency requirements
+  - GitHub Wiki: [[Viz: SURVEY Agency visualization requirements | Agency-Visualization-Requirements]]
+- Roadmap for model data pipeline improvements and data visualization development
+  - GitHub Wiki: [[Viz: Roadmap for model data pipeline improvements and data visualization development | Visualization-and-Data-Pipelining-Roadmap]]
 - Pull Request: Code reflecting data pipeline improvements to support visualization tool and documentation
 - Pull Request: Visualization tool, deployed for an existing ActivitySim implementation
 
