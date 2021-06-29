@@ -21,9 +21,6 @@ _This is all going into one Wiki document so you can all see each other's respon
 
 ## AGENCY SURVEY 
 
----
-### ARC
-
 **1. Run management. How do you currently manage model run inputs and outputs?** Think about the different contexts such as model development, calibration/validation, and project-based model application work.
 
 
@@ -37,6 +34,11 @@ _This is all going into one Wiki document so you can all see each other's respon
 
 
 **5. At your agency, is a common viz toolkit something that would be added on top of existing tools that you already love, or more likely to be something that replaces existing workflows (if any)?** We ask because the task clearly states that the consortium _will coalesce_ around a common set of tools, and that will require changes for all of you!
+
+
+
+---
+### ARC
 
 
 ---
