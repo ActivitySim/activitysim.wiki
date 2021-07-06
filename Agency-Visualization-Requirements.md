@@ -149,11 +149,15 @@ We create pre-aggregated .csv outputs that are controlled by an expression file.
 
 **3. Analysis needs: what do you feel is currently missing from your analyst visualization toolkit?** Are there things you can't do at all that you need? Are there things you _can_ do, but they are onerous or annoying or difficult?
 
+Visually tracing/mapping a person/household tours and trips is something that is missing from our visualization toolkit. We can do it, but it is not automated so it is pretty onerous. 
+
 
 **4. Outward facing visualization: Stepping away from an internal analyst role and thinking about outward presentation, what would you need to help convey model outputs?** What tools do you use to get from model outputs to Board, TRB presentations, and to the public?
 
 
 **5. At your agency, is a common viz toolkit something that would be added on top of existing tools that you already love, or more likely to be something that replaces existing workflows (if any)?** We ask because the task clearly states that the consortium _will coalesce_ around a common set of tools, and that will require changes for all of you!
+
+Change is fine, but I think it is important that a run automatically creates summaries that are immediately accessible and I think Jupyter notebooks--> html outputs makes a lot of sense for this. I would say the majority of our runs are looked at quickly and then deleted, so they often do not make it to our dashboard. We like Plotly Dash for web-based dashboards and have a lot of experience with it, but we are very open to other frameworks. Shiny is used quite heavily by our organization and I see a lot of positives around it. 
 
 ---
 ### SANDAG
