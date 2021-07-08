@@ -1,4 +1,10 @@
 ### Meeting Notes
+- [[July 29, 2021|Project Meeting 2021.07.29]]
+- [[July 27, 2021|Project Meeting 2021.07.27]]
+- [[July 22, 2021|Project Meeting 2021.07.22]]
+- [[July 20, 2021|Project Meeting 2021.07.20]]
+- [[July 15, 2021|Project Meeting 2021.07.15]]
+- [[July 13, 2021|Project Meeting 2021.07.13]]
 - [[July 8, 2021|Project Meeting 2021.07.08]]
 - [[July 1, 2021|Project Meeting 2021.07.01]]
 - [[June 29, 2021|Project Meeting 2021.06.29]]
