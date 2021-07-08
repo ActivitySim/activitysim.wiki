@@ -4,3 +4,7 @@
   - Discuss ideas for improving the release process to avoid manual / bottlenecked steps
     - Can agency partners do the full scale testing?
     - Automate building and releasing of the package?
+  - Discuss status of phase 6b work items
+    - Visualization
+    - Software build improvements
+    - Vehicle type model
