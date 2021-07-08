@@ -5,6 +5,6 @@
     - Can agency partners do the full scale testing?
     - Automate building and releasing of the package?
   - Discuss status of phase 6b work items
-    - Visualization
+    - Visualization - @Everyone - please update your section of https://github.com/ActivitySim/activitysim/wiki/Agency-Visualization-Requirements
     - Software build improvements
     - Vehicle type model
