@@ -119,16 +119,16 @@ At the early stage of Gen3 Model development, our agency is open to either optio
 
 **1. Run management. How do you currently manage model run inputs and outputs?** 
 In short the answer is "Informally".  
-In loong - Anything that is spatial (input / output) we try and retain in our PTV (Visum) database - this includes all network and zonal (three zone system) inputs and outputs.  Visum is our one stop shop for spatial input and output data.
+In long - Anything that is spatial (input / output) we try and retain in our PTV (Visum) database - this includes all network and zonal (three zone system) inputs and outputs.  Visum is our one stop shop for spatial input and output data.
 
-There are a large number of inputs/outputs that aren't spatial for these we try to keep everything in easy to machine read csvs (or text files).  We attempt to keep all inputs and outputs documented on our wiki (for meta data).  Matrices are stored in OMX.  For calibration data we strive to put target data into the same format as ABM output - that way any visualazation / comparison tool we develop for calibration also works for ABM-2-ABM run comparison.  
+There are a large number of inputs/outputs that aren't spatial for these we try to keep everything in easy to machine read csvs (or text files).  We attempt to keep all inputs and outputs documented on our wiki (for meta data).  Matrices are stored in OMX.  For calibration data we strive to put target data into the same format as ABM output - that way any visualization / comparison tool we develop for calibration also works for ABM-2-ABM run comparison.  
 
-I would say our outputs (from CT-RAMP) are currently a mess.  What we are pushing ActivitySim towards is to have an output structure that looks just like an augmented survey (with a single household table, person table, trip table, vehicle table...).  There will likely be hundreds to thousands of interim decision context fields on some of these tables (like trip potentionally).  These should be stored in hdf5, but be user specified for which fields are exported in the user friendly csv that is used for 99% of analysis / visualization.  This is a wish list design element, not current practice.
+I would say our outputs (from CT-RAMP) are currently a mess.  What we are pushing ActivitySim towards is to have an output structure that looks just like an augmented survey (with a single household table, person table, trip table, vehicle table...).  There will likely be hundreds to thousands of interim decision context fields on some of these tables (like the trip table potentially).  These should be stored in hdf5, but be user specified for which fields are exported in the user friendly csv that is used for 99% of analysis / visualization.  This is a wish list design element, not current practice.
 
 
 **2. Visualization now: which tools do you _currently use_ for visualizing model outputs?** 
-We use PTV-Visum to visual spaitial data, along with ESRI-ArcGIS and QGIS
-We have an RSG custom writen (in R) html visualizer to review ABM-2-ABM outputs.  Additionally, since we have processed our target data to look like ABM outputs, we use this visualizer to compare the ABM to target data during build / calibration.
+We use PTV-Visum to visual spatial data, along with ESRI-ArcGIS and QGIS
+We have an RSG custom written (in R) html visualizer to review ABM-2-ABM outputs.  Additionally, since we have processed our target data to look like ABM outputs, we use this visualizer to compare the ABM to target data during build / calibration.
 
 Everything else is custom written scripts for common data analysis tasks/requests.  We are working on building a documented wiki library of these various task/request specific "functions" we are putting together.
 
@@ -137,7 +137,7 @@ Nothing we have is web-based, but we are looking to put our functions / tools on
 
 **3. Analysis needs: what do you feel is currently missing from your analyst visualization toolkit?** 
 As noted in 1 - we want the ABM outputs better formatted - I think we are working towards that with ActivitySim.
-Other than that, we are pretty happy with our visualization tools for CT-RAMP, we are hoping to get similar (maybe improved) funcationality in ActivitySim.
+Other than that, we are pretty happy with our visualization tools for CT-RAMP, we are hoping to get similar (maybe improved) functionality in ActivitySim.
 A critical element for us is to be able to do multiple scenario comparisons.  At least 2 scenarios.  Looking at the results from one run is of very little value for us.  Our current visualization tools are really only built for looking at 2 scenarios.  It would be a very interesting and meaningful upgrade to be able to look at X number of scenarios with the given tool.
 
 
