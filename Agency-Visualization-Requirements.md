@@ -183,22 +183,25 @@ Change is fine, but I think it is important that a run automatically creates sum
 **1. Run management. How do you currently manage model run inputs and outputs?** Think about the different contexts such as model development, calibration/validation, and project-based model application work.
 
 - A protected standard release folder contains the software, configuration settings, and common input files.  An analyst first generates a scenario using the standard release copying over the software, common inputs, and setting up scenario specific configurations. The analyst then modify inputs for the specific scenario, such as modifying networks.  Then, the analyst starts the model run inside EMME via a GUI, including options to skip some steps if desired.
-- Inputs and raw outputs are flat files or EMME matrices in the scenario folder.  An automated data exporting step is run after model completion to transform outputs and some inputs to flat files that are ready for loading into a SQL database.  The data exporting step appends skims to the trip lists, which are loaded into the database.  Matrix skims are not loaded into the database because they are very large. 
-- Each scenario loaded into the database is assigned with a unique scenario ID, year, analyst name, etc.  A set of standard SQL stored procedures are used to generate reports and performance summaries.
+- Inputs and raw outputs are flat files or EMME matrices in the scenario folder.  An automated data exporting step is run after model completion to transform outputs and some inputs to flat files that are ready for loading into a SQL database.  Database loading is automated and is scheduled at night time to avoid choking the database. If needed, a DBA can manually loading a scenario into the database.  The data exporting step appends skims to the trip lists, which are loaded into the database.  Matrix skims are not loaded into the database because they are very large. 
+- Each scenario loaded into the database is assigned with a unique scenario ID, year, analyst name, etc.  A set of standard SQL stored procedures are used to generate reports and performance metrics.
 - A separate Python-based procedure can be run to generate multiple scenario comparisons, including mode shares, trip length, trip purposes, total demand, VMT, VHT, and VHD etc. This Python-based procedure grab data directly from raw outputs, skipping the SQL database. We use this procedure for internal model result investigations. 
-- For base year, a validation folder is created with an automated step to generate comparisons (a flat file) between counts/observed speeds and model estimated volumes/speeds. Then the analyst run a separate step to generate a PowerBI based story map using the comparison file.  An example PowerBI validation story map: https://storymaps.arcgis.com/stories/514f1f63879945999c6fe31c3fc7f666
-
+- For a base year, a validation folder is created with an automated step to generate comparisons (a flat file) between counts/observed speeds and model estimated volumes/speeds. Then the analyst run a separate step to generate a PowerBI based story map using the comparison file.  An example PowerBI validation story map: https://storymaps.arcgis.com/stories/514f1f63879945999c6fe31c3fc7f666
+- Stand alone web-based visualization of SB743 VMT metrics.
 **2. Visualization now: which tools do you _currently use_ for visualizing model outputs?** Do you have proprietary packages, agency-written scripts/tools, etc. Is any of it web-based? 
-
+- For model calibration results, we use a html based visualizer developed by RSG, similar to some other member agencies.  For base year model validation, we use an PowerBI-based story map (see above).
 
 **3. Analysis needs: what do you feel is currently missing from your analyst visualization toolkit?** Are there things you can't do at all that you need? Are there things you _can_ do, but they are onerous or annoying or difficult?
 
+- A unified/standard visualization toolkit that utilizes the same platform, such as PowerBI.
+- Visualization of the reports/tables generated from the SQL stored procedures.
+- A tier-ed visualization platform that caters to different needs of modeling staff, planning staff, board members, and the general public. 
 
 **4. Outward facing visualization: Stepping away from an internal analyst role and thinking about outward presentation, what would you need to help convey model outputs?** What tools do you use to get from model outputs to Board, TRB presentations, and to the public?
-
+- Most board presentations are via an additional step, working with GIS staff, to create static maps from modeling data. It would be great if the ActivitySim visualization tool can reduce the need for static maps. 
 
 **5. At your agency, is a common viz toolkit something that would be added on top of existing tools that you already love, or more likely to be something that replaces existing workflows (if any)?** We ask because the task clearly states that the consortium _will coalesce_ around a common set of tools, and that will require changes for all of you!
-
+- Our PowerBI based validation story map is well received by most stakeholders. It would be great to build other missing visualization pieces on top of it. 
 ---
 ### SEMCOG
 
