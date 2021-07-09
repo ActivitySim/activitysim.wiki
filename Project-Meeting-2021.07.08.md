@@ -14,6 +14,6 @@
     - Jeff Newman 
     - Maybe we should start using [GitHub Projects](https://github.com/ActivitySim/activitysim/projects) for tracking current work?  
       - Let's discuss next time we talk
-      - I put all the current todos into the Project board - https://github.com/ActivitySim/activitysim/projects/1
+      - I put all the current todos into the [Project board](https://github.com/ActivitySim/activitysim/projects/1)
     - Enrique and Stefan to do full scale testing more often to help with the burden of testing/release
     - We're going to try to automate building and releasing of the package since it's manual right now and bottlenecked with me.  Ben and Jeff Newman to work on. #139.
