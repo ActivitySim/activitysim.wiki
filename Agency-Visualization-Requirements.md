@@ -187,7 +187,8 @@ Change is fine, but I think it is important that a run automatically creates sum
 - Each scenario loaded into the database is assigned with a unique scenario ID, year, analyst name, etc.  A set of standard SQL stored procedures are used to generate reports and performance metrics.
 - A separate Python-based procedure can be run to generate multiple scenario comparisons, including mode shares, trip length, trip purposes, total demand, VMT, VHT, and VHD etc. This Python-based procedure grab data directly from raw outputs, skipping the SQL database. We use this procedure for internal model result investigations. 
 - For a base year, a validation folder is created with an automated step to generate comparisons (a flat file) between counts/observed speeds and model estimated volumes/speeds. Then the analyst run a separate step to generate a PowerBI based story map using the comparison file.  An example PowerBI validation story map: https://storymaps.arcgis.com/stories/514f1f63879945999c6fe31c3fc7f666
-- Stand alone web-based visualization of SB743 VMT metrics.
+- A stand alone web-based visualization of SB743 VMT metrics,https://www.arcgis.com/apps/webappviewer/index.html?id=5b4af92bc0dd4b7babbce21a7423402a.
+
 **2. Visualization now: which tools do you _currently use_ for visualizing model outputs?** Do you have proprietary packages, agency-written scripts/tools, etc. Is any of it web-based? 
 - For model calibration results, we use a html based visualizer developed by RSG, similar to some other member agencies.  For base year model validation, we use an PowerBI-based story map (see above).
 
