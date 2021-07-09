@@ -1,10 +1,19 @@
 ## Agenda
-  - Summarize last week's meeting
-  - Catch up on [issues](https://github.com/ActivitySim/activitysim/issues) activity
-  - Discuss ideas for improving the release process to avoid manual / bottlenecked steps
-    - Can agency partners do the full scale testing?
-    - Automate building and releasing of the package?
   - Discuss status of phase 6b work items
     - Visualization - @Everyone - please update your section of [Agency-Visualization-Requirements](https://github.com/ActivitySim/activitysim/wiki/Agency-Visualization-Requirements)
-    - Software build improvements
-    - Vehicle type model
+    - Ok to write your response outside and then paste in or email to the team
+    - Software build improvements - Newman working on it and will share on 7/20
+    - Vehicle type model - Mark B, Greg E talked and getting started on the design.  Plan to share 7/13.
+  - Catch up on [issues](https://github.com/ActivitySim/activitysim/issues) activity
+    - #444 important and needs additional investigation
+    - #449 blocking tests so Jeff to further investigate
+    - #447 Enrique and Stefan to test
+    - See additional comments on issues
+  - Discuss ideas for improving our process
+    - Elizabeth added additional label for us to use, see [#445](https://github.com/ActivitySim/activitysim/issues/445) and [labels](https://github.com/ActivitySim/activitysim/labels)
+    - Jeff Newman 
+    - Maybe we should start using [GitHub Projects](https://github.com/ActivitySim/activitysim/projects) for tracking current work?  
+      - Let's discuss next time we talk
+      - I put all the current todos into the Project board - https://github.com/ActivitySim/activitysim/projects/1
+    - Enrique and Stefan to do full scale testing more often to help with the burden of testing/release
+    - We're going to try to automate building and releasing of the package since it's manual right now and bottlenecked with me.  Ben and Jeff Newman to work on. #139.
