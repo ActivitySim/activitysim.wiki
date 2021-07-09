@@ -101,18 +101,19 @@ At the early stage of Gen3 Model development, our agency is open to either optio
 ### OHIO DOT
 
 **1. Run management. How do you currently manage model run inputs and outputs?** Think about the different contexts such as model development, calibration/validation, and project-based model application work.
-
+- Models are implemented in Cube’s Application Manager.  A new .cat file is developed for each Model of Record (MOR), which happens when a base year is validated, or a new LRP is developed.  All model runs are added in the Scenario Pane, and when input files are modified in Scenario Manager, it leaves documentation on what input files and what settings were run for each project/year/scenario.  
 
 **2. Visualization now: which tools do you _currently use_ for visualizing model outputs?** Do you have proprietary packages, agency-written scripts/tools, etc. Is any of it web-based? 
-
+- Work to develop a Power-Bi dashboard is ongoing.  This will be used to show ABM trip list outputs.  It will possibly be edited to show output network statistics as well.  Currently, a set of Cube scripts are run at the end, which produces validation statistics (highway and transit).  These .dbf tables can be imported via macro into an Excel workbook and graphs are updated.  Additionally, because Ohio has network standards (with common attribute names and definitions), a standard .vpr file is available for all Ohio models that can display standard network fields, e.g. V/C ratio or difference for assigned links with counts.  Some R scripts are also available to display outputs from the ABM.
 
 **3. Analysis needs: what do you feel is currently missing from your analyst visualization toolkit?** Are there things you can't do at all that you need? Are there things you _can_ do, but they are onerous or annoying or difficult?
-
+- Subarea assignment validation statistics were supposed to be included, but were forgotten.  (Isn’t hard to add, but needs a day.)  The Power-Bi effort is to make the display of the trip list easier and to develop some standard displays.  (Currently, cube scripts are used to tabulate the trip lists.)
 
 **4. Outward facing visualization: Stepping away from an internal analyst role and thinking about outward presentation, what would you need to help convey model outputs?** What tools do you use to get from model outputs to Board, TRB presentations, and to the public?
-
+- TAZ maps are developed for the Base, TIP and LRP years showing various land use and employment/population and their change/growth.  These are used in our Design Traffic Early Coordination meetings so that all parties can determine whether development is included in the MOR or not.  Additionally, all MPOs have an EJ process and maps and tables are generated for those.  However, those are not standard across Ohio.
 
 **5. At your agency, is a common viz toolkit something that would be added on top of existing tools that you already love, or more likely to be something that replaces existing workflows (if any)?** We ask because the task clearly states that the consortium _will coalesce_ around a common set of tools, and that will require changes for all of you!
+- Depends on what is developed.  Probably both, and potentially the answer is different depending on whether we are discussing the MPO or Statewide implementation.
 
 ---
 ### OREGON DOT
