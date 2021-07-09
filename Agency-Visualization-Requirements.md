@@ -182,6 +182,9 @@ Change is fine, but I think it is important that a run automatically creates sum
 
 **1. Run management. How do you currently manage model run inputs and outputs?** Think about the different contexts such as model development, calibration/validation, and project-based model application work.
 
+- A protected standard release folder contains the software, configuration settings, and common input files.  An analyst first generates a scenario using the standard release copying over the software, common inputs, and setting up scenario specific configurations. The analyst then modify inputs for the specific scenario, such as modifying networks.  Then, the analyst starts the model run inside EMME via a GUI, including options to skip some steps if desired.
+- Inputs and raw outputs are flat files or EMME matrices in the scenario folder.  An automated data exporting step is run after model completion to transform outputs and some inputs to flat files that are ready for loading into a SQL database.  The data exporting step appends skims to the trip lists.  Matrix skims are not loaded into the database because they are very large. 
+-For base year, a validation folder is created with an automated step to generate comparisons (a flat file) between counts/observed speeds and model estimated volumes/speeds. Then the analyst run a separate step to generate a PowerBI based story map using the comparison file.  An example PowerBI validation story map: https://storymaps.arcgis.com/stories/514f1f63879945999c6fe31c3fc7f666
 
 **2. Visualization now: which tools do you _currently use_ for visualizing model outputs?** Do you have proprietary packages, agency-written scripts/tools, etc. Is any of it web-based? 
 
