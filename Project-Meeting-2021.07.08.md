@@ -11,7 +11,7 @@
     - See additional comments on issues
   - Discuss ideas for improving our process
     - Elizabeth added additional label for us to use, see [#445](https://github.com/ActivitySim/activitysim/issues/445) and [labels](https://github.com/ActivitySim/activitysim/labels)
-    - Jeff Newman 
+    - Jeff Newman working on the Travis/build/conda forge improvements
     - Maybe we should start using [GitHub Projects](https://github.com/ActivitySim/activitysim/projects) for tracking current work?  
       - Let's discuss next time we talk
       - I put all the current todos into the [Project board](https://github.com/ActivitySim/activitysim/projects/1)
