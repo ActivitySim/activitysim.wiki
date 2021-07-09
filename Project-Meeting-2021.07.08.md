@@ -17,3 +17,5 @@
       - I put all the current todos into the [Project board](https://github.com/ActivitySim/activitysim/projects/1)
     - Enrique and Stefan to do full scale testing more often to help with the burden of testing/release
     - We're going to try to automate building and releasing of the package since it's manual right now and bottlenecked with me.  Ben and Jeff Newman to work on. #139.
+    - Tuesdays are typically for technical calls and Thursdays for project admin; today wasn't very adminee
+    - Need to figure out the final speaker schedule-- this is now done, see [Current Development](https://github.com/ActivitySim/activitysim/wiki/Current-Development)
