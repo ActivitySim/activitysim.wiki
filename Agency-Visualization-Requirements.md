@@ -82,17 +82,29 @@ The answer depends on:
 
 **1. Run management. How do you currently manage model run inputs and outputs?** Think about the different contexts such as model development, calibration/validation, and project-based model application work.
 
+Model runs are given a unique identifier, which includes model year, model version, project, scenario and version (e.g. 2035_TM152_FBP_Plus_20: model year=2035, model version=TM1.5.2, project = Final Blueprint, Scenario = Plus, Version = 20).  We typically make an asana task for each model run which includes detailed notes on what the source of the inputs are, the purpose of the run (and how it differs for previous runs), and discussion of results.  The run itself is [setup by a batch file](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/SetUpModel_PBA50.bat) which copies inputs from various sources, sometimes intelligently depending on model year, model version, project, and scenario.
+
+Input networks are built by NetworkWrangler [spec for Blueprint](https://github.com/BayAreaMetro/NetworkWrangler/blob/master/scripts/net_spec_blueprint.py), typically for a given project and for all model years at the same time; these are saved into a versioned network file folder and not modified after being built.
+
+Outputs are copied from model run machines to network file storage.  We do not use relational databases for inputs nor outputs.
+
+For an arbitrary set of model runs listed in a csv, we have scripts and tableau workbooks that will easily show a number of input and output summaries across all of those model runs.
 
 **2. Visualization now: which tools do you _currently use_ for visualizing model outputs?** Do you have proprietary packages, agency-written scripts/tools, etc. Is any of it web-based? 
 
+We use tableau workbooks because they’re easy to use to explore output and for debugging, as well as a set of tableau workbooks that we update and publish (mostly automatically) to internal and [external](https://public.tableau.com/profile/lmz8249#!) websites. 
 
 **3. Analysis needs: what do you feel is currently missing from your analyst visualization toolkit?** Are there things you can't do at all that you need? Are there things you _can_ do, but they are onerous or annoying or difficult?
 
+I personally love the tableau approach because it’s fairly quick to setup/use and it publishes to web well.  Some of my staff who haven’t worked as much with tableau aren’t as fond of it and are more comfortable with other tools (python notebooks, R scripts or Excel).
 
 **4. Outward facing visualization: Stepping away from an internal analyst role and thinking about outward presentation, what would you need to help convey model outputs?** What tools do you use to get from model outputs to Board, TRB presentations, and to the public?
 
+Since tableau workbooks can be exported to pdf, I think they can be made more polished if necessary.  I also really like the ease of communicated via publishing to web, especially since those websites can be fairly interactive (for example,  this [Roadway validation](https://public.tableau.com/app/profile/lmz8249/viz/RoadwaystoPeMS_2015_TM152_IPA_06/StationDashboard)
 
 **5. At your agency, is a common viz toolkit something that would be added on top of existing tools that you already love, or more likely to be something that replaces existing workflows (if any)?** We ask because the task clearly states that the consortium _will coalesce_ around a common set of tools, and that will require changes for all of you!
+
+I think you can probably tell that I am pretty wedded to using tableau because of the flexibility it offers for data exploration and making new vizzes to answer new questions. However, if we had a standard viz that was useful, easy to produce and easy to share, I would certainly be happy to use it.
 
 ---
 ### MWCOG
