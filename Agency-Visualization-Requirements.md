@@ -45,17 +45,37 @@ _This is all going into one Wiki document so you can all see each other's respon
 
 **1. Run management. How do you currently manage model run inputs and outputs?** Think about the different contexts such as model development, calibration/validation, and project-based model application work.
 
+The Met Council uses Cube’s Scenario Manager to manage model runs.  The Council creates a catalog file for the base year model.  New scenarios are added to this catalog using the Scenario pane.  Details about the scenario are contained within the Properties field in the Scenario Pane.  (NOTE: the Council plans to eventually transition to running its model using a batch file instead of the catalog.) 
+
+Input files for all scenarios are stored in an input folder.   Output files for each scenario are stored in a folder named after the Scenario.  Model runs for planning work are copied onto a Council network drive. 
 
 **2. Visualization now: which tools do you _currently use_ for visualizing model outputs?** Do you have proprietary packages, agency-written scripts/tools, etc. Is any of it web-based? 
 
+Most of the model summaries are performed using R and ArcMap.  Staff have written some R scripts which summarize model results commonly used as performance measures.  Analysis of spatial data, such as segment volumes, are typically visualized using ArcMap. 
+
+Council staff have created some R Shiny apps that can be used to compare the results across different scenarios.   
+
+The Council recently acquired a limited number of licenses for Tableau and plans to explore building tools to visualize model outputs using this tool. 
 
 **3. Analysis needs: what do you feel is currently missing from your analyst visualization toolkit?** Are there things you can't do at all that you need? Are there things you _can_ do, but they are onerous or annoying or difficult?
 
+Many of the comparisons we do across scenarios involve aggregate measures such as VMT and number of trips.  It would be useful to have some visualization tool that would allow us to compare outputs at various points in the model (e.g. outputs from different submodels) to try and see what is causing different outcomes across scenarios.   
+
+It would also be useful to have visualization tools that quickly produce maps of spatial trip making patterns and network indicators.  It would be helpful to have tools which intuitively show how origins and destinations are changing across scenarios. 
 
 **4. Outward facing visualization: Stepping away from an internal analyst role and thinking about outward presentation, what would you need to help convey model outputs?** What tools do you use to get from model outputs to Board, TRB presentations, and to the public?
 
+A tool that combines the ability to create interactive maps and visualizations would be useful.  These should also produce high-resolution static images that can easily fit into Powerpoints and PDFs. 
 
 **5. At your agency, is a common viz toolkit something that would be added on top of existing tools that you already love, or more likely to be something that replaces existing workflows (if any)?** We ask because the task clearly states that the consortium _will coalesce_ around a common set of tools, and that will require changes for all of you!
+
+The answer depends on: 
+
+1. **The type of technology used**. If the technology will use a visualization technology we are already familiar with (in order of preference – Shiny, Tableau, PowerBI), we would be more likely to replace any currently produced interactives with those produced by the platform. If the technology used is something we are less familiar with (e.g., custom JavaScript), we would be more likely to use the consortium’s tool as a supplement to existing tools. 
+
+2. **The ability to easily customize visualizations** to fit the information, message and style we are trying to convey. Good documentation and how-to’s will be necessary. 
+
+3. The commitment from the consortium for **troubleshooting, fixes, feature requests and updates**. Maintenance of visualizations often takes more staff-hours than the initial creation of the tool. Will there be a system for submitting feature requests and bug reports, e.g., GitHub? Who will be responsible for fixing them, and on what timeline? 
 
 ---
 ### MTC
