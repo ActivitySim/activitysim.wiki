@@ -3,8 +3,9 @@
     - Agency visualization survey
     - Vehicle type model
     - Software development improvements
+    - PM, specifically the [project board idea](https://github.com/ActivitySim/activitysim/projects)
   - Update on issues
-    - Updated release (+ improved release procedures)
-    - Improved performance items (maz-to-maz cost lookups and chunking logging)
+    - An updated release (+ improved release procedures) coming soon
+    - The couple performance improvements (maz-to-maz cost lookups and chunk logging)
     - Others
     
