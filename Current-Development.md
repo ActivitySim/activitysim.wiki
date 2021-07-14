@@ -20,5 +20,5 @@ The phase 6b meeting notes are on the [[Meeting Notes|Meeting-Notes]] page.
 During phase 6b, the following special topics will be added as new pages to the wiki:
   - [[Viz: Roadmap for model data pipeline improvements and data visualization development | Visualization-and-Data-Pipelining-Roadmap]]
   - [[Viz: Agency visualization requirements | Agency-Visualization-Requirements]]
-  - ...
+  - [[Vehicle type model | Vehicle-Type-Model]]
   - ...
