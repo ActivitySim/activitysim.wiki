@@ -13,5 +13,5 @@
       - Any feedback on our options for model structure?
       - Do we anticipate applying scenarios where the constants might be different for future years than for the base year?  
       - Get comments in within the next week or so
-      - We'll post the design into a Google Doc for comment
+      - We'll post the design into a [Google Doc](https://github.com/ActivitySim/activitysim/wiki/Vehicle-Type-Model) for comment
   - Please get your [viz questions](https://github.com/ActivitySim/activitysim/wiki/Agency-Visualization-Requirements) posted
