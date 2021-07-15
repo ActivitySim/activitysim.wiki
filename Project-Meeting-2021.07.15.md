@@ -25,6 +25,7 @@
     - An [updated release](https://github.com/ActivitySim/activitysim/pull/455) (+ improved release procedures) is coming soon
         - Jeff Newman working on it and then I'll review/try
     - We're still working on the couple performance improvements ([maz-to-maz cost lookups](https://github.com/ActivitySim/activitysim/issues/431) and [chunk logging](https://github.com/ActivitySim/activitysim/issues/444))
-        - Runtimes much better but maybe a couple more improvements possible, I'll keep looking in cooperation with Enrique, Stefan
+        - Runtimes much better but maybe a couple more improvements possible, I'll keep looking in cooperation with Enrique and Stefan
+        - Plan to include in the upcoming release 
     - See comments in issues
     
