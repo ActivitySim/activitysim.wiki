@@ -204,6 +204,8 @@ Visually tracing/mapping a person/household tours and trips is something that is
 
 **4. Outward facing visualization: Stepping away from an internal analyst role and thinking about outward presentation, what would you need to help convey model outputs?** What tools do you use to get from model outputs to Board, TRB presentations, and to the public?
 
+I think this still depends on the audience. I really like applications like MTC's Vital Signs, but something else may be needed for a Planning Board/Committee. I guess having a tech in place that can easily stand up custom web-based applications/visualizations for different purposes is what is needed. R Shiny, Plotly Dash & Tableau seem to fill this role at PSRC.    
+
 
 **5. At your agency, is a common viz toolkit something that would be added on top of existing tools that you already love, or more likely to be something that replaces existing workflows (if any)?** We ask because the task clearly states that the consortium _will coalesce_ around a common set of tools, and that will require changes for all of you!
 
