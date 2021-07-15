@@ -242,21 +242,30 @@ Change is fine, but I think it is important that a run automatically creates sum
 
 **1. Run management. How do you currently manage model run inputs and outputs?** Think about the different contexts such as model development, calibration/validation, and project-based model application work.
 
+We are currently using folders to organize different model runs/scenarios. Most likely, we will use similar structures when SEMCOG adopts the ActivitySim-based ABM (ActSim). 
 
 **2. Visualization now: which tools do you _currently use_ for visualizing model outputs?** Do you have proprietary packages, agency-written scripts/tools, etc. Is any of it web-based? 
 
+We use the visualization functions from the TransCAD software, which is only available to a few modelers, and various ArcGIS tools, which are widely available in the agency. In addition, SEMCOG’s trip-based model developed standalone HTML reports & TransCAD map utilities to present the results from different model components. Both CVM and ABM under development have their own dashboards to report model outputs. The ABM visualizer compares the model outputs to survey/census data when available. SEMCOG also purchased limited seats of CARTO licenses in developing dynamic online maps, such as a web-based interactive map showing volumes for various model years.
 
 **3. Analysis needs: what do you feel is currently missing from your analyst visualization toolkit?** Are there things you can't do at all that you need? Are there things you _can_ do, but they are onerous or annoying or difficult?
 
+It would be nice to have visualization tools, which can be customized by end-users to choose what to show and how to show. 
+We also wish there would be easy-to-use tools help us compare multiple scenarios and present the results to non-modelers effectively. 
+One other area would be helpful is to have a good way to display the Origin/Destination (or any matrix based) data. 
 
 **4. Outward facing visualization: Stepping away from an internal analyst role and thinking about outward presentation, what would you need to help convey model outputs?** What tools do you use to get from model outputs to Board, TRB presentations, and to the public?
+
+We use any tools available to us (mentioned above) to manipulate and present model outputs. 
+It will be helpful to present the model results to the public if we can connect the model results to the audience (eg. how is he/she being represented in our model?)
 
 
 **5. At your agency, is a common viz toolkit something that would be added on top of existing tools that you already love, or more likely to be something that replaces existing workflows (if any)?** We ask because the task clearly states that the consortium _will coalesce_ around a common set of tools, and that will require changes for all of you!
 
+We prefer no-cost/low-cost options but we are also open to any easy-to-use/cost-effective options.
+
 ---
 ### SFCTA
-
 **1. Run management. How do you currently manage model run inputs and outputs?** Think about the different contexts such as model development, calibration/validation, and project-based model application work.
 
 SFCTA uses a simple directory-based system to manage model run inputs and outputs, both for model application work and model development/calibration/validation work.
