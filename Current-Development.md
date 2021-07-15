@@ -11,7 +11,7 @@ Task Discussions Schedule
   - Task 4 Visualization - June 29th
   - Task 2 Vehicle type model - July 13th
   - Task 3 Software development tools - July 20th
-  - ...
+  - Task 4 Visualization - July 27th
 
 ### Meeting Notes
 The phase 6b meeting notes are on the [[Meeting Notes|Meeting-Notes]] page.
