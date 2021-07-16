@@ -256,7 +256,7 @@ SEMCOG also purchased limited seats of CARTO licenses in developing dynamic onli
 
 It would be nice to have visualization tools, which can be customized by end-users to choose what to show and how to show. We also wish there would be easy-to-use tools help us compare multiple scenarios and present the results to non-modelers effectively. 
 
-One other area would be helpful is to have some tools to query matrix values. For example, creating a graph showing O/D where travel time is above a certain value or lies between a specific range. This link (https://www.linkedin.com/pulse/transportation-data-visualization-1-migration-flow-jason-li/) has some good examples to visualize OD flows. The 3D view of a matrix in TransCAD has this option, but it can be enhanced.
+One other area would be helpful is to have some tools to query matrix values. For example, creating a graph showing O/D where travel time is above a certain value or lies between a specific range. This link (https://www.linkedin.com/pulse/transportation-data-visualization-1-migration-flow-jason-li/) has some good examples to visualize OD flows. The 3D view of a matrix in TransCAD has this option too, but it can be enhanced.
 
 **4. Outward facing visualization: Stepping away from an internal analyst role and thinking about outward presentation, what would you need to help convey model outputs?** What tools do you use to get from model outputs to Board, TRB presentations, and to the public?
 
