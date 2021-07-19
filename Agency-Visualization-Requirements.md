@@ -27,8 +27,11 @@ _This is all going into one Wiki document so you can all see each other's respon
 
 **1. Run management. How do you currently manage model run inputs and outputs?** Think about the different contexts such as model development, calibration/validation, and project-based model application work.
 
+Table attributes for the Population Synthesizer (ARC’s PopSyn) and ARC’s ABM input & output databases are stored in the on-premises ARC SQL server.  The ARC PopSyn was initially written in Java and designed to run in the MS SQL Enterprise edition.  More recently, ARC revised PopSyn so that it can be run in MySQL instead of Microsoft SQL. 
 
 **2. Visualization now: which tools do you _currently use_ for visualizing model outputs?** Do you have proprietary packages, agency-written scripts/tools, etc. Is any of it web-based? 
+
+
 
 
 **3. Analysis needs: what do you feel is currently missing from your analyst visualization toolkit?** Are there things you can't do at all that you need? Are there things you _can_ do, but they are onerous or annoying or difficult?
