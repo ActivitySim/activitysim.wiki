@@ -36,11 +36,18 @@ ARC currently uses and maintains ABMVIZ / ActivityViz, for more details see ARC 
 
 **3. Analysis needs: what do you feel is currently missing from your analyst visualization toolkit?** Are there things you can't do at all that you need? Are there things you _can_ do, but they are onerous or annoying or difficult?
 
+ARC currently maintains its ABMVIZ tool to visualize results from model output in a GitHub-based platform. The original intent of this platform was to have a public facing tool; however, these model outputs coincide with official scenarios that could be released to the modeling community. Recently, ARC modelers expressed an interest in the creation of a tool that would allow them to quickly and efficiently analyze scenario tests that are not part of official model releases. An example use case would be during model calibration/validation when the model is applied many times. ARC modelers plan on creating a pilot version of a new tool by converting certain parts of the ARC ABMVIZ visual into R Markdown, by developing several routines and visualization tools using R. As part of model development, numerous R Markdown HTML reports will be developed to visualize model factors and parameters for quick review and troubleshooting. Furthermore, these detailed HTML reports will help in accelerating model calibration and validation. Where possible, these reports would color-code the technical results (green for values meeting validation benchmarks, red for values outside validation benchmarks). Reports will be produced for each step of the model. These reports would remove the need for manual Excel-based reports and could be updated in less than 20 minutes while providing extensive analysis into the model’s performance. 
+
 
 **4. Outward facing visualization: Stepping away from an internal analyst role and thinking about outward presentation, what would you need to help convey model outputs?** What tools do you use to get from model outputs to Board, TRB presentations, and to the public?
 
+ARC modelers also plan on developing an in-house data analysis tool in R Shiny to generate easy to use outputs that assist in running model results analysis. Using the R shiny interface, the tool will allow the user to select a transit route or a roadway corridor, the day-of-week, and the range of days for analysis. The time-of-day definitions would be updated by the user through an Excel input file. 
+
 
 **5. At your agency, is a common viz toolkit something that would be added on top of existing tools that you already love, or more likely to be something that replaces existing workflows (if any)?** We ask because the task clearly states that the consortium _will coalesce_ around a common set of tools, and that will require changes for all of you!
+
+ARC modelers propose to schedule a workshop internally to review the existing visuals with ARC planning staff to determine the usefulness of the existing visuals and ARC’s long-term goals for the revised ABMVIZ. The intent of this workshop would be to outline a plan for which visuals to begin transitioning and the development of new visuals. 
+
 
 
 ---
