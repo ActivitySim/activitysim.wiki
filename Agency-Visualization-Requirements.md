@@ -31,7 +31,7 @@ Table attributes for the Population Synthesizer (ARC’s PopSyn) and ARC’s ABM
 
 **2. Visualization now: which tools do you _currently use_ for visualizing model outputs?** Do you have proprietary packages, agency-written scripts/tools, etc. Is any of it web-based? 
 
-
+ARC currently uses and maintains ABMVIZ / ActivityViz, for more details see ARC ABMVIZ (atlregional.github.io) https://atlregional.github.io/ActivityViz/  Please note that we recently deleted the old model runs that were there because they were from the ARC 2016 major plan update, and we did not want anyone to get confused. At some point in time, we are going to upload the data from the most recent ARC ABM model runs, whenever we are allowed back in the office, due to the pandemic. Once we get back into the office routinely, we will get back to regularly updating the site with each TIP/RTP plan amendment, as was the case prior to the pandemic.
 
 
 **3. Analysis needs: what do you feel is currently missing from your analyst visualization toolkit?** Are there things you can't do at all that you need? Are there things you _can_ do, but they are onerous or annoying or difficult?
