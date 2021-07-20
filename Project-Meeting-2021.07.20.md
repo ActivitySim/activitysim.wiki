@@ -12,8 +12,8 @@
     - ASV therefore becomes part of the release process
     - Newman working on completing the feature and documentation as well
     - Do benchmarking on your machine and then upload benchmark files to activitysim_benchmarks
-    - Not run by Travis since runs models several times and runs a big enough sample (100k HHs for example) to provide meaningful analysis
-    - Added new benchmarking subpackage
+    - Not run by Travis since runs models several times and runs a big enough sample (100k HHs for example) to provide meaningful analysis that is too big and runs for too long for Travis
+    - Added new benchmarking subpackage that will need review 
     - This setup doesn't help much with figuring out hardware purchases since that requires benchmarking your full scale model under different configurations (although you could use this tool to help organize the analysis)
     - Newman to work with PSRC and SANDAG to test it out
     - Would be good to add drive type - SSD / disk and memory utilization
