@@ -20,5 +20,5 @@
 - Remaining time for [issues](https://github.com/ActivitySim/activitysim/issues) update
   - Get your [visualization tools survey](https://github.com/ActivitySim/activitysim/wiki/Agency-Visualization-Requirements) in
   - Vehicle type model [google doc](https://github.com/ActivitySim/activitysim/wiki/Vehicle-Type-Model) ready for review
-  - Note Anaconda Python no longer free for organizations with greater than 200 employees, see [#460](https://github.com/ActivitySim/activitysim/issues/460)
   - Jeff and I working on the improved build process, see [#455](https://github.com/ActivitySim/activitysim/pull/455)
+  - Note Anaconda Python no longer free for organizations with greater than 200 employees, see [#460](https://github.com/ActivitySim/activitysim/issues/460)
