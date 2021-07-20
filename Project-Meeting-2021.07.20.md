@@ -3,5 +3,22 @@
   - Draft benchmark dashboard [here](https://jpn--.github.io/activitysim_benchmarks/)
   - Review of additions to codebase, [PR #456](https://github.com/ActivitySim/activitysim/pull/456)
   - Discuss tradeoffs between benchmark runtime, stability, and applicability.
-- Upcoming release plan, 1.0.2 vs 1.1.0
+  - Notes from the discussion:
+    - ASV looks great
+    - Benchmark files will be stored in a new repo - activitysim_benchmarks
+    - Only coded to work for MTC TM1 currently, but can extend for other regions assuming they are in activitysim_resources
+    - Only want to benchmark key commits, such as version releases
+    - Want to do in develop so we find issues before releasing (unlike with the chunking issue)
+    - ASV therefore becomes part of the release process
+    - Newman working on completing the feature and documentation as well
+    - Do benchmarking on your machine and then upload benchmark files to activitysim_benchmarks
+    - Not run by Travis since runs models several times and runs a big enough sample (100k HHs for example) to provide meaningful analysis
+    - Added new benchmarking subpackage
+    - This setup doesn't help much with figuring out hardware purchases since that requires benchmarking your full scale model under different configurations (although you could use this tool to help organize the analysis)
+    - Newman to work with PSRC and SANDAG to test it out
+    - Would be good to add drive type - SSD / disk and memory utilization
 - Remaining time for [issues](https://github.com/ActivitySim/activitysim/issues) update
+  - Get your [visualization tools survey](https://github.com/ActivitySim/activitysim/wiki/Agency-Visualization-Requirements) in
+  - Vehicle type model [google doc](https://github.com/ActivitySim/activitysim/wiki/Vehicle-Type-Model) ready for review
+  - Note Anaconda Python no longer free for organizations with greater than 200 employees, see [#460](https://github.com/ActivitySim/activitysim/issues/460)
+  - Jeff and I working on the improved build process, see [#455](https://github.com/ActivitySim/activitysim/pull/455)
