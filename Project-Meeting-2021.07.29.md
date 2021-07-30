@@ -1,4 +1,17 @@
 ## Agenda
-  - Discuss PMC admin topics
+  - PMC admin topics
+     - Contract amendments being sent later today
+     - Invoices from AMPO being sent out soon
   - WSP team discuss [visualization task](https://github.com/ActivitySim/activitysim/wiki/Current-Development)
+     - There's a diversity of tools in use, including Tableau and ActivityViz
+     - Folks like PSRC's visualization expressions design (like asim/popsim) + [Python plotly Dash](https://plotly.com/dash/)
+     - The audience is explore/debug activitysim inputs and outputs
+     - Geospatial summaries are important, as well as scenario comparisons
+     - Likely two steps to the process - programs to summarize outputs and then programs to visualize summarized data
   - With remaining time, discuss Phase 6b progress via our [Project board](https://github.com/ActivitySim/activitysim/projects/1)
+     - I've made a few more improvements to #444 and #457 that I'll soon commit
+     - I also tested chunkless and we're going to bring this into the repo for tidying up
+     - Plan to merge with develop and then have Stefan, Enrique test
+  - Upcoming meetings
+     - No meeting Tuesday since Mark and Greg not available
+     - Plan to check in on issues Thursday
