@@ -13,6 +13,7 @@
      - I've made a few more improvements to #444 and #457 that I'll soon commit
      - I also tested chunkless and we're going to bring this into the repo for tidying up
      - Plan to merge with develop and then have Stefan, Enrique test
+     - Please comment on / review the [Vehicle type model doc](https://github.com/ActivitySim/activitysim/wiki/Vehicle-Type-Model)
   - Upcoming meetings
      - No meeting Tuesday since Mark and Greg not available
      - Plan to check in on issues Thursday
