@@ -4,7 +4,7 @@
      - Invoices from AMPO being sent out soon
   - WSP team discuss [visualization task](https://github.com/ActivitySim/activitysim/wiki/Current-Development)
      - There's a diversity of tools in use, including Tableau and ActivityViz
-     - Folks like PSRC's visualization expressions design (like asim/popsim) + [Python plotly Dash](https://plotly.com/dash/)
+     - Folks like PSRC's visualization [expressions design](https://github.com/psrc/soundcast/blob/dev/scripts/summarize/standard/agg.py) (like asim/popsim) + [Python plotly Dash](https://plotly.com/dash/)
      - The audience is explore/debug activitysim inputs and outputs
      - Geospatial summaries are important, as well as scenario comparisons
      - Likely two steps to the process - programs to summarize outputs and then programs to visualize summarized data
