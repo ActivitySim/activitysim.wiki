@@ -8,6 +8,7 @@
      - The audience is explore/debug activitysim inputs and outputs
      - Geospatial summaries are important, as well as scenario comparisons
      - Likely two steps to the process - programs to summarize outputs and then programs to visualize summarized data
+     - Next steps, WSP draft recommendation/plan
   - With remaining time, discuss Phase 6b progress via our [Project board](https://github.com/ActivitySim/activitysim/projects/1)
      - I've made a few more improvements to #444 and #457 that I'll soon commit
      - I also tested chunkless and we're going to bring this into the repo for tidying up
