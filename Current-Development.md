@@ -12,6 +12,7 @@ Task Discussions Schedule
   - Task 2 Vehicle type model - July 13th
   - Task 3 Software development tools - July 20th
   - Task 4 Visualization Progress - July 29th
+  - Task 2 Vehicle type model design update - August 17th
   - ...
 
 ### Meeting Notes
