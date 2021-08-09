@@ -1,7 +1,7 @@
 ## Agenda
   - Discuss an ActivitySim presentation at the AMPO Data Working Group Vendor Roadshow
     - Sept 22nd, 10:30-1:30 Pacific
-    - Joe was suggested as the agency rep since he's the leader
+    - @Joe was suggested as the agency rep since he's the leader
     - RSG and CS to co-team the consultant rep
     - Do we need to prepare something ahead of time?
     - Are there any plans for ActivitySim at the main conference as well in October?  
