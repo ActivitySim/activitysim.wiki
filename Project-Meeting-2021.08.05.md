@@ -6,7 +6,7 @@
     - Do we need to prepare something ahead of time?
     - Are there any plans for ActivitySim at the main conference as well in October?  
   - Discuss progress on current work via our [Project Board](https://github.com/ActivitySim/activitysim/projects/1)
-    - Releases in [this PR](https://github.com/ActivitySim/activitysim/pull/463) just about ready
+    - Release in [this PR](https://github.com/ActivitySim/activitysim/pull/463) just about ready
     - Need to finish tidying up chunkless and then release
     - I now have the SANDAG 3 zone model and will test with 500 GB RAM to see if chunking is needed
     - SANDAG to update full scale examples in the activitysim_resources repo once updates settle.  See [this PR](https://github.com/ActivitySim/activitysim/pull/436)
