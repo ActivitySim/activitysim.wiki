@@ -1,5 +1,12 @@
 ## Agenda
   - Discuss an ActivitySim presentation at the AMPO Data Working Group Vendor Roadshow
-    - Sept 22nd, 1030a-130p Pacific
-    - Having both a partner agency staff member and a consultant participate would be good
+    - Sept 22nd, 10:30-1:30 Pacific
+    - Joe was suggested as the agency rep since he's the leader
+    - RSG and CS to co-team the consultant rep
+    - Do we need to prepare something ahead of time?
+    - Are there any plans for ActivitySim at the main conference as well in October?  
   - Discuss progress on current work via our [Project Board](https://github.com/ActivitySim/activitysim/projects/1)
+    - Releases in [this PR](https://github.com/ActivitySim/activitysim/pull/463) just about ready
+    - Need to finish tidying up chunkless and then release
+    - I have the SANDAG 3 zone model now and will test with 500 GB RAM to see if chunking is needed with this amount of RAM
+    - SANDAG to update full scale examples in the activitysim_resources repo once updates settle.  See [this PR](https://github.com/ActivitySim/activitysim/pull/436)
