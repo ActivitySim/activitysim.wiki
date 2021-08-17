@@ -1,5 +1,12 @@
 # Agenda
-  - Mark and Greg discuss / finalize [vehicle type model design](https://github.com/ActivitySim/activitysim/wiki/Vehicle-Type-Model)
+  - Mark and Greg discussed [vehicle type model design](https://github.com/ActivitySim/activitysim/wiki/Vehicle-Type-Model)
+    - Will add some more comments / revisions based on the discussion
+    - Please get any more comments in within the next few days so we can start on next steps
   - With time remaining, discuss
     - [ActivitySim issues progress](https://github.com/ActivitySim/activitysim/projects/1)
+      - ARC and SANDAG happy with improved chunking runtimes
+      - Enrique working on PR for SANDAG 1, 2, and 3 zone setups
+      - Newman waiting on SANDAG examples for finishing airspeed velocity feature
+      - SANDAG to investigate 2 zone model setup since there appears to be some slow down due to data/expression issues/inconsistencies
     - [PopulationSim issues and PRs](https://github.com/ActivitySim/populationsim)
+      - I'll work on these new small issues
