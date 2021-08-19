@@ -13,7 +13,7 @@ Task Discussions Schedule
   - Task 3 Software development tools - July 20th
   - Task 4 Visualization Progress - July 29th
   - Task 2 Vehicle type model design update - August 17th
-  - ...
+  - Phase 7 scoping - August 24th
 
 ### Meeting Notes
 The phase 6b meeting notes are on the [[Meeting Notes|Meeting-Notes]] page.
