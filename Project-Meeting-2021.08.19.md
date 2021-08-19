@@ -1,18 +1,18 @@
 # Agenda
-  - AMPO data roadshow
-    - Sept 22, 1:30 to 4:30 Eastern
-    - INRIX, StreetLight, Atri, ActivitySim, and Urbansim
-    - Each 30 minute presentation
-    - Will be technical and non-technical folks
-    - @Joe and @me and Jeff Newman to present
-  - AMPO conference
-    - in October
-    - Joe also working on an ActivitySim presentation
-    - Geared more for EDs
-  - We'll add Ohio DOT and MWCOG logos to the website
-    - I'll follow up with agencies
-    - AMPO still working on website updates tasks
-  - Partners discussion after the call related to Phase 7 scoping
+  - Admin
+    - AMPO data roadshow
+      - Sept 22, 1:30 to 4:30 Eastern
+      - INRIX, StreetLight, Atri, ActivitySim, and Urbansim
+      - Each 30 minute presentation
+      - Will be technical and non-technical folks
+      - @Joe and @me and Jeff Newman to present
+    - AMPO conference in October
+      - Joe also working on an ActivitySim presentation
+      - Geared more for EDs
+    - We'll add Ohio DOT and MWCOG logos to the website
+      - I'll follow up with agencies
+      - AMPO still working on website updates tasks
+    - Partners discussion after the call related to Phase 7 scoping
   - Check-in on [scoped tasked](https://github.com/ActivitySim/activitysim/wiki/Current-Development)
     - Folks still reviewing the vehicle type model, see the doc for comments
     - Jeff Newman waiting on Enrique to finish the SANDAG 1, 2, and 3 examples before completing ASV task
