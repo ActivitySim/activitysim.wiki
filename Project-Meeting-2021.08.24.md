@@ -1,6 +1,20 @@
 ## Agenda
-  - Oregon DOT project update
+  - Oregon DOT is planning a statewide coordinated activitysim rollout
+     - one estimation with one survey but many customized deployments
+     - and heads up to the entire bench that an RFP will be coming soon
+     - will the one estimation be used for the statewide model too?  
   - Discuss Phase 7 scoping
     - [ActivitySim Phase 7 Scoping Approach](https://docs.google.com/document/d/1MJBWw1nI8egqxh74pS41mCrdWCMwVXtGKUiRLlZWor4/edit)
     - [ActivitySim Scoping](https://docs.google.com/spreadsheets/d/1wB_8HGpmtXL9vvysYdEItYyVMvw73r9FuRH3P-_bfEo/edit#gid=1683868866)
+    - Joe reviewed these docs
+    - The developer suggested topics will likely be proof-of-concept to help control risk and keep cost down
+    - If successful, then a full scale implementation may be funded later
+    - The version 2 design task could be a collaborative task awarded to the entire bench
+    - We'll rename Features to Tasks in the doc above
+    - Lots of interest in the external travel task, including what SANDAG is doing
+    - Mark share Copenhagen parking model info; Clint add ARC model info
+    - Parking models are data intensive
+    - MTC doing transit parking capacity restraint
+    - Random resampling of destinations is an improved way to do shadow pricing...i.e. much faster
+    - Will continue to discuss the tasks, including on Thursday
   - SANDAG 1, 2, and 3 zone system examples in the repo now, [#436](https://github.com/ActivitySim/activitysim/pull/436)
