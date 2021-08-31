@@ -6,4 +6,5 @@
     - What features are agencies waiting for in order to switch over to ActivitySim?  I heard parking models, future mobility modes, performance, 3 zone system works well, long distance travel model, visitor model
   - Check-in on Phase 6b tasks via our [project board](https://github.com/ActivitySim/activitysim/projects/1)
     - I'll test SANDAG 1, 2, and 3 zone model examples on my server and report runtimes
+    - Newman working on ASV and we'll start vehicle type model programming next week
   - Released updated [PopulationSim package](https://github.com/ActivitySim/populationsim/releases) as well
