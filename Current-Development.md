@@ -7,7 +7,7 @@ Phase 6b started in June 2021 and the [[Phase 6b Scope of Work]] consists of the
   - [[Task 3 Software development tools | Phase-6b-Scope-of-Work#task-3-software-development-tools]]
   - [[Task 4 Visualization | Phase-6b-Scope-of-Work#task-4-visualization]]
 
-Task Discussions Schedule
+Meetings Schedule
   - Task 4 Visualization - June 29th
   - Task 2 Vehicle type model - July 13th
   - Task 3 Software development tools - July 20th
