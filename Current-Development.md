@@ -14,6 +14,13 @@ Task Discussions Schedule
   - Task 4 Visualization Progress - July 29th
   - Task 2 Vehicle type model design update - August 17th
   - Phase 7 scoping - August 24th
+  - Phase 7 scoping - August 31st
+  - Phase 7 scoping - September 2nd
+  - Cancel - September 7th
+  - Phase 7 scoping - September 9th (and Joe manages the call)
+  - Task 4 Visualization Progress - September 14th
+  - Task 2 Vehicle type model - September 21st
+  - Task 3 Software development tools - September 28th
 
 ### Meeting Notes
 The phase 6b meeting notes are on the [[Meeting Notes|Meeting-Notes]] page.
