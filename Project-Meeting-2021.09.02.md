@@ -1,5 +1,11 @@
 ## Agenda
+  - AMPO talked with web designer about updates for ActivitySim
+    - Discussed ActivitySim branding / templates / materials / logo / etc.
+    - Will get cost proposal to consider as part of Phase 7 scoping
+  - ARC still waiting on an invoice
+  - GitHub and Travis accounts paid by collective funds, including example distribution system
   - Discuss Phase 7 scoping
     - [ActivitySim Phase 7 Scoping Approach](https://docs.google.com/document/d/1MJBWw1nI8egqxh74pS41mCrdWCMwVXtGKUiRLlZWor4/edit)
     - [ActivitySim Scoping](https://docs.google.com/spreadsheets/d/1wB_8HGpmtXL9vvysYdEItYyVMvw73r9FuRH3P-_bfEo/edit#gid=1683868866)
+    - Bench contractors weigh-in as well during these conversations
   - [Meeting schedule](https://github.com/ActivitySim/activitysim/wiki/Current-Development) updated
