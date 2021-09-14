@@ -21,6 +21,7 @@ Meetings Schedule
   - Task 4 Visualization Progress - September 14th
   - Task 2 Vehicle type model - September 21st
   - Task 3 Software development tools - September 28th
+  - Task 4 Visualization Progress - October 5th
 
 ### Meeting Notes
 The phase 6b meeting notes are on the [[Meeting Notes|Meeting-Notes]] page.
