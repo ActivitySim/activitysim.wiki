@@ -5,7 +5,7 @@
     - Include brief review of MAG and ARC work that informs the design
     - Discussed whether to include vehicle age or not; important for emissions
     - Also dropped main driver from model
-    - Will get started on data analysis now and report back in a couple weeks
+    - Greg will get started on data analysis now and report back in a couple weeks
   - Discuss progress on [coding](https://github.com/ActivitySim/activitysim/pull/486) the vehicle type model
     - Rough vehicle type model coming together in this PR and in the example_mtc example
     - Focused on vehicle type model for now; tour allocation to come later
@@ -16,3 +16,4 @@
     - Long term, we should make it easier to reference new tables in submodels
     - Can also reference the vehicles table in the tour mode choice pre-processor if needed
     - Make sure to add vehicle table without big issues for performance or memory
+    - Max clean up rough draft so it runs and then wait to finalize once Mark and Greg report back
