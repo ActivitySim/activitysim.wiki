@@ -13,6 +13,6 @@
      - Let's sync this up with the Governance and Strategic Development and Contribution Plans [here](https://github.com/ActivitySim/activitysim/wiki/Administration)
      - We don't want to hold up the SANDAG PR though, so we'll do both in parallel
      - @Joe setup team to review/update docs, @Max and @Clint to finalize review/updates and then we'll accept
-     - Issue [#483](https://github.com/ActivitySim/activitysim/issues/483), especially before work section useful
+     - Issue [#483](https://github.com/ActivitySim/activitysim/issues/483), especially before work section is relevant
   - Discuss [Project board](https://github.com/ActivitySim/activitysim/projects/1) topics, especially the ones tagged for Discussion
   - Next Tuesday discuss Visualization task progress 
