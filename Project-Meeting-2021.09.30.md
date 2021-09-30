@@ -17,4 +17,5 @@
   - Discuss [Project board](https://github.com/ActivitySim/activitysim/projects/1) topics, especially the ones tagged for Discussion
      - Would be good to improve communication / broadcasting of bug fixes/improvements to examples
      - Continued work on performance tuning is promising and @Enrique and Ben to keep working on the examples
+  - Need to tidy-up all the PRs, accept, and do a release soon; holding on the SANDAG PR for inclusion
   - Next Tuesday discuss Visualization task progress 
