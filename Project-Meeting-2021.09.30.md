@@ -15,4 +15,6 @@
      - @Joe setup team to review/update docs, @Max and @Clint to finalize review/updates and then we'll accept
      - Issue [#483](https://github.com/ActivitySim/activitysim/issues/483), especially before work section is relevant
   - Discuss [Project board](https://github.com/ActivitySim/activitysim/projects/1) topics, especially the ones tagged for Discussion
+     - Would be good to improve communication / broadcasting of bug fixes/improvements to examples
+     - Continued work on performance tuning is promising and @Enrique and Ben to keep working on the examples
   - Next Tuesday discuss Visualization task progress 
