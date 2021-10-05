@@ -11,7 +11,7 @@
     - Add task in Phase 7 to design this system
     - The network models are being moved to the cloud as well; talk with your network modeling software company
     - Consistency of runs is important, especially for performance
-    - Will the costs of the cloud-based benchmarking system out way the benefits?
+    - Will the costs of the cloud-based benchmarking system outweigh the benefits?
     - Really important to have a reference run
     - If we keep reducing the amount of RAM needed, then over time we may not have wanted to buy so much RAM for testing moving forward
   - Phase 7 partners only discussion up next
