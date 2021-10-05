@@ -9,7 +9,7 @@
     - We should pick one platform - Azure or AWS; they are quite similar
     - We used Azure Pipeline for DaySim test system at RSG to run the Azure Pipeline jobs on local RSG hardware based on GitHub events
     - Add task in Phase 7 to design this system
-    - The network models are being moved to the cloud as well, talk with your network modeling software company
+    - The network models are being moved to the cloud as well; talk with your network modeling software company
     - Consistency of runs is important, especially for performance
     - Will the costs of the cloud-based benchmarking system out way the benefits?
     - Really important to have a reference run
