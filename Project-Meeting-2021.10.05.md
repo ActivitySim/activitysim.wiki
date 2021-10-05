@@ -5,4 +5,4 @@
     - Schedule is ok, let's just keep working on the phase 6b tasks so we get them done soon
   - Discuss which cloud computing platform(s) to use for benchmarking
     - Start with the cloud solution for now as we figure out how much benchmarking we actually want / will use before buying hardware
-    - setup AMPO-based account for this through AMPO so everyone can use it
+    - Setup AMPO-based account for this through AMPO so everyone can use it
