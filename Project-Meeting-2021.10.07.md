@@ -1,12 +1,20 @@
 ## Agenda
   - Discuss admin topics
      - AMPO conference presentation went well; Joe to post slides
-     - SERPM (Southeast Florida) to develop an ActivitySim model
-     - RSG developing an ActivitySim model for CMAP
-     - Need to clean-up some Phase 7 task rankings and then finalize
-     - Joe to send an update email to the agency partners
-     - Partners only meeting tomorrow morning to continue discussion
+       - SERPM (Southeast Florida) to develop an ActivitySim model
+       - RSG developing an ActivitySim model for CMAP
+     - Phase 7
+       - Need to clean-up some Phase 7 task rankings and then finalize
+       - Joe to send an update email to the agency partners
+       - Partners only meeting tomorrow morning to continue discussion
+     - Subs
+       - Bench contractors make sure to report DBE participation to AMPO
+       - Bench subcontractors can be added to existing contracts with AMPO approval
      - TRB plans
+       - We typically have an informal and formal meeting at AMPO
+       - AMPO offices currently closed so Joe to check on space
+       - At least around half of the partners will be there in person
+     - Please extend meeting invitations to interested agency parties if you want
   - Discuss progress on SANDAG cross border model component contributions
   - Discuss [Project board](https://github.com/ActivitySim/activitysim/projects/1) topics
   - Need to tidy-up all the PRs, accept, and do a release soon
