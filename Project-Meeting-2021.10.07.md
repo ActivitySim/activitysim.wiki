@@ -1,7 +1,7 @@
 ## Agenda
   - Discuss admin topics
      - AMPO conference presentation went well; Joe to post slides
-     - SERPM (Southeast Florida) to use ActivitySim
+     - SERPM (Southeast Florida) to develop an ActivitySim model
      - RSG developing an ActivitySim model for CMAP
      - Phase 7 scoping update
      - TRB plans
