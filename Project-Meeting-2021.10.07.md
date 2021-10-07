@@ -3,7 +3,9 @@
      - AMPO conference presentation went well; Joe to post slides
      - SERPM (Southeast Florida) to develop an ActivitySim model
      - RSG developing an ActivitySim model for CMAP
-     - Phase 7 scoping update
+     - Need to clean-up some Phase 7 task rankings and then finalize
+     - Joe to send an update email to the agency partners
+     - Partners only meeting tomorrow morning to continue discussion
      - TRB plans
   - Discuss progress on SANDAG cross border model component contributions
   - Discuss [Project board](https://github.com/ActivitySim/activitysim/projects/1) topics
