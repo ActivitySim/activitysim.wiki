@@ -21,6 +21,8 @@
      - Oregon DOT may create issues to track their upcoming projects as well
   - Discuss [Project board](https://github.com/ActivitySim/activitysim/projects/1) topics
      - See notes on issues
+     - Transit pass and work from home models in the repo; will have SEMCOG share validation once done
+     - Moving forward, we need more complete documentation for folks without previous knowledge of ABM development
      - Need to tidy-up all the PRs, accept, and do a release soon
   - Topic for next Tuesday meeting
      - Vehicle type model estimation results
