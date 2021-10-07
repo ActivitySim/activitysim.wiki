@@ -1,8 +1,8 @@
 ## Agenda
   - Discuss admin topics
-     - AMPO conference update
+     - AMPO conference presentation went well; Joe to post slides
+     - SERPM (Southeast Florida) to use ActivitySim; CMAP also using ActivitySim
      - Phase 7 scoping update
-     - New members
      - TRB plans
   - Discuss progress on SANDAG cross border model component contributions
   - Discuss [Project board](https://github.com/ActivitySim/activitysim/projects/1) topics
