@@ -18,7 +18,10 @@
   - Discuss progress on SANDAG cross border model component contributions
      - Just about done, need to add cross border model example
      - Joe to follow-up about sync'ing up with the development / contribution guidelines
-     - Oregon DOT may create an issue 
+     - Oregon DOT may create issues to track their upcoming projects as well
   - Discuss [Project board](https://github.com/ActivitySim/activitysim/projects/1) topics
-  - Need to tidy-up all the PRs, accept, and do a release soon
+     - See notes on issues
+     - Need to tidy-up all the PRs, accept, and do a release soon
   - Topic for next Tuesday meeting
+     - Vehicle type model estimation results
+     - Visualization task update
