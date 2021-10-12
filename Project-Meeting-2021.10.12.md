@@ -6,4 +6,4 @@
     - Will create scripted setup to process asim outputs for either tool
     - Plan to use example_mtc for testing
   - Discuss vehicle type model initial estimation results with Greg 
-    - See [Greg](presentations\activitysim-vehicle-type-choice-oct-12.pptx)
+    - See [Greg's slides](presentations/activitysim-vehicle-type-choice-oct-12.pptx)
