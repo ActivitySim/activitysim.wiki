@@ -6,4 +6,12 @@
     - Will create scripted setup to process asim outputs for either tool
     - Plan to use example_mtc for testing
   - Discuss vehicle type model initial estimation results with Greg 
-    - See [Greg's slides](presentations/activitysim-vehicle-type-choice-oct-12.pptx)
+    - See [updated estimation results slides](presentations/activitysim-vehicle-type-choice-oct-12.pptx)
+    - Discussed choice set as body type by fuel type and then age distribution lookup versus body type by age distribution and then fuel type distribution
+    - Key variables - income, distance to work, rural hh, vehicles in hh, drivers in hh, num kids
+    - Can we divide income by regional poverty level to make more transferable
+    - Will need to do vehicle type model sequential through each hh vehicle ranked by vehicle mileage
+    - Will typology be consistent with new MOVES?
+    - Percent PEVs in the future is a common use case
+    - Next step, Greg do another round of model specification
+    - PMC review and comment on design to date
