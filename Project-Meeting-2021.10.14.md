@@ -1,4 +1,12 @@
 ## Agenda
-  - Discuss admin topics
+  - Follow-up on Tuesday discussion about vehicle type model and visualization task
+    - There's interest in trying the alternative approach - a choice model of body type by age and then sample from a fuel type distribution
+    - Software can be setup to do either
+    - How do folks plan to use this model?  What are the use cases?  Is testing big EV shares in the future the main use?
+    - Want to be consistent with [EPA MOVES vehicle types](https://nepis.epa.gov/Exe/ZyPDF.cgi?Dockey=P1011TF8.pdf)
+    - I'll follow-up with Greg/Mark on LOE for alternative approach
+    - No comments on the visualization task
   - Discuss [Project board](https://github.com/ActivitySim/activitysim/projects/1) topics
-  - Discuss topics for next Tuesday meeting
+    - We should soon discuss Alex's two new outside project issues, #496, #497
+    - Otherwise we're working on getting all the PRs accepted
+  - Partners only discussion about phase 7
