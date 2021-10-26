@@ -1,6 +1,5 @@
 ### Meeting Notes
 - [[October 26, 2021|Project Meeting 2021.10.26]]
-- [[October 21, 2021|Project Meeting 2021.10.21]]
 - [[October 19, 2021|Project Meeting 2021.10.19]]
 - [[October 14, 2021|Project Meeting 2021.10.14]]
 - [[October 12, 2021|Project Meeting 2021.10.12]]
