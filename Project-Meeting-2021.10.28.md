@@ -15,5 +15,6 @@
     - Question remains about ease-of-use for input probability tables versus additional dimensional constants
     - Adding the sampling technology in now (and maybe not even using it) makes for a more flexible toolkit moving forward
     - @Joe create pros/cons table and @Greg create example to illustrate use
-  - Discuss IRFP and Alex's external travel treatment ask
+  - IRFP coming soon
+  - Folks please respond to Alex's external travel treatment and Fang's request for a presenter
   - ActivitySim meeting options @ TRB Annual Meeting 
