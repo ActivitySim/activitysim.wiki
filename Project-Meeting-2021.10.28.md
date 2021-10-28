@@ -17,4 +17,5 @@
     - @Joe create pros/cons table and @Greg create example to illustrate use
   - IRFP coming soon
   - Folks please respond to Alex's external travel treatment and Fang's request for a presenter
-  - ActivitySim meeting options @ TRB Annual Meeting 
+  - ActivitySim meeting options @ TRB Annual Meeting
+    - @AMPO looking into space options for a business meeting
