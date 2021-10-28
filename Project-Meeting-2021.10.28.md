@@ -6,3 +6,4 @@
     - 3. Model body type X fuel type X age
     - 4. builds off #3 but uses age in 1 year increments
   - Discuss IRFP and Alex's external travel treatment ask
+  - ActivitySim meeting options @ TRB Annual Meeting 
