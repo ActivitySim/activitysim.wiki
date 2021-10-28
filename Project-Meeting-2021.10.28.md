@@ -11,5 +11,6 @@
     - 4. builds off #3 but uses age in 1 year increments (recommended)
     - Have we thought through how vehicle type model results make their way to assignment for MOVES/EMFAC?
     - EMFAC [vehicle types by weights](https://www.arb.ca.gov/msei/vehicle-categories.xlsx)
+    - Can vehicle weight be incorporated into the model for easier EMFAC integration?
   - Discuss IRFP and Alex's external travel treatment ask
   - ActivitySim meeting options @ TRB Annual Meeting 
