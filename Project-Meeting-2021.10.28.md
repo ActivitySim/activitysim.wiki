@@ -12,5 +12,7 @@
     - Can vehicle weight be incorporated into the model for easier EMFAC integration?
     - EMFAC [vehicle types by weights](https://www.arb.ca.gov/msei/vehicle-categories.xlsx)
     - Can we collapse van/suv and get a couple different truck classes for the EMFAC weight-based classes?
+    - Question remains about ease-of-use for input probability tables versus additional dimensional constants
+    - @Joe create pros/cons table and @Greg to create example to illustrate use
   - Discuss IRFP and Alex's external travel treatment ask
   - ActivitySim meeting options @ TRB Annual Meeting 
