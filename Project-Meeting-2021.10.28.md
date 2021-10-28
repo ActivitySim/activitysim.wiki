@@ -1,7 +1,7 @@
 ## Agenda
   - Clint discuss visualization task progress
     - Ran MTC example model
-    - Developing prototype SimWrapper dashboard and prototype Plotly/Dash to share next week
+    - Developing prototype SimWrapper dashboard and prototype Plotly/Dash dashboard to share next week
     - Will come back to data wrangling/transformation of asim outputs to visualizer inputs module after
     - November 9th will share again
   - Discuss [vehicle type model design update and options](presentations/ActivitySimVehTypeEstimation4.xlsx)
