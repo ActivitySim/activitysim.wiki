@@ -4,7 +4,7 @@
     - Developing prototype SimWrapper dashboard and prototype Plotly/Dash dashboard to share next week
     - Will come back to data wrangling/transformation of asim outputs to visualizer inputs module after
     - November 9th will share again
-  - Discuss [vehicle type model design update and options](presentations/ActivitySimVehTypeEstimation4.xlsx)
+  - Discuss [vehicle type model design update and four options](presentations/ActivitySimVehTypeEstimation4.xlsx)
     - 1. Model body type X fuel type, then sample vehicle age
     - 2. Model body type X age, then sample fuel type
     - 3. Model body type X fuel type X age
