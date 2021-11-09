@@ -10,7 +10,9 @@
     - Pros: Large user base and Python, easy to configure interactivity
     - Cons: Need to build solution from ground-up, less configurable
  - WSP recommends SimWrapper
- - Showed Demo of SimWrapper for ActivitySim example data: https://activitysim.github.io/dashboard, source code repo: https://github.com/ActivitySim/dashboard
+ - Showed Demo of SimWrapper for ActivitySim 
+    - example data: https://activitysim.github.io/dashboard
+    - source code repo: https://github.com/ActivitySim/dashboard
     - Scenario comparison feature is important
     - Interested in linked brushing
     - Concern about MATSim updates breaking ActivitySim implementation and maintenance of MATSim vs ActivitySim SimWrapper forks
