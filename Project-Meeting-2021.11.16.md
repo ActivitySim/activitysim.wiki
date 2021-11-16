@@ -13,6 +13,9 @@
   -	Estimation functionality will be included, but re-estimation with NHTS data will not be performed because the NHTS data is not fully consistent with ActivitySim format.
   -	An auto calibration feature could be created for the vehicle choice models, but not within the current scope
 ### Other
+  - Discussion of restarting pipeline
+     - Running a specific model without running upstream models could be a good test of individual models to compare to other CTRAMP models, etc.
+     - Could be useful for estimation mode where extensive data cleaning is necessary for some models but perhaps not for others.
   - Released [asim version 1.0.4](https://github.com/ActivitySim/activitysim/releases/tag/v1.0.4)
   - Joel, David, Blake helping with project management moving forward
   - Other admin topics
