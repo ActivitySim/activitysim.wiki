@@ -10,4 +10,5 @@
   - Discussed creation of a data dictionary for common outputs
   - There is a data_dict.txt ActivitySim output file that does specify where the output columns are first created, but this doesn't specify everything
   - example abm data dictionaries for [ARC](https://cdn.atlantaregional.org/wp-content/uploads/abm-data-dictionary-2017.pdf) and [ODOT](https://github.com/RSGInc/SOABM/wiki/Model-Outputs#individual-trips-file---indivtripdata_iterationcsv)
+  - Issue created [#523](https://github.com/ActivitySim/activitysim/issues/528)
 - Next week's meetings on Nov 23 and Nov 25 are cancelled due to Thanksgiving holiday
