@@ -1,3 +1,4 @@
 ## Agenda
 
-Possible updates of vehicle type model and visualizer development
+1. Vehicle type model pull request
+2. Administrative issues
