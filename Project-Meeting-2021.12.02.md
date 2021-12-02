@@ -1,12 +1,11 @@
 ## Agenda
 - Update on the visualizer development
-  - model summaries are created in output folder and simwrapper reads the summaries to create plots
-  - Summarizer can pull in skim information for use in charts / maps
-  - simwrapper can be installed via pip
-  - to create dashboard, add the "summarize" step at the end of the model list in settings.yaml
-  - summary csvs are created using python expressions in summarize.csv 
-     - These expressions have access to all of the data in an activitysim run
-  - segmentations by demographic group, e.g. income, are under development
+  - Model summaries are created in output folder and simwrapper reads the summaries to create plots
+  - SimWrapper can be installed via pip
+  - To create dashboard, add the "summarize" step at the end of the model list in settings.yaml
+  - Summary csvs are created using python expressions in summarize.csv 
+     - These expressions have access to all of the data in an activitysim run including skims
+  - Segmentations by demographic group, e.g. income, are under development
   - The local machine creating the dashboard acts as a file server is created to run the dashboard on the web as a background process.
      - Hosting on the cloud should be no problem
   - Request for "best practice" recommendations to handle creation and sharing (internally and externally) of dashboards
@@ -25,7 +24,7 @@
   - Need to confirm that model specification has been finalized
   - Combinatorial effects are treated dynamically in the CDAP model, could we take that implementation to improve the vehicle type model?
   - Will consider alternative options to make specification more extensible before giving go-ahead for code review
-  - Suggest using model 4 for model calibration and validation
+  - Suggest using model option 4 for model calibration and validation
   - How will regional differences be implemented and are they important?
   - Propose renaming of model to vehicle_type_choice
 - RFP has been released
