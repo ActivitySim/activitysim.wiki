@@ -11,4 +11,4 @@
   - Will update the Governance document to better specify the roles
 - Governance
   - Suggest that the [governance document](https://github.com/ActivitySim/activitysim/wiki/Governance) should be updated to be more reflective of how the work flow is actually being done.
-  - Will create a google doc containing the governance document so that agency partners can comment on what is important to them. (see [#531] (https://github.com/ActivitySim/activitysim/issues/531))
+  - Will create a google doc containing the governance document so that agency partners can comment on what is important to them. (see [#531](https://github.com/ActivitySim/activitysim/issues/531))
