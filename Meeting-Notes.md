@@ -1,4 +1,5 @@
 ### Meeting Notes
+- [[January 18, 2022|Project Meeting 2022.01.18]]
 - [[December 23, 2021|Project Meeting 2021.12.23]]
 - No meeting Dec 21
 - [[December 16, 2021|Project Meeting 2021.12.16]]
