@@ -11,5 +11,7 @@ Vehicle Allocation estimation results
   - Alternatives would choose between the vehicles owned by that household and also non-household vehicles
   - There is no determination for shared rides as to whether the person is a driver or a passenger.  The shared ride will just use the vehicle type allocated to the tour.  Driver/passenger choices are taken into account when creating trip tables for assignment where the number of trips is divided by the occupancy.
 
+[Estimation results spreadsheet](files/ActivitySimVehTypeEstimation10.xlsx)
+
 Admin
   - Clint is moving to another term, so the project management task will be going to CS
