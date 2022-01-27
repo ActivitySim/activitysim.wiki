@@ -2,9 +2,7 @@
 - [[January 27, 2022|Project Meeting 2022.01.27]]
 - [[January 18, 2022|Project Meeting 2022.01.18]]
 - [[December 23, 2021|Project Meeting 2021.12.23]]
-- No meeting Dec 21
 - [[December 16, 2021|Project Meeting 2021.12.16]]
-- No meeting Dec 14
 - [[December 09, 2021|Project Meeting 2021.12.09]]
 - [[December 07, 2021|Project Meeting 2021.12.07]]
 - [[December 02, 2021|Project Meeting 2021.12.02]]
