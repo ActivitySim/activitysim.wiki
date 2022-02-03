@@ -1,12 +1,10 @@
 ## Agenda
 
-Joel will provide an update on plan for implementation of the vehicle availability model, which will be run prior to mode choice in order to use vehicle-specific auto operating costs (and potentially other variables) in tour and trip mode choice. Participant discussion is encouraged.
-
-Vehicle type and availability models:
+Vehicle type model implementation update
   - Will have one input file that contains the vehicle information by year.
     - input file will have the year of the vehicles and the age compared to the scenario year will be calculated on the fly based on a scenario year constant
 
-Discussion on how to implement, there are a couple of options:
+Discussion on how to implement vehicle availability model, there are a couple of options:
 1. Run after mode choice to allocate a model to a tour.
   - Implementation is simple and run time is low, but auto operating costs and other vehicle characteristics would not be included in mode choice.
 2. Run before mode choice (after tour frequency and before destination choice) to allocate a vehicle for each occupancy level
@@ -22,11 +20,6 @@ Moving forward with implementation option 2 above
 - Additional questions
   - Can mode choice be run without this vehicle availibility model?  Yes, would just need to specify the auto operating costs.  Just like how it works right now without the model implemented
   - Is the model consistent between household members?  No - it is possible to, e.g., have two different drive alone tours at the same time from two household members even if there is only one vehicle owned by the household.
-    
-
-Joe will give an update on admin related issues and lead a discussion on how the team can efficiently and actively manage the phase 7 work to completion.
-
-Other
 
 Admin
   - Trademark of ActivitySim is hopefully nearing completion
