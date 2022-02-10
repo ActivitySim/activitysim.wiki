@@ -9,7 +9,7 @@ Update on SimWrapper:
  - Future development
     - Optimization of summary step, access to multi-level skim data  (interest from partners in this feature, can a partner help with this?  Including them is not exactly straight forward, will probably need consultant help)
     - SimWrapper improvements such as map creation, chart design, support for other browsers
- - Recent Updates on SimWrapper (changelog: https://simwrapper.github.io/docs/changelog)
+ - Recent Updates on SimWrapper
     - maps no longer always open in San Francisco
     - error messages when dashboard configurations have errors
     - fixed some crashes when datasets do not load properly
