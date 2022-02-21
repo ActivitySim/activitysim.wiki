@@ -8,9 +8,9 @@
     - Option to completely disable chunking [#467](https://github.com/ActivitySim/activitysim/pull/467)
     - Visualizations with SimWrapper [#532](https://github.com/ActivitySim/activitysim/pull/532)
   - Supplemental Docs
+    - [[Vehicle Type Model wiki page | Vehicle-Type-Model]]
     - [Initial design for vehicle type model](https://docs.google.com/document/d/1t6riKnWnAFCXX4d7yD0LTIlYUgL0HjHAaSD9noIaHBI/edit#heading=h.6prkqfcledh5)
     - [Visualization product document](https://docs.google.com/document/d/18MCr2m48b6n_bMaxKeicBQ7HQ_3AZ_4QkhAG6fqBavc/edit)
-    - [[Agency visualization requirements survey | Agency-Visualization-Requirements]]
     - [[Agency visualization requirements survey | Agency-Visualization-Requirements]]
     - [[Visualization roadmap for model data pipeline improvements and data visualization development | Visualization-and-Data-Pipelining-Roadmap]]
 
