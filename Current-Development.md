@@ -1,4 +1,13 @@
-ActivitySim work is done in Phases.  Phases are typically six or twelve months in length and often start in the summer.  This page provides an overview of the current phase of work.
+ActivitySim work is done in Phases, tied to the funding cycle (fiscal year) for AMPO and the ActivitySim consortium.  Work sometimes overlaps from one phase to the next.  This page provides an overview of the current phases of work.
+
+## Phase 7a
+Phase 7a started in February 2022 and the [[Phase 7a Scope of Work]] consists of the following tasks:
+  - Project management
+  - Performance Enhancement
+  - Explicit School Escorting
+  - Disaggregate Accessibility
+  - *and more*
+
 
 ## Phase 6b
 Phase 6b started in June 2021 and the [[Phase 6b Scope of Work]] consists of the following tasks:
@@ -6,25 +15,6 @@ Phase 6b started in June 2021 and the [[Phase 6b Scope of Work]] consists of the
   - [[Task 2 Vehicle type model | Phase-6b-Scope-of-Work#task-2-vehicle-type-model]]
   - [[Task 3 Software development tools | Phase-6b-Scope-of-Work#task-3-software-development-tools]]
   - [[Task 4 Visualization | Phase-6b-Scope-of-Work#task-4-visualization]]
-
-Meetings Schedule
-  - Task 4 Visualization - June 29th
-  - Task 2 Vehicle type model - July 13th
-  - Task 3 Software development tools - July 20th
-  - Task 4 Visualization Progress - July 29th
-  - Task 2 Vehicle type model design update - August 17th
-  - Phase 7 scoping - August 24th
-  - Phase 7 scoping - August 31st
-  - Phase 7 scoping - September 2nd
-  - Cancel - September 7th
-  - Phase 7 scoping - September 9th (and Joe manages the call)
-  - Task 4 Visualization Progress - September 14th
-  - Task 2 Vehicle type model - September 21st
-  - Task 3 Software development tools - September 28th
-  - Task 4 Visualization Progress - October 5th
-  - Task 2 Vehicle type model and visualization update - October 12th
-  - Task 2 Vehicle type model update - October 26th
-  - Task 4 Visualization Progress - November 9th
 
 ### Meeting Notes
 The phase 6b meeting notes are on the [[Meeting Notes|Meeting-Notes]] page.
