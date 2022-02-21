@@ -1,3 +1,19 @@
+## Phase 6b from June 2021 through Winter 2022
+  - [[Scope of Work | Phase-6b-Scope-of-Work]]
+  - [[Meeting Notes]]
+  - Notable Pull Requests
+    - Vehicle type model [#486](https://github.com/ActivitySim/activitysim/pull/486)
+    - Excise vendored ORCA library, improved distribution system for conda-forge and pip [#455](https://github.com/ActivitySim/activitysim/pull/455)
+    - Benchmarking using Airspeed Velocity [#456](https://github.com/ActivitySim/activitysim/pull/456)
+    - Option to completely disable chunking [#467](https://github.com/ActivitySim/activitysim/pull/467)
+    - Visualizations with SimWrapper [#532](https://github.com/ActivitySim/activitysim/pull/532)
+  - Supplemental Docs
+    - [Initial design for vehicle type model](https://docs.google.com/document/d/1t6riKnWnAFCXX4d7yD0LTIlYUgL0HjHAaSD9noIaHBI/edit#heading=h.6prkqfcledh5)
+    - [Visualization product document](https://docs.google.com/document/d/18MCr2m48b6n_bMaxKeicBQ7HQ_3AZ_4QkhAG6fqBavc/edit)
+    - [[Agency visualization requirements survey | Agency-Visualization-Requirements]]
+    - [[Agency visualization requirements survey | Agency-Visualization-Requirements]]
+    - [[Visualization roadmap for model data pipeline improvements and data visualization development | Visualization-and-Data-Pipelining-Roadmap]]
+
 ###  Phase 6a from Fall 2020 through June 2021
   - [[Scope of Work | Phase-6a-Scope-of-Work]]
   - [[Meeting Notes]]
