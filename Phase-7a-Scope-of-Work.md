@@ -2,6 +2,9 @@
   - [Task 1: Project Management](#task-1-project-management)  
   - [Task 2: Performance Enhancement Part 1](#task-2-performance-enhancement-part-1)  
   - [Task 3: Performance Enhancement Part 2](#task-3-performance-enhancement-part-2)  
+  - School Escorting
+  - Disaggregate Accessibility
+  - ...
 
 ### Task 1: Project Management
 Consultant will provide management support for the overall project, including conference call management with the project team, coordination with the ActivitySim Project Management Committee (PMC). Consultant will provide maintenance and support services to ensure ActivitySim and PopulationSim are in good working order. Tasks include dealing with updates in dependent packages, maintaining the test system, examples, and documentation, assisting with pull requests, making improvements based on agency user feedback, supporting agency users with questions, and implementing agreed upon GitHub issues.  Consultant will also provide code review, software development support, and support performance enhancement activities of project team members. All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.
