@@ -16,11 +16,12 @@ Phase 6b started in June 2021 and the [[Phase 6b Scope of Work]] consists of the
   - [[Task 3 Software development tools | Phase-6b-Scope-of-Work#task-3-software-development-tools]]
   - [[Task 4 Visualization | Phase-6b-Scope-of-Work#task-4-visualization]]
 
-### Meeting Notes
-The phase 6b meeting notes are on the [[Meeting Notes|Meeting-Notes]] page.
-
 ### Phase 6b Wiki Pages
 During phase 6b, the following special topics will be added as new pages to the wiki:
   - [[Viz: Roadmap for model data pipeline improvements and data visualization development | Visualization-and-Data-Pipelining-Roadmap]]
   - [[Viz: Agency visualization requirements | Agency-Visualization-Requirements]]
   - [[Vehicle type model | Vehicle-Type-Model]]
+
+## Meeting Notes
+The meeting notes for current and past development are on the [[Meeting Notes|Meeting-Notes]] page.
+
