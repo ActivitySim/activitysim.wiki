@@ -1,6 +1,7 @@
 ### Upcoming Meetings
-- [[February 22, 2022|Project Meeting 2022.02.22]] -- external trips component
-- [[February 24, 2022|Project Meeting 2022.02.24]] -- [sharrow](https://activitysim.github.io/sharrow)
+- [[February 22, 2022|Project Meeting 2022.02.22]] -- internal/external trips component
+- [[February 24, 2022|Project Meeting 2022.02.24]] -- intro to [sharrow](https://activitysim.github.io/sharrow) performance enhancement
+- [[March 1, 2022|Project Meeting 01]] -- vehicle types model update
 
 ### Meeting Notes
 - [[February 17, 2022|Project Meeting 2022.02.17]]
