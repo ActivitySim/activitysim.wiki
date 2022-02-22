@@ -6,7 +6,7 @@ Phase 7a started in February 2022 and the [[Phase 7a Scope of Work]] consists of
   - Performance Enhancement
   - Explicit School Escorting
   - Disaggregate Accessibility
-  - *and more*
+  - Shadow Pricing Enhancement
 
 
 ## Phase 6b
