@@ -1,6 +1,13 @@
 ### Upcoming Meetings
 - [[February 24, 2022|Project Meeting 2022.02.24]] -- intro to [sharrow](https://activitysim.github.io/sharrow) performance enhancement
-- [[March 1, 2022|Project Meeting 01]] -- vehicle types model update
+- [[March 1, 2022|Project Meeting 2022.03.01]] -- vehicle types model update
+- [[March 3, 2022|Project Meeting 2022.03.03]] -- 
+- [[March 8, 2022|Project Meeting 2022.03.08]] -- School pickup dropoff model design (tentative)
+- [[March 10, 2022|Project Meeting 2022.03.10]] -- 
+- [[March 15, 2022|Project Meeting 2022.03.15]] -- Disaggregate accessibilities (tentative)
+- [[March 17, 2022|Project Meeting 2022.03.17]] --
+- [[March 22, 2022|Project Meeting 2022.03.22]] -- Shadow pricing enhancements (tentative)
+- [[March 24, 2022|Project Meeting 2022.03.24]] --
 
 ### Meeting Notes
 - [[February 22, 2022|Project Meeting 2022.02.22]] -- Intro of internal/external trips component
