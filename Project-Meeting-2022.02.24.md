@@ -12,6 +12,7 @@
 * Meetings page on the wiki will contain outline of upcoming meetings
 
 ### Internal/External Models 
+[Presentation Slides](https://github.com/ActivitySim/activitysim/files/8134145/internal_external_models.pdf)
 
 * ActivitySim currently only addresses internal travel destinations 
 * Concerns about double counting travel, especially for those near model boundaries 
