@@ -7,7 +7,7 @@
 
 
 ### Admin Items
-* Recording today, and meetings from now on. Teams will store the recordings for 60 days, contact Jeff Newman or Michelle Bina for access to recordings as needed.
+* Recording today, and meetings from now on. Teams will store the recordings for 60 days, contact Jeff Newman (jeffnewman@camsys.com) or Michelle Bina (mbina@camsys.com) for access to recordings as needed.
 * Meetings page on the wiki will contain outline of upcoming meetings
 
 ### Internal/External Models 
