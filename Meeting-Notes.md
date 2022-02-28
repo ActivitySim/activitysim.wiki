@@ -2,9 +2,9 @@
 - [[March 1, 2022|Project Meeting 2022.03.01]] -- visualization, vehicle types model update
 - [[March 3, 2022|Project Meeting 2022.03.03]] -- sharrow
 - [[March 8, 2022|Project Meeting 2022.03.08]] -- School pickup dropoff model design (tentative)
-- [[March 10, 2022|Project Meeting 2022.03.10]] -- 
+- [[March 10, 2022|Project Meeting 2022.03.10]] -- Using Docker
 - [[March 15, 2022|Project Meeting 2022.03.15]] -- Disaggregate accessibilities (tentative)
-- [[March 17, 2022|Project Meeting 2022.03.17]] --
+- [[March 17, 2022|Project Meeting 2022.03.17]] -- Expansion of Testing
 - [[March 22, 2022|Project Meeting 2022.03.22]] -- Shadow pricing enhancements (tentative)
 - [[March 24, 2022|Project Meeting 2022.03.24]] --
 
