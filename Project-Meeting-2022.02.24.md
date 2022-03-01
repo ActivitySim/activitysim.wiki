@@ -22,6 +22,6 @@
 * Compatibility and testing
   * Dependencies on numba
   * Also dependent on xarray and a few others, but these aren't very restrictive
-  * Requires Python 6.9
+  * Requires Python >= 3.9
   * Sharrow has been tested and works with the MTC code. While it is expected to work with other ActivitySim models, it has not been tested yet.
 
