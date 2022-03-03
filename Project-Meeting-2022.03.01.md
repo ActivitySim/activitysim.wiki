@@ -1,19 +1,19 @@
 # Agenda
 
 1. Admin Items
-   - Organize a Consortium presentation for next AMPO conference (Minneapolis, Oct 25-28 2022, submission deadline April 1)
 2. WSP Visualization Task Update [ActivitySim Visualization Update - March 1, 2022.pdf](https://github.com/ActivitySim/activitysim/files/8174968/ActivitySim.Visualization.Update.-.March.1.2022.pdf)
 3. RSG Vehicle Type Model Update [Vehicle Type Model Update 03-01-2022.pdf](https://github.com/ActivitySim/activitysim/files/8174969/Vehicle.Type.Model.Update.03-01-2022.pdf)
 
-# Notes
+# Action Items
 
-## Action Items
 * Michelle to email group for feedback on the proposed approaches below. (Done)
   * Alternatives for the vehicle type choice model will be specified in the model settings and will be generated programmatically by combining the supplied body type, fuel types, and age. Data for each of these models will be joined to the alternatives from the supplied vehicle_type_data.csv file. This allows the user to have one data file for many scenario years and additional vehicle types that may not want to always be included in every scenario.  If an alternative does not have a match from the data file, an error will be thrown and the run will stop.
   * The vehicle allocation model will only be run once before tour mode choice as opposed to every time tour mode choice is called.  This will significantly decrease run time and complexity. For logsum calculations in upstream models, user supplied default values for auto operating characteristics will be used.
   * User supplied default values for auto operating characteristics will also be used in mode choice when a non-household vehicle is chosen by the vehicle allocation model.
 * SANDAG to conduct code review of latest visualization commits from WSP, or report to the group if they are no able to do so and the task will be assigned to someone else. (Michelle to add this as an issue, to track.)
 * WSP to look at conda forge to better consolidate dependencies.
+
+# Notes
 
 ## WSP Visualization Task Update
 * WSP cleaned up loose ends from previous request, such as updated documentation (see presentation for list of items).
