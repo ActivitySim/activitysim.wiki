@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-
 - [[March 3, 2022|Project Meeting 2022.03.03]] -- sharrow
 - [[March 8, 2022|Project Meeting 2022.03.08]] -- School pickup dropoff model design (tentative)
 - [[March 10, 2022|Project Meeting 2022.03.10]] -- Using Docker
