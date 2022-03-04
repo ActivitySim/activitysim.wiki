@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[March 3, 2022|Project Meeting 2022.03.03]] -- sharrow
 - [[March 8, 2022|Project Meeting 2022.03.08]] -- School pickup dropoff model design (tentative)
 - [[March 10, 2022|Project Meeting 2022.03.10]] -- Using Docker
 - [[March 15, 2022|Project Meeting 2022.03.15]] -- Disaggregate accessibilities (tentative)
@@ -9,6 +8,7 @@
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 
 ### Meeting Notes
+- [[March 3, 2022|Project Meeting 2022.03.03]] -- sharrow
 - [[March 1, 2022|Project Meeting 2022.03.01]] -- visualization, vehicle types model update
 - [[February 24, 2022|Project Meeting 2022.02.24]] -- intro to [sharrow](https://activitysim.github.io/sharrow) performance enhancement
 - [[February 22, 2022|Project Meeting 2022.02.22]] -- Intro of internal/external trips component
