@@ -26,6 +26,6 @@ WSP presented on Docker for ActivitySim.
   * Docker is free for individual users, but they do have different tiers with [paid versions](https://www.docker.com/blog/updating-product-subscriptions/). It's unclear if it would be free for agencies using ActivitySim.
 * Using Docker with ActivitySim
   * It's unclear if just the ActivitySim parts of a model would run in Docker or the whole model. It was unclear if TransCAD or other software would work within Docker. You can write a script to implement Docker instead of specifying everything manually in a command line.
-  * [Here](https://hub.docker.com/r/sijiawang93/activitysim)is a link to Sijia's ActivitySim Docker repository. 
+  * [Here](https://hub.docker.com/r/sijiawang93/activitysim) is a link to Sijia's ActivitySim Docker repository. 
 * After folks have had time to look into Docker and think about it, we will revisit this topic in a few weeks, to consider if the Consortium should be including Docker as a recommendation or built-in option.
 
