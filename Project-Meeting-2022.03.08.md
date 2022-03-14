@@ -1,5 +1,5 @@
 # Agenda
-1. School Escort Model Design
+* School Escort Model Design [School dropoff-pickup model.pptx](https://github.com/ActivitySim/activitysim/files/8227209/School.dropoff-pickup.model.pptx)
 
 # Action Items
 * RSG to write-up an implementation for school pick-up/drop-off. 
@@ -24,5 +24,5 @@ A few things about this model:
 
 
 
-[School dropoff-pickup model.pptx](https://github.com/ActivitySim/activitysim/files/8227209/School.dropoff-pickup.model.pptx)
+
 
