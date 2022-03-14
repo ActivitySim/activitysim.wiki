@@ -1,6 +1,4 @@
 ### Upcoming Meetings
-- [[March 8, 2022|Project Meeting 2022.03.08]] -- School pickup dropoff model design
-- [[March 10, 2022|Project Meeting 2022.03.10]] -- Using Docker
 - [[March 15, 2022|Project Meeting 2022.03.15]] -- Disaggregate accessibilities (tentative)
 - [[March 17, 2022|Project Meeting 2022.03.17]] -- Expansion of Testing
 - [[March 22, 2022|Project Meeting 2022.03.22]] -- Shadow pricing enhancements (tentative)
@@ -9,6 +7,8 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[March 10, 2022|Project Meeting 2022.03.10]] -- Using Docker
+- [[March 8, 2022|Project Meeting 2022.03.08]] -- School pickup dropoff model design
 - [[March 3, 2022|Project Meeting 2022.03.03]] -- sharrow
 - [[March 1, 2022|Project Meeting 2022.03.01]] -- visualization, vehicle types model update
 - [[February 24, 2022|Project Meeting 2022.02.24]] -- intro to [sharrow](https://activitysim.github.io/sharrow) performance enhancement
