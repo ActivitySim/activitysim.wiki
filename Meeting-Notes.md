@@ -1,8 +1,9 @@
 ### Upcoming Meetings
 - [[March 15, 2022|Project Meeting 2022.03.15]] -- sharrow
 - [[March 17, 2022|Project Meeting 2022.03.17]] -- Expansion of Testing
-- [[March 22, 2022|Project Meeting 2022.03.22]] -- Shadow pricing enhancements (tentative)
-- [[March 24, 2022|Project Meeting 2022.03.24]] -- Disaggregate accessibilities (tentative)
+- [[March 22, 2022|Project Meeting 2022.03.22]] -- Disaggregate accessibilities
+- [[March 24, 2022|Project Meeting 2022.03.24]] -- ?
+- [[March 29, 2022|Project Meeting 2022.03.22]] -- Shadow pricing enhancements 
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
