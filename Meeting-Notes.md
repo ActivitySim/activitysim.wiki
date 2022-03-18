@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[March 17, 2022|Project Meeting 2022.03.17]] -- Expansion of Testing
 - [[March 22, 2022|Project Meeting 2022.03.22]] -- Disaggregate accessibilities
 - [[March 24, 2022|Project Meeting 2022.03.24]] -- ?
 - [[March 29, 2022|Project Meeting 2022.03.22]] -- Shadow pricing enhancements 
@@ -7,6 +6,7 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[March 17, 2022|Project Meeting 2022.03.17]] -- Expansion of Testing
 - [[March 16, 2022|Project Meeting 2022.03.16]] -- vehicle types model side meeting
 - [[March 15, 2022|Project Meeting 2022.03.15]] -- sharrow
 - [[March 10, 2022|Project Meeting 2022.03.10]] -- Using Docker
