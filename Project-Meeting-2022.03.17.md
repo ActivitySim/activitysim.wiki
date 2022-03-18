@@ -3,15 +3,14 @@
 * Check back in with Sijia and WSP on how the testing 
 
 # Admin
-* Phase 6 stuff
+* Phase 6 updates
   * Benchmarking: 
     * Jeff addressed RSG review comments, waiting for RSG to approve responses
   * Visualization pull requests, passing request, waiting on code review on that
     * Elizabeth to code review
     * Joe Flood to code review
   * Vehicle type work still in progress
-
-* Issues tracker / pull requests
+* Issues tracker 
   * ARC example model –issues in trip distribution related to skims, placeholder fix earlier to get the prototype running, needs a more comprehensive will be fixed later
 * AMPO conference
   * Need to submit abstract – due April 1
