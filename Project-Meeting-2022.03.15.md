@@ -20,6 +20,6 @@ Three modes to run ActivitySim
 * Testing – runs both legacy and sharrow mode for testing to ensure that results come out identical
 
 With sharrow, you can run it three ways
- 1. Runs it through the model with a very small number of households to 
- 2. Larger sample households to do chunk training
- 3. ?
+ 1. Runs it through the model with a very small number of households to pre-compile the spec files and (optionally) test against legacy code,
+ 2. With a larger sample households to do chunk training,
+ 3. With full-scale households in production.
