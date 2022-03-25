@@ -1,6 +1,10 @@
-## Code/Implementation Review Requests
+# Code/Implementation Review Requests
 * **PopulationSim implementation issues**. From Alex (3/1/2022): We had an issue come in around a potential bug in PopulationSim, and today we got a new issue that PopulationSim might be having an install issue. I know we don't need to jump each time an issue comes in, but it does seem like PopulationSim might need a little attention (bug review) under Phase 7 - just capturing that.
 
-## Use Case / Application Presentation Ideas
+# Use Case / Application Presentation Ideas
 * SANDAG's visualization efforts
 * Future year scenario inputs for vehicle type (SANDAG or SEMCOG are likely first to develop these and could be candidates for presentation on how they were developed, implemented/applied.)
+
+# Model Design Discussion
+* Approaches and lessons learned from Emme Agent and CT-RAMP2
+* How to approach testing, streamline pipeline
