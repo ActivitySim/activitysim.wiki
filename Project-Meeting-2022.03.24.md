@@ -10,7 +10,7 @@ Administrative Items
     * Joe (SANDAG) almost done translating cross-border model to the platform, demonstrates the flexibility of the tool kit.
   * Discuss the benefits of ABMs and ActivitySim (appealing to those who either have ABMs and could transition to ActivitySim or those who have trip-based models and could transition to an ABM/ActivitySim)
 
-# University Transportation Center ("UTC") collaboration/proposal
+# University Transportation Center (UTC) collaboration/proposal
   * Collaboration possibilities sparked concern about doing too much too soon
     * Look back at the vision about what they want ActivitySim to be
     * Want this to be super tested, reliable, fast, etc., and don’t want us to bring in more features that are possibly less quality, black boxes, more complexity/confusion, etc. Consortium may want to retain control over curating the content and direction of ActivitySim.
