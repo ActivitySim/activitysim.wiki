@@ -1,4 +1,5 @@
 * CS to test meeting technology for recording break-out rooms. (03-24-2022)
+* RSG to write-up details for disaggregate accessibilities, including proposing software enhancement designs and segmentations. (03-22-2022)
 * RSG to write-up an implementation for school pick-up/drop-off. (03-08-2022)
 * RSG to look at the number of instances for non-auto school escorting, assess feasibility and implications of allowing tour/trip mode choice to change after tour formation for school escorting. (03-08-2022)
 * Jeff Newman to clean up issues and nominate reviewers for outstanding issues. (03-03-2022)
