@@ -8,6 +8,7 @@
 ## Model Design Discussion
 * How to approach testing, streamline pipeline
 * Approaches and lessons learned from Emme Agent and CT-RAMP2
+* Managing skims more efficiently (i.e., omx to zar)
 
 ## Miscellaneous Technical Discussions
 * Integration with land use (original context: disaggregate accessibilities, see Meeting Notes from 03-22-2022)
