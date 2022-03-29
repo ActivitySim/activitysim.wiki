@@ -1,6 +1,6 @@
 ### Upcoming Meetings
-- [[March 29, 2022|Project Meeting 2022.03.22]] -- Shadow pricing enhancements 
-- [[March 31, 2022|Project Meeting 2022.03.22]] -- Admin, sharrow
+- [[March 29, 2022|Project Meeting 2022.03.29]] -- Shadow pricing enhancements 
+- [[March 31, 2022|Project Meeting 2022.03.31]] -- Admin, sharrow
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
