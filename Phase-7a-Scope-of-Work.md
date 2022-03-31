@@ -1,7 +1,8 @@
 ### Table of Contents
   - [Task 1: Project Management](#task-1-project-management)  
   - [Task 2: Performance Enhancement Part 1](#task-2-performance-enhancement-part-1)  
-  - [Task 3: Performance Enhancement Part 2](#task-3-performance-enhancement-part-2)  
+  - [Task 3: Performance Enhancement Part 2](#task-3-performance-enhancement-part-2-zones)  
+  - [Task 4: Performance Enhancement Part 2](#task-4-performance-enhancement-part-2-timewindows)  
   - School Escorting
   - Disaggregate Accessibility
   - Shadow Pricing Enhancement
@@ -85,7 +86,7 @@ Complete by July 1, 2022
 
 [top](#table-of-contents)
 
-### Task 3: Performance Enhancement Part 2 / Time Windows
+### Task 4: Performance Enhancement Part 2 / Time Windows
 
 The goals of the Performance Enhancement Part 2: Bring Sharrow to Time Windows task are:
 - To extend the types of revisions and extensions to the ActivitySim code base that reduce ActivitySim's runtime and memory requirements to ActivitySim’s scheduling components, which include customized Python functions to compute available time windows that were not revised as part of the Performance Enhancement Part 1 task.
