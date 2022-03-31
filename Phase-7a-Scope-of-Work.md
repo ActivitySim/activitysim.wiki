@@ -52,7 +52,7 @@ Overall completion by June 3, 2022
 
 [top](#table-of-contents)
 
-### Task 3: Performance Enhancement Part 2
+### Task 3: Performance Enhancement Part 2 / Two-Zone and Three-Zone systems
 
 The goal of the Performance Enhancement Part 2 task is to extend sharrow fully into Two-Zone and Three-Zone systems:
 
@@ -84,3 +84,31 @@ The Consultant will provide email and online support to the ActivitySim partners
 Complete by July 1, 2022
 
 [top](#table-of-contents)
+
+### Task 3: Performance Enhancement Part 2 / Time Windows
+
+The goals of the Performance Enhancement Part 2: Bring Sharrow to Time Windows task are:
+- To extend the types of revisions and extensions to the ActivitySim code base that reduce ActivitySim's runtime and memory requirements to ActivitySim’s scheduling components, which include customized Python functions to compute available time windows that were not revised as part of the Performance Enhancement Part 1 task.
+- To demonstrate the runtime and memory requirement reductions in the ActivitySim examples present in the project examples repository as of the start date of this task order;
+- To verify that the revised ActivitySim examples produce outputs consistent with those generated without the code revisions and extensions.
+
+The consultant will ensure that only negligible changes to the interface or to user-facing data, configuration, and utility specification files that define current ActivitySim implementations are required in order to benefit from the updates to the scheduling models. The consultant will ensure that all pull requests to ActivitySim include updated source code, documentation and tests.
+
+For each of the ActivitySim example in the examples repository as of the start date of this task order, the Consultant will:
+
+- Identify files that need to be modified to run with the time window and scheduling modifications;
+- Implement any modifications to ensure that each example is stable and operational with the time window and scheduling model modifications. If consultant discovers any particular ActivitySim example implementations with components that contain extensive incompatibilities, Consultant will ensure that these components still operate correctly, reverting to the existing ActivitySim methods and functionality as necessary.
+- Quantify and document the changes in runtimes and memory requirements resulting from the time window and scheduling revisions and extensions to the ActivitySim codebase. To the extent possible, this quantification will leverage the airspeed velocity infrastructure and reporting implemented by the Consultant in an earlier task order. All ActvitySim examples will be tested with “chunking” disabled, and on the same server. AMPO and the ActivitySim partners will work with the Consultant to identify and secure use of sufficient computing hardware resources if the Consultant is unable to do so independently;
+- Verify that the outputs of the ActivitySim example models run with time window and scheduling model modifications results are consistent with outputs of the ActivitySim example models run without Part 1 modifications. Consistency will be demonstrated by repurposing and updating the aggregate model summaries used in the original MTC ActivitySim verification process, as documented [here](https://github.com/ActivitySim/activitysim/wiki/Verification).  Note that 100% consistency in disaggregate model outputs is not expected nor a requirement. 
+
+The Consultant will provide email and online support to the ActivitySim partners and to the other ActivitySim bench consultants. The Consultant will also coordinate with the other ActivitySim bench consultants and partners to develop a schedule for sequencing and timing of other ActivitySim development and implementation efforts so as leverage the benefits from task.
+
+**Deliverables:**
+- Pull requests to ActivitySim with updated source code, documentation and tests.
+- Updated, operational ActivitySim examples
+- Verification of update ActivitySim examples.  
+- Email and online support for contributor and agency users.
+
+**Schedule:**
+Complete by July 29, 2022
+
