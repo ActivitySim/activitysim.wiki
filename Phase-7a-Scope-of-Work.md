@@ -40,12 +40,15 @@ For each of the ActivitySim example in the examples repository as of the start d
 
 The Consultant will provide email and online support to the ActivitySim partners and to the other ActivitySim bench consultants.  The Consultant will also coordinate with the other ActivitySim bench consultants and partners to develop a schedule for sequencing and timing of other ActivitySim development and implementation efforts so as leverage this Performance Enhancement Part 1 task. 
 
-**Deliverable(s):**
+**Deliverables:**
 - Publication of sharrow under the same BSD 3-Clause license as ActivitySim itself, with copyright assigned to AMPO Research Foundation.
 - Pull requests to ActivitySim with updated source code, documentation and tests.
 - Updated, operational ActivitySim examples
 - Verification of updated ActivitySim examples.  
 - Email and online support for contributor and agency users.
+
+**Schedule:**
+Overall completion by June 3, 2022
 
 [top](#table-of-contents)
 
@@ -71,10 +74,13 @@ For each of the two-zone and three-zone ActivitySim examples in the examples rep
 
 The Consultant will provide email and online support to the ActivitySim partners and to the other ActivitySim bench consultants.  The Consultant will also coordinate with the other ActivitySim bench consultants and partners to develop a schedule for sequencing and timing of other ActivitySim development and implementation efforts so as leverage the benefits from task. 
 
-**Deliverable(s):**
+**Deliverables:**
 - Pull requests to ActivitySim with updated source code, documentation and tests.
 - Updated, operational two-zone and three-zone ActivitySim examples
 - Verification of updated two-zone and three-zone ActivitySim examples.  
 - Email and online support for contributor and agency users.
+
+**Schedule:**
+Complete by July 1, 2022
 
 [top](#table-of-contents)
