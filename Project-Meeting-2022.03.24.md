@@ -8,6 +8,7 @@ Administrative Items
     * Jilan (SEMCOG) could provide an update but not sure if they will attend the conference.
     * Dennis Farmer (MetCouncil) could say that they are in the early stages of ActivitySim development and they will be at the conference.
     * Joe (SANDAG) almost done translating cross-border model to the platform, demonstrates the flexibility of the tool kit.
+    * MWCOG could represent an MPO that's just started.
   * Discuss the benefits of ABMs and ActivitySim (appealing to those who either have ABMs and could transition to ActivitySim or those who have trip-based models and could transition to an ABM/ActivitySim)
 
 # University Transportation Center (UTC) collaboration/proposal
