@@ -6,14 +6,14 @@ Link to presentation - [Shadow pricing.pptx](https://github.com/ActivitySim/acti
 # Presentation
  - Shadow pricing – constant added to each destination alternative in order to ‘doubly constrain’ the model. For example, the work location choice model is doubly constrained to match the origin constraints (workers) to destination constraints (employment).
  - It can be calculated in two ways
-        1. added as an alternate specific constant for each destination zone
-        2. multiplier on size term
+    1. added as an alternate specific constant for each destination zone
+    2. multiplier on size term
  - Current approach in activity sim: the shadow prices are segmented by income group, and size terms are used as targets instead of employments as targets. This methodology doesn’t guarantee convergence to the total/distribution of employments in a zone.  
  - Proposed methodology:  
-        1. Calculate shadow prices as additive terms
-        2. use scaled total employment at different geographies as targets for work zone locations. 
-        3. Introduce person-level weights when calculating modeled ratios.
-        4. Change iteration mechanisms
+    1. Calculate shadow prices as additive terms
+    2. use scaled total employment at different geographies as targets for work zone locations. 
+    3. Introduce person-level weights when calculating modeled ratios.
+    4. Change iteration mechanisms
 
 
 
