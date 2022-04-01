@@ -1,12 +1,31 @@
-# ActivitySim
-The mission of the ActivitySim project is to create and maintain advanced, open-source, activity-based travel behavior modeling software based on best software development practices for distribution at no charge to the public. 
+Link to presentation - [Shadow pricing.pptx](https://github.com/ActivitySim/activitysim/files/8399051/Shadow.pricing.pptx)
 
-This is ActivitySim's wiki page.  The wiki is used to capture on-going work and development + decisions and conversations related to the development of ActivitySim.  The GitHub [issues](https://github.com/ActivitySim/activitysim/issues) and [milestones](https://github.com/ActivitySim/activitysim/milestones) are commonly tied to development work and are linked when possible to programmed work efforts.  
+# Agenda
+ - Shadow Pricing enhancements
 
-ActivitySim also has a [website](https://activitysim.github.io/) where you can gain additional information on the program management and governance of the ActivitySim project as well as outreach material and information.  The website is the recommended starting point for anyone new to ActivitySim.  Our industry [[Presentations]], as well as [[Affiliated Packages | Affiliated-Packages]], may also be of interest.
+# Presentation
+ - Shadow pricing – constant added to each destination alternative in order to ‘doubly constrain’ the model. For example, the work location choice model is doubly constrained to match the origin constraints (workers) to destination constraints (employment).
+ - It can be calculated in two ways
+        1. added as an alternate specific constant for each destination zone
+        2. multiplier on size term
+ - Current approach in activity sim: the shadow prices are segmented by income group, and size terms are used as targets instead of employments as targets. This methodology doesn’t guarantee convergence to the total/distribution of employments in a zone.  
+ - Proposed methodology:  
+        1. Calculate shadow prices as additive terms
+        2. use scaled total employment at different geographies as targets for work zone locations. 
+        3. Introduce person-level weights when calculating modeled ratios.
+        4. Change iteration mechanisms
 
-## Wiki Overview
-This wiki covers the following:
-  - [[Current Development]] - the current on-going phase of development work
-  - [[Future Development]] - work being scope or identified as a planned enhancement
-  - [[Past Development]] - work that has already been completed
+
+
+
+# Other Comments
+ - Workers who work more than one job are currently not modeled in activity sim. It was suggested to include as a separate GitHub issue and picked up later. 
+ - In the proposed shadow pricing algorithm, the employments are matched by total employment and not by employment in different categories.  
+ - Need metrics to measure the impacts of proposed shadow pricing. 
+ - Challenge to include shadow prices based on employment type industries. Industry type information is not included in the synthetic population. The focus of the algorithm is to make it as generic as possible that can be applied regardless of different employment types. 
+ - Need to do sensitivity tests to do measure the changes in trip length frequency distribution. 
+
+# Action Items
+ - RSG will write all the proposed enhancements for shadow pricing and submit for further comments
+
+
