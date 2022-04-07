@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[April 5, 2022|Project Meeting 2022.04.05]] -- Sharrow
 - [[April 7, 2022|Project Meeting 2022.04.07]] -- Vehicle type choice
 - [[April 12, 2022|Project Meeting 2022.04.12]] -- 
 - [[April 14, 2022|Project Meeting 2022.04.14]] -- Admin / Windows Installer proposal from PTV
@@ -7,6 +6,7 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[April 5, 2022|Project Meeting 2022.04.05]] -- Sharrow (multi-dimension, integer encoding)
 - [[March 31, 2022|Project Meeting 2022.03.31]] -- Admin (AMPO conference, breakout rooms for meetings, bitwidth issue)
 - [[March 29, 2022|Project Meeting 2022.03.29]] -- Shadow pricing enhancements 
 - [[March 24, 2022|Project Meeting 2022.03.24]] -- Admin (AMPO conference, UTC collaboration? Task Management) 
