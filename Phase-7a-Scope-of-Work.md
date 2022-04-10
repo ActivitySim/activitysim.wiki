@@ -115,13 +115,54 @@ Complete by July 29, 2022
 
 ### Task 5: School Drop-off and Pickup Model
 
+The goal of this task is to implement with the ActivitySim framework a school escorting / drop-off model which will determine whether children are dropped-off at or picked-up from school, simultaneously with the driver responsible for chauffeuring the children, which children are bundled together on half-tours, and the type of tour (pure escort versus rideshare).
 
+The consultant will prepare and present a slide deck on the proposed school escorting model to the ActivitySim partners and other ActivitySim bench contractors, so that the consortium can learn about the model and review and confirm the overall approach prior to implementation.   The Consultant will then draft a product requirement and model design document that addresses any comments received during the initial model review session and upload to the project repository Wiki. RSG will incorporate comments received on draft product requirements and design into a final model design. RSG will then implement the model design in ActivitySim.
+
+The Consultant will implement the model in the SANDAG ActivitySim model example and calibrate the model to the SANDAG data.  Once the model is calibrated it will be transferred into the MTC model with the calibrated coefficients from SANDAG.  The Consultant will adjust downstream models such as the individual tour frequency model (which will be adjusted to generate significantly fewer escort tours), and the stop frequency and stop purpose models (which will be adjusted to reduce the number of stops generated for school drop-offs and pickups). Stop departure and arrival times will also be adjusted to reflect the removal of these stops. The Consultant will also assess whether other model modifications may be necessary.  For example, it is possible that the stop out-of-direction distance may also be affected by removal of school drop-offs and pickups. RSG will analyze observed data and implement an approach to address these downstream impacts as described in the design plan. 
+
+Consultant will provide detailed technical documentation of the school escort / drop-off model or methods.  Consultant will update the online users guide to include the new submodel and will add the new examples (SANDAG and MTC) and tests to the repository. 
+
+**Deliverables:**
+
+- Draft and final school escort model product requirement, design and implementation plan, in project repository Wiki (April 22, 2022)
+- Pull request to ActivitySim repo with school escort model source code, documentation, and tests (June 3, 2022)
+- Full scale school escort model implemented and calibrated to SANDAG data and implemented in the MTC model with SANDAG alternative-specific constants (June 30, 2022)
+
+**Schedule:** 
+- June 30, 2022
 
 ### Task 6: Disaggregate Accessibilities
+The goal of this task is to establish a process to generate a set of accessibilities that are consistent with the actual ActivitySim destination and mode choice models, and which can be used by ActivitySim model components and post-processing procedures such as logsum based benefit cost assessments. 
 
+The Consultant will generate a set of disaggregate accessibilities similar to what is implemented in MTC Travel Model 1.5, which can then be used in any ActivitySim model as a substitute for the current aggregate accessibilities. The Consultant will prepare and present a slide deck describing the MTC and SANDAG disaggregate accessibility calculators and outlining a proposed approach for ActivitySim. Consultant will then develop a model implementation plan, incorporating feedback from the consortium, that will address:
+
+- Population segments (household and person variables) to include in the synthetic population and which combinations of purposes, departure and arrival times, and modes to calculate accessibilities over.
+- User interface for the population\tour generator and level of configurability
+- Other options to consider such as whether to provide the ability to output mode choice logsums at a TAZ and/or district level for use in land-use models and/or as a substitute for tour specific mode choice logsums in destination choice.
+RSG will integrate the calculator with the MTC ActivitySim model and update one of the model components to use a disaggregate accessibility to ensure that the process works as anticipated. RSG is re-estimating the ActivitySim models as part of the SANDAG ABM3 deployment and will use the disaggregate accessibility calculator to refresh the accessibility coefficients used in ActivitySim which would then be made available to other implementations.
+
+**Deliverables:**
+
+- Draft and final disaggregate accessibility design and implementation plan, in project repository Wiki (April 22)
+- Pull request to the ActivitySim repo with disaggregate accessibility source code, documentation, and tests (June 10)
+- Full scale MTC test model with disaggregate accessibilities implemented and verified (July 8)
+
+**Schedule:**
+- July 8, 2022
 
 ### Task 7: Revised Shadow Pricing Mechanism
+The purpose of this task is to improve the computational efficiency and the better align the spatial distribution of total workers across all segments with the spatial distribution of total employment.
 
+In order to address these issues, the Consultant will update the ActivitySim shadow pricing code to replace the size term adjustment factors with one set of alternative-specific constants (by zone) that will be calibrated based on a comparison of total scaled workers compared to total employment. This will ensure that the workplace location choice model matches total employment rather than scaled workers by size term segment. The consultant will also implement a method where in each iteration after the first iteration, the workplace location choice model will re-simulate a random sample drawn from workers who chose to work in "over-subscribed" zones. The model will re-choose a workplace for these workers after eliminating all zones where the number of scaled workers in the last iteration is equal to or over total employment in the zone, accounting for the fact that some jobs are “consumed” by out of region workers and some workers commute out of the region. It is anticipated that these changes will significantly reduce the computational burden required to match input employment and ensure a closer match to input employment data. A similar method will be implemented for school location choice, where constants will be calibrated by school type segment.   Users will be given the flexibility to run either the existing procedure or the revised procedure. RSG will document and compare the convergence properties, validation and runtimes of the revised methods against the existing methods, using the Bay Area full scale model as the example. 
+
+**Deliverables:**
+- Slide deck on mandatory location choice model shadow pricing revision (complete)
+- Pull request to the ActivitySim repo with revised shadow pricing source code, documentation, and tests (July 1)
+- Full scale test model with revised shadow pricing procedure implemented and verified (July 30)
+
+**Schedule:**
+- July 30, 2022
 
 
 
