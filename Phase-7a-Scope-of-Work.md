@@ -130,7 +130,7 @@ Consultant will provide detailed technical documentation of the school escort / 
 - Full scale school escort model implemented and calibrated to SANDAG data and implemented in the MTC model with SANDAG alternative-specific constants (June 30, 2022)
 
 **Schedule:** 
-- June 30, 2022
+Complete by June 30, 2022
 
 ### Task 6: Disaggregate Accessibilities
 The goal of this task is to establish a process to generate a set of accessibilities that are consistent with the actual ActivitySim destination and mode choice models, and which can be used by ActivitySim model components and post-processing procedures such as logsum based benefit cost assessments. 
@@ -149,7 +149,7 @@ RSG will integrate the calculator with the MTC ActivitySim model and update one 
 - Full scale MTC test model with disaggregate accessibilities implemented and verified (July 8)
 
 **Schedule:**
-- July 8, 2022
+Complete by July 8, 2022
 
 ### Task 7: Revised Shadow Pricing Mechanism
 The purpose of this task is to improve the computational efficiency and the better align the spatial distribution of total workers across all segments with the spatial distribution of total employment.
@@ -162,7 +162,7 @@ In order to address these issues, the Consultant will update the ActivitySim sha
 - Full scale test model with revised shadow pricing procedure implemented and verified (July 30)
 
 **Schedule:**
-- July 30, 2022
+Complete by July 30, 2022
 
 
 
