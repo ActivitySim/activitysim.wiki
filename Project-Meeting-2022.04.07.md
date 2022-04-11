@@ -5,7 +5,7 @@
 - PR's for [#532 visualization](https://github.com/ActivitySim/activitysim/pull/532) and [#456 benchmarking with ASV](https://github.com/ActivitySim/activitysim/pull/456) have each been reviewed and approved by someone from outside their respective development teams, and absent any objections will be merged into `develop`.
 
 ### Technical
-- Update on Vehicle Type model development - presentation[vehicle_type_model_update_2.pptx](https://github.com/ActivitySim/activitysim/files/8463697/vehicle_type_model_update_2.pptx)
+- Update on Vehicle Type model development - [presentation](https://github.com/ActivitySim/activitysim/files/8463697/vehicle_type_model_update_2.pptx)
 
 - There are three essential steps : 
   1. Vehicle type model: 
