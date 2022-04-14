@@ -2,7 +2,7 @@
 Sharrow: dictionary encoding
 
 # Notes
-Last meeting discussed **fixed point encoding**, which reduces memory footprint by changing the values that are stored in memory to integers using a smaller amount of bits. For example, if the scale is 0.01, all values are stored as 100 x the actual value in integer form.
+[Last meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.04.05)  discussed **fixed point encoding**, which reduces memory footprint by changing the values that are stored in memory to integers using a smaller amount of bits. For example, if the scale is 0.01, all values are stored as 100 x the actual value in integer form.
 
 **Dictionary encoding** takes the actual values that we want to store in an array and put them in a secondary array that is much smaller. 
   * Identify unique values, put into vector
