@@ -6,6 +6,7 @@
   - [Task 5: School Drop-off and Pickup Model](#task-5-school-drop-off-and-pickup-model)
   - [Task 6: Disaggregate Accessibilities](#task-6-disaggregate-accessibilities)
   - [Task 7: Revised Shadow Pricing Mechanism](#task-7-revised-shadow-pricing-mechanism)
+  - [Task 8: Extend ActivitySim Code to Enable More Flexible Number of Tours and Stops](#task-8-extend-activitySim-code-to-enable-more-flexible-number-of-tours-and-stops)
 
 ### Task 1: Project Management
 Consultant will provide management support for the overall project, including conference call management with the project team, coordination with the ActivitySim Project Management Committee (PMC). Consultant will provide maintenance and support services to ensure ActivitySim and PopulationSim are in good working order. Tasks include dealing with updates in dependent packages, maintaining the test system, examples, and documentation, assisting with pull requests, making improvements based on agency user feedback, supporting agency users with questions, and implementing agreed upon GitHub issues.  Consultant will also provide code review, software development support, and support performance enhancement activities of project team members. All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.
@@ -125,9 +126,9 @@ Consultant will provide detailed technical documentation of the school escort / 
 
 **Deliverables:**
 
-- Draft and final school escort model product requirement, design and implementation plan, in project repository Wiki (April 22, 2022)
-- Pull request to ActivitySim repo with school escort model source code, documentation, and tests (June 3, 2022)
-- Full scale school escort model implemented and calibrated to SANDAG data and implemented in the MTC model with SANDAG alternative-specific constants (June 30, 2022)
+- Draft and final school escort model product requirement, design and implementation plan, in project repository Wiki (Draft by April 22, comments by April 29, final by May 5)
+- Pull request to ActivitySim repo with school escort model source code, documentation, and tests (June 30, 2022)
+- Full scale school escort model implemented and calibrated to SANDAG data and implemented in the MTC model with SANDAG alternative-specific constants (October 31, 2022)
 
 **Schedule:** 
 Complete by June 30, 2022
@@ -144,7 +145,7 @@ RSG will integrate the calculator with the MTC ActivitySim model and update one 
 
 **Deliverables:**
 
-- Draft and final disaggregate accessibility design and implementation plan, in project repository Wiki (April 22)
+- Draft and final disaggregate accessibility design and implementation plan, in project repository Wiki (Draft by April 15, comments by April 22, final by April 29)
 - Pull request to the ActivitySim repo with disaggregate accessibility source code, documentation, and tests (June 10)
 - Full scale MTC test model with disaggregate accessibilities implemented and verified (July 8)
 
@@ -163,6 +164,20 @@ In order to address these issues, the Consultant will update the ActivitySim sha
 
 **Schedule:**
 Complete by July 30, 2022
+
+### Task 8: Extend ActivitySim Code to Enable More Flexible Number of Tours and Stops
+
+ActivitySim currently hard codes the number of possible tour and stop frequency alternatives. For example, the maximum number of mandatory tours a person is allowed to take is two: two work tours, two school tours, or one work and one school. Any tour or trip combinations that do not fit within the currently specified alternatives are not allowed. This can be limiting when processing survey data through ActivitySim’s estimation mode where any tours or trips that do not fall within the acceptable alternatives must be removed or ActivitySim will throw an error. Approximately 8% of the tours in the Southeast Michigan Council of Governments travel survey had to be removed from the dataset due to being outside of the available tour frequencies. Travel surveys that include GPS tracking also show an increase in the number of intermediate stops compared to self-reported surveys which were common when CT-RAMP was initially developed. Improving the ActivitySim code to be more flexible with the tour and stop frequency alternatives would allow for more user flexibility when processing survey data and more faithful modeling of observed travel patterns.
+
+Under the hood, tour and trip frequencies are closely tied to tour and trip IDs, and those IDs to the random number generator. (This primarily happens in the util/canonical_ids.py code.) Restructuring this code to gather the available alternatives from the supplied ActivitySim configuration files would allow the user the ability to change the allowed alternatives by changing the configuration files. If the user wishes to allow for three work tours, they would simply add an alternative to the mandatory_tour_frequencies.csv file with the name “work3” and supply their desired utility function for that alternative. ActivitySim would be enhanced to be smart and flexible enough to read the headers of the corresponding configuration files, understand the allowed alternatives, and handle the tour and trip ID creation in a stable and consistent manner.
+It should be noted that this enhancement would also allow for the tours and stops created by the school pickup/drop-off model described in Task 5.
+
+**Deliverables:**
+- Pull request with updated ActivitySim source code and documentation (June 15, 2022)
+- Verified test model with tour and stop frequency alternative extensions example (July 31, 2022)
+
+**Schedule:**
+Complete by July 31, 2022
 
 
 
