@@ -145,7 +145,7 @@ RSG will integrate the calculator with the MTC ActivitySim model and update one 
 
 **Deliverables:**
 
-- Draft and final disaggregate accessibility design and implementation plan, in project repository Wiki (Draft by April 15, comments by April 22, final by April 29; also see [Disaggregate accessibilities.pptx](https://github.com/ActivitySim/activitysim/files/8367870/Disaggregate.accessibilities.pptx))
+- [Draft](https://docs.google.com/document/d/19Ph0y85J5euem6GJ3aQudvVlTuP2zfKB/edit) and final disaggregate accessibility design and implementation plan, in project repository Wiki (Draft by April 15, comments by April 22, final by April 29; also see [Disaggregate accessibilities.pptx](https://github.com/ActivitySim/activitysim/files/8367870/Disaggregate.accessibilities.pptx))
 - Pull request to the ActivitySim repo with disaggregate accessibility source code, documentation, and tests (June 10)
 - Full scale MTC test model with disaggregate accessibilities implemented and verified (July 8)
 
