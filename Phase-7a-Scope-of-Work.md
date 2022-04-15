@@ -126,7 +126,7 @@ Consultant will provide detailed technical documentation of the school escort / 
 
 **Deliverables:**
 
-- Draft and final school escort model product requirement, design and implementation plan, in project repository Wiki (Draft by April 22, comments by April 29, final by May 5)
+- Draft and final school escort model product requirement, design and implementation plan, in project repository Wiki (Draft by April 22, comments by April 29, final by May 5; see also [School dropoff-pickup model.pptx](https://github.com/ActivitySim/activitysim/files/8227209/School.dropoff-pickup.model.pptx))
 - Pull request to ActivitySim repo with school escort model source code, documentation, and tests (June 30, 2022)
 - Full scale school escort model implemented and calibrated to SANDAG data and implemented in the MTC model with SANDAG alternative-specific constants (October 31, 2022)
 
