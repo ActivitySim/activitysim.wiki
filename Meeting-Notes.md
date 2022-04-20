@@ -1,10 +1,10 @@
 ### Upcoming Meetings
-- [[April 19, 2022|Project Meeting 2022.04.19]] -- Task Updates 
 - [[April 21, 2022|Project Meeting 2022.04.21]] -- Admin
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[April 19, 2022|Project Meeting 2022.04.19]] -- Task Updates 
 - [[April 14, 2022|Project Meeting 2022.04.14]] -- Admin / Windows Installer proposal from PTV
 - [[April 12, 2022|Project Meeting 2022.04.12]] -- Sharrow (dictionary encoding)
 - [[April 7, 2022|Project Meeting 2022.04.07]] -- Vehicle type choice
