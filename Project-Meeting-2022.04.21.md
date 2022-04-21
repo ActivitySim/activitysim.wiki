@@ -2,8 +2,6 @@
 * Status of Phase 6
 * GitHub Discussions / Polls
 
-# Action Items
-
 # Status of Phase 6
 ## Vehicle Type Model Update
 * Code for the vehicle type model is all implemented and they are wrapping up documentation. RSG will report to the group later for a target completion/delivery date.
