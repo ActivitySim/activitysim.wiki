@@ -1,6 +1,6 @@
 ### Upcoming Meetings
 - [[April 21, 2022|Project Meeting 2022.04.21]] -- Admin
-- [[April 26, 2022|Project Meeting 2022.04.26]] -- ?
+- [[April 26, 2022|Project Meeting 2022.04.26]] -- NO MEETING
 - [[April 28, 2022|Project Meeting 2022.04.28]] -- ?
 - [[May 3, 2022|Project Meeting 2022.05.03]] -- Refactoring / CT-RAMP2
 - [[May 5, 2022|Project Meeting 2022.05.05]] -- ?
