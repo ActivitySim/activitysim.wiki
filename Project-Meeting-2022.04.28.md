@@ -6,8 +6,8 @@
   * Model is ready for code review.
   * RSG to present next Thursday on sensitivity tests and validation results.
   * Sensitivity tests include adjusted income, changing geographic constants (Atlanta-specific constant in ARC model, for example), and increase the number of charging stations. Meeting participants didn't have any other tests to suggest.
-# School pick-up/drop-off implementation plan was sent out this past Tuesday (4/26), and comments are due next Tuesday (5/3).
-# Shadow pricing implementation plan will be sent out next, after school pick-up/drop-off has been addressed.
+* School pick-up/drop-off implementation plan was sent out this past Tuesday (4/26), and comments are due next Tuesday (5/3).
+* Shadow pricing implementation plan will be sent out next, after school pick-up/drop-off has been addressed.
 
 # Admin
 * Alex noted that Greg Macfarlane (BYU) reached out (via email) to Joel, Jeff, and Alex to discuss creating a lightweight/streamlined ActivitySim. They have a microsimulation tool for micromobility and they need reasonable demand to do the assignment. The model would be needed for application in San Francisco and Salt Lake City, so they would like a consistent demand tool for both regions. The model would be a basic and super fast version of ActivitySim; no proposed code change but just standing up an example. Oregon has interest in this because would deploy something like that for smaller MPOs around the state. 
