@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[April 28, 2022|Project Meeting 2022.04.28]] -- Admin
 - [[May 3, 2022|Project Meeting 2022.05.03]] -- Refactoring / CT-RAMP2
 - [[May 5, 2022|Project Meeting 2022.05.05]] -- Vehicle Type update
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
@@ -7,6 +6,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[April 28, 2022|Project Meeting 2022.04.28]] -- Admin
 - [[April 21, 2022|Project Meeting 2022.04.21]] -- Admin
 - [[April 19, 2022|Project Meeting 2022.04.19]] -- Task Updates 
 - [[April 14, 2022|Project Meeting 2022.04.14]] -- Admin / Windows Installer proposal from PTV
