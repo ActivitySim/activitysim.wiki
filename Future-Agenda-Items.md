@@ -2,6 +2,7 @@
 * **PopulationSim implementation issues**. From Alex (3/1/2022): We had an issue come in around a potential bug in PopulationSim, and today we got a new issue that PopulationSim might be having an install issue. I know we don't need to jump each time an issue comes in, but it does seem like PopulationSim might need a little attention (bug review) under Phase 7 - just capturing that.
 
 ## Use Case / Application Presentation Ideas
+* ARC to present an update on their ActivitySim implementation, provide lessons learned, particularly with versioning.
 * SANDAG's visualization efforts
 * Future year scenario inputs for vehicle type (SANDAG or SEMCOG are likely first to develop these and could be candidates for presentation on how they were developed, implemented/applied.)
 
