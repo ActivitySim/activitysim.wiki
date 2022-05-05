@@ -1,6 +1,6 @@
 # Vehicle Choice Model
 Presentation:[vehicle_type_model_sensitivity_tests.pptx](https://github.com/ActivitySim/activitysim/files/8634605/vehicle_type_model_sensitivity_tests.pptx)
-Pull request is ready for new. Sijia/WSP to conduct the code review.
+
 
 ## Validation, compare to NHTS
 * Scenarios/data:
