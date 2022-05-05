@@ -4,7 +4,8 @@
 
 
 # CT-RAMP2s 
-## Overview [Ctramp2s Overview.pptx](https://github.com/ActivitySim/activitysim/files/8634638/Ctramp2s.Overview.pptx)
+## Overview
+* Presentation: [Ctramp2s Overview.pptx](https://github.com/ActivitySim/activitysim/files/8634638/Ctramp2s.Overview.pptx)
 * Includes an ABM library for any model, where you have specific definitions for each model
   * Categories - such as workers, industry classifications for jobs, etc., in a csv file
   * Model utility methods
