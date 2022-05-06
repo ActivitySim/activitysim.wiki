@@ -25,10 +25,11 @@ Presentation:  [vehicle_type_model_sensitivity_tests.pptx](https://github.com/Ac
     * [ActivitySimVehTypeEstimation10.xlsx](https://github.com/ActivitySim/activitysim/files/8635393/ActivitySimVehTypeEstimation10.xlsx)
 * Number of chargers per capita
   * Only one expression that has this term in it, and it only applies to electric vehicles (PEV and BEV).
-  * Unclear whether the number of chargers are public or include private?? RSG to check and get back to the group.
+  * Unclear whether the number of chargers are public or include private?
+    * From Greg: The charger data is from the US Department of Energy Alternative Fuels Data Center.  You can download the data [here](https://afdc.energy.gov/fuels/electricity_locations.html#/analyze?fuel=ELEC).  We included electric chargers of types Level 2 or DC Fast (the default) with public access.  The data are based on what we downloaded as of 10/16/2021.  We overlaid these with the CBSA boundaries, as well as the number within each state.  When joining to NHTS, we use the CBSA value if the NHTS household is in a specified CBSA, and we use the state value otherwise.  
   * Test doubled number of chargers, which resulting in increases for PEVs and BEVs.
   * Changes to age of vehicle are a mixed, but % differences aren’t that high.
-## Auto operating cost assumptions
+## Auto operating cost assumptions 
 * Auto operating costs are the sum of fuel cost plus maintenance, repair, tires.
 * Assumed $3.00 cost per gallon for fuel and calculated vehicle fuel cost by using the MPG field in vehicle type data.
 * Used AAA’s 2017 driving report for maintenance, repair, tire cost, which varies by body type.
