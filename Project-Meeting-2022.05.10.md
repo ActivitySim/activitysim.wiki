@@ -49,8 +49,6 @@
     * Wanted to be rock solid, reliable, thoroughly tested model where users can learn from and utilize developments/work from others.
 
 
-* 
-
 
 
 
