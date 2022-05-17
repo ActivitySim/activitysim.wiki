@@ -1,6 +1,6 @@
 # Action Items
 * Lisa Zorn to share benefits of a two-zone versus three-zone system.
-* Partners to fill out [Model Inventory Google Sheet](https://docs.google.com/spreadsheets/d/1GfqloGmiTrRb2gMEGyGBxbuwo1FdbFdXyofRipuuIRA/edit?usp=sharing), due in two weeks.
+* Partners and developers to fill out [Model Inventory Google Sheet](https://docs.google.com/spreadsheets/d/1GfqloGmiTrRb2gMEGyGBxbuwo1FdbFdXyofRipuuIRA/edit?usp=sharing), due in two weeks.
 * Partners to fill out [Model Evaluation Google Doc](https://docs.google.com/document/d/1_MrNOVbtw1ze5ZXB3qy0lIevp8FtM3fQZaSMqK0n0Rk/edit?usp=sharing), due in two weeks.
 
 # Updates
