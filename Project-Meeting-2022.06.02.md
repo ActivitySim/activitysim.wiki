@@ -8,7 +8,8 @@
 
 ## Scheduling Upcoming Topics for Presentations
 - Two Zones v Three Zones (David Ory)
-- CDAP Model Join Tour Extension (Joel, Sijia)
+- CDAP Model Joint Tour Extension (Joel, Sijia)
+  - Also Joint Tour Frequency and Individual Non-Mandatory Tour Frequency models
 - SANDAG Visitor model / Stop Location Choice update (Joel, Nick; not until July)
 
 
