@@ -2,6 +2,5 @@
 * RSG to write-up the proposed enhancements for shadow pricing and submit for further comments (03-29-2022)
 * Jeff Newman to clean up issues and nominate reviewers for outstanding issues. (03-03-2022)
 * Joe Flood (SANDAG) to conduct code review of latest visualization commits from WSP, or report to the group if they are no able to do so and the task will be assigned to someone else. (03-01-2022) 
-* Lisa Zorn to share benefits of a two-zone versus three-zone system. (05-12-2022)
 * Partners to fill out [Model Inventory Google Sheet](https://docs.google.com/spreadsheets/d/1GfqloGmiTrRb2gMEGyGBxbuwo1FdbFdXyofRipuuIRA/edit?usp=sharing), due May 26. (05-12-2022)
 * Partners to fill out [Model Evaluation Google Doc](https://docs.google.com/document/d/1_MrNOVbtw1ze5ZXB3qy0lIevp8FtM3fQZaSMqK0n0Rk/edit?usp=sharing), due May 26. (05-12-2022)
