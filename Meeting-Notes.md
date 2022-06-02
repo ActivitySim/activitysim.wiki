@@ -5,7 +5,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
-- [[May 25, 2022|Project Meeting 2022.05.25]] -- Admin
+- [[May 26, 2022|Project Meeting 2022.05.26]] -- Admin
 - [[May 19, 2022|Project Meeting 2022.05.19]] -- Admin
 - [[May 17, 2022|Project Meeting 2022.05.17]] -- Sharrow documentation
 - [[May 12, 2022|Project Meeting 2022.05.12]] -- Admin
