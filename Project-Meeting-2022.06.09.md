@@ -4,6 +4,8 @@
 * Ready to package up and release version 1.1.0
 
 ## CDAP and Joint Tour Frequency
+
+### What are the changes?
 * Joel presented on the reason for changes and overview of proposed changes. [CDAP and Joint Tour Frequency Models.pptx](https://github.com/ActivitySim/activitysim/files/8871320/CDAP.and.Joint.Tour.Frequency.Models.pptx)
 * Background – joint tours tend to be later in the day, compared to observed data. Because the mandatory tour scheduling, they don’t know anything about joint tours. Not enough overlapping time windows in the household for joint tours to occur. 
 * Existing Model
@@ -19,6 +21,7 @@
     * Run-time implications aren’t significant because these models don’t take long to begin with
     * Only reason to not implement is that it makes the model more complicated, harder to explain
 
+### How are they implemented?
 * Sijia presented on the implementation of those changes. [MTC ActivitySim Implementation Code Changes.pptx](https://github.com/ActivitySim/activitysim/files/8874433/MTC.ActivitySim.Implementation.Code.Changes.pptx)
 * Additional term added to the utility function for joint tours, with household variables and person-type/day-pattern interaction terms. 
 * Model is still applied at the household level and indicates if there is a joint tour or not
