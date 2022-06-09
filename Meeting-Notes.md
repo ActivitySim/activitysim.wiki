@@ -1,6 +1,5 @@
 ### Upcoming Meetings
-- [[June 9, 2022|Project Meeting 2022.06.09]] -- CDAP Mode Joint Tour Extension
-- [[June 14, 2022|Project Meeting 2022.06.14]] -- TBD
+- [[June 14, 2022|Project Meeting 2022.06.14]] -- Process for assessing model updates
 - [[June 16, 2022|Project Meeting 2022.06.16]] -- Admin
 - [[June 21, 2022|Project Meeting 2022.06.21]] -- TBD
 - [[June 23, 2022|Project Meeting 2022.06.23]] -- Admin
@@ -13,6 +12,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[June 9, 2022|Project Meeting 2022.06.09]] -- CDAP Mode Joint Tour Extension
 - [[June 2, 2022|Project Meeting 2022.06.02]] -- Admin
 - [[May 26, 2022|Project Meeting 2022.05.26]] -- Admin
 - [[May 19, 2022|Project Meeting 2022.05.19]] -- Admin
