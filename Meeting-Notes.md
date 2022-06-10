@@ -5,8 +5,12 @@
 - [[June 23, 2022|Project Meeting 2022.06.23]] -- Admin
 - [[June 28, 2022|Project Meeting 2022.06.28]] -- TBD
 - [[June 30, 2022|Project Meeting 2022.06.30]] -- Admin
-- [[July 5, 2022|Project Meeting 2022.07.05]] -- 2 and 3-zone systems
+- [[July 5, 2022|Project Meeting 2022.07.05]] -- TBD
 - [[July 7, 2022|Project Meeting 2022.07.07]] -- Admin
+- [[July 12, 2022|Project Meeting 2022.07.12]] -- TBD
+- [[July 14, 2022|Project Meeting 2022.07.14]] -- Admin
+- [[July 19, 2022|Project Meeting 2022.07.19]] -- 2-zone and 3-zone systems (Dave Ory presentation)
+- [[July 21, 2022|Project Meeting 2022.07.21]] -- Admin
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
