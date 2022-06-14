@@ -1,6 +1,5 @@
 ### Upcoming Meetings
-- [[June 14, 2022|Project Meeting 2022.06.14]] -- Process for assessing model updates
-- [[June 16, 2022|Project Meeting 2022.06.16]] -- Admin
+- [[June 16, 2022|Project Meeting 2022.06.16]] -- Sharrow update, Process for assessing model updates
 - [[June 21, 2022|Project Meeting 2022.06.21]] -- TBD
 - [[June 23, 2022|Project Meeting 2022.06.23]] -- Admin
 - [[June 28, 2022|Project Meeting 2022.06.28]] -- TBD
