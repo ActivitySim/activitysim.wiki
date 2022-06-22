@@ -1,0 +1,1 @@
+* Define what the canonical models should be. Kitchen sink, basic, and some middle ground?
