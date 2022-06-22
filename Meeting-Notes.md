@@ -1,6 +1,4 @@
 ### Upcoming Meetings
-- [[June 16, 2022|Project Meeting 2022.06.16]] -- Sharrow update, Process for assessing model updates
-- [[June 21, 2022|Project Meeting 2022.06.21]] -- Update on technical issues
 - [[June 23, 2022|Project Meeting 2022.06.23]] -- Admin
 - [[June 28, 2022|Project Meeting 2022.06.28]] -- TBD
 - [[June 30, 2022|Project Meeting 2022.06.30]] -- Admin
@@ -15,6 +13,8 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[June 21, 2022|Project Meeting 2022.06.21]] -- Update on technical issues
+- [[June 16, 2022|Project Meeting 2022.06.16]] -- Sharrow update, Process for assessing model updates
 - [[June 9, 2022|Project Meeting 2022.06.09]] -- CDAP Mode Joint Tour Extension
 - [[June 2, 2022|Project Meeting 2022.06.02]] -- Admin
 - [[May 26, 2022|Project Meeting 2022.05.26]] -- Admin
