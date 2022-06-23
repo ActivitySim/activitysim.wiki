@@ -7,13 +7,14 @@
 * Future year scenario inputs for vehicle type (SANDAG or SEMCOG are likely first to develop these and could be candidates for presentation on how they were developed, implemented/applied.)
 
 ## Technical Working Group - potential discussion items
+* Decide whether or not to have different versions of components or a swtich the incorporates multiple options. See [June 9 meeting notes](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.06.09) for more context.
 * How to approach testing, streamline pipeline
 * Approaches and lessons learned from Emme Agent and CT-RAMP2
-* Managing skims more efficiently 
+* Managing skims more efficiently (see [April 12 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.04.12) and [June 23 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.06.23) notes for more context.
   * omx to zar
   * compression/precision
-* Define what the canonical models should be. Kitchen sink, basic, and some middle ground?
-
+* Define what the canonical models should be. Kitchen sink, basic, and some middle ground? See [June 16 meeting notes](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.06.16) for more context.
+ 
 ## Miscellaneous Technical Discussions
 * Integration with land use (original context: disaggregate accessibilities, see Meeting Notes from 03-22-2022)
 * How to handle different employment categories for different agencies
