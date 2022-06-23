@@ -6,10 +6,12 @@
 * SANDAG's visualization efforts
 * Future year scenario inputs for vehicle type (SANDAG or SEMCOG are likely first to develop these and could be candidates for presentation on how they were developed, implemented/applied.)
 
-## Model Design Discussion
+## Technical Working Group - potential discussion items
 * How to approach testing, streamline pipeline
 * Approaches and lessons learned from Emme Agent and CT-RAMP2
-* Managing skims more efficiently (i.e., omx to zar)
+* Managing skims more efficiently 
+  * omx to zar
+  * compression/precision
 * Define what the canonical models should be. Kitchen sink, basic, and some middle ground?
 
 ## Miscellaneous Technical Discussions
@@ -17,3 +19,4 @@
 * How to handle different employment categories for different agencies
 
 ## Documentation Review
+
