@@ -1,7 +1,7 @@
 ### Upcoming Meetings
 - [[June 23, 2022|Project Meeting 2022.06.23]] -- Admin / Sharrow update
 - [[June 28, 2022|Project Meeting 2022.06.28]] -- Update on School Escorting
-- [[June 30, 2022|Project Meeting 2022.06.30]] -- Admin
+- [[June 30, 2022|Project Meeting 2022.06.30]] -- Admin (possible cancellation?)
 - [[July 7, 2022|Project Meeting 2022.07.07]] -- Admin (possible cancellation?)
 - [[July 12, 2022|Project Meeting 2022.07.12]] -- TBD
 - [[July 14, 2022|Project Meeting 2022.07.14]] -- Admin
