@@ -1,6 +1,4 @@
 ### Upcoming Meetings
-- [[June 23, 2022|Project Meeting 2022.06.23]] -- Admin / Sharrow update
-- [[June 28, 2022|Project Meeting 2022.06.28]] -- Update on School Escorting
 - [[June 30, 2022|Project Meeting 2022.06.30]] -- Admin (possible cancellation?)
 - [[July 7, 2022|Project Meeting 2022.07.07]] -- Admin (possible cancellation?)
 - [[July 12, 2022|Project Meeting 2022.07.12]] -- TBD
@@ -12,6 +10,8 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[June 28, 2022|Project Meeting 2022.06.28]] -- Update on School Escorting
+- [[June 23, 2022|Project Meeting 2022.06.23]] -- Admin / Sharrow update
 - [[June 21, 2022|Project Meeting 2022.06.21]] -- Sharrow update
 - [[June 16, 2022|Project Meeting 2022.06.16]] -- Admin, Process for assessing model updates
 - [[June 9, 2022|Project Meeting 2022.06.09]] -- CDAP Mode Joint Tour Extension
