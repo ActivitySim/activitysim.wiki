@@ -1,5 +1,5 @@
 ### Upcoming Meetings
-- [[July 12, 2022|Project Meeting 2022.07.12]] -- TBD
+- [[July 12, 2022|Project Meeting 2022.07.12]] -- Sparse Sharrow
 - [[July 14, 2022|Project Meeting 2022.07.14]] -- Admin
 - [[July 19, 2022|Project Meeting 2022.07.19]] -- 2-zone and 3-zone systems (Dave Ory presentation)
 - [[July 21, 2022|Project Meeting 2022.07.21]] -- Admin
