@@ -5,7 +5,7 @@
 # Meeting Notes
 ## Sparse Sharrow
 * Plan was to use off-the-shelf sparse processes as much as possible, use some standard sparse libraries from python to handle some of the data mgmt, and not do custom things too much. However, some new code needed.
-* [Documentation](https://activitysim.github.io/sharrow/walkthrough/sparse.html)is available within the sharrow documentation: https://activitysim.github.io/sharrow/walkthrough/sparse.html
+* [Documentation](https://activitysim.github.io/sharrow/walkthrough/sparse.html) is available within the sharrow documentation: https://activitysim.github.io/sharrow/walkthrough/sparse.html
 * Process
   * Load in an xarray.dataset
   * Need a MAZ-to-TAZ mapping file
