@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[July 12, 2022|Project Meeting 2022.07.12]] -- Sparse Sharrow
 - [[July 14, 2022|Project Meeting 2022.07.14]] -- Admin
 - [[July 19, 2022|Project Meeting 2022.07.19]] -- 2-zone and 3-zone systems (Dave Ory)
 - [[July 21, 2022|Project Meeting 2022.07.21]] -- Admin
@@ -10,6 +9,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[July 12, 2022|Project Meeting 2022.07.12]] -- Sparse Sharrow
 - [[June 30, 2022|Project Meeting 2022.06.30]] -- Admin
 - [[June 28, 2022|Project Meeting 2022.06.28]] -- Update on School Escorting
 - [[June 23, 2022|Project Meeting 2022.06.23]] -- Admin / Sharrow update
