@@ -1,6 +1,5 @@
 ### Upcoming Meetings
-- [[July 26, 2022|Project Meeting 2022.07.26]] -- Visitor and disaggregate accessibilities models (RSG)
-- [[July 28, 2022|Project Meeting 2022.07.28]] -- Admin / Visualization / SimWrapper update (SFCTA)
+- [[July 28, 2022|Project Meeting 2022.07.28]] -- Admin 
 - [[August 2, 2022|Project Meeting 2022.08.02]] -- TBD
 - [[August 4, 2022|Project Meeting 2022.08.04]] -- TBD
 - [[August 9, 2022|Project Meeting 2022.08.09]] -- TBD
@@ -10,6 +9,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[July 26, 2022|Project Meeting 2022.07.26]] -- Visitor and disaggregate accessibilities models (RSG)
 - [[July 21, 2022|Project Meeting 2022.07.21]] -- Status update of Phase 7 tasks
 - [[July 19, 2022|Project Meeting 2022.07.19]] -- 2-zone and 3-zone systems (Dave Ory)
 - [[July 14, 2022|Project Meeting 2022.07.14]] -- Admin
