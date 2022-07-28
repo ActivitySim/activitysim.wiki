@@ -1,4 +1,5 @@
 ### Upcoming Meetings
+- August 2, 2022 -- No meeting
 - [[August 4, 2022|Project Meeting 2022.08.04]] -- School pickup/dropoff update (RSG)
 - [[August 9, 2022|Project Meeting 2022.08.09]] -- Flexible number of tours update (RSG)
 - [[August 11, 2022|Project Meeting 2022.08.11]] -- Admin
