@@ -48,7 +48,6 @@
 
 ## Memory Concerns
 * The context of this discuss stems from the previous meeting ([July 21](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.07.21)), whether or not to hold off on sharrow runtime and memory comparisons to the legacy model, make data type changes to the skims/processing in the legacy model to speed it up.
-* WSP proposes, before we dive into a solution, systematically explore where are the memory peaks and what are causing them. It’s not skims alone. 
-* Produce a memo that summarizes their assessment and then present the consortium with potential solutions.
-* Group to make consensus decision on best solution
+* WSP proposes, before we dive into a solution, systematically explore where are the memory peaks and what are causing them. It’s not skims alone. They would produce a memo that summarizes their assessment and then present the consortium with potential solutions.
+* Group to make consensus decision on best solution, revisit this topic next meeting.
 * Note that WSP only has 8 hours left in their general support budget, and this is what they can do with that budget.
