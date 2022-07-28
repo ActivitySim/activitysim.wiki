@@ -10,12 +10,12 @@
 
 ### Revised Schedule for Code Deliverables
 
-Task 2: Sharrow Part 1, 1 Zone Models - [PR #542](https://github.com/ActivitySim/activitysim/pull/542)
-Task 3: Sharrow Part 2: 2 & 3 Zone Models - PR by August 23rd 
-Task 4: Sharrow Time Windows - PR by Sept 13th 
-Task 5: School Pickup - PR by Aug 15th 
-Task 6: Disaggregate Accessibility – PR by August 31st 
-Task 7: Shadow Pricing - PR by Sept 30th 
+* Task 2: Sharrow Part 1, 1 Zone Models - [PR #542](https://github.com/ActivitySim/activitysim/pull/542)  
+* Task 3: Sharrow Part 2: 2 & 3 Zone Models - PR by August 23rd  
+* Task 4: Sharrow Time Windows - PR by Sept 13th    
+* Task 5: School Pickup - PR by Aug 15th    
+* Task 6: Disaggregate Accessibility – PR by August 31st 
+* Task 7: Shadow Pricing - PR by Sept 30th 
 
 ### Task 1: Project Management
 Consultant will provide management support for the overall project, including conference call management with the project team, coordination with the ActivitySim Project Management Committee (PMC). Consultant will provide maintenance and support services to ensure ActivitySim and PopulationSim are in good working order. Tasks include dealing with updates in dependent packages, maintaining the test system, examples, and documentation, assisting with pull requests, making improvements based on agency user feedback, supporting agency users with questions, and implementing agreed upon GitHub issues.  Consultant will also provide code review, software development support, and support performance enhancement activities of project team members. All deliverables, including meeting notes, software, tests, documentation, and issue tracking will be managed through GitHub.
