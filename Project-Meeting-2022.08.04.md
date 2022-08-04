@@ -7,6 +7,8 @@
 * Naming convention propose by Jeff last week was approved by Joe, so he will implement that
 
 # School Drop-off/Pick-up
+[school_escorting_implementation_pt3.pptx](https://github.com/ActivitySim/activitysim/files/9262559/school_escorting_implementation_pt3.pptx)
+
 * Overview of School Drop-off/Pick-up
   * Types: pure (tour purpose is escort) and ride-share (tour purpose is work/school)
   * Output of the model is “bundles”, which are a driver, with one or more children, by direction and purpose
