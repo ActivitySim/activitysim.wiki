@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[August 9, 2022|Project Meeting 2022.08.09]] -- Flexible number of tours update (RSG)
 - [[August 11, 2022|Project Meeting 2022.08.11]] -- Admin
 - [[August 16, 2022|Project Meeting 2022.08.16]] -- School pickup/dropoff review (RSG)
 - [[August 18, 2022|Project Meeting 2022.08.18]] -- Admin, WSP to present on memo about memory usage
@@ -15,6 +14,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[August 9, 2022|Project Meeting 2022.08.09]] -- Flexible number of tours update (RSG)
 - [[August 4, 2022|Project Meeting 2022.08.04]] -- School pickup/dropoff update (RSG)
 - [[July 28, 2022|Project Meeting 2022.07.28]] -- Admin (AMPO website content, example naming, memory usage)
 - [[July 26, 2022|Project Meeting 2022.07.26]] -- Visitor and disaggregate accessibilities models (RSG)
