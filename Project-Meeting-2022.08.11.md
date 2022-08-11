@@ -10,6 +10,7 @@
 
 ## Discussion
 
+* Differences in escort model between proposed ActivitySim solution and Tourcast.
 * Do downstream models impacted by the school escorting implementation need to be recalibrated?
 * Relative priority of code review on Sharrow PR vs progress on other tasks?
 
