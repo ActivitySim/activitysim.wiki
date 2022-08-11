@@ -27,17 +27,15 @@
 * ACTION ITEM: CS to check to see if all school escorting is assuming to be auto in TourCast?
 
 ### Do downstream models impacted by the school escorting implementation need to be recalibrated?
-* What was in the original scope? Anticipated that there would be downstream impacts. 
-  * Question about what is the level of effort to recalibrated?
-  * Joe’s instinct is to ask how much have things changed? 
-  * As a general principle, as we build new components, want to evaluate whether or not changes produce crazy values or not. We want someone to be able to pull something off the shelf and that it’ll produce reasonable results.
-* RSG previously implemented for SANDAG and they adjusted non-mandatory frequency and stop frequency models and then redo probability distributions for stop purpose that are effected. They could transfer directly from SANDAG. They don’t have a Bay Area specific survey data with these tours/trips coded, so they can’t do calibrated from local data for the MTC example.
-  * Downstream models have interaction terms such as children in the household, which may not be relevant anymore if those tours aren’t included in the non-mandatory frequency model, for example. These tours were included in the estimation, so they may not be significant anymore if they were excluded from the estimation dataset. 
-  * To be completely consistent, you’d want to re-estimate these models. RSG will be re-estimating these models, but the timing for that is not consistent with this task order.
+* Original scope anticipated that there would be downstream impacts. 
+  * What is the level of effort to recalibrate, how much have things changed?
+  * As a general principle, as we build new components, we want to evaluate whether or not changes produce crazy values or not. We want someone to be able to pull something off the shelf and that it’ll produce reasonable results.
+* RSG previously implemented for SANDAG, and they adjusted non-mandatory frequency, stop frequency models, and then redid probability distributions for stop purpose that are effected. They could transfer directly from SANDAG. They don’t have MTC regional survey data with these tours/trips coded, so they can’t do calibrated from local data for the MTC example.
+  * To be completely consistent, you’d want to re-estimate these models. Downstream models have interaction terms such as children in the household, which may not be relevant anymore if those tours aren’t included in the non-mandatory frequency model, for example. These tours were included in the estimation, so they may not be significant anymore if they were excluded from the estimation dataset. RSG will be re-estimating these models for SANDAG, but the timing for that is not consistent with this task order.
 * When scope was originally proposed, work was being done for SANDAG and would be transferred to MTC. What’s changed is that there is an increased sensitivity that there should be more than light recalibration, re-estimation is recommended.
 * Want to wrap up work applying the existing scope. Let’s pull what we can pull in and then assess what the degree of recalibration is needed – it could be zero or more than zero. Hard to guess what it would look like without seeing how far off things are.
-  * Comparison of number of tours and trips, for example – for the 
-  * Only talking about assessing with the MTC model
+  * Compare of number of tours and trips, for example 
+  * Only assessing with the MTC example model
 * ACTION ITEM: Add to next week's agenda:
   * What is the reason for introducing this model at this time to ActivitySim.  Can we wait to roll out a version that includes this model until we can re-estimate? Will this be part of a new version?
 
