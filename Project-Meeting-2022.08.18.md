@@ -11,7 +11,7 @@
   * Priorities are:
     * RSG to finish up their current work on school escorting and then switch to sharrow review.
 * Assessment of Memory Usage
-  * Presentation: to be uploaded
+  * Presentation: [ActivitySim Memory Memo.pdf](https://github.com/ActivitySim/activitysim/files/9383351/ActivitySim.Memory.Memo.pdf)
   * Memory problems being reported
     * Some models can’t run
     * Chunking is hard to set up or not working
