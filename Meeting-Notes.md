@@ -1,5 +1,5 @@
 ### Upcoming Meetings
-- [[August 25, 2022|Project Meeting 2022.08.25]] -- Shadow Pricing update (RSG)
+- [[August 25, 2022|Project Meeting 2022.08.25]] -- Shadow Pricing update, part 1 (RSG)
 - [[August 30, 2022|Project Meeting 2022.08.30]] -- Shadow Pricing update, part 2 (RSG)
 - [[September 1, 2022|Project Meeting 2022.09.01]] -- Admin
 - [[September 8, 2022|Project Meeting 2022.09.08]] -- TBD
