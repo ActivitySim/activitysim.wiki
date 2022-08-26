@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[August 25, 2022|Project Meeting 2022.08.25]] -- Shadow Pricing update, part 1 (RSG)
 - [[August 30, 2022|Project Meeting 2022.08.30]] -- Shadow Pricing update, part 2 (RSG)
 - [[September 1, 2022|Project Meeting 2022.09.01]] -- Admin
 - [[September 8, 2022|Project Meeting 2022.09.08]] -- TBD
@@ -10,6 +9,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[August 25, 2022|Project Meeting 2022.08.25]] -- Shadow Pricing update, part 1 (RSG)
 - [[August 23, 2022|Project Meeting 2022.08.23]] -- Sharrow 2 and 3 zone update (CS)
 - [[August 18, 2022|Project Meeting 2022.08.18]] -- Admin, WSP to present on memo about memory usage
 - [[August 16, 2022|Project Meeting 2022.08.16]] -- School pickup/dropoff review (RSG)
