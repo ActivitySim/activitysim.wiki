@@ -29,4 +29,4 @@
     * Compare flow from old method, new method, and observed
     * TLFDs, average trip lengths
     * Segment by zone size
-    * There is documentation about this process but maybe not enough detail on the tests, could be expanded if requested
+    * There is documentation about this process but maybe not enough detail on the tests, could be expanded if requested (RSG edit: documentation is not in scope but there is a write up in the tasks that can be expanded upon to add detail on testing that will be conducted, or we can just continue to use slide decks as we go)
