@@ -1,7 +1,6 @@
 ### Upcoming Meetings
-- [[August 30, 2022|Project Meeting 2022.08.30]] -- Shadow Pricing update, part 2 (RSG)
-- [[September 1, 2022|Project Meeting 2022.09.01]] -- Admin
-- [[September 8, 2022|Project Meeting 2022.09.08]] -- TBD
+- [[September 6, 2022|Project Meeting 2022.09.08]] -- TBD ??
+- [[September 8, 2022|Project Meeting 2022.09.08]] -- Admin
 - [[September 13, 2022|Project Meeting 2022.09.13]] -- Sharrow Time Windows (CS)
 - [[September 15, 2022|Project Meeting 2022.09.15]] -- Admin
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
@@ -9,6 +8,8 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[September 1, 2022|Project Meeting 2022.09.01]] -- Admin
+- [[August 30, 2022|Project Meeting 2022.08.30]] -- Shadow Pricing update, part 2 (RSG)
 - [[August 25, 2022|Project Meeting 2022.08.25]] -- Shadow Pricing update, part 1 (RSG)
 - [[August 23, 2022|Project Meeting 2022.08.23]] -- Sharrow 2 and 3 zone update (CS)
 - [[August 18, 2022|Project Meeting 2022.08.18]] -- Admin, WSP to present on memo about memory usage
