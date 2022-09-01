@@ -1,5 +1,5 @@
 ### Upcoming Meetings
-- [[September 6, 2022|Project Meeting 2022.09.08]] -- CANCELED
+- September 6, 2022 Meeting CANCELED
 - [[September 8, 2022|Project Meeting 2022.09.08]] -- Admin
 - [[September 13, 2022|Project Meeting 2022.09.13]] -- Sharrow Time Windows (CS)
 - [[September 15, 2022|Project Meeting 2022.09.15]] -- Admin
