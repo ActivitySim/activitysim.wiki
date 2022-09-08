@@ -1,6 +1,4 @@
 ### Upcoming Meetings
-- September 6, 2022 Meeting CANCELED
-- [[September 8, 2022|Project Meeting 2022.09.08]] -- Admin
 - [[September 13, 2022|Project Meeting 2022.09.13]] -- Sharrow Time Windows (CS)
 - [[September 15, 2022|Project Meeting 2022.09.15]] -- tentatively Shadow Pricing (RSG), to be confirmed Wednesday 09/14
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
@@ -8,6 +6,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[September 8, 2022|Project Meeting 2022.09.08]] -- Update on Phase 7 tasks
 - [[September 1, 2022|Project Meeting 2022.09.01]] -- Admin
 - [[August 30, 2022|Project Meeting 2022.08.30]] -- Shadow Pricing update, part 2 (RSG)
 - [[August 25, 2022|Project Meeting 2022.08.25]] -- Shadow Pricing update, part 1 (RSG)
