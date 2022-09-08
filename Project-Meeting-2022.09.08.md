@@ -19,14 +19,15 @@
 - Code runs. 2 zone systems work great.  3 zone systems run but need additional debugging to validate results.
 - Currently does not pass the prototype_sandag_xborder tests.  Code runs without crash but results do not match the non-sharrow outputs.  However, in diagnosing this problem, it was discovered that this model is unstable in prior versions.  The older non-sharrow code gives different outcomes when the model is run with different numbers of processes.  A [new issue](https://github.com/ActivitySim/activitysim/issues/598) has been opened for this pre-existing bug.
 
-## Task 4: Sharrow Time Windows -
+## Task 4: Sharrow Time Windows
 - PR by Sept 13th
 
 ## Task 5: School Pickup
 - [PR #574](https://github.com/ActivitySim/activitysim/pull/574)
 - Under active review by @JoeJimFlood
 
-## Task 6: Disaggregate Accessibility – PR by August 31st
+## Task 6: Disaggregate Accessibility
+- PR by August 31st
 
 ## Task 7: Shadow Pricing
 - PR by Sept 30th
