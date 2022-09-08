@@ -7,6 +7,7 @@
   - version numbering: bumpversion (manual script) ▶️ setuptools_scm (automatic based on git tags with intermediate values)
   - continuous integration testing: travis ▶️ github actions
   - docs: sphinx_rtd_theme ▶️ pydata_sphinx_theme
+  - add `prototype_mwcog` example
 
 ## Task 2: Sharrow (1-zone)
 - [PR #579](https://github.com/ActivitySim/activitysim/pull/579)
@@ -33,3 +34,8 @@
 ## Task 8: Flexible Number of Tours and Stops
 - [PR #581](https://github.com/ActivitySim/activitysim/pull/581)
 
+## Other
+- [PR #600](https://github.com/ActivitySim/activitysim/pull/600) Windows installer, contributed by PTV
+- [PR #577](https://github.com/ActivitySim/activitysim/pull/577) Fix to control reproducible random seeding correctly
+- [PR #584](https://github.com/ActivitySim/activitysim/pull/584) Dependabot warning of a security issue with numpy < 1.22
+- Various issues RSG has uncovered with using estimation mode. [#591](https://github.com/ActivitySim/activitysim/pull/591) [#595](https://github.com/ActivitySim/activitysim/issues/595) [#596](https://github.com/ActivitySim/activitysim/issues/596) [#597](https://github.com/ActivitySim/activitysim/issues/597)
