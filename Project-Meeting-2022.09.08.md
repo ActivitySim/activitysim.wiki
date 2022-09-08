@@ -3,11 +3,12 @@
  - Participants for AMPO Conference
 
 ## Task 1: General Project Management
-- A variety of non-core changes have been made to modernize the package's supporting infrastructure in [PR #592](https://github.com/ActivitySim/activitysim/pull/592)
+- [PR #592](https://github.com/ActivitySim/activitysim/pull/592)
+- A variety of non-core changes have been made to modernize the package's supporting infrastructure: 
   - setuptools: setup.py ▶️ pyproject.toml
   - version numbering: bumpversion (manual script) ▶️ setuptools_scm (automatic based on git tags with intermediate values)
-  - continuous integration testing: travis ▶️ github actions
-  - docs: sphinx_rtd_theme ▶️ pydata_sphinx_theme
+  - continuous integration testing: travis ▶️ github actions (parallel testing, each test can run longer than 1 hour, free)
+  - docs: sphinx_rtd_theme ▶️ pydata_sphinx_theme (adds versioning to docs)
   - add `prototype_mwcog` example
 
 ## Task 2: Sharrow (1-zone)
