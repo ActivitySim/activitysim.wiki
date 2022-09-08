@@ -1,5 +1,6 @@
 # Agenda
  - Update on all Phase 7 tasks
+ - Participants for AMPO Conference
 
 ## Task 1: General Project Management
 - A variety of non-core changes have been made to modernize the package's supporting infrastructure in [PR #592](https://github.com/ActivitySim/activitysim/pull/592)
