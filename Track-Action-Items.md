@@ -3,5 +3,5 @@
 * Joe to send email to solicit feedback on approach to generating next round of scoping (from [06-30-2022 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.06.30)).
 * WSP and RSG to code review Jeff's sharrow pull request, due 8/23 for WSP (RSG review deadline TBD) (from [07-28-2022 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.07.28/_edit)).
 * Joe to draft initial scope of work on memory assessment, to be reviewed and edited by consultant teams (from 08-23-2022 meeting).
-* Jeff to make a first pass at proposed changes to the governance documentation to better reflect what we do now. This will be brought to the consortium to decide whether or not what we do now is the best path forward and that the document should be updated.
-* Jeff to schedule a consultant bench meeting to discuss who is available to code review Task 8: Flexible Number of Tours and Stops pull request. 
+* Jeff to make a first pass at proposed changes to the governance documentation to better reflect what we do now. This will be brought to the consortium to decide whether or not what we do now is the best path forward and that the document should be updated (from [Sept 8 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.09.08)).
+* Jeff to schedule a consultant bench meeting to discuss who is available to code review Task 8: Flexible Number of Tours and Stops pull request (from [Sept 8 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.09.08)).
