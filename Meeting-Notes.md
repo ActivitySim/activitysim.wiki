@@ -1,6 +1,6 @@
 ### Upcoming Meetings
 - [[September 13, 2022|Project Meeting 2022.09.13]] -- Sharrow Time Windows (CS)
-- [[September 15, 2022|Project Meeting 2022.09.15]] -- tentatively Shadow Pricing (RSG), to be confirmed Wednesday 09/14
+- [[September 15, 2022|Project Meeting 2022.09.15]] -- Shadow Pricing (RSG)
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
