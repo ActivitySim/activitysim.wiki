@@ -36,8 +36,7 @@
 - [PR #574](https://github.com/ActivitySim/activitysim/pull/574)
 - Under active review by @JoeJimFlood
 
-## Presentation provided for status updates of Tasks 6-8: 
-[consortium_update_9-7-2022.pptx](https://github.com/ActivitySim/activitysim/files/9559053/consortium_update_9-7-2022.pptx)
+## Presentation provided for status updates of Tasks 6-8: [consortium_update_9-7-2022.pptx](https://github.com/ActivitySim/activitysim/files/9559053/consortium_update_9-7-2022.pptx)
 
 ### Task 6: Disaggregate Accessibility
 - PR by August 31st
