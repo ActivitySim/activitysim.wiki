@@ -1,7 +1,7 @@
 ### Upcoming Meetings
 - [[September 15, 2022|Project Meeting 2022.09.15]] -- Shadow Pricing (RSG)
-- [[September 20, 2022|Project Meeting 2022.09.20]] -- TBD
-- [[September 22, 2022|Project Meeting 2022.09.22]] -- TBD
+- [[September 20, 2022|Project Meeting 2022.09.20]] -- CANCELED
+- [[September 22, 2022|Project Meeting 2022.09.22]] -- Code review changes for sharrow, Admin
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
