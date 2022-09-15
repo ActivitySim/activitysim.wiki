@@ -9,7 +9,6 @@
 ## Technical Working Group - potential discussion items
 * Decide whether or not to have different versions of components or a swtich the incorporates multiple options. See [June 9 meeting notes](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.06.09) for more context.
 * How to approach testing, streamline pipeline
-* Approaches and lessons learned from Emme Agent and CT-RAMP2
 * Managing skims more efficiently (see [April 12 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.04.12) and [June 23 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.06.23) notes for more context.
   * omx to zar
   * compression/precision
