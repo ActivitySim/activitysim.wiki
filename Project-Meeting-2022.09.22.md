@@ -8,6 +8,6 @@
   * Task 6: Disaggregate Accessibility – PR by August 31st
   * Task 7: Shadow Pricing - PR by Sept 30th
 * Phase 8 Interim Tasks
-  * CS
-  * RSG
-  * WSP
+  * [CS](https://docs.google.com/document/d/1aSO-ADmzhX_FvVf83zLdXu8aKcref3me/edit?usp=sharing&ouid=107769452384266178514&rtpof=true&sd=true)
+  * [RSG](https://docs.google.com/document/d/1H9SftftDu5V5fY1qqZHxdR5wIDYhmhQb/edit?usp=sharing&ouid=107769452384266178514&rtpof=true&sd=true)
+  * [WSP](https://docs.google.com/document/d/1ap4m9kLAic0DEzakWoBhQoqhQmUqWJSE/edit?usp=sharing&ouid=107769452384266178514&rtpof=true&sd=true)
