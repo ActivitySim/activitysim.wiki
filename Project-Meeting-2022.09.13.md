@@ -1,4 +1,5 @@
-# Agenda: Sharrow Time Windows
+# Agenda
+* Sharrow Time Windows
 # Meeting Notes
 * Sharrow-version of time windows code has been implemented and produces identical results.
 * End result of models running (applied without any other changes to the configuration files) is that it actually runs significantly slower than the pandas-version.
