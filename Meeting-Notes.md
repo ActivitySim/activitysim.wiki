@@ -1,6 +1,7 @@
 ### Upcoming Meetings
-- [[September 20, 2022|Project Meeting 2022.09.20]] -- CANCELED
 - [[September 22, 2022|Project Meeting 2022.09.22]] -- Code review changes for sharrow, Admin
+- [[September 27, 2022|Project Meeting 2022.09.27]] -- TBD
+- [[September 29, 2022|Project Meeting 2022.09.29]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
