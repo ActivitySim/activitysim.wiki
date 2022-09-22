@@ -1,5 +1,5 @@
 * Governance Document Updates / Vice-Chair Appointment (https://github.com/ActivitySim/activitysim/wiki/Governance#pmc-chair--vice-chair)
-* AMPO Conference Session Planning
+* [AMPO Conference Session Planning](https://docs.google.com/document/d/1MDUPsyqn4fMTq11oNW_5qisM5OWjU-Df/edit?usp=sharing&ouid=107769452384266178514&rtpof=true&sd=true)
 * Phase 7 Task Updates
   * Task 2: Sharrow Part 1, 1 Zone Models - PR #542
   * Task 3: Sharrow Part 2: 2 & 3 Zone Models - PR by August 23rd
