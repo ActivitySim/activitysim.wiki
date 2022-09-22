@@ -38,6 +38,16 @@ PMC membership is based on merit.  Until December 31, 2021, merit is determined 
 ### PMC chair
 The PMC chair is a PMC member whose sole additional responsibility is to manage PMC voting.  This includes announcing votes, setting timeframes for votes, identifying the type of approval required (if not readily apparent), ensuring that a quorum is established as required by the type of approval, and adjudicating disputes about the validity of vetoes. 
 
+> ### PMC chair / vice-chair
+> The PMC shall elect from among its members a Chair and a Vice Chair of the Committee. The Chair shall be responsible for conducting the meetings of the PMC and fulfilling such other responsibilities as the PMC may prescribe.  In addition to assuming Chair responsibilities in the event they are absent or incapable of fulfilling them, the Vice Chair will actively participate in the below duties alongside the Chair:
+
+> * Manage PMC voting. This includes announcing votes, setting timeframes for votes, identifying the type of approval required (if not readily apparent), ensuring that a quorum is established as required by the type of approval, and adjudicating disputes about the validity of vetoes.
+> * Work with AMPO staff to provide oversight of annual budget and work to oversee administrative tasks such as (contract and task order award, invoice, etc)
+> * Work with AMPO staff to ensure execution of MOAs and funding agreements. 
+> * Ensure any other regular administrative activities are occurring
+
+
+
 ### PMC contractor
 The PMC contractor is the lead organization contracting with the AMPO Research Foundation to provide ActivitySim software development, project administration and documentation services.
 
