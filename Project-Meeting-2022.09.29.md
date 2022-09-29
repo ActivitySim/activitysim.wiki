@@ -7,7 +7,7 @@
 ### Governance Document Updates / Vice-Chair Appointment 
   * https://github.com/ActivitySim/activitysim/wiki/Governance#pmc-chair--vice-chair
   * Alex Bettinardi was nominated and accepted the role of Vice-Chair
-### [AMPO Conference Session Planning]
+### AMPO Conference Session Planning
 * https://docs.google.com/document/d/1MDUPsyqn4fMTq11oNW_5qisM5OWjU-Df/edit?usp=sharing&ouid=107769452384266178514&rtpof=true&sd=true
 * Reserving next meeting (Tuesday, Oct 3) to finalize conference planning, content, etc. No need for those not attending or participating in the conference content to join this meeting.
 * **ACTION ITEM:** Jeff to develop a presentation template for panelists.
