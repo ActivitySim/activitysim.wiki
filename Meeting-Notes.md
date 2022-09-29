@@ -1,10 +1,12 @@
 ### Upcoming Meetings
-- [[September 29, 2022|Project Meeting 2022.09.29]] -- Admin
+- [[October 6, 2022|Project Meeting 2022.10.06]] -- Admin, Disaggregate Accessibilities and Shadow Pricing Updates (RSG)
+- [[October 4, 2022|Project Meeting 2022.10.04]] -- AMPO Conference Planning
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[September 29, 2022|Project Meeting 2022.09.29]] -- Admin
 - [[September 22, 2022|Project Meeting 2022.09.22]] -- Code review changes for sharrow, Admin
 - [[September 15, 2022|Project Meeting 2022.09.15]] -- Shadow Pricing (RSG)
 - [[September 13, 2022|Project Meeting 2022.09.13]] -- Sharrow Time Windows (CS)
