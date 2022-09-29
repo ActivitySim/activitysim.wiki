@@ -5,7 +5,8 @@
 * RSG to evaluate potential impacts of bug in time windows identified by Jeff and another bug related to spec file. 
 
 # Meeting Notes
-###  Governance Document Updates / Vice-Chair Appointment (https://github.com/ActivitySim/activitysim/wiki/Governance#pmc-chair--vice-chair)
+###  Governance Document Updates / Vice-Chair Appointment 
+* (https://github.com/ActivitySim/activitysim/wiki/Governance#pmc-chair--vice-chair)
   * **ACTION ITEM:** Joe to send out follow-up email regarding vice-chair appointment, articulate roles, and memorialize the stuff that we informally talked about (distributing tasks more broadly), and request nominations for vice-chair role
 ###  [AMPO Conference Session Planning](https://docs.google.com/document/d/1MDUPsyqn4fMTq11oNW_5qisM5OWjU-Df/edit?usp=sharing&ouid=107769452384266178514&rtpof=true&sd=true)
 * The early bird date has been extended until September 23. Is there any deadline for speaker rate registration? For conference-related questions (like registration questions), contact Lesile at lreardon@ampo.org.
