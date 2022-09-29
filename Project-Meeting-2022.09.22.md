@@ -36,8 +36,18 @@
   * Now, Jeff has also found another one (stemming from spec files)
   * **ACTION ITEM**: Jeff made a guess on how things are supposed to be. Joel will look into the issue to see what he did and confirm it’s correct. Jeff to send Joel a link to the issue.
 * Task 5: School Pickup - PR by Aug 15th
+  * Issued PR
+  * Joe Flood has been reviewing the PR
+  * David has fixed some consistency issues, thinks everything has been resolved.
 * Task 6: Disaggregate Accessibility – PR by August 31st
+  * Working in one zone model, now runs multithreaded (from 3 hours to 20 minutes)
+  * Next step to implement in two zone model (sample microzones)
+  * Write the merge code, to merge back with real synthetic population
+  * Hoping to have PR by Sept 30th
+  * Also want to do some testing to recommend a sample rate
 * Task 7: Shadow Pricing - PR by Sept 30th
+  * Still targeting the end of the month
+  * Need to test with MTC prototype
 ###  Phase 8 Interim Tasks
   * [CS](https://docs.google.com/document/d/1aSO-ADmzhX_FvVf83zLdXu8aKcref3me/edit?usp=sharing&ouid=107769452384266178514&rtpof=true&sd=true)
   * [RSG](https://docs.google.com/document/d/1H9SftftDu5V5fY1qqZHxdR5wIDYhmhQb/edit?usp=sharing&ouid=107769452384266178514&rtpof=true&sd=true)
