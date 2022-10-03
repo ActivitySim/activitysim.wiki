@@ -1,3 +1,5 @@
+For more recent notes, see the main [[Meeting Notes]] page.
+
 ### Archived Meeting Notes
 
 - [[February 17, 2022|Project Meeting 2022.02.17]]
