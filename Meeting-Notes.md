@@ -1,6 +1,6 @@
 ### Upcoming Meetings
 - [[October 11, 2022|Project Meeting 2022.10.11]] -- CANCELED
-- [[October 13, 2022|Project Meeting 2022.10.13]] -- TBD
+- [[October 13, 2022|Project Meeting 2022.10.13]] -- Admin
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
