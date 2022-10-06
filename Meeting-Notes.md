@@ -1,6 +1,6 @@
 ### Upcoming Meetings
 - [[October 6, 2022|Project Meeting 2022.10.06]] -- Admin, Disaggregate Accessibilities and Shadow Pricing Updates (RSG)
-- [[October 11, 2022|Project Meeting 2022.10.11]] -- TBD
+- [[October 11, 2022|Project Meeting 2022.10.11]] -- CANCELED
 - [[October 13, 2022|Project Meeting 2022.10.13]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
