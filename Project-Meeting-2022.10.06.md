@@ -2,7 +2,7 @@
 * Constrained mandatory location choice model
 * Disaggregate accessibilities
 
-# Presentation:
+# Presentation
 [RSG_DissagAcc_SP_consortium_10062022.pptx](https://github.com/ActivitySim/activitysim/files/9727275/RSG_DissagAcc_SP_consortium_10062022.pptx)
 
 # Action Items
