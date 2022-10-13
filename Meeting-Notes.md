@@ -1,11 +1,14 @@
 ### Upcoming Meetings
-- [[October 11, 2022|Project Meeting 2022.10.11]] -- CANCELED
-- [[October 13, 2022|Project Meeting 2022.10.13]] -- Admin
+- [[October 18, 2022|Project Meeting 2022.10.18]] -- 
+- [[October 20, 2022|Project Meeting 2022.10.20]] --
+- [[October 25, 2022|Project Meeting 2022.10.25]] -- CANCELED
+- [[October 27, 2022|Project Meeting 2022.10.27]] -- CANCELED
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[October 13, 2022|Project Meeting 2022.10.13]] -- Admin
 - [[October 6, 2022|Project Meeting 2022.10.06]] -- Disaggregate Accessibilities and Shadow Pricing Updates (RSG)
 - [[September 29, 2022|Project Meeting 2022.09.29]] -- Admin
 - [[September 22, 2022|Project Meeting 2022.09.22]] -- Code review changes for sharrow, Admin
