@@ -5,3 +5,4 @@
 * Joe to draft initial scope of work on memory assessment, to be reviewed and edited by consultant teams (from 08-23-2022 meeting).
 * Jeff to make a first pass at proposed changes to the governance documentation to better reflect what we do now. This will be brought to the consortium to decide whether or not what we do now is the best path forward and that the document should be updated (from [Sept 8 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.09.08)).
 * Jeff to schedule a consultant bench meeting to discuss who is available to code review Task 8: Flexible Number of Tours and Stops pull request (from [Sept 8 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.09.08)).
+* Rebekah Straub to put together a draft proposal to formalize a process for integrating code developed outside of the consortium into the official ActivitySim code (from Oct 13 meeting).
