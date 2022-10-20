@@ -33,7 +33,7 @@
  * Lots of ways to address the issues and an approach was chosen that allows flexibility for user to specify their preferred approach. This could even be applied on the school side, if there was a university with significant in-commuting, for example.
  * Added factor in landuse file that specifies WFH (which is actually in-commuting workers) shares and then scaled employment (where user could make it more sophisticated by specifying different scaling factors by industry). RSG will replace WFH reference here to in-commuting workers.
  * There was a question about workers with the external jobs.
-   * SANDAG model includes a component that specifies the number of workers that have an external workplace, they are removed from the choice set and another routine is run that assigns them to an external station. RSG has presented on this before.
+   * SANDAG model includes a component that specifies the number of workers that have an external workplace, they are removed from the choice set and another routine is run that assigns them to an external station. RSG has presented on this [before](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.02.22).
    * Is there a simpler approach that can be applied here? Can we do the inverse of this approach for out-commuting workers. This needs to be thought through for downstream effects. What would you do for the out-commuters in daily activity patterns, assume no travel? Joe to look at processes in DaySim to look to see if there is a simple solution.
 * Targets
  * Current targets are set for total enrollment, not segmented by grade. This could lead to university students switching to a grade school that was underestimated.
