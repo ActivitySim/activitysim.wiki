@@ -3,9 +3,9 @@
 * Update on shadow pricing task (RSG)
 
 # Action Items
-* All Pull Requests were assigned to reviewers in Github
-* Michelle to follow-up with Jeff on making the AMPO presentations available to the group
-* Joe to look into Daysim approach for handling out-commuting workers
+* All Pull Requests were assigned to reviewers in Github.
+* Michelle to follow-up with Jeff on making the AMPO presentations available to the group.
+* Joe to look into Daysim approach for handling out-commuting workers.
 
 # Meeting Notes
 ### Code Review / Pull Request Assignment
@@ -24,7 +24,7 @@
 * [Random Seed Generator](https://github.com/ActivitySim/activitysim/pull/577) - **David** to review. Looks like it’s suggested to do a little more development to create a test, to be done before review.
 
 ### Shadow Pricing Updates
-* **Presentation**: 
+* **Presentation**: _To be uploaded when made available._
 * Convergence
  * Added Daysim tests for performance comparison, very similar to CT-RAMP
  * Tweaked convergence criteria
