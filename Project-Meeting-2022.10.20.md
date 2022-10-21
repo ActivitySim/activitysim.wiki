@@ -24,7 +24,7 @@
 * [Random Seed Generator](https://github.com/ActivitySim/activitysim/pull/577) - **David** to review. Looks like it’s suggested to do a little more development to create a test, to be done before review.
 
 ### Shadow Pricing Updates
-* **Presentation**: _To be uploaded when made available._
+* **Presentation**: [shadow_price_comparisons_20oct22.pptx](https://github.com/ActivitySim/activitysim/files/9840604/shadow_price_comparisons_20oct22.pptx)
 * Convergence
  * Added Daysim tests for performance comparison, very similar to CT-RAMP
  * Tweaked convergence criteria
