@@ -1,5 +1,7 @@
 ### Upcoming Meetings
 - [[November 3, 2022|Project Meeting 2022.11.03]] -- Admin
+- [[November 8, 2022|Project Meeting 2022.11.08]] -- TBD
+- [[November 10, 2022|Project Meeting 2022.11.10]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
