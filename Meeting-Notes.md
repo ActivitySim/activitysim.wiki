@@ -1,12 +1,12 @@
 ### Upcoming Meetings
-- [[November 3, 2022|Project Meeting 2022.11.03]] -- Admin
-- [[November 8, 2022|Project Meeting 2022.11.08]] -- TBD
-- [[November 10, 2022|Project Meeting 2022.11.10]] -- TBD
+- [[November 8, 2022|Project Meeting 2022.11.08]] -- CANCELED
+- [[November 10, 2022|Project Meeting 2022.11.10]] -- Status Update on Tasks and Code Review
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[November 3, 2022|Project Meeting 2022.11.03]] -- Admin
 - [[October 20, 2022|Project Meeting 2022.10.20]] -- Code Review Assignment / Shadow Pricing Updates
 - [[October 13, 2022|Project Meeting 2022.10.13]] -- Admin
 - [[October 6, 2022|Project Meeting 2022.10.06]] -- Disaggregate Accessibilities and Shadow Pricing Updates (RSG)
