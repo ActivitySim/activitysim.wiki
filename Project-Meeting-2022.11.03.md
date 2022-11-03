@@ -5,3 +5,4 @@
 * Status of ODOT(Ohio) draft proposal to formalize a process for integrating code developed outside of the consortium into the official ActivitySim code
 * [Model Selection for ActivitySim Memory Profiling Task](https://github.com/ActivitySim/activitysim/discussions/621)
 * Status update on technical tasks and code review
+* Schedule upcoming meetings
