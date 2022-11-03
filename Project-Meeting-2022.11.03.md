@@ -38,7 +38,16 @@
 * It was noted that CS would likely do this work for Ohio, and they are a bench contractor. However, some noted that the decisions should be routed through the ActivitySim contract in order to allow the consortium to make decisions as to when and how to incorporate and maintain new code.
 * This issue was not resolved and a separate meeting was proposed. Joe will coordinate with Rebekah; anyone else wanting to join the conversation should email Joe.
 
-###  [Model Selection for ActivitySim Memory Profiling Task](https://github.com/ActivitySim/activitysim/discussions/621)
+###  Model Selection for ActivitySim Memory Profiling Task
+* Issue created on Github: https://github.com/ActivitySim/activitysim/discussions/621
+* WSP would like to start this task soon and is looking for feedback this week.
+* One of their hypotheses is that the memory requirement scales linearly with household samples, so we don't necessarily need a 100% sample run for profiling. For example, we currently see the memory pattern in a 25% sample MTC run, with mandatory tour scheduling being the peak, and we expect a similar pattern for other runs. We can do a 5%, 10%, 20% run to confirm this hypothesis. There were no objections from the group to using a smaller household sample.
+* WSP noted that they could not run the ARC model without chunking. Jeff thought it unlikely to find a reasonable resource to do this. WSP will try with virtual machines with larger RAMs for 100% runs, see if any fits.
+* On the call today, the group had expressed preferences on choosing:
+  * prototype_arc
+  * prototype_mwcog
+  * prototype_mtc_extended
+
 ###  Status update on technical tasks and code review 
 * Topic moved to next Thursday meeting (11/10/2022)
 
