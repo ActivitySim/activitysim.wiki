@@ -2,3 +2,4 @@
 * Partners to fill out [Model Evaluation Google Doc](https://docs.google.com/document/d/1_MrNOVbtw1ze5ZXB3qy0lIevp8FtM3fQZaSMqK0n0Rk/edit?usp=sharing), due May 26 (from 05-12-2022 meeting).
 * WSP and RSG to code review Jeff's sharrow pull request (from [07-28-2022 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.07.28/_edit)).
 * Jeff to make a first pass at proposed changes to the governance documentation to better reflect what we do now. This will be brought to the consortium to decide whether or not what we do now is the best path forward and that the document should be updated (from [Sept 8 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.09.08)).
+* Jeff to isolate the SEMCOG extension incorporation and create a separate pull request for review (from [November 3 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.11.03).
