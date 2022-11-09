@@ -1,8 +1,8 @@
 # Agenda 
 
 ### Task and Code Review Updates
-* [School Escorting](https://github.com/ActivitySim/activitysim/pull/574) – **Joe Flood** doing code review
-* [Flexible Number of Tour and Trip IDs](https://github.com/ActivitySim/activitysim/pull/581) – * Joe Flood doing code review
+* [School Escorting](https://github.com/ActivitySim/activitysim/pull/574) – **Joe Flood** to review.
+* [Flexible Number of Tour and Trip IDs](https://github.com/ActivitySim/activitysim/pull/581) – **Joe Flood** to review.
 * [Disaggregate Accessibilities](https://github.com/ActivitySim/activitysim/pull/614) - **Sijia** to review. 
 * [Shadow Pricing](https://github.com/ActivitySim/activitysim/pull/613) - tentatively **Sijia** to review. 
 * [Skim Wrapper](https://github.com/ActivitySim/activitysim/pull/606) - **Jeff Newman** to review. 
