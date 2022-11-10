@@ -1,8 +1,8 @@
 ### Upcoming Meetings
-- [[November 15, 2022|Project Meeting 2022.11.15]] -- CANCELED
+- November 15, 2022 -- CANCELED
 - [[November 17, 2022|Project Meeting 2022.11.17]] -- Admin, Update on tasks (including memory profiling) and code review
 - [[November 22, 2022|Project Meeting 2022.11.22]] -- Code acceptance and management
-- [[November 24, 2022|Project Meeting 2022.11.24]] -- CANCELED
+- November 24, 2022 -- CANCELED
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
