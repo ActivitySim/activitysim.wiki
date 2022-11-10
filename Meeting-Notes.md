@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[November 8, 2022|Project Meeting 2022.11.08]] -- CANCELED
 - [[November 10, 2022|Project Meeting 2022.11.10]] -- Status Update on Tasks and Code Review
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
