@@ -35,7 +35,8 @@
 * [Estimation Fix](https://github.com/ActivitySim/activitysim/pull/591) and [Random Seed Generator](https://github.com/ActivitySim/activitysim/pull/577) 
 
 ### Memory profiling update
-* Presentation: _will upload when received_
+* Presentation: [ActivitySim Memory Profiling Task – Process Update 11-10-2022.pptx](https://github.com/ActivitySim/activitysim/files/9992806/ActivitySim.Memory.Profiling.Task.Process.Update.11-10-2022.pptx)
+
 * Test runs conducted without chunking or multiprocessing
 * Prototype_arc runs
   * Memory peaks at 5, 12.5, 25% samples
