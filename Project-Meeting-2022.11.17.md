@@ -5,16 +5,16 @@
 # Meeting Notes
 ### Code Review Updates
 * School escorting and flexible number of tour and trip IDS
-* Working on school escorting comments from Joe
-* RSG address flexible number of tour and trip IDs from Joe
+  * RSG is working on school escorting comments from Joe
+  * RSG has addressed flexible number of tour and trip IDs comments from Joe
 * Estimation and Random Seeds
-* RSG has estimation fix that they are working on
-* RSG submitted codes to Joe on random seeds
+  * RSG has estimation fix that they are working on
+  * RSG submitted comments to Joe on random seeds
 * Disaggregate Accessibilities
-* Sijia provided comments that RSG will 
+  * WSO provided comments to RSG
 * Sharrow
-* RSG comments are in, done from their perspective
-* WSP working on it
+  * RSG comments are in, and they are done from their perspective
+  * WSP is currently working on their review
 ### Memory Profiling
 * Follow-up on action items
 * Data type table – found a place in the settings yaml where users can specify the type of data. Tested with 25% ARC but not much memory savings (26GB memory reduction), less than saving that originally expected
