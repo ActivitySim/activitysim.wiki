@@ -1,6 +1,6 @@
 ### Upcoming Meetings
 - [[November 22, 2022|Project Meeting 2022.11.22]] -- Code acceptance and management
-- November 24, 2022 -- CANCELED
+- November 24, 2022 -- No Meeting, Happy Thanksgiving
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
