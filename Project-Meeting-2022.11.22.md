@@ -1,3 +1,8 @@
+# Agenda
+
+- Code acceptance and management
+- Task and Code Review Updates
+
 ### Task and Code Review Updates
 
 * [School Escorting](https://github.com/ActivitySim/activitysim/pull/574) and [Flexible Number of Tour and Trip IDs](https://github.com/ActivitySim/activitysim/pull/581) - RSG response to review ongoing.
