@@ -15,3 +15,7 @@
 * [Estimation Fix](https://github.com/ActivitySim/activitysim/pull/591) - RSG review pending
 
 * [Random Seed Generator](https://github.com/ActivitySim/activitysim/pull/577) - Ready to merge?  
+
+* [Operational Updates](https://github.com/ActivitySim/activitysim/pull/612) - Implicit review by WSP via memory profiling.  Prefer formal review/OK to merge.
+
+
