@@ -1,11 +1,12 @@
 ### Upcoming Meetings
-- [[November 22, 2022|Project Meeting 2022.11.22]] -- Code acceptance and management
+
 - November 24, 2022 -- No Meeting, Happy Thanksgiving
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[November 22, 2022|Project Meeting 2022.11.22]] -- Code acceptance and management
 - [[November 17, 2022|Project Meeting 2022.11.17]] -- Admin, Update on tasks (including memory profiling) and code review
 - [[November 10, 2022|Project Meeting 2022.11.10]] -- Status Update on Tasks and Code Review
 - [[November 3, 2022|Project Meeting 2022.11.03]] -- Admin
