@@ -1,5 +1,6 @@
 ### Upcoming Meetings
 
+- [[December 8, 2022|Project Meeting 2022.12.08]] -- Admin, update on tasks
 
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
