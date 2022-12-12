@@ -6,3 +6,63 @@
 - Memory profile update
 - Code management follow up / [ActivitySim Strategic Development and Contribution Plan](https://docs.google.com/document/d/1Ox5sv9ZmrMnOisByk0c1v5NTDttECWzxmw5o3-bzJS0/edit#heading=h.qs5l46vyrq3a)
 - Vulnerability Report
+
+### Task and Code Review Updates
+[School Escorting](https://github.com/ActivitySim/activitysim/pull/574) 
+ - CS identified a discrepancy in trips where the trip mode is not the same for the chauffer and escortee. RSG clarified the reason for this behavior is that all the trip modes are being determined simultaneously. It could be prevented by devising some ways or rules to match modes. 
+ - CS suggested two approaches – 
+   - let it go. 
+   - Add an additional annotator at the end that would make the changes to the child’s mode choice and pair with the chauffer’s choice. 
+ - Action Item – RSG agreed to make the changes as per the second approach. It will also be user configurable.
+
+[Flexible Number of Tour and Trip IDs](https://github.com/ActivitySim/activitysim/pull/581) 
+ - Reviewed and accepted by Joe flood
+
+[Shadow Pricing](https://github.com/ActivitySim/activitysim/pull/613) 
+ - RSG is testing the fix to the bug identified by CS
+
+[Estimation Fix](https://github.com/ActivitySim/activitysim/pull/591) 
+ - RSG review ongoing
+
+[Disaggregate Accessibilities](https://github.com/ActivitySim/activitysim/pull/614) 
+ - WSP has reviewed comments from RSG and responded
+
+[Skim Wrapper](https://github.com/ActivitySim/activitysim/pull/606) 
+ - WSP review ongoing. 
+ - Implementing the changes in ARC model. 
+ - CS will address the changes required to make it compatible with sharrow. 
+
+[Sharrow](https://github.com/ActivitySim/activitysim/pull/611) 
+ - CS review ongoing.
+
+[PTV's Window Installer](https://github.com/ActivitySim/activitysim/pull/600) 
+ - CS review ongoing.
+
+[Random Seed Generator](https://github.com/ActivitySim/activitysim/pull/577) 
+ - RSG review completed.
+
+[ARC Parking location choice model](https://github.com/ActivitySim/activitysim/pull/622) 
+ - CS review ongoing.
+
+[Operational Updates](https://github.com/ActivitySim/activitysim/pull/612)
+ - WSP review ongoing.  
+
+Memory Profiling
+ - WSP review ongoing
+ - Still not able to run MWCOG model. CS and WSP are working on it. 
+ - WSP is also working on the memo
+
+### Code management follow-up: 
+ - No comments yet
+
+### Discussion on vulnerability report: 
+ - On cryptographic secure hashing: Jeff mentioned that there are no real issues. Not using cryptography secure hash is required in apps.  The random numbers are used in a contained environment. Unsecured hashes are not actually a security risk but a stylistic choice. 
+ - On Configuration of the YAML: The user is at risk if the user doesn’t look at the contents of the YAML and tries to run the activity sim model. It can execute some code and install arbitrary software on the system.  
+ - On legacy Code: There are legacy scripts that are not part of the main body of the application. 
+
+
+
+
+
+
+
