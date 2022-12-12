@@ -56,7 +56,7 @@ Memory Profiling
  - No comments yet
 
 ### Discussion on vulnerability report: 
- - On cryptographic secure hashing: Jeff mentioned that there are no real issues. Not using cryptography secure hash is required in apps.  The random numbers are used in a contained environment. Unsecured hashes are not actually a security risk but a stylistic choice. 
+ - On cryptographic secure hashing: Jeff mentioned that there are no real issues. Cryptography secure hash is required in public-facing apps.  The random numbers are used in a contained environment. Unsecured hashes are not actually a security risk but a stylistic choice. 
  - On Configuration of the YAML: The user is at risk if the user doesn’t look at the contents of the YAML and tries to run the activity sim model. It can execute some code and install arbitrary software on the system.  
  - On legacy Code: There are legacy scripts that are not part of the main body of the application. 
 
