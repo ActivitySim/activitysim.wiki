@@ -56,10 +56,18 @@ Memory Profiling
  - No comments yet
 
 ### Discussion on vulnerability report: 
- - On cryptographic secure hashing: Jeff mentioned that there are no real issues. Cryptography secure hash is required in public-facing apps.  The random numbers are used in a contained environment. Unsecured hashes are not actually a security risk but a stylistic choice. 
- - On Configuration of the YAML: The user is at risk if the user doesn’t look at the contents of the YAML and tries to run the activity sim model. It can execute some code and install arbitrary software on the system.  
- - On logging: Setting different formats for logging and allowing YAML to read a file that calls an arbitrary python function is a real security risk. CS has agreed to fix this. 
- - Jeff suggested consortium members to check if their IT has any containerization protection.
+ - On cryptographic secure hashing: Jeff mentioned that there are no real concerns on this. 
+Cryptography secure hashing is required in public-facing apps; ActivitySim is not that.  
+The random numbers are used in a contained environment, so unsecured hashes are not actually 
+a security risk but a stylistic choice. 
+ - There are some actual security holes in ActivitySim, and users need to be careful about downloading
+and running models from unsecure sources.  Running "activitysim create ..." followed by "activitysim run ..."
+will download and run code -- whatever you got from the `activitysim_resources` repository will be executed.
+Thus anyone with write access to that repository (or who gains illicit access to that access level) can potentially 
+put something toxic there.
+ - CS will make some code changes to address the most flagrant arbitrary code execution holes. 
+ - Jeff suggested consortium members to consider containerization or other security measures that can wrap
+around ActivitySim and mitigate the risks of running code from our open platform.
 
 
 
