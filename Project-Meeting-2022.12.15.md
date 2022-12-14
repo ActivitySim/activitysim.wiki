@@ -20,7 +20,8 @@
   - Implementing the changes in ARC model. Needs corresponding changed config file for testing.
   - CS to address the changes required to make it compatible with sharrow. 
 - [ARC Parking location choice model](https://github.com/ActivitySim/activitysim/pull/622) 
-  - CS review pending.
+  - PR lacks testing to prove a bug is fixed.  Existing tests likely don't actually exercise the buggy code.  
+  - Accept and defer proper testing to Phase 8, or do we demand testing to accept this bug fix?
 - [Operational Updates](https://github.com/ActivitySim/activitysim/pull/612)
   - WSP review pending.  
 
