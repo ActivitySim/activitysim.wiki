@@ -1,6 +1,7 @@
 # Agenda
 
 - Admin
+  - Require 2FA for all GitHub collaborators
 - Task and Code Review Updates
 
 ### Outstanding Task and Code Review Updates
