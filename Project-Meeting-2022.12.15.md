@@ -1,7 +1,9 @@
 # Agenda
 
 - Admin
-  - Require 2FA for all GitHub collaborators
+  - Security Changes
+    - Require 2FA for all GitHub collaborators
+    - Move wiki to a second location
 - Task and Code Review Updates
 
 ### Outstanding Task and Code Review Updates
