@@ -11,7 +11,7 @@
 - [Disaggregate Accessibilities](https://github.com/ActivitySim/activitysim/pull/614) 
   - Comments appear to be addressed, ready to merge?
 - [ARC Parking location choice model](https://github.com/ActivitySim/activitysim/pull/622) 
-  - PR lacks testing to prove a bug is fixed.  Existing tests likely don't actually exercise the buggy code.  
+  - PR lacks testing to prove a bug is fixed.  Existing tests ~~likely~~ [don't actually exercise the buggy code](https://github.com/ActivitySim/activitysim/pull/622#issuecomment-1352399383).  
   - Accept and defer proper testing to Phase 8, or do we demand testing to accept this bug fix?
 
 #### Still needs something
