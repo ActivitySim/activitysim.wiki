@@ -1,12 +1,13 @@
 ### Upcoming Meetings
 
-- [[December 15, 2022|Project Meeting 2022.12.15]] -- Admin, update on tasks
+
 
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[December 15, 2022|Project Meeting 2022.12.15]] -- Admin, update on tasks
 - [[December 8, 2022|Project Meeting 2022.12.08]] -- Admin, update on tasks
 - [[December 1, 2022|Project Meeting 2022.12.01]] -- Admin, update on tasks
 - [[November 22, 2022|Project Meeting 2022.11.22]] -- Code acceptance and management
