@@ -1,7 +1,7 @@
 ### Upcoming Meetings
+- [[January 3, 2023|Project Meeting 2023.01.03]] -- Admin, Status of Phase 7 closeout and Phase 8
 
-
-
+- [[Phase 7 Punch List]]
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
