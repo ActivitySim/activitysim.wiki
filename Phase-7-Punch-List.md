@@ -28,5 +28,4 @@ These additional tasks are not explicitly enumerated in any bench contractor's s
 - 🟡 Skim wrappers for trip destination [#606](https://github.com/ActivitySim/activitysim/pull/606)
   - Review complete.  Updates for sharrow compatibility complete in [#611](https://github.com/ActivitySim/activitysim/pull/611).
   - **Pending a test of some kind in the ARC model.**
-- 🟡 Estimation fix [#591](https://github.com/ActivitySim/activitysim/pull/591)
-  - Waiting on CI tests.
+- 🟢 Estimation fix [#591](https://github.com/ActivitySim/activitysim/pull/591)
