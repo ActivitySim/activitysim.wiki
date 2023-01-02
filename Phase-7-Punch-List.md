@@ -3,18 +3,17 @@
 Scoped tasks are enumerated tasks that should be completed as part of Phase 7.
 
 - 🟡 Sharrow [#611](https://github.com/ActivitySim/activitysim/pull/611)
-  - Review by RSG complete, review comments substantially addressed
-  - **Pending review or approval by WSP**
+  - Reviews complete, review comments substantially addressed
+  - **Pending confirmation of successful final test runs.**
 
 - 🟡 School Escorting [#574](https://github.com/ActivitySim/activitysim/pull/574)
   - Review comments substantially addressed.
   - Fix has been made by RSG to force consistency between trip mode choice of chauffeur and escortee.
-  - **Final re-review pending by CS**.
+  - **In queue for final merge**.
 
 - 🟡 Disaggregate Accessibility [#614](https://github.com/ActivitySim/activitysim/pull/614) 
   - Review comments substantially addressed.
-  - Fix has been made by RSG to include a two-zone example.
-  - **Final re-review pending by WSP**.
+  - **Pending merge with minor fixes for CI testing**.
 
 - 🟢 Shadow Pricing [#613](https://github.com/ActivitySim/activitysim/pull/613)
 
