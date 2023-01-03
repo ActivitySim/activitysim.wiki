@@ -1,4 +1,7 @@
 ### Upcoming Meetings
+- [[January 12, 2023|Project Meeting 2023.01.12]] -- Phase 8 scoping
+- January 10, 2023 -- Cancelled
+- January 5, 2023 -- Cancelled
 - [[January 3, 2023|Project Meeting 2023.01.03]] -- Admin, Status of Phase 7 closeout and Phase 8
 
 - [[Phase 7 Punch List]]
