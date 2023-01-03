@@ -11,6 +11,6 @@
     - 🟢 Installer by PTV [#600](https://github.com/ActivitySim/activitysim/pull/600)
     - 🟢 Fix for Pandas 1.5 [#629](https://github.com/ActivitySim/activitysim/pull/629)
     - 🟢 Operational updates [#612](https://github.com/ActivitySim/activitysim/pull/612)
-    - 🟢 Skim wrappers for trip destination [#606](https://github.com/ActivitySim/activitysim/pull/606)
+    - 🟢 Skim wrappers for trip destination [#606](https://github.com/ActivitySim/activitysim/pull/606), note the implementation work in [#545](https://github.com/ActivitySim/activitysim/issues/545) remains outstanding.
     - 🟢 Estimation fix [#591](https://github.com/ActivitySim/activitysim/pull/591)
 - Phase 8 Spinup?
