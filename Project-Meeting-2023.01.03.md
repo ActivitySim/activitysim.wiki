@@ -4,7 +4,7 @@
 - Phase 7 Closeout
   - Scoped Tasks
     - 🟢 Sharrow [#611](https://github.com/ActivitySim/activitysim/pull/611)
-    - 🟡 School Escorting [#574](https://github.com/ActivitySim/activitysim/pull/574) **In queue for final merge**
+    - 🟡 School Escorting [#574](https://github.com/ActivitySim/activitysim/pull/574) **In queue for final merge, needs sharrow update**
     - 🟡 Disaggregate Accessibility [#614](https://github.com/ActivitySim/activitysim/pull/614) **Pending merge with minor fixes for CI testing**.
     - 🟢 Shadow Pricing [#613](https://github.com/ActivitySim/activitysim/pull/613)
   - Additional Items
