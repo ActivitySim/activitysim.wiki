@@ -2,9 +2,7 @@
 
 Scoped tasks are enumerated tasks that should be completed as part of Phase 7.
 
-- 🟡 Sharrow [#611](https://github.com/ActivitySim/activitysim/pull/611)
-  - Reviews complete, review comments substantially addressed
-  - **Pending confirmation of successful final test runs.**
+- 🟢 Sharrow [#611](https://github.com/ActivitySim/activitysim/pull/611)
 
 - 🟡 School Escorting [#574](https://github.com/ActivitySim/activitysim/pull/574)
   - Review comments substantially addressed.
