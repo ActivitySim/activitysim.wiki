@@ -22,7 +22,5 @@ These additional tasks are not explicitly enumerated in any bench contractor's s
 - 🟢 Installer by PTV [#600](https://github.com/ActivitySim/activitysim/pull/600)
 - 🟢 Fix for Pandas 1.5 [#629](https://github.com/ActivitySim/activitysim/pull/629)
 - 🟢 Operational updates [#612](https://github.com/ActivitySim/activitysim/pull/612)
-- 🟡 Skim wrappers for trip destination [#606](https://github.com/ActivitySim/activitysim/pull/606)
-  - Review complete.  Updates for sharrow compatibility complete in [#611](https://github.com/ActivitySim/activitysim/pull/611).
-  - **Pending a test of some kind in the ARC model.**
+- 🟢 Skim wrappers for trip destination [#606](https://github.com/ActivitySim/activitysim/pull/606)
 - 🟢 Estimation fix [#591](https://github.com/ActivitySim/activitysim/pull/591)
