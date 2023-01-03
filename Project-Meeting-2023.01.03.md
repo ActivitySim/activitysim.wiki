@@ -14,4 +14,5 @@
     - 🟢 Skim wrappers for trip destination [#606](https://github.com/ActivitySim/activitysim/pull/606)
       - ⚠️ the implementation work in [#545](https://github.com/ActivitySim/activitysim/issues/545) remains outstanding.  
     - 🟢 Estimation fix [#591](https://github.com/ActivitySim/activitysim/pull/591)
+- Memory Profiling Final Report
 - Phase 8 Spinup?
