@@ -1,6 +1,7 @@
 # Agenda
 
 - Admin
+  - GitHub 2FA status
 - Phase 7 Closeout
   - Scoped Tasks
     - 🟢 Sharrow [#611](https://github.com/ActivitySim/activitysim/pull/611)
