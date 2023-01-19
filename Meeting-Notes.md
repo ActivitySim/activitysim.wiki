@@ -1,13 +1,12 @@
 ### Upcoming Meetings
-- [[January 12, 2023|Project Meeting 2023.01.12]] -- Phase 7 Release Progress, Phase 8 scoping
-- January 10, 2023 -- Cancelled
-- January 5, 2023 -- Cancelled
+- January 19, 2023 -- Canceled
 - [[Phase 7 Punch List]]
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[January 12, 2023|Project Meeting 2023.01.12]] -- Phase 7 Release Progress, Phase 8 scoping
 - [[January 3, 2023|Project Meeting 2023.01.03]] -- Admin, Status of Phase 7 closeout and Phase 8
 - [[December 15, 2022|Project Meeting 2022.12.15]] -- Admin, update on tasks
 - [[December 8, 2022|Project Meeting 2022.12.08]] -- Admin, update on tasks
