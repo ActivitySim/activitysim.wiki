@@ -9,6 +9,7 @@
 
 
 ## Phase 7 Release Progress (Scoped Tasks)
+A Phase 7 release is not available yet due to the issues related to disaggregate accessibilities. Once these are resolved, a Phase 7 release can be made.
 Scoped tasks are enumerated tasks that should be completed as part of Phase 7.
 - 🟢 Sharrow [#611](https://github.com/ActivitySim/activitysim/pull/611) **merged**
 - 🟡 School Escorting [#574](https://github.com/ActivitySim/activitysim/pull/574)
@@ -20,4 +21,4 @@ Scoped tasks are enumerated tasks that should be completed as part of Phase 7.
     - When shadow pricing is enabled, work location accessibility has small but unexpected variance when computed with multi-process vs single-process.
   - RSG is currently looking into this issue.
 - 🟢 Shadow Pricing [#613](https://github.com/ActivitySim/activitysim/pull/613) **merged**
-A Phase 7 release is not available yet due to the issues related to disaggregate accessibilities. Once these are resolved, a Phase 7 release can be made.
+
