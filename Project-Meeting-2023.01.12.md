@@ -10,6 +10,7 @@
 
 ## Phase 7 Release Progress (Scoped Tasks)
 A Phase 7 release is not available yet due to the issues related to disaggregate accessibilities. Once these are resolved, a Phase 7 release can be made.
+
 Scoped tasks are enumerated tasks that should be completed as part of Phase 7.
 - 🟢 Sharrow [#611](https://github.com/ActivitySim/activitysim/pull/611) **merged**
 - 🟡 School Escorting [#574](https://github.com/ActivitySim/activitysim/pull/574)
