@@ -1,4 +1,6 @@
 ### Upcoming Meetings
+- [[January 26, 2023|Project Meeting 2023.01.26]] -- Phase 7 Release, Phase 8 Scoping
+- January 24, 2023 -- Canceled
 - January 19, 2023 -- Canceled
 - [[Phase 7 Punch List]]
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
