@@ -6,3 +6,22 @@
 
 ## Phase 8
 - Planning and coordination
+
+  * CS Tasks
+    - Overall Project Management
+    - Remove Orca
+    - Configurable Data Pipeline File Format
+    - Pydantic for Configuration
+    - Component Documentation
+    - User's Guide
+    - Roadmap Support
+
+  * RSG Tasks
+    - Data Input Checker
+    - Roadmap Support
+
+  * WSP Tasks
+    - Roadmap Development
+    - 2-zone Memory Profiling
+    - Optimize data types
+    - Memory leak investigation
