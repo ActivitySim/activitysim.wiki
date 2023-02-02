@@ -1,5 +1,6 @@
 # Agenda
 
 - Road Map 
-- Re-scheduling a meeting later this month to discuss randomness simulation with Jan Zill in Brisbane
+- Propose re-scheduling Tuesday Feb 28 meeting to 4pm Eastern / 3pm Central / 1pm Pacific
+    - to discuss randomness simulation with Jan Zill in Brisbane (7 am AEST)
 - PopulationSim status
