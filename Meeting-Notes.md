@@ -1,5 +1,5 @@
 ### Upcoming Meetings
-- February 2, 2023 -- Groundhog did not see shadow, therefore no meeting
+- February 2, 2023 -- Groundhog did see his shadow, therefore no meetings ~~for six more weeks~~ just today
 - [[February 7, 2023|Project Meeting 2023.02.07]] -- Phase 8 work
 - [[Phase 7 Punch List]]
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
