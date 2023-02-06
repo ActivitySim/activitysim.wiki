@@ -3,4 +3,4 @@
 - Propose re-scheduling Tuesday Feb 28 meeting to 4pm Eastern / 3pm Central / 1pm Pacific
     - to discuss randomness simulation with Jan Zill in Brisbane (7 am AEST)
 - PopulationSim status / combo installer
-- Status of NTP on Phase 8?
+- Phase 8 NTP received Monday
