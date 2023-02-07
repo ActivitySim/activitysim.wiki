@@ -1,3 +1,18 @@
+### Phase 7 from February 2022 thorugh January 2023
+  - [[Scope of Work | Phase-7a-Scope-of-Work]]
+  - [[Meeting Notes]]
+  - Notable Pull Requests
+    - Sharrow [#611](https://github.com/ActivitySim/activitysim/pull/611)
+    - School Escorting [#574](https://github.com/ActivitySim/activitysim/pull/574)
+    - Disaggregate Accessibility [#614](https://github.com/ActivitySim/activitysim/pull/614) 
+    - Shadow Pricing [#613](https://github.com/ActivitySim/activitysim/pull/613)
+    - Installer by PTV [#600](https://github.com/ActivitySim/activitysim/pull/600)
+    - Fix for Pandas 1.5 [#629](https://github.com/ActivitySim/activitysim/pull/629)
+    - Operational updates [#612](https://github.com/ActivitySim/activitysim/pull/612)
+    - Skim wrappers for trip destination [#606](https://github.com/ActivitySim/activitysim/pull/606)
+    - Estimation fix [#591](https://github.com/ActivitySim/activitysim/pull/591)
+
+
 ## Phase 6b from June 2021 through Winter 2022
   - [[Scope of Work | Phase-6b-Scope-of-Work]]
   - [[Meeting Notes]]
