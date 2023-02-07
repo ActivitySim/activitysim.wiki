@@ -4,3 +4,4 @@
     - to discuss randomness simulation with Jan Zill in Brisbane (7 am AEST)
 - PopulationSim status / combo installer
 - Phase 8 NTP received Monday
+- Schedule for upcoming meetings
