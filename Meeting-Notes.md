@@ -1,12 +1,13 @@
 ### Upcoming Meetings
-- February 2, 2023 -- Groundhog did see his shadow, therefore no meetings ~~for six more weeks~~ just today
-- [[February 7, 2023|Project Meeting 2023.02.07]] -- Phase 8 work
-- [[Phase 7 Punch List]]
+- February 9, 2023 -- No Meeting
+- [[February 16, 2023|Project Meeting 2023.02.16]] -- Input Checker Planning
+- February 21 or 23, 2023 -- Initial Road Map Discussion
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[February 7, 2023|Project Meeting 2023.02.07]] -- Phase 8 work
 - [[January 31, 2023|Project Meeting 2023.01.31]] -- Phase 8 work
 - [[January 26, 2023|Project Meeting 2023.01.26]] -- Phase 7 Release, Phase 8 Scoping
 - [[January 12, 2023|Project Meeting 2023.01.12]] -- Phase 7 Release Progress, Phase 8 scoping
