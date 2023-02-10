@@ -13,13 +13,10 @@
 
 # Meeting Notes
 
-
-
-
-
-[Phase8ScheduleOverview.pdf](https://github.com/ActivitySim/activitysim/files/10712051/Phase8ScheduleOverview.pdf)
-
-
+| Left-aligned | Center-aligned | Right-aligned |
+| :---         |     :---:      |          ---: |
+| git status   | git status     | git status    |
+| git diff     | git diff       | git diff      |
 
 
 
