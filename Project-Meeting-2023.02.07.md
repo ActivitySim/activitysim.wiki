@@ -13,7 +13,7 @@
 
 # Meeting Notes
 
-| Left-aligned | Center-aligned | Right-aligned |
+| Task | Lead | Code Reviewer |
 | :---         |     :---:      |          ---: |
 | git status   | git status     | git status    |
 | git diff     | git diff       | git diff      |
