@@ -13,10 +13,9 @@
 
 # Meeting Notes
 
-| Task | Lead | Code Reviewer |
-| :---         |     :---:      |          ---: |
-| git status   | git status     | git status    |
-| git diff     | git diff       | git diff      |
+| Task | Lead | Code Reviewer | Feb-23 | Mar-23 | Apr-23 | May-23 | Jun-23 | Jul-23 | Aug-23 | Sep-23 | Oct-23 |
+| :---         |     :---      |         :---: |         :---: |         :---: |         :---: |         :---: |         :---: |         :---: |         :---: |         :---: |         :---: |
+| Project Management   | CS | | X | X | X | X | X | X | X | X |
 
 
 
