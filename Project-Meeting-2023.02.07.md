@@ -29,7 +29,7 @@
     * Middle number – adding a feature
   * **Action Item**: Jeff to release v1.2.1 with PopulationSim.
   * A note on the installer: it is only for the newest version (v1.2) of ActivitySim. There’s no installer for older versions. If we were to make another new release, it would generate a new installer, which would deliver that version. The .exe of the current one would still create an ActivitySim v1.2.0. It would be more work to go back to older versions to create an installer, but should be doable (but no need to do that at this point). We should maintain and archive versions moving forward. 
-  * Action Item: Someone to go through PopulationSim issues and see if there is anything we can/should address. 
+  * **Action Item**: Someone to go through PopulationSim issues and see if there is anything we can/should address. 
 
 ### Phase 8 NTP received Monday
 * Code Review assignment for pipeline data format [#649](https://github.com/ActivitySim/activitysim/pull/649)
