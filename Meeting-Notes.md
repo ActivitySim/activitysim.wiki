@@ -1,6 +1,4 @@
 ### Upcoming Meetings
-- February 14, 2023 -- No Meeting
-- [[February 16, 2023|Project Meeting 2023.02.16]] -- Input Checker Planning
 - [[February 21, 2023|Project Meeting 2023.02.21]] -- ORCA Removal Status Update
 - [[February 23, 2023|Project Meeting 2023.02.23]] -- Initial Road Map Discussion
 - [[February 28, 2023|Project Meeting 2023.02.28]] -- Simulation Randomness -- SPECIAL TIME 4pm Eastern / 3pm Central / 1pm Pacific / Wednesday 7 am Australian EST
@@ -9,6 +7,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[February 16, 2023|Project Meeting 2023.02.16]] -- Input Checker Planning
 - [[February 7, 2023|Project Meeting 2023.02.07]] -- Phase 8 work
 - [[January 31, 2023|Project Meeting 2023.01.31]] -- Phase 8 work
 - [[January 26, 2023|Project Meeting 2023.01.26]] -- Phase 7 Release, Phase 8 Scoping
