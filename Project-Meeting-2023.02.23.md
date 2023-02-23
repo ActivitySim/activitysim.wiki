@@ -45,7 +45,8 @@ Presentation:
     * Users that are not paying into the consortium
   * Later interviews may be different from these initial ones, may circle back with the initial interviewees
     * Topics of interest focus on performance, usability, features
-    * Could be broader set of topics – such as not making it a feature-driven project (need to think desires/needs) but address other topics about how we also manage the project to understand what is working/not working, decision-making process – project-oriented, not just product development
+    * Could be broader set of topics
+      * Explore project management (beyond product management) such as decision-making processes
     * Propose to include non-consortium ActivitySim users
 
 * Proposed Check-in Schedule
@@ -56,10 +57,21 @@ Presentation:
   * July: Draft roadmap document
 
 * Proposed by consortium members to be addressed in the roadmap development activities
+  * Prepare a list of questions that we expect the roadmap to answer and turn those into objectives. For example:
+    * What examples should we be maintaining? is a question to be answered in the roadmap. 
+    * It can be identified that we are managing a long list of example, establish that this is inefficient and unstainable.
+    * An example objective could be something like wanting to efficiently manage resources by limiting examples to maintain.
+    * Propose a path forward, technically, that addresses this objective.
+    * Roadmap could identify a broad range of potential solutions/paths forward but address why some directions are not feasible.
   * Inventory of users and product usage
     * Limit to ActivitySim or broaden to other tools (such as PopulationSim)
     * How are people executing ActivitySim, i.e. GUIs (inventory different implementations)
-    * 
+  * SWOT analysis
+  * "Donor model" concept
+  * Colleen Pulawski of the Beeck Center at Georgetown has a report ready to share on open-source tools, for which ActivitySim was a case study. The report is a little narrowly focused on governance, and the roadmap needs to address more things,  but it could be helpful. **ACTION ITEM:** Joe to get permission to share the report and invite Colleen to present findings to the consortium.
+  * Explore how broadly or narrowly we want to define the core/products and scope of the consortium. What are the boundaries now and do we want to contract or expand those boundaries?
+
+
 
 
 
