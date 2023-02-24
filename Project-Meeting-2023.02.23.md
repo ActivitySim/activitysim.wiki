@@ -8,7 +8,8 @@
   * Get green light to start initial interviews
 
 # Meeting Notes
-Presentation: _to be uploaded_
+Presentation: [roadmap-feb-2023.pdf](https://github.com/ActivitySim/activitysim/files/10825359/roadmap-feb-2023.pdf)
+
 
 * Scope of Work for WSP on Roadmap Development
   * Develop a multi-year roadmap for ActivitySim 2.0 (short-, medium-, and long-term guidance)
