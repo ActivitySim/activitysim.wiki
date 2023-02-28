@@ -1,11 +1,11 @@
 ### Upcoming Meetings
-- [[February 28, 2023|Project Meeting 2023.02.28]] -- Simulation Randomness -- SPECIAL TIME 4pm Eastern / 3pm Central / 1pm Pacific / Wednesday 7 am Australian EST
 - [[March 2, 2023|Project Meeting 2023.03.02]] -- Road Map Discussion about Initial Steps
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[February 28, 2023|Project Meeting 2023.02.28]] -- Reducing simulation noise in ActivitySim
 - [[February 23, 2023|Project Meeting 2023.02.23]] -- Initial Road Map Discussion
 - [[February 21, 2023|Project Meeting 2023.02.21]] -- ORCA Removal Status Update
 - [[February 16, 2023|Project Meeting 2023.02.16]] -- Input Checker Planning
