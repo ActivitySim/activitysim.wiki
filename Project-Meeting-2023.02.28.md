@@ -3,7 +3,8 @@ Agenda
 
 Meeting Notes
 * Presentation given on an alternative approach to addressing random terms in choice modeling
-  * _Presentation to be uploaded when received_
+  * [01032023_asim_consortium_preso_as_shared.pdf](https://github.com/ActivitySim/activitysim/files/10873789/01032023_asim_consortium_preso_as_shared.pdf)
+
 * Key Takeaways
   * Was implemented in a new fork of ActivitySim
   * Increases run time
