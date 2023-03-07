@@ -1,6 +1,6 @@
 ### Upcoming Meetings
 - [[March 7, 2023|Project Meeting 2023.03.07]] -- Follow-up discussions about Road Map interviews and annotated outline
-- [[March 9, 2023|Project Meeting 2023.03.09]] -- Admin, Georgetown Beeck Center Case Study Update
+- [[March 9, 2023|Project Meeting 2023.03.09]] -- Georgetown Beeck Center Case Study Update, BayDAG changes
 - [[March 14, 2023|Project Meeting 2023.03.14]] -- TBD
 - [[March 16, 2023|Project Meeting 2023.03.16]] -- TBD
 - [[March 21, 2023|Project Meeting 2023.03.21]] -- Findings from initial Roadmap interviews (WSP)
