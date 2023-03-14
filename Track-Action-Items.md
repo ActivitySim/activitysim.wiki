@@ -1,2 +1,3 @@
 * Jeff to make a first pass at proposed changes to the governance documentation to better reflect what we do now. This will be brought to the consortium to decide whether or not what we do now is the best path forward and that the document should be updated (from [Sept 8 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.09.08)).
 * Jeff to isolate the SEMCOG extension incorporation and create a separate pull request for review (from [November 3 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.11.03).
+* Jeff to release v1.2.1 with PopulationSim.
