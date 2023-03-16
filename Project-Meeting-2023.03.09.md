@@ -27,7 +27,7 @@
 
 * TRB Innovations Conference
   * RSG and CS are presenting at the TRB Innovations conference
-  * Joe stated that consortium’s prior approval is required for any work on ActivitySim that is planned to be presented to any conference. 
+  * Joe stated that consortium’s prior approval is required for any consortium-funded work on ActivitySim that is planned to be presented to any conference. 
 
 * “BayDAG”
   * David and Sijia gave tour of changes 
