@@ -2,7 +2,8 @@
 2 zone memory profiling
 
 # Notes
-* **Presentation**: _to be uploaded_
+* **Presentation**: [ActivitySim Memory Profiling Task – Progress Update 3-16-2023.pptx](https://github.com/ActivitySim/activitysim/files/10996213/ActivitySim.Memory.Profiling.Task.Progress.Update.3-16-2023.pptx)
+
 * Models: placeholder_sandag and placeholder_psrc (only two 2-zone examples currently available)
   * SANDAG model doesn’t include the new features presented last week
   * SEMCOG 2-zone model is a PR but hasn’t been merged yet. RSG to pull it in and mark as ready.
