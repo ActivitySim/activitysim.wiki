@@ -5,7 +5,7 @@
 # Meeting Notes
 
 ## Update on initial interviews
-* Presentation - _to be uploaded when received_
+* Presentation - [activitysim-roadmap-wip-22-mar-2023.pdf](https://github.com/ActivitySim/activitysim/files/11041256/activitysim-roadmap-wip-22-mar-2023.pdf)
 * Provided list of initial interviewees, schedule, and early feedback on the process
 * Reflections
   * Scheduling challenges
@@ -16,13 +16,12 @@
     * Marty and Ben’s perspectives and ideas were very different
     * Up to 6 sounds like a reasonable number of non-consortium interviewees
   * Check back in in about 2 weeks with feedback from interviews to date
-* Objectives
-  * Establish 3 visions (inward facing)
-    * ?
-    * Behavioral representations
-    * Software
-  * The objectives will set the roadmap to those visions, which would include the product and project management, for example.
-  * Currently working on 9-10 objectives that WSP can present at a future update.
+* Establish 3 visions (inward facing)
+  * Objectives
+    * The objectives will set the roadmap to those visions, which would include the product and project management, for example.
+    * Currently working on 9-10 objectives that WSP can present at a future update.
+  * Behavioral representations
+  * Software
 
 ## Issues Review
 * [Issue 640](https://github.com/ActivitySim/activitysim/issues/640): maz_to_maz tables potentially cause duplicate index key error in los.py when using zero-based zone_id setting
