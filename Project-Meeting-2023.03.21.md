@@ -4,7 +4,7 @@
 
 # Meeting Notes
 
-## Update on initial interview
+## Update on initial interviews
 * Presentation - _to be uploaded when received_
 * Provided list of initial interviewees, schedule, and early feedback on the process
 * Reflections
