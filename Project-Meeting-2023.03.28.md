@@ -16,6 +16,6 @@
 
   Deeper question than can be addressed today:  _Do we want to continue to develop/maintain 3-zone model code?_
 
-- Ending the activitysim_resources git monorepo.
+- Ending the [activitysim_resources](https://github.com/ActivitySim/activitysim_resources) git monorepo.
   
 - Website committee participation
