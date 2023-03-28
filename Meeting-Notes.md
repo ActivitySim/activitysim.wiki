@@ -1,6 +1,6 @@
 ### Upcoming Meetings
 - March 30, 2023 -- Cancelled
-- April 4, 2023 -- Orca Removal update (CS)
+- [[April 4, 2023|Project Meeting 2023.04.05]]-- Orca Removal update (CS)
 - April 6, 2023
 - April 11, 2023 -- Road Map Update
 - April 13, 2023
@@ -11,7 +11,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
-- [[March 28, 2023|Project Meeting 2023.03.28]] -- 2-zone memory profiling update (WSP) / Orca Removal update (CS)
+- [[March 28, 2023|Project Meeting 2023.03.28]] -- 2-zone memory profiling and road map update (WSP) 
 - [[March 21, 2023|Project Meeting 2023.03.21]] -- Findings from initial Roadmap interviews (WSP)
 - [[March 16, 2023|Project Meeting 2023.03.16]] -- 2-zone memory profiling
 - [[March 9, 2023|Project Meeting 2023.03.09]] -- Georgetown Beeck Center Case Study Update, BayDAG changes
