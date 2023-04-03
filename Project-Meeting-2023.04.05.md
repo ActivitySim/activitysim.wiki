@@ -7,10 +7,12 @@
   although an error was found in the 
   placeholder_sandag 3-zone model non-sharrow regression tests that required their re-generation.
 
-  Deeper question than can be addressed today:  _Do we want to continue to develop/maintain 3-zone model code?_
-
 - Ending the [activitysim_resources](https://github.com/ActivitySim/activitysim_resources) git monorepo.
 
   Replace with per-agency repos, possibly independently managed, e.g. [activitysim-prototype-mtc](https://github.com/jpn--/activitysim-prototype-mtc)
   
 - Website committee participation
+
+# Key Questions
+
+- _Do we want to continue to develop/maintain 3-zone model code?_
