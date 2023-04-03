@@ -8,8 +8,9 @@
   placeholder_sandag 3-zone model non-sharrow regression tests that required their re-generation.
 
 - Ending the [activitysim_resources](https://github.com/ActivitySim/activitysim_resources) git monorepo.
-
-  Replace with per-agency repos, possibly independently managed, e.g. [activitysim-prototype-mtc](https://github.com/jpn--/activitysim-prototype-mtc)
+  - One giant repo with 10's of GB of files from multiple agencies is inconvenient to manage.
+  - Tracking data changes in Git (even with LFS) is mostly unnecessary
+  - Maybe replace with per-agency repos and/or S3 buckets or similar, possibly independently managed?  e.g. [activitysim-prototype-mtc](https://github.com/jpn--/activitysim-prototype-mtc)
   
 - Website committee participation
 
