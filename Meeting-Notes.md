@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- March 30, 2023 -- Cancelled
 - [[April 4, 2023|Project Meeting 2023.04.05]]-- Orca Removal update (CS)
 - April 6, 2023
 - April 11, 2023 -- Road Map Update
