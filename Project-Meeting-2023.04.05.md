@@ -2,8 +2,6 @@
 
 - Website committee participation
 - Review of some recent issues related to sharrow
-- ORCA removal status update
-
 
 # Meeting Notes
 *  Website committee participation
