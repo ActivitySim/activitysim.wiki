@@ -1,5 +1,5 @@
 ### Upcoming Meetings
-- [[April 6, 2023|Project Meeting 2023.04.06]]-- Admin
+- [[April 6, 2023|Project Meeting 2023.04.06]]-- Admin, ORCA removal status update
 - April 11, 2023 -- Road Map Update
 - April 13, 2023
 - April 18, 2023 -- Road Map Update
