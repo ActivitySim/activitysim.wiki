@@ -1,7 +1,7 @@
 # Agenda
 
 - Admin Items
-  - Proposed short-term solutions for ending the activitysim_resources git monorepo (Jeff)
+  - Short-term solutions for ending the activitysim_resources git monorepo (Jeff)
 - Data Format / Parquet (Jeff)
 - Discussion questions
 
