@@ -1,14 +1,22 @@
 ### Upcoming Meetings
-- [[April 6, 2023|Project Meeting 2023.04.06]]-- Admin, ORCA removal status update
-- [[April 11, 2023|Project Meeting 2023.04.11]] -- Road Map Update
 - April 13, 2023 -- Data Format / Parquet
-- April 18, 2023 -- Road Map Update
+- April 18, 2023 -- Road Map Update - Stakeholder Feedback (WSP)
 - April 20, 2023 -- Input Checker (RSG)
+- April 25, 2023 -- Road Map Update - Vision: Software Architecture (WSP)
+- April 27, 2023 -- TBD
+- May 2, 2023 -- Road Map Update - Vision: Behavioral Representation (WSP)
+- May 4, 2023 -- TBD
+- May 9, 2023 -- Road Map Update - Discussion: Software + Behavior (WSP)
+- May 11, 2023 -- TBD
+- May 16, 2023 -- Road Map Update - Vision: Management Plan (WSP)
+- May 18, 2023 -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[April 11, 2023|Project Meeting 2023.04.11]] -- Road Map Update: Objectives (WSP)
+- [[April 6, 2023|Project Meeting 2023.04.06]]-- Admin, ORCA removal status update
 - [[April 4, 2023|Project Meeting 2023.04.05]]-- Orca Removal update (CS)
 - [[March 28, 2023|Project Meeting 2023.03.28]] -- 2-zone memory profiling and road map update (WSP) 
 - [[March 21, 2023|Project Meeting 2023.03.21]] -- Findings from initial Roadmap interviews (WSP)
