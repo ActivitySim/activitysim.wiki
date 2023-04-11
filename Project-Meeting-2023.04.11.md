@@ -1,17 +1,9 @@
 # Agenda
-
 - Road Map Update
-- Discussion questions
 
-  - _Do we want to continue to develop/maintain 3-zone model code?_
+# Action Items
+* WSP to put the slides about the objectives in Google docs
+  * Done: https://docs.google.com/presentation/d/1db5SM86KOOqZ1j4FS0UjDan1H94K-3_p1X-SM0GPpTs/edit#slide=id.g2165ec154df_0_6
+* Consortium members to comment on the objectives (directly in the file on Google) by next Tuesday
 
-    If no participating agency is planning on using this formulation, 
-    we should consider ending support for it ASAP to allow that time to be spent supporting other more useful things.
-
-  - _Is validation testing against TM2 results at scale a thing we want to do?_
-
-    The BayDAG PR included a number of component level tests that are backed by comparisons 
-    against TM2 results at scale.  The datasets for these tests are large and it is unclear whether they can be supported in the CI package.
-    Currently running these tests requires getting the specialized data files (TM2 outputs) from ActivitySim resources and/or [sharepoint](https://github.com/ActivitySim/activitysim/blob/fbec0a59f9ee9a0886d12b7845d3bed0f9a7f6e0/test/cdap/test_cdap.py#L235)
-   
-
+# Meeting Notes
