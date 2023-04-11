@@ -1,6 +1,7 @@
 # Agenda
 
-- Data Format
+- Admin Items?
+- Data Format / Parquet
 - Discussion questions
 
   - _Do we want to continue to develop/maintain 3-zone model code?_
