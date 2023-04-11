@@ -3,6 +3,10 @@
 * ORCA Removal Update
 * [activitysim_resources](https://github.com/ActivitySim/activitysim_resources) git monorepo.
 
+# Action Items
+* Jeff to look into Pandas 2.0 issues and report back.
+* Jeff to propose short-term fix to ending the activitysim_resources git monorepo.
+
 # Meeting Notes
 ### Pandas 2.0
 * Do not upgrade to Pandas 2.0 yet. [#663](https://github.com/ActivitySim/activitysim/issues/663)
