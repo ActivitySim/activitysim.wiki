@@ -1,7 +1,8 @@
 # Agenda
 
-- Admin Items?
-- Data Format / Parquet
+- Admin Items
+  - Proposed short-term solutions for ending the activitysim_resources git monorepo (Jeff)
+- Data Format / Parquet (Jeff)
 - Discussion questions
 
   - _Do we want to continue to develop/maintain 3-zone model code?_
