@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[April 13, 2023|Project Meeting 2023.04.13]] -- Data Format / Parquet
 - [[April 18, 2023|Project Meeting 2023.04.18]] -- Road Map Update - Stakeholder Feedback (WSP)
 - [[April 20, 2023|Project Meeting 2023.04.20]] -- Input Checker (RSG)
 - [[April 25, 2023|Project Meeting 2023.04.25]] -- Road Map Update - Vision: Software Architecture (WSP)
@@ -15,6 +14,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[April 13, 2023|Project Meeting 2023.04.13]] -- Data Format / Parquet
 - [[April 11, 2023|Project Meeting 2023.04.11]] -- Road Map Update: Objectives (WSP)
 - [[April 6, 2023|Project Meeting 2023.04.06]]-- Admin, ORCA removal status update
 - [[April 4, 2023|Project Meeting 2023.04.05]]-- Orca Removal update (CS)
