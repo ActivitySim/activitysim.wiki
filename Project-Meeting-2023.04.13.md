@@ -5,6 +5,9 @@
   * Do we want to continue to develop/maintain 3-zone model code?
   * Is validation testing against TM2 results at scale something we want to do?
 
+# Key Decisions
+* Code related to a 3-zone system is functioning but not verified that results are correct. Due to lack of implementations or planned implementations of a 3-zone system, resources will not be used to verify this system or fixing bugs moving forward, at this point. Users should be warned that the 3-zone system code is not currently being maintained.
+
 # Meetings
 ### Admin Items
 * Still looking for volunteers to help build ActivitySim website. Alex to coordinate.
