@@ -11,7 +11,6 @@
 # Meetings
 ### Admin Items
 * Still looking for volunteers to help build ActivitySim website. Alex to coordinate.
-### Data Format / Parquet (Jeff)
 ### Discussion questions
 * _Do we want to continue to develop/maintain 3-zone model code?_
   * If no participating agency is planning on using this formulation, we should consider ending support for it ASAP to allow that time to be spent supporting other more useful things.
