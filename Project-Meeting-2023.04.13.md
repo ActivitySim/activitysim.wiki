@@ -23,7 +23,7 @@
   * Datasets for BayDAG PR component level tests are large and may not be supported by the Continuous Integration package. 
   * Decision: no decision. For now, no further attempt to address BayDAG PR component level tests. This might be better addressed in the RoadMap.
 ### Short-term solutions for ending the activitysim_resources git monorepo
-* Create or leverage external example to pull in data from just the estimation example - the only test that runs inside GitHub.
+* Create or leverage external example to pull in data from just the estimation example - the only test that runs inside GitHub. Jeff will replace just this one piece.
 * We will be able to pull this data file without touching our bandwidth quota. 
 ### Data Format for Checkpointing Structures:
 * Developers Checkpointing Guide: https://camsys.github.io/activitysim/generic-whale/dev-guide/checkpointing.html
