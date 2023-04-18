@@ -21,7 +21,7 @@
   * The BayDAG PR included a number of component level tests that are backed by comparisons against TM2 results at scale.  The datasets for these tests are large and it is unclear whether they can be supported in the CI package.
   * Currently running these tests requires getting the specialized data files (TM2 outputs) from ActivitySim resources and/or [sharepoint](https://github.com/ActivitySim/activitysim/blob/fbec0a59f9ee9a0886d12b7845d3bed0f9a7f6e0/test/cdap/test_cdap.py#L235)
   * Datasets for BayDAG PR component level tests are large and may not be supported by the Continuous Integration package. 
-  * Noted: Lack of decision. No further attempt to address BayDAG PR component level tests.
+  * Noted: Lack of decision. No further attempt to address BayDAG PR component level tests. This might be better addressed in the RoadMap.
 ### Short-term solutions for ending the activitysim_resources git monorepo:
 * Create or leverage external example to pull in data from just the estimation example - the only test that runs inside GitHub.
 * We will be able to pull this data file without touching our bandwidth quota. 
