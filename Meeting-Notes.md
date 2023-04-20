@@ -1,7 +1,7 @@
 ### Upcoming Meetings
 - [[April 20, 2023|Project Meeting 2023.04.20]] -- Input Checker (RSG)
 - [[April 25, 2023|Project Meeting 2023.04.25]] -- Road Map Update - Vision: Software Architecture (WSP)
-- [[April 27, 2023|Project Meeting 2023.04.27]] -- TBD
+- [[April 27, 2023|Project Meeting 2023.04.27]] -- Config Documentation and Checking (CS)
 - [[May 2, 2023|Project Meeting 2023.05.02]] -- Road Map Update - Vision: Behavioral Representation (WSP)
 - [[May 4, 2023|Project Meeting 2023.05.04]] -- TBD
 - [[May 9, 2023|Project Meeting 2023.05.09]] -- Road Map Update - Discussion: Software + Behavior (WSP)
