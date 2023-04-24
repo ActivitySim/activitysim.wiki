@@ -17,6 +17,11 @@
 ## Miscellaneous Technical Discussions
 * Integration with land use (original context: disaggregate accessibilities, see Meeting Notes from 03-22-2022)
 * How to handle different employment categories for different agencies
+* Data models
+  * What is it?
+  * What can we do if we had one? What can’t we do if we don’t have one?
+  * Issue on github: https://github.com/ActivitySim/activitysim/issues/617
+
 
 ## Documentation Review
 
