@@ -29,6 +29,7 @@
       * Conceptually – there’s a household file, there’s a person file, skims, etc. 
       * You could say there’s a household file. You could say there also need to be an ID file. It must have a EMP_ prefix for any employment categories. You could use it in data summary files, documentation, elsewhere in the model.
       * WSP could present an example data model.  
+      * Michelle to add Data Model as a parking lot item.
 ### Next Steps for RSG on the Input Checker
 * Need to define checks that are more complicated than things like checking max/min values. 
 * Discuss opportunities to make it more generic.
