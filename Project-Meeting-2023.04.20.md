@@ -4,7 +4,9 @@
 
 # Meeting Notes
 ## Input Checker
-### Presentation: to be uploaded when available
+### Presentation: 
+[input_checker_rsg.pptx](https://github.com/ActivitySim/activitysim/files/11324032/input_checker_rsg.pptx)
+
 * Configs for the checker includes defining:
   * What the check will be
   * Input table is what will be checked 
