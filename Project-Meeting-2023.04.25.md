@@ -2,7 +2,8 @@
 * Roadmap Update: Software Vision
 
 # Meeting Notes
-* Presentation: _to be uploaded when available_
+* Presentation: [activitysim-roadmap-interim-wip-software-25-april-2023.pptx](https://github.com/ActivitySim/activitysim/files/11366725/activitysim-roadmap-interim-wip-software-25-april-2023.pptx)
+
 * Proposed architecture
   * Current components already exist but want to separate and re-organize
   * Need a data model to consolidate and enforce consistency across the different components
