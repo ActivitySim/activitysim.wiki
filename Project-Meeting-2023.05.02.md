@@ -2,7 +2,7 @@
 * Road Map Update - Vision: Behavioral Representation
 
 # Action Items
-* Everyone: add comments to google doc version of the slides presented today:
+* Everyone: [add comments to google doc version](https://docs.google.com/presentation/d/1Nda9AEopuZ3tcyzKwhlXZ4DObqrkpVsJiJYd4uM0ggA/edit?usp=sharing) of the slides presented today:
 
 # Meeting Notes
 * Presentation: _to be uploaded when available_
