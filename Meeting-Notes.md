@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[May 2, 2023|Project Meeting 2023.05.02]] -- Road Map Update - Vision: Behavioral Representation (WSP)
 - [[May 4, 2023|Project Meeting 2023.05.04]] -- Admin and Status Updates on Current Tasks
 - [[May 9, 2023|Project Meeting 2023.05.09]] -- Road Map Update - Discussion: Software + Behavior (WSP)
 - [[May 11, 2023|Project Meeting 2023.05.11]] -- TBD
@@ -10,6 +9,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[May 2, 2023|Project Meeting 2023.05.02]] -- Road Map Update - Vision: Behavioral Representation (WSP)
 - [[April 27, 2023|Project Meeting 2023.04.27]] -- Config Documentation and Checking (CS)
 - [[April 25, 2023|Project Meeting 2023.04.25]] -- Road Map Update - Vision: Software Architecture (WSP)
 - [[April 20, 2023|Project Meeting 2023.04.20]] -- Input Checker (RSG)
