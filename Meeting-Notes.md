@@ -1,6 +1,6 @@
 ### Upcoming Meetings
 - [[May 9, 2023|Project Meeting 2023.05.09]] -- Road Map Update - Discussion: Software + Behavior (WSP)
-- [[May 11, 2023|Project Meeting 2023.05.11]] -- TBD
+- [[May 11, 2023|Project Meeting 2023.05.11]] -- Admin and Status Updates on Current Tasks
 - [[May 16, 2023|Project Meeting 2023.05.16]] -- Road Map Update - Vision: Management Plan (WSP)
 - [[May 18, 2023|Project Meeting 2023.05.18]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
