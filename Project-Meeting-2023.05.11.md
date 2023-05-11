@@ -33,15 +33,14 @@
 * MWCOG has sent a list of potential future agenda items to Joe C. Joe to coordinate with CS on scheduling topics at future meetings
 ## Status Update on Current Tasks
 ### Continued discussion about Input Checker (RSG)
-* See meeting notes and powerpoint for overview of options and their pros/cons
-* Two options for the input checker
+* See last week's [meeting notes](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2023.05.04) and powerpoint for overview of options and their pros/cons.
+* Two approach options for the input checker
   * Pydantic-like implementation
     * Based on the data_model template created by WSP
     * Enums list enumerated variables and set input variables (also set output variables and specific parameters, but those aren’t very relevant to the input checker)
-    * You can write custom validator functions – more flexible but a little more overhead since everything has to be written in python (less user-friendly for those without those skills)
+    * You can write custom validator functions, which are more flexible but add a little more overhead since everything has to be written in python (less user-friendly for staff without those skills)
   * Original proposal (more like UECs and has been implemented in Oregon and elsewhere)
     * Set of input tables, severity of check options, write expressions
-* RSG to put a short discussion of this in an issue (link to the ppt and meeting notes) and then resolve there and create a PR
 * If RSG went with the data model / pydantic implementation – what are the schedule/budget implications?
   * No schedule changes needed
   * No additional budget needed but would do less on the effort to generalize it to a number of examples / trim back on functionality. WSP has already set up the framework for the data model, which helps.
