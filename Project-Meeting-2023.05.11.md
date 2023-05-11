@@ -30,9 +30,23 @@
 * For these PRs in particular, the changes are minor and no issues are anticipated. Accepting them is probably a low risk but want to discuss with the group for future instances like this.
 *  **DECISION**: Review and accept current Pull Requests for SEMCOG and MWCOG example models. Discussion bigger picture of example maintenance later.
 ### Other
-*  MWCOG has sent a list of potential future agenda items to Joe C. Joe to coordinate with CS on scheduling topics at future meetings
-
-* Status Update on Current Tasks
-  * Continued discussion about Input Checker (RSG)
-    * Reach consensus on next steps for RSG?
+* MWCOG has sent a list of potential future agenda items to Joe C. Joe to coordinate with CS on scheduling topics at future meetings
+## Status Update on Current Tasks
+### Continued discussion about Input Checker (RSG)
+* See meeting notes and powerpoint for overview of options and their pros/cons
+* Two options for the input checker
+  * Pydantic-like implementation
+    * Based on the data_model template created by WSP
+    * Enums list enumerated variables and set input variables (also set output variables and specific parameters, but those aren’t very relevant to the input checker)
+    * You can write custom validator functions – more flexible but a little more overhead since everything has to be written in python (less user-friendly for those without those skills)
+  * Original proposal (more like UECs and has been implemented in Oregon and elsewhere)
+    * Set of input tables, severity of check options, write expressions
+* RSG to put a short discussion of this in an issue (link to the ppt and meeting notes) and then resolve there and create a PR
+* If RSG went with the data model / pydantic implementation – what are the schedule/budget implications?
+  * No schedule changes needed
+  * No additional budget needed but would do less on the effort to generalize it to a number of examples / trim back on functionality. WSP has already set up the framework for the data model, which helps.
+* Decision: we expect we will implement the data model/pydantic version
+  * Data model approach is cleaner / simpler and a good first step towards its implementation
+  * RSG will open an issue on GitHub for discussion and to provide consortium members an opportunity to comment further in written format.
+  * Next Thursday is the deadline for written comments, at which time if consensus remains that the data model plan is superior, we will begin the process of formally changing RSG’s scope of work.
 
