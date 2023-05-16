@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[May 11, 2023|Project Meeting 2023.05.11]] -- Admin and Status Updates on Current Tasks
 - [[May 16, 2023|Project Meeting 2023.05.16]] -- Road Map Update - Vision: Management Plan (WSP)
 - [[May 18, 2023|Project Meeting 2023.05.18]] -- Admin, Memory Profiling
 - [[May 23, 2023|Project Meeting 2023.05.23]] -- Road Map Update - Discussion: Management Plan (WSP)
@@ -15,6 +14,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[May 11, 2023|Project Meeting 2023.05.11]] -- Admin and Status Updates on Current Tasks
 - [[May 9, 2023|Project Meeting 2023.05.09]] -- Road Map Update - Discussion: Software + Behavior (WSP)
 - [[May 4, 2023|Project Meeting 2023.05.04]] -- Admin and Status Updates on Current Tasks
 - [[May 2, 2023|Project Meeting 2023.05.02]] -- Road Map Update - Vision: Behavioral Representation (WSP)
