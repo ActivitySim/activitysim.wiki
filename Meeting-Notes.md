@@ -1,6 +1,6 @@
 ### Upcoming Meetings
 - [[May 23, 2023|Project Meeting 2023.05.23]] -- Road Map Update - Discussion: Management Plan (WSP)
-- [[May 25, 2023|Project Meeting 2023.05.25]] -- Data Type Improvements (WSP)
+- May 25, 2023 -- No Call
 - [[May 30, 2023|Project Meeting 2023.05.30]] -- Road Map Update - Key Results, version 1 (WSP)
 - [[June 1, 2023|Project Meeting 2023.06.01]] -- Admin, Household Travel Surveys (MWCOG)
 - June 6, 2023 -- Innovations Conference - No Call
