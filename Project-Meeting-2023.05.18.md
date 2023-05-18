@@ -16,7 +16,14 @@
 
 ## Admin Items
 ### Procedures for submitting papers or presenting at conferences about ActivitySim work
-* 
+* Joe has not yet put together a proposed approach but anticipates the following:
+  * Process would include guidance on notification and approval/consent.
+  * Guidance on when a party would need to come to the consortium to ask for consent
+    * If the presentation is substantially or primarily a reflection or documentation of work that the consortium is paid for, that definitely has to be brought to the consortium.
+    * If it’s done by researchers and funding outside of the consortium, this doesn’t require consent but would be nice as a courtesy for our information.
+    * If something is done entirely outside of consortium funding or members, we can’t expect any notification.
+* Suggestions from consortium members
+
 
 ## Status Update on Current Tasks
 ### 2-Zone Memory Profiling (WSP)
