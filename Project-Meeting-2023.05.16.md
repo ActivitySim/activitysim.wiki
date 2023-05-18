@@ -1,8 +1,6 @@
 # Agenda
 * Roadmap Vision: Management Plan
 
-# Action Items
-
 # Meeting Notes
 Presentation: _to be uploaded when available_
 * Proposed Structure: see presentation for org chart. Below are the categories with some brief descriptions that are not inclusive of potential responsibilities.
