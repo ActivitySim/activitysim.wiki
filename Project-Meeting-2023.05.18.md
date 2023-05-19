@@ -23,6 +23,15 @@
     * If it’s done by researchers and funding outside of the consortium, this doesn’t require consent but would be nice as a courtesy for our information.
     * If something is done entirely outside of consortium funding or members, we can’t expect any notification.
 * Suggestions from consortium members
+  * Add a standing agenda item on a monthly basis to discuss any upcoming. **ACTION ITEM**: Michelle to do this.
+  * We want to know about and track presentations and papers coming up in the future regarding ActivitySim. We also want to have a historical list, which might be covered here: https://github.com/ActivitySim/activitysim/wiki/Presentations
+    * Do we want more general presentations or add anything related to ActivitySim here (for example, Caliper used ActivitySim for some transmodeler)?
+      * If activities funding by ActivitySim, definitely want them there
+      * If it’s consortium member related, it would be nice to have
+    * Caitlin wants presentations to put on AMPO website. **ACTION ITEM**: Michelle to maintain the presentation page and coordinate with Caitlin to populate the AMPO website with presentations, as provided and relevant.
+    * ACTION ITEM: Michelle to requests ActivitySim-related presentations to include on Github and/or AMPO website.
+* ACTION ITEM: Michelle to add discussion about any potential topics for TRB AM to a future agenda 
+* There was a question about whether we are allowed to use the term "ActivitySim" in a paper title for TRB, because of restrictions for using vendor names. We could make it implicitly obvious in the title, like “open-source activity-based modeling software”.
 
 
 ## Status Update on Current Tasks
