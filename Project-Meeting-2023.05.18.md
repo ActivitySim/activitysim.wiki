@@ -35,4 +35,8 @@
 
 
 ## Status Update on Current Tasks
+### Input Checker (RSG)
+* Please provide comments by the end of today: https://github.com/ActivitySim/activitysim/issues/678
+* It looks like the preferred approach, right now, is the pydantic-like approach
+* **ACTION ITEM**: RSG will send Joe scope change text
 ### 2-Zone Memory Profiling (WSP)
