@@ -2,7 +2,8 @@
 * Roadmap Vision: Management Plan
 
 # Meeting Notes
-Presentation: _to be uploaded when available_
+Presentation: [activitysim-roadmap-wip-management-16-may-2023.pptx](https://github.com/ActivitySim/activitysim/files/11517532/activitysim-roadmap-wip-management-16-may-2023.pptx)
+
 * Proposed Structure: see presentation for org chart. Below are the categories with some brief descriptions that are not inclusive of potential responsibilities.
   * Directors – one representative from each Consortium member – set the strategic direction and make key decisions
   * Project Management Subcommittee – (now Joe and AMPO) – handles the administrative side. Propose 3 consortium agency + one AMPO representative.
