@@ -33,10 +33,13 @@
 * ACTION ITEM: Michelle to add discussion about any potential topics for TRB AM to a future agenda 
 * There was a question about whether we are allowed to use the term "ActivitySim" in a paper title for TRB, because of restrictions for using vendor names. We could make it implicitly obvious in the title, like “open-source activity-based modeling software”.
 
-
 ## Status Update on Current Tasks
 ### Input Checker (RSG)
 * Please provide comments by the end of today: https://github.com/ActivitySim/activitysim/issues/678
 * It looks like the preferred approach, right now, is the pydantic-like approach
 * **ACTION ITEM**: RSG will send Joe scope change text
 ### 2-Zone Memory Profiling (WSP)
+* Sijia presented responses to comments on 2-zone memory profiling documentation
+* PSRC did note that they tried the proposed short-term fixes related to memory usage and multiprocessing, and it did work. It takes experimenting to understand how many processors will make this work; it is machine-specific.
+* Joe proposes that we log this as an issue and then potentially go back and investigate why this works. ACTION ITEM: Sijia to create issue.
+* About a month until Sijia can provide results. She still needs to finalize the approach. There is a tentative plan to present at the beginning of July; Sijia to let us know if there is some strategy developed early, and she can provide an interim update. **ACTION ITEM**: Michelle to add this to the agenda about 6 weeks from now.
