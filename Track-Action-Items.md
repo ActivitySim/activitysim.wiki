@@ -1,3 +1,5 @@
+* Michelle to send email blast with two week look ahead for meeting agendas. ([May 23 2023 Meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2023.05.23)
+* Michelle to investigate and propose approaches for easier searching/archiving for meeting presentation and recordings. ([May 23 2023 Meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2023.05.23)
 * **Joe** to develop a proposed process for submitting papers or presentations to conferences by _date TBD_. ([May 18 2023 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2023.05.18)
 * **Michelle** to add ongoing monthly agenda item to discuss any upcoming conferences ([May 18 2023 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2023.05.18)
 * **Sijia** to create a GitHub issue regarding multiprocessing and memory issues ([May 18 2023 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2023.05.18)
