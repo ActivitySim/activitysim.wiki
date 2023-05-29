@@ -6,7 +6,7 @@
 
 # Key Decisions / Action Items
 * Review and accept current Pull Requests for SEMCOG and MWCOG example models. 
-* It is likely that the data model/pydantic approach to input checker is the preferred appraoch. RSG will open an issue on Github for discussion to provide sortium members an opportunity to comment further in written form. Next Thursday will be the deadline for providing comments - at which time, if consensus remains that the data model plan is superior, we will begin the process of formally changing RSG’s scope of work.
+* It is likely that the data model/pydantic approach to input checker is the preferred approach. RSG will open an issue on Github for discussion to provide sortium members an opportunity to comment further in written form. Next Thursday will be the deadline for providing comments - at which time, if consensus remains that the data model plan is superior, we will begin the process of formally changing RSG’s scope of work.
 
 # Meeting Notes
 ## Admin Items
