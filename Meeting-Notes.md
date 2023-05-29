@@ -2,7 +2,7 @@
 - [[May 30, 2023|Project Meeting 2023.05.30]] -- Road Map Update - Key Results (WSP)
 - [[June 1, 2023|Project Meeting 2023.06.01]] -- Admin Items, Household Travel Surveys (MWCOG)
 - June 6, 2023 -- Innovations Conference - No Call
-- [[June 8, 2023|Project Meeting 2023.06.08]] -- TBD
+- [[June 8, 2023|Project Meeting 2023.06.08]] -- Admin Items
 - [[June 13, 2023|Project Meeting 2023.06.13]] -- Road Map Update - ActivitySim Roadmap, version 1 (WSP)
 - [[June 15, 2023|Project Meeting 2023.06.15]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
