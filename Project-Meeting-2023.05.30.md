@@ -7,8 +7,8 @@
   * If you want to directly edit the spreadsheet, please request access from Dave Ory.
 
 # Meeting Notes
-###  Presentation: 
-###  Spreadsheet with Example Objective and Key Results:
+###  Presentation: _to be uploaded when received_
+###  Spreadsheet with Example Objective and Key Results: _to be linked here when received_
 
 * Recommendation to link results to fiscal year instead of calendar year (Q1 starts July 1)
 * A spreadsheet includes principles and objectives, with key results, frequency, person responsible, and assessment
