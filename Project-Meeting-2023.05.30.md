@@ -6,12 +6,12 @@
   * Comment directly into the spreadsheet.
   * If you want to directly edit the spreadsheet, please request access from Dave Ory.
 
-# Meeting Notes
 ###  Presentation: 
 [Meeting Notes 05-30-2023.docx](https://github.com/ActivitySim/activitysim/files/11617505/Meeting.Notes.05-30-2023.docx)
 ###  Spreadsheet with Example Objective and Key Results: 
 [ActivitySim Objectives/Key Results Spreadsheet](https://docs.google.com/spreadsheets/d/1A5Ufa8MxJvXRR7Rsn16a7TQho6YgzhdP4JQVQZcEa6g/edit#gid=1494023366)
 
+###  Meeting Notes
 * Recommendation to link results to fiscal year instead of calendar year (Q1 starts July 1)
 * A spreadsheet includes principles and objectives, with key results, frequency, person responsible, and assessment
 * For the example “reduce memory burden for the ARC example model to run on a workstation with 256GB of RAM”, the current management plan includes and OKR subcommittee and they would reach out to the Engineering Lead to define Key Results metrics/goals, such as this one.
