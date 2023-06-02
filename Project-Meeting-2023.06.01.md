@@ -67,30 +67,28 @@ PSRC
 
 MTC/SFCTA
 * MTC is leading travel survey effort for Bay Area.
-* 2019 all app based travel diary – testing person-based vs household-based survey, meant to be one off, also capturing unique travels, but has been used to re-estimate except for things with kids since only surveyed 18+
-* Leveraged trace data in numerous ways
-* Great QAQC for reality check on what people are reporting
-* Caveats about requirement and participate rates
-* Staff (30-40 people) tested out multiple apps in user experience and data produced
-* Current procurement for 6 years, 3 cycles every 2 years
-* Testing different recruitment approaches to quantify tradeoffs 
-* Reasons behind every 2 year sampling
-* Travel behavior is changing rapidly and 5 years would be too infrequent
-* Even more true from uncertainty of COVID impacts – telecommuting and transit ridership
-* Questions from planners don’t need all the details and just use aggregate stats
-* Administrative advantages with procurements, survey instruments, etc. Easier to budget for smaller more frequent survey than a very large one infrequently
+* 2019 was an all app-based travel diary, testing person-based vs household-based survey. The effort was meant to be one off, also capturing unique travels, but has been used to re-estimate many components except for one with kids since only surveyed 18+ residents.
+  * Leveraged the app trace data in numerous ways. It was great for QAQC on what people are reporting.
+  * Caveats about requirement and participate rates
+* Staff (30-40 people) tested out multiple apps for user experience and data produced
+* Current procurement is for 6 years, with 3 cycles every 2 years
+* They are currently testing different recruitment approaches to quantify tradeoffs 
+* Reasons behind every 2 year sampling:
+  * Travel behavior is changing rapidly and 5 years would be too infrequent
+  * Even more true from uncertainty of COVID impacts – telecommuting and transit ridership
+  * Questions from planners don’t need all the details and can use aggregate stats (without needing large sample sizes)
+  * Administrative advantages with procurements, survey instruments, etc. Easier to budget for smaller more frequent survey than a very large one infrequently.
 * Transit onboard surveys
-* Used to be operator by operator, going 2 or 3 at a time
-* Paused that program during COVID
-* Now moving to a “snapshot” survey, doing all operators at the same time. Less detailed sampling – more breadth than depth – to be done within the next year. Valuable because transit ridership has changed.
+  * Used to be operator by operator, going 2 or 3 at a time
+  * This effort was paused during COVID
+  * Now moving to a “snapshot” survey, doing all operators at the same time. Less detailed sampling – more breadth than depth – to be done within the next year. Valuable because transit ridership has changed.
 * Any other surveys?
-* Comparisons of survey with big data sources. Trying to work out what that means, but explore getting more information that way. Mostly interest in specific facilities. Oversample users of specific facilities and compare to data sources to see what those data sources can contribute to that conversation.
-* Zephyr session on what people are doing with big data in modeling.
-SEMCOG
-Partnered with state DOT
-Want to get in survey next year for DOT model updates
-Thinking to do more frequently than every 10 years but not there yet
-Didn’t discuss implications on estimation or other challenges that may come along with collected data this way. We know why we want to do it, but not as much as the challenges.
-Need to have model validated to data that’s more recent than 10 years
+  * Comparisons of survey with big data sources. Trying to work out what that means but will be exploring possibility of getting more information via big data. MTC is mostly interest in specific facilities. They will oversample users of specific facilities and compare to data sources to see what those data sources can contribute to that conversation.
+* Zephyr session is planned for what people are doing with big data in modeling.
 
-We should have another discussion to continue this more. Haven’t been discussed data much lately, more focused on modeling.
+SEMCOG
+* Partnered with state DOT for next survey.
+* Thinking of surveying more frequently than every 10 years but not there yet.
+* Didn’t discuss implications on estimation or other challenges that may come along with collected data this way.
+
+
