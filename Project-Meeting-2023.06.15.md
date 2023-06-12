@@ -1,8 +1,8 @@
 # Agenda
 * Admin
-  * TRB Workshop Proposal
   * Task status review & schedule (ORCA code review)
 * Conferences
-  * Discuss topics for TRB Annual Meeting
+  * TRB Workshop Proposal
+  * Discuss paper topics for TRB Annual Meeting
   * Joe to propose conference protocols for submissions and presentations
 * Continued discussion on survey data and frequency (if there's time)
