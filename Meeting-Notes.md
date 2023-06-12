@@ -2,7 +2,7 @@
 - [[June 13, 2023|Project Meeting 2023.06.13]] -- Road Map Update - ActivitySim Roadmap, version 1 (WSP)
 - [[June 15, 2023|Project Meeting 2023.06.15]] -- Admin Items
 - [[June 20, 2023|Project Meeting 2023.06.20]] -- _propose to cancel_
-- [[June 22, 2023|Project Meeting 2023.06.22]] -- Road Map Update
+- [[June 22, 2023|Project Meeting 2023.06.22]] -- Road Map Update - revisit desired work products (WSP)
 - [[June 27, 2023|Project Meeting 2023.06.27]] -- Phase 8 Technical Task Update: Data Type (WSP)
 - [[June 29, 2023|Project Meeting 2023.06.29]] -- TBD
 - [[July 7, 2023|Project Meeting 2023.07.06]] -- TBD
