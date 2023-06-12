@@ -1,5 +1,6 @@
 # Agenda
 * Admin
+  * TRB Workshop Proposal
   * Task status review & schedule (ORCA code review)
 * Conferences
   * Discuss topics for TRB Annual Meeting
