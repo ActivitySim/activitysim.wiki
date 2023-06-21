@@ -43,7 +43,7 @@
     * As a side topic, does Activity Sim was to response to Eric Miller [editorial](https://www.tandfonline.com/doi/full/10.1080/01441647.2023.2198458)/ related TMIP thread?
       * Joe will organize a response, with input from group. Joel and Lisa are interested in supporting this effort, and Joe will organize a call.
 * Discuss paper topics for TRB Annual Meeting
-  * Technical work
+  * Technical work - RSG may want to submit something but TBD.
   * Status update
     * Collaboration wins/losses
     * Steer away from behavioral/technical aspects
