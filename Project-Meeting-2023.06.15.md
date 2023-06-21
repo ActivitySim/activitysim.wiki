@@ -8,6 +8,9 @@
 * Continued discussion on survey data and frequency (if there's time)
 
 # Action Items
+* Jeff will add a unit test with chunking to replicate ORCA removal related errors and then fix them.
+* Joe will organize a response to the Eric Miller editorial and related TMIP thread.
+* Joe will help to develop an outline of a TRB paper about the current state of ActivitySim.
 
 # Meeting Notes
 * Task status review & schedule
@@ -31,5 +34,18 @@
   * As of now, the plan is to keep all of the recordings within this Teams channel and the periodically archive them in a Google Drive, to be set up by AMPO.
 * Conferences
   * TRB Workshop Proposal
-  * Discuss paper topics for TRB Annual Meeting
-* Continued discussion on survey data and frequency (if there's time)
+    * Workshop proposals were due June 15. Even if we had more time, it wasn't likely to be sponsored by AEP50. It was suggested that we consider requesting a supporting organizational meeting where we would get a space at the Marriott. The down side is that we’d have to do our own advertising to get folks to come since we wouldn’t be on the main meeting program. Those requests aren’t due until October 1, so there’s time to consider this.
+    * Proposed scope and agenda developed by David Ory. [TRB Workshop Proposal.docx](https://github.com/ActivitySim/activitysim/files/11823766/TRB.Workshop.Proposal.docx)
+    * We could invite folks who may be using ActivitySim but not part of the consortium, such as [BEAM CORE](https://cleancities.energy.gov/files/u/news_events/document/728/file/Presentation%20-%20BEAM%20CORE%20%E2%80%93%20Agent-Based%20Model%20to%20Simulate%20Transportation%20Behaviors%20on%20a%20Regional%20Scale.pdf?08ed4322b2) folks, particularly those on the research side. Other ideas include:
+      * Lawrence Berkeley Lab 
+      * Universities/professors such as Dr. Bhat (UT Austin), Dr. Pendyala (ASU), Georgia Tech, UC Irvine, etc. It would be helpful if universities could include ActivitySim in their curriculum for workforce development – or we could develop ActivitySim training for those students. Lisa noted that TFResource is looking to having more educational content, with python code embedded. 
+  * We would want to be careful to not derail the workshop with other topics: for example, semantics of tour-based vs activity-based, which model is the “best”, etc.
+    * As a side topic, does Activity Sim was to response to Eric Miller [editorial](https://www.tandfonline.com/doi/full/10.1080/01441647.2023.2198458)/ related TMIP thread?
+      * Joe will organize a response, with input from group. Joel and Lisa are interested in supporting this effort, and Joe will organize a call.
+* Discuss paper topics for TRB Annual Meeting
+  * Technical work
+  * Status update
+    * Collaboration wins/losses
+    * Steer away from behavioral/technical aspects
+    * Joe to help develop an outline.
+
