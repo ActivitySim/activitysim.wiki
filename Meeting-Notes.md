@@ -1,6 +1,6 @@
 ### Upcoming Meetings
 - [[June 27, 2023|Project Meeting 2023.06.27]] -- Phase 8 Technical Task Update: Data Type (WSP)
-- [[June 29, 2023|Project Meeting 2023.06.29]] -- TBD
+- [[June 29, 2023|Project Meeting 2023.06.29]] -- Admin Items
 - [[July 7, 2023|Project Meeting 2023.07.06]] -- TBD
 - [[July 11, 2023|Project Meeting 2023.07.11]] -- Road Map Update
 - [[July 13, 2023|Project Meeting 2023.07.13]] -- TBD
