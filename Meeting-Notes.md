@@ -1,7 +1,7 @@
 ### Upcoming Meetings
 - _[[July 7, 2023|Project Meeting 2023.07.06]] -- Cancelled_
 - [[July 11, 2023|Project Meeting 2023.07.11]] -- Road Map Update (WSP)
-- [[July 13, 2023|Project Meeting 2023.07.13]] -- TBD
+- [[July 13, 2023|Project Meeting 2023.07.13]] -- Admin Items
 - [[July 18, 2023|Project Meeting 2023.07.18]] -- Data Type Update (WSP)
 - [[July 20, 2023|Project Meeting 2023.07.20]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
