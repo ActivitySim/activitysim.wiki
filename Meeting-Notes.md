@@ -1,5 +1,5 @@
 ### Upcoming Meetings
-- [[July 7, 2023|Project Meeting 2023.07.06]] -- Cancelled
+_- [[July 7, 2023|Project Meeting 2023.07.06]] -- Cancelled_
 - [[July 11, 2023|Project Meeting 2023.07.11]] -- Road Map Update
 - [[July 13, 2023|Project Meeting 2023.07.13]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
