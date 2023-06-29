@@ -1,6 +1,5 @@
 ### Upcoming Meetings
-- [[June 29, 2023|Project Meeting 2023.06.29]] -- Admin Items
-- [[July 7, 2023|Project Meeting 2023.07.06]] -- TBD
+- [[July 7, 2023|Project Meeting 2023.07.06]] -- Cancelled
 - [[July 11, 2023|Project Meeting 2023.07.11]] -- Road Map Update
 - [[July 13, 2023|Project Meeting 2023.07.13]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
@@ -8,6 +7,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[June 29, 2023|Project Meeting 2023.06.29]] -- Input Checker Update and Admin Items
 - [[June 27, 2023|Project Meeting 2023.06.27]] -- Phase 8 Technical Task Update: Data Type (WSP)
 - [[June 22, 2023|Project Meeting 2023.06.22]] -- Road Map Update - revisit desired work products (WSP)
 - [[June 15, 2023|Project Meeting 2023.06.15]] -- Admin Items
