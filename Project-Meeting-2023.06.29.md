@@ -9,6 +9,7 @@
 ### Admin
 * Caitlin has set up an ActivitySim Google Drive. Joe to set up permissions and such to make it easy to access development and administrative stuff.
 ### Input Checker Update
+****Presentation: [input_checker_pt4_pydantic&pandera.pptx]**(https://github.com/ActivitySim/activitysim/files/11919500/input_checker_pt4_pydantic.pandera.pptx)
 * Pandera implementation 
   * Input checker file; specify class for each input table; inherit the class; and then you can define checks, field, etc. 
   * It can integrate with the enums file, where you can specify enumerated variables that makes easy checking
