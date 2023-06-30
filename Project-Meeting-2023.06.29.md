@@ -27,4 +27,13 @@ Presentation: [input_checker_pt4_pydantic&pandera.pptx](https://github.com/Activ
   * Retain and improve on Pandera approach
   * Leave Pydantic example available for those that want to use it or if we move to that in the future
 ### TRB
-* Joe and M
+* Paper submittal
+  * With it being almost July, there's about two weeks to generate content and two weeks for synthesizing and editing.
+  * A rough outline has been drafted but we need 3 agencies to volunteer content about their implementations. Ideally, the volunteers would represent a range of implementations (for example, 1-zone and 2-zone). Some suggestions included:
+    * ARC - volunteered to write
+    * SEMCOG is the farthest along and can present their transition from a trip-based model to ActivitySim
+    * MetCouncil has stood up a model with limited effort to port over an existing implementation
+    * PSRC could bring the perspective of an agency that's developed ActivitySim in-house, but they do not have the capacity to contribute at this time
+    * MWCOG
+    * SANDAG has integration with special market models
+  * Joe C and Michelle to coordinate whether or not to move forward with drafting a paper
