@@ -27,3 +27,4 @@ Presentation: [input_checker_pt4_pydantic&pandera.pptx](https://github.com/Activ
   * Retain and improve on Pandera approach
   * Leave Pydantic example available for those that want to use it or if we move to that in the future
 ### TRB
+* Joe and M
