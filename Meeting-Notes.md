@@ -2,7 +2,7 @@
 - [[July 11, 2023|Project Meeting 2023.07.11]] -- Road Map Update (WSP)
 - [[July 13, 2023|Project Meeting 2023.07.13]] -- Admin Items
 - [[July 18, 2023|Project Meeting 2023.07.18]] -- Data Type Update (WSP)
-- [[July 20, 2023|Project Meeting 2023.07.20]] -- TBD
+- [[July 20, 2023|Project Meeting 2023.07.20]] -- tentatively cancel but keep partner's meeting
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
