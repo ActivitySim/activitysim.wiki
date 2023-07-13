@@ -1,9 +1,10 @@
 ### Upcoming Meetings
 - [[July 18, 2023|Project Meeting 2023.07.18]] -- Data Type Update (WSP)
-- _[[July 20, 2023|Project Meeting 2023.07.20]] -- tentatively cancel but keep partners' only meeting_
+- _[[July 20, 2023|Project Meeting 2023.07.20]] -- cancel group meeting but keep partners' only meeting_
 - [[July 25, 2023|Project Meeting 2023.07.25]] -- Road Map Update: Objectives/Key Results (WSP)
 - [[July 27, 2023|Project Meeting 2023.07.27]] -- TBD
 - [[August 1, 2023|Project Meeting 2023.08.01]] -- Road Map Update: Product Roadmap v2 (WSP)
+- [[September 7, 2023|Project Meeting 2023.09.07]] -- Meeting with TransLink
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
