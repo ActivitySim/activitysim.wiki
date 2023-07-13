@@ -1,5 +1,5 @@
 ### Upcoming Meetings
-- [[July 18, 2023|Project Meeting 2023.07.18]] -- Data Type Update (WSP)
+- [[July 18, 2023|Project Meeting 2023.07.18]] -- Data Type Update (WSP) and Status Update on Technical Tasks
 - _[[July 20, 2023|Project Meeting 2023.07.20]] -- cancel group meeting but keep partners' only meeting_
 - [[July 25, 2023|Project Meeting 2023.07.25]] -- Road Map Update: Objectives/Key Results (WSP)
 - [[July 27, 2023|Project Meeting 2023.07.27]] -- TBD
