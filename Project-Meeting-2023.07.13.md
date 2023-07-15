@@ -21,4 +21,5 @@
 * The main question was: can we be more intentional about engaging with folks who are using ActivitySim but are not part of the consortium? Is this a priority?
 * Interested in connecting with BEAM folks to understand what work they've done with ActivitySim, their efforts moving forward, and how to best learn from each other.
 * Should we approach Lawrence Berkeley labs for participation?
+* The potential informal meeting at TRB may be a good way to gauge interest and make connections.
 
