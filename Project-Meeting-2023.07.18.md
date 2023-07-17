@@ -8,3 +8,4 @@
   * Component Documentation (CS)
   * User's Guide (CS)
   * _Memory leak check (WSP T&M task, TBD after high priority work is finished)_
+* Input Checker Scope Modifications
