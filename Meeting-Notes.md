@@ -4,6 +4,9 @@
 - [[July 25, 2023|Project Meeting 2023.07.25]] -- Road Map Update: Objectives/Key Results (WSP)
 - [[July 27, 2023|Project Meeting 2023.07.27]] -- TBD
 - [[August 1, 2023|Project Meeting 2023.08.01]] -- Road Map Update: Product Roadmap v2 (WSP)
+- [[August 3, 2023|Project Meeting 2023.08.03]] -- TBD
+- [[August 8, 2023|Project Meeting 2023.08.08]] -- Numeric Data Type Update (WSP)
+
 - [[September 7, 2023|Project Meeting 2023.09.07]] -- Meeting with TransLink
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
