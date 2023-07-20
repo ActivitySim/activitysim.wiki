@@ -45,9 +45,18 @@
 
 ###  Status Update on Technical Tasks
 * Unit Testing: Replace Orca (CS)
+  * RSG and WSP reviewed.
+  * WSP is building the data type update off this code.
+  * Jeff fixed a bunch of things and added documentation. However, there is still one outstanding thing to be fixed and should be done this week.
+    * Sharrow requires an input file with list of TAZs. 
+    * Without this input files, iff external stations are at the end, it won’t cause sharrow issues because the positions of the internal stations are still correct. If external stations are mixed in, then there will be problems. 
 * _New Data Pipeline File Format (CS) -> done_
 * Configuration Documentation / Pydantic implementation (CS)
+  * Waiting for orca update to be completed.
 * Input Checker (RSG)
+  * Draft revised scope to be discussed at partner’s only meeting.
 * Component Documentation (CS)
+  * Waiting for orca update to be completed.
 * User's Guide (CS)
+  * Waiting for orca update to be completed.
 * _Memory leak check (WSP T&M task, TBD after high priority work is finished)_
