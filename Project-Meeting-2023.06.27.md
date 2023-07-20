@@ -8,7 +8,7 @@
 * Reminder that written approval of contract extension this week
 
 ### Phase 8 Technical Task Update: Data Type (WSP)
-_Presentation to be uploaded when received_
+Presentation: [ActivitySim Data Types Task - Progress Update 06-27-2023.pptx](https://github.com/ActivitySim/activitysim/files/12114374/ActivitySim.Data.Types.Task.-.Progress.Update.06-27-2023.pptx)
 * Strings in ActivitySim
   * Examples include time periods and tour purposes
   * Five string columns take over 150 GB of memory (out of using 254GB total). This can be significantly reduced if set to integer values.
