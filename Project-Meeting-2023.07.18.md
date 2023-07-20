@@ -11,6 +11,7 @@
 
 # Meeting Notes
 ###  Data Type Update (WSP)
+Presentation: [ActivitySim Data Types Task - Progress Update 07-18-2023.pptx](https://github.com/ActivitySim/activitysim/files/12114368/ActivitySim.Data.Types.Task.-.Progress.Update.07-18-2023.pptx)
 * WSP provided an update on potentially using Pandas Categoricals, as compared to the previously presented IntEnum approach
 * Advantages of Pandas Categoricals
   * Works seamlessly with the current panda operations
