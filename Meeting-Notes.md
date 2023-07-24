@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- _[[July 20, 2023|Project Meeting 2023.07.20]] -- cancel group meeting but keep partners' only meeting_
 - [[July 25, 2023|Project Meeting 2023.07.25]] -- Road Map Update: Objectives/Key Results (WSP)
 - [[July 27, 2023|Project Meeting 2023.07.27]] -- TBD
 - [[August 1, 2023|Project Meeting 2023.08.01]] -- Road Map Update: Product Roadmap v2 (WSP)
