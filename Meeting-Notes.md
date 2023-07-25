@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[July 25, 2023|Project Meeting 2023.07.25]] -- Road Map Update: Objectives/Key Results (WSP)
 - [[July 27, 2023|Project Meeting 2023.07.27]] -- TBD
 - [[August 1, 2023|Project Meeting 2023.08.01]] -- Road Map Update: Product Roadmap v2 (WSP)
 - [[August 3, 2023|Project Meeting 2023.08.03]] -- TBD
@@ -10,6 +9,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[July 25, 2023|Project Meeting 2023.07.25]] -- Road Map Update: Objectives/Key Results (WSP)
 - [[July 18, 2023|Project Meeting 2023.07.18]] -- Data Type Update (WSP) and Status Update on Technical Tasks
 - [[July 13, 2023|Project Meeting 2023.07.13]] -- Admin Items
 - [[July 11, 2023|Project Meeting 2023.07.11]] -- Road Map Update: Mgmt Plan (WSP)
