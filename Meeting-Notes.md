@@ -1,6 +1,6 @@
 ### Upcoming Meetings
 - [[August 1, 2023|Project Meeting 2023.08.01]] -- Road Map Update: Product Roadmap v2 (WSP)
-- [[August 3, 2023|Project Meeting 2023.08.03]] -- Canceled
+- August 3, 2023 -- Canceled
 - [[August 8, 2023|Project Meeting 2023.08.08]] -- Numeric Data Type Update (WSP)
 - [[September 7, 2023|Project Meeting 2023.09.07]] -- Meeting with TransLink
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
