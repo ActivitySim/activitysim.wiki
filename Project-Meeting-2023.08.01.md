@@ -30,5 +30,5 @@
 * Moving forward – secondary effort could be to prioritize the roadmap
   * Step 1: create issues for all of these
   * Step 2: series of focused discussions and prioritization exercise
-* Direction from WSP: The deliverables have been provided. WSP is waiting to hear back from the consortium on whether this task is complete; and if not, what else needs to be done.
+* Next Steps for WSP: The deliverables have been provided. WSP is waiting to hear back from the consortium on whether this task is complete; and if not, what else needs to be done.
 
