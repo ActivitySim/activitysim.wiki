@@ -1,3 +1,5 @@
+# Agenda
  - Road Map Update: Product Roadmap v2 (WSP)
- - PSRC TourMode/TripMode Walk Impedance Issue
-   - https://github.com/ActivitySim/activitysim/issues/681
+
+# Meeting Notes
+
