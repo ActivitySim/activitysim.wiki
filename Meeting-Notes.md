@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[August 8, 2023|Project Meeting 2023.08.08]] -- Numeric Data Type Update (WSP)
 - August 10, 2023 -- canceled
 - August 15, 2023 -- canceled
 - August 17, 2023 -- canceled
@@ -13,6 +12,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[August 8, 2023|Project Meeting 2023.08.08]] -- Numeric Data Type Update (WSP)
 - [[August 1, 2023|Project Meeting 2023.08.01]] -- Road Map Update: Product Roadmap v2 (WSP)
 - [[July 27, 2023|Project Meeting 2023.07.27]] -- Admin
 - [[July 25, 2023|Project Meeting 2023.07.25]] -- Road Map Update: Objectives/Key Results (WSP)
