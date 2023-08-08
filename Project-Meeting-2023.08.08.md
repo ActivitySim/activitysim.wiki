@@ -5,3 +5,4 @@
    - Signatories (agency vs. agency+individual, >1 individual per agency?)
  - PSRC TourMode/TripMode Walk Impedance Issue
    - https://github.com/ActivitySim/activitysim/issues/681
+ - Main Roads Western Australia joining consortium
