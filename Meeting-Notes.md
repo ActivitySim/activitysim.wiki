@@ -1,7 +1,7 @@
 ### Upcoming Meetings
 - [[August 8, 2023|Project Meeting 2023.08.08]] -- Numeric Data Type Update (WSP)
-- [[August 10, 2023|Project Meeting 2023.08.10]] -- TBD
-- [[August 15, 2023|Project Meeting 2023.08.15]] -- TBD
+- August 10, 2023 -- canceled
+- August 15, 2023 -- canceled
 - [[August 17, 2023|Project Meeting 2023.08.17]] -- TBD
 - [[August 22, 2023|Project Meeting 2023.08.22]] -- TBD
 - [[August 24, 2023|Project Meeting 2023.08.24]] -- TBD
