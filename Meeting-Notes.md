@@ -2,10 +2,10 @@
 - [[August 8, 2023|Project Meeting 2023.08.08]] -- Numeric Data Type Update (WSP)
 - August 10, 2023 -- canceled
 - August 15, 2023 -- canceled
-- [[August 17, 2023|Project Meeting 2023.08.17]] -- TBD
-- [[August 22, 2023|Project Meeting 2023.08.22]] -- TBD
+- August 17, 2023 -- canceled
+- [[August 22, 2023|Project Meeting 2023.08.22]] -- Data Type Update
 - [[August 24, 2023|Project Meeting 2023.08.24]] -- TBD
-- [[August 29, 2023|Project Meeting 2023.08.29]] -- Data Type Update
+- [[August 29, 2023|Project Meeting 2023.08.29]] -- TBD
 - [[August 31, 2023|Project Meeting 2023.08.31]] -- TBD
 - [[September 7, 2023|Project Meeting 2023.09.07]] -- Meeting with TransLink
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
