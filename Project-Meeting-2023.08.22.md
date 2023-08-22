@@ -1,5 +1,6 @@
  - Numeric Data Type Update
  - Admin
+    - [Response to Miller Editorial - Final](https://docs.google.com/document/d/15do6cb8lmFzVMluB9612Tc_jEszVglNJ/edit)
     - Partners Only Meeting 8/24: Phase 9 Procurement
     - TransLink interest / guest attendance
     - ActivitySim Drive
