@@ -2,7 +2,8 @@
 - [[August 22, 2023|Project Meeting 2023.08.22]] -- Data Type Update (WSP)
 - [[August 24, 2023|Project Meeting 2023.08.24]] -- No group meeting, keeping partners only meeting
 - [[August 29, 2023|Project Meeting 2023.08.29]] -- Data Type Update (WSP)
-- [[August 31, 2023|Project Meeting 2023.08.31]] -- Documentation tasks (CS)
+- [[August 31, 2023|Project Meeting 2023.08.31]] -- TBD
+- [[September 5, 2023|Project Meeting 2023.09.05]] -- Documentation tasks (CS)
 - [[September 7, 2023|Project Meeting 2023.09.07]] -- Meeting with TransLink
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
