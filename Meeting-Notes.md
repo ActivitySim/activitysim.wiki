@@ -1,5 +1,5 @@
 ### Upcoming Meetings
-- [[August 24, 2023|Project Meeting 2023.08.24]] -- No group meeting, keeping partners only meeting
+- August 24, 2023 -- No group meeting, keeping partners only meeting
 - [[August 29, 2023|Project Meeting 2023.08.29]] -- Data Type Update (WSP)
 - [[August 31, 2023|Project Meeting 2023.08.31]] -- TBD
 - [[September 5, 2023|Project Meeting 2023.09.05]] -- Documentation tasks (CS)
