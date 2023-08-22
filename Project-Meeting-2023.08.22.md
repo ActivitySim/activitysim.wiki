@@ -1,3 +1,5 @@
  - Numeric Data Type Update
  - Admin
+    - Partners Only Meeting 8/24: Phase 9 Procurement
+    - TransLink interest / guest attendance
     - ActivitySim Drive
