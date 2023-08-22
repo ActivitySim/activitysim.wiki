@@ -1,6 +1,6 @@
 ### Upcoming Meetings
 - [[August 22, 2023|Project Meeting 2023.08.22]] -- Data Type Update (WSP)
-- [[August 24, 2023|Project Meeting 2023.08.24]] -- TBD
+- [[August 24, 2023|Project Meeting 2023.08.24]] -- No group meeting, keeping partners only meeting
 - [[August 29, 2023|Project Meeting 2023.08.29]] -- Data Type Update (WSP)
 - [[August 31, 2023|Project Meeting 2023.08.31]] -- TBD
 - [[September 7, 2023|Project Meeting 2023.09.07]] -- Meeting with TransLink
