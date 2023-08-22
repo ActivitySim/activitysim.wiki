@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[August 22, 2023|Project Meeting 2023.08.22]] -- Data Type Update (WSP)
 - [[August 24, 2023|Project Meeting 2023.08.24]] -- No group meeting, keeping partners only meeting
 - [[August 29, 2023|Project Meeting 2023.08.29]] -- Data Type Update (WSP)
 - [[August 31, 2023|Project Meeting 2023.08.31]] -- TBD
@@ -10,6 +9,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[August 22, 2023|Project Meeting 2023.08.22]] -- Data Type Update (WSP)
 - [[August 8, 2023|Project Meeting 2023.08.08]] -- Numeric Data Type Update (WSP)
 - [[August 1, 2023|Project Meeting 2023.08.01]] -- Road Map Update: Product Roadmap v2 (WSP)
 - [[July 27, 2023|Project Meeting 2023.07.27]] -- Admin
