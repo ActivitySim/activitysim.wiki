@@ -16,7 +16,7 @@
   * Dig into mystery spikes, to see if you can understand what’s going on
   * Another check-in in two weeks
 ## Input Checker Update
-* Slides provided _(to be updated when received)_
+* Presentation: [input_checker_pt5_progress_update.pptx](https://github.com/ActivitySim/activitysim/files/12501773/input_checker_pt5_progress_update.pptx)
 * Recap of previous presentations and work
   * Previously presented on pandera vs pydantic and went with the pandera approach
   * Each implementation would need to specify and write the checks that they want
