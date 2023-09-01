@@ -1,9 +1,8 @@
 ### Upcoming Meetings
-- August 31, 2023 -- Canceled, but partners only meeting is scheduled separates
-- [[September 5, 2023|Project Meeting 2023.09.05]] -- Documentation tasks (CS)
+- September 5, 2023 -- Cancelled
 - [[September 7, 2023|Project Meeting 2023.09.07]] -- Meeting with TransLink
 - [[September 12, 2023|Project Meeting 2023.09.12]] -- Data Type Update (WSP)
-- [[September 14, 2023|Project Meeting 2023.09.14]] -- TBD
+- [[September 14, 2023|Project Meeting 2023.09.14]] -- Documentation tasks (CS)
 - [[September 19, 2023|Project Meeting 2023.09.19]] -- Input Checker Update (RSG)
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
