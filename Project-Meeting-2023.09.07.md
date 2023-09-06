@@ -1,2 +1,2 @@
- - CENIT Meeting Attendance (8a Pacific, Tuesday Sept 12_
+ - CENIT Meeting Attendance (8a Pacific, Tuesday Sept 12)
  - TransLink Introduction
