@@ -1,2 +1,2 @@
- - CENIT Meeting Attendance (8a Pacific, Tuesday Sept 12)
+ - CENIT (Barcelona) Ankara Meeting Attendance (8a Pacific, Tuesday Sept 12)
  - TransLink Introduction
