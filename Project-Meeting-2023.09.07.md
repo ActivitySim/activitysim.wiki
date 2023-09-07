@@ -1,2 +1,7 @@
+ - TransLink / ActivitySim Discussion
+  - Introductions
+  - TransLink ABM development goals and plans
+  - ActivitySim Consortium & Project Management
+  - ActvitySim Development
+  - ActivitySim implementation
  - CENIT (Barcelona) Ankara Meeting Attendance (8a Pacific, Tuesday Sept 12)
- - TransLink Introduction
