@@ -1,4 +1,5 @@
  - Updates
-   - Configuration Documentation & Input Checking
-   - Component Documentation
-   - User's Guide
+   - Input Checking (RSG)
+   - Configuration Documentation & Input Checking (CS)
+   - Component Documentation (CS)
+   - User's Guide (CS)
