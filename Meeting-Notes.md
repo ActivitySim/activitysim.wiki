@@ -1,7 +1,7 @@
 ### Upcoming Meetings
 - [[September 12, 2023|Project Meeting 2023.09.12]] -- Data Type Update (WSP)
-- [[September 14, 2023|Project Meeting 2023.09.14]] -- Documentation tasks (CS)
-- [[September 19, 2023|Project Meeting 2023.09.19]] -- Input Checker Update (RSG)
+- September 14, 2023 -- cancelled
+- [[September 19, 2023|Project Meeting 2023.09.19]] -- Input Checker Update (RSG) & Documentation tasks (CS)
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
