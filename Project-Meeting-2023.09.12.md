@@ -3,11 +3,11 @@
 - Percent Complete by Task
    - Project Management
    - Multiyear Development Roadmap
-   - Replace Orca
-   - New Data Pipeline File Format
-   - Configuration Documentation & Input Checking
-   - Component Documentation
-   - User's Guide
-   - Input Data Checker
-   - 2-Zone Memory Profiling
-   - Internal Data Type Improvements
+   - Replace Orca (CS) - 100% complete
+   - New Data Pipeline File Format (CS) - 100% complete
+   - Configuration Documentation & Input Checking (CS) - 50% complete
+   - Component Documentation (CS) - 20% complete
+   - User's Guide (CS) - 5% complete
+   - Input Data Checker (RSG)
+   - 2-Zone Memory Profiling (WSP)
+   - Internal Data Type Improvements (WSP)
