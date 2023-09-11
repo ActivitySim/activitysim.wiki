@@ -1,3 +1,13 @@
 # Agenda
-* Data Type Update
-* Percent Complete by Task
+- Data Type Update
+- Percent Complete by Task
+   - Project Management
+   - Multiyear Development Roadmap
+   - Replace Orca
+   - New Data Pipeline File Format
+   - Configuration Documentation & Input Checking
+   - Component Documentation
+   - User's Guide
+   - Input Data Checker
+   - 2-Zone Memory Profiling
+   - Internal Data Type Improvements
