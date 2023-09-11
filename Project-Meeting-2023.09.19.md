@@ -1,4 +1,4 @@
  - Updates
-  - Configuration Documentation & Input Checking
-  - Component Documentation
-  - User's Guide
+   - Configuration Documentation & Input Checking
+   - Component Documentation
+   - User's Guide
