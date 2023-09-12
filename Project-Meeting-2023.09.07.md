@@ -5,7 +5,7 @@
    - ActivitySim Consortium & Project Management
    - ActvitySim Development
    - ActivitySim implementation
- - CENIT (Barcelona) Ankara Meeting Attendance (8a Pacific, Tuesday Sept 12)
+
 
 # Meeting Notes
 * TransLink Introduction
