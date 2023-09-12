@@ -11,3 +11,4 @@
    - Input Data Checker (RSG)
    - 2-Zone Memory Profiling (WSP)
    - Internal Data Type Improvements (WSP)
+- CENIT (Barcelona) Ankara Meeting Attendance (8a Pacific, Tuesday Sept 12)
