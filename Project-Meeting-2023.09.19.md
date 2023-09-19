@@ -19,13 +19,14 @@
   * CS emphasized that we are not generating new content for these components but instead pulling existing documentation from the code. CS wanted to note that there is a lot of existing information that is out of date. For example, some documentation is very specific to the original MTC example (implementation-specific) and not the generic feature for any implementations of that component. We may need to spend some effort on curating the content to be more up-to-date.
     * CS to complete the basic documentation and then reassess funds available for updating that out-of-date information. At a low-end effort, we would just delete those implementation-specific information. At a higher end, we can revise the text to be more generic for any implementation (which may require using some funds from the general code review bucket). A path forward will be reassessed later.
 * User's Guide (CS)
-  * CS summarized the overall plan for the update, which included noting that there are limited hours for this task. The primary effort will be to reorganize and simplify where relevant, to produce a more easily digestible User's Guide. This will include moving existing content to the reorganized User's Guide or moved to the Developer's Guide.
-  * There are different tiers of ActivitySim users. This User's Guide will focus on the every day running / application of ActivitySim, with a more model developer focused version being separate.
+  * CS summarized the overall plan for the update. The primary effort will be to reorganize and simplify where relevant, to produce a more easily digestible User's Guide. This will include moving existing content to the reorganized User's Guide or to the Developer's Guide.
+  * There are different tiers of ActivitySim users. This User's Guide will focus on the every day running / application of ActivitySim, with a more model developer-focused version being separate.
   * First steps for CS is to create a proposed restructuring and provide that outline to the consortium for their review. Michelle showed the start of an example of what it would look like.  
-    * We'll put some thought into understanding the needs of the every day user. For example, we are assuming someone is going to pick up an established example and want to apply it.
+    * We'll put some thought into understanding the needs of the every day user. For example, we are assuming someone is going to pick up an established example and want to apply it, and we will consider the critical things that they'll need to know to run that model.
   * Questions from the consortium
     * Will the guide by more like read a wiki or have some interactive components? Interactive components might be out of scope at this time, and priority will be to retain much of what is there, as it is relevant. 
     * Will chunking and sharrow would be included in the User's Guide? Chunking does seem like something that every day users would need to know but unsure about sharrow, that might be more for developers.
+  * It was also noted that this User's Guide will not include any implementation-specific information. Down the road, when we have 2-3 well-maintained example models, we can produce implementation-specific content for those models that the consortium will be maintaining. 
   * **TO DO**: Michelle to send out a proposed restructuring/outline of User’s Guide and allow Consortium to add comments/edits. Next update in 2-3 weeks, TBD.
 
 ### Admin
