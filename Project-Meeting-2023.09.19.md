@@ -21,7 +21,7 @@
 * User's Guide (CS)
 
 
-Admin
+### Admin
 * Partner Payment update
   * For Phase 9 there is about $420k with 12 partners on ($455k if a 13th partner joins)
   * No one reported any issues on the partner-side related to payment
