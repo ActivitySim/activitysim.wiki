@@ -9,9 +9,17 @@
 
 # Meeting Notes
 ### Technical Task Updates
-Input Checking (RSG)
-Configuration and Component Documentation (CS)
-User's Guide (CS)
+* Input Checking (RSG)
+  * SEMCOG received the input checker about two weeks ago. There were some hurdles to get through, since they used the new orca removal code. SEMCOG not able to join today, but they are testing out the input checker.
+  * Remaining tasks will be finalized after SEMCOG's review.
+  * TBD for next check-in. Michelle to ask SEMCOG about timing for review.
+* Configuration and Component Documentation (CS)
+  * Jeff provided an overview of how components can be documented, noting that the main effort will be pulling from the docstring. Underlying file that defines the documentation includes a short amount of information and mostly pulls content from the code itself: the docstrings and functions.
+  * Documentation has been completed for accessibility, auto ownership, free parking eligibility, school location, trip destination, work from home and work location. Others are in progress.
+  * CS emphasized that we are not generating new content for these components but instead pulling existing documentation from the code. CS wanted to note that there is a lot of existing information that is out of date. For example, some documentation is very specific to the original MTC example (implementation-specific) and not the generic feature for any implementations of that component. We may need to spend some effort on curating the content to be more up-to-date.
+    * CS to complete the basic documentation and then reassess funds available for updating that out-of-date information. At a low-end effort, we would just delete those implementation-specific information. At a higher end, we can revise the text to be more generic for any implementation (which may require using some funds from the general code review bucket). A path forward will be reassessed later.
+* User's Guide (CS)
+
 
 Admin
 * Partner Payment update
