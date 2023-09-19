@@ -1,7 +1,5 @@
 ### Upcoming Meetings
-- September 14, 2023 -- cancelled
-- [[September 19, 2023|Project Meeting 2023.09.19]] -- Input Checker Update (RSG) & Documentation tasks (CS)
-- [[September 21, 2023|Project Meeting 2023.09.21]] -- TBD
+- September 21, 2023 -- canceled
 - [[September 26, 2023|Project Meeting 2023.09.26]] -- Data Type Update (WSP)
 - [[September 28, 2023|Project Meeting 2023.09.28]] -- TBD
 - [[October 3, 2023|Project Meeting 2023.10.03]] -- Documentation Update (CS)
@@ -11,6 +9,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[September 19, 2023|Project Meeting 2023.09.19]] -- Input Checker Update (RSG) & Documentation tasks (CS)
 - [[September 12, 2023|Project Meeting 2023.09.12]] -- Data Type Update (WSP) & Status Update
 - [[September 7, 2023|Project Meeting 2023.09.07]] -- Meeting with TransLink
 - [[August 29, 2023|Project Meeting 2023.08.29]] -- Data Type and Input Checker Update
