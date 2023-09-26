@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- September 21, 2023 -- canceled
 - [[September 26, 2023|Project Meeting 2023.09.26]] -- Data Type Update (WSP)
 - [[September 28, 2023|Project Meeting 2023.09.28]] -- TBD
 - [[October 3, 2023|Project Meeting 2023.10.03]] -- Documentation Update (CS)
