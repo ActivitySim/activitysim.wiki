@@ -1,6 +1,6 @@
 ### Upcoming Meetings
 - [[September 26, 2023|Project Meeting 2023.09.26]] -- Data Type Update (WSP)
-- [[September 28, 2023|Project Meeting 2023.09.28]] -- TBD
+- September 28, 2023 -- cancelled
 - [[October 3, 2023|Project Meeting 2023.10.03]] -- Documentation Update (CS)
 - [[October 5, 2023|Project Meeting 2023.10.05]] -- TBD
 - [[October 10, 2023|Project Meeting 2023.10.10]] -- Input Checker Update (RSG) and Data Type Update (WSP)
