@@ -2,7 +2,7 @@
 - October 5, 2023 -- cancelled
 - [[October 10, 2023|Project Meeting 2023.10.10]] -- Input Checker Update (RSG) and Data Type Update (WSP)
 - [[October 12, 2023|Project Meeting 2023.10.12]] -- TBD
-- [[October 17, 2023|Project Meeting 2023.10.17]] -- TBD
+- [[October 17, 2023|Project Meeting 2023.10.17]] -- Documentation Update (CS)
 - [[October 19, 2023|Project Meeting 2023.10.19]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
