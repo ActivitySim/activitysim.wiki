@@ -16,6 +16,7 @@
 * Regarding status of the response to Eric Miller's editorial, Joe sent to the letter to the Transport Reviews' editors, expressing desire to publish and attaching the letter. He is still waiting to hear back.
 
 ### Memory Use / Data Type Update
+* Presentation: [ActivitySim Data Types Task - Progress Update 09-26-2023.pptx](https://github.com/ActivitySim/activitysim/files/12862749/ActivitySim.Data.Types.Task.-.Progress.Update.09-26-2023.pptx)
 * Identified where in mandatory tour scheduling that the peak is happening: eval_interaction_utilities
 * Between mandatory tour scheduling segments, the memory accumulates (with Sharrow), instead of getting released (without sharrow)
 * Three additional test runs
