@@ -12,7 +12,7 @@
 # Meeting Notes
 
 ### TRB
-* We will not be submitting a paper next year but are tentatively planning for next year and will revisit in April/May 2024. This will be the implementations more time to put their models into practice and application. 
+* We will not be submitting a paper this year but are tentatively planning for next year and will revisit in April/May 2024. This will be the implementations more time to put their models into practice and application. 
 * There is still interest in organizing an informal workshop at TRB. This will be added to the agenda in late August / early September, before the deadline for reserving a meeting space, to better define goals.
 
 ### Response to Eric Miller editorial 
