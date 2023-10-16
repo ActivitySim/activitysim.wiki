@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- October 12, 2023 -- canceled
 - [[October 17, 2023|Project Meeting 2023.10.17]] -- Documentation Update (CS)
 - [[October 19, 2023|Project Meeting 2023.10.19]] -- TBD
 - [[October 24, 2023|Project Meeting 2023.10.24]] -- Input Checker Update (RSG)
