@@ -1,3 +1,3 @@
 # Agenda
 * Documentation Update (CS)
-* Discuss Activity-Sim related presentations/papers at 2024 TRB
+* Discuss ActivitySim related presentations/papers at 2024 TRB
