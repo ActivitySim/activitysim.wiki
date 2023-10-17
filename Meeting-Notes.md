@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[October 17, 2023|Project Meeting 2023.10.17]] -- Documentation Update (CS)
 - [[October 24, 2023|Project Meeting 2023.10.24]] -- Input Checker Update (RSG)
 - [[October 26, 2023|Project Meeting 2023.10.26]] -- TBD
 - [[October 31, 2023|Project Meeting 2023.10.31]] -- Component Documentation
