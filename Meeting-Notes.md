@@ -5,6 +5,8 @@
 - [[November 2, 2023|Project Meeting 2023.11.02]] -- TBD
 - [[November 7, 2023|Project Meeting 2023.11.07]] -- TBD
 - [[November 9, 2023|Project Meeting 2023.11.09]] -- TBD
+- [[November 14, 2023|Project Meeting 2023.14.09]] -- TBD
+- [[November 16, 2023|Project Meeting 2023.16.09]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
