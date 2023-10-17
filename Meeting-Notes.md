@@ -3,7 +3,7 @@
 - [[October 19, 2023|Project Meeting 2023.10.19]] -- TBD
 - [[October 24, 2023|Project Meeting 2023.10.24]] -- Input Checker Update (RSG)
 - [[October 26, 2023|Project Meeting 2023.10.26]] -- TBD
-- [[October 31, 2023|Project Meeting 2023.10.31]] -- TBD
+- [[October 31, 2023|Project Meeting 2023.10.31]] -- Component Documentation
 - [[November 2, 2023|Project Meeting 2023.11.02]] -- TBD
 - [[November 7, 2023|Project Meeting 2023.11.07]] -- TBD
 - [[November 9, 2023|Project Meeting 2023.11.09]] -- TBD
