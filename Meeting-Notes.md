@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[October 26, 2023|Project Meeting 2023.10.26]] -- TBD
 - [[October 31, 2023|Project Meeting 2023.10.31]] -- Component Documentation
 - [[November 2, 2023|Project Meeting 2023.11.02]] -- TBD
 - [[November 7, 2023|Project Meeting 2023.11.07]] -- TBD
