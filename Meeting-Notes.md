@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[October 24, 2023|Project Meeting 2023.10.24]] -- Input Checker Update (RSG)
 - [[October 26, 2023|Project Meeting 2023.10.26]] -- TBD
 - [[October 31, 2023|Project Meeting 2023.10.31]] -- Component Documentation
 - [[November 2, 2023|Project Meeting 2023.11.02]] -- TBD
@@ -12,6 +11,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[October 24, 2023|Project Meeting 2023.10.24]] -- Input Checker Update (RSG)
 - [[October 17, 2023|Project Meeting 2023.10.17]] -- Documentation Update (CS)
 - [[October 10, 2023|Project Meeting 2023.10.10]] -- Input Checker Update (RSG) and Data Type Update (WSP)
 - [[October 3, 2023|Project Meeting 2023.10.03]] -- Documentation Update (CS)
