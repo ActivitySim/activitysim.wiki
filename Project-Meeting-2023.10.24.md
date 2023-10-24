@@ -24,7 +24,7 @@
 * BayDAG = MTC Bay Area + SANDAG (Thank you, Lisa!)
 * Post-Presentation Discussion
   * Up to the consortium as to whether or not the discussed enhancements will be included within Phase 9.
-  * Timeline regarding the pull request depends on how stable these enhancements will be. David H.’s estimate is approximately a few weeks to a few months – depends on the amount n of testing effort.
+  * Timeline regarding the pull request depends on how stable these enhancements will be. David H.’s estimate is approximately a few weeks to a few months – depends on the amount of testing effort.
   * SANDAG’s preference would be to include enhancements within the same branch, as opposed to maintaining 2 branches. 
   * A cyclical predicament: Without testing, no obvious issues. However, upon testing and making slight changes or running under different conditions, it is at this point in which issues/errors butt their heads. Although a testing effort will not be the ultimate solution, still a necessary aspect to allocate resources towards.
 
