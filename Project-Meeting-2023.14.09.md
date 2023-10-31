@@ -1,2 +1,2 @@
-*Input Checker Update (RSG)
-*Documentation Update (CS)
+* Input Checker Update (RSG)
+* Documentation Update (CS)
