@@ -3,7 +3,7 @@
 - [[November 9, 2023|Project Meeting 2023.11.09]] -- TBD
 - [[November 14, 2023|Project Meeting 2023.11.14]] -- Input Checker (RSG) and Component Documentation (CS) Updates
 - [[November 16, 2023|Project Meeting 2023.11.16]] -- TBD
-- [[November 21, 2023|Project Meeting 2023.11.21]] -- Data Type Optimization Testing Update
+- [[November 21, 2023|Project Meeting 2023.11.21]] -- Data Type Optimization Testing Update (WSP)
 - [[November 23, 2023|Project Meeting 2023.11.23]] -- TBD
 - [[November 28, 2023|Project Meeting 2023.11.28]] -- TBD
 - [[November 30, 2023|Project Meeting 2023.11.30]] -- TBD
