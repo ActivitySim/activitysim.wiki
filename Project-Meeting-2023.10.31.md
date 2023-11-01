@@ -33,7 +33,7 @@
 * The school escorting model is not the single point of concern, as far as ActivtySim goes. Bad inputs are not tested much within ActivitySim, overall. This leads to discussion regarding testing effort to ease out some of ActivitySim’s bugs…
 * Moving towards unit testing (providing inputs and settings that vary) will allow us to cover all bases.
 * Q: Does it make sense, long term, to include all settings in one place?
-  * A: Documentation is key. However, as time goes on, more settings and configurations will be added. Having everything in one place will force users to continue updates. We should be able to run ActivitySim without one comprehensive  list of every possible setting.
+  * A: Documentation is key. However, as time goes on, more settings and configurations will be added. Having everything in one place will force users to continue updates. We should be able to run ActivitySim without one comprehensive list of every possible setting.
 * The testing world is vast. What type of testing is necessary? Are we able to reference a comparable project to indicate a direction? 
   * Additionally, how do we manage contributions to the testing effort? What is the consortium’s responsibility in this particular instance? 
 
