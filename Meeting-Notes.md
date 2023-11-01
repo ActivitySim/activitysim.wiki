@@ -1,15 +1,15 @@
 ### Upcoming Meetings
-- [[October 31, 2023|Project Meeting 2023.10.31]] -- Component Documentation
-- [[November 2, 2023|Project Meeting 2023.11.02]] -- TBD
-- [[November 7, 2023|Project Meeting 2023.11.07]] -- TBD
+- [[November 7, 2023|Project Meeting 2023.11.07]] -- Roadmap Documentation and Strategic Contribution Plan
 - [[November 9, 2023|Project Meeting 2023.11.09]] -- TBD
-- [[November 14, 2023|Project Meeting 2023.14.09]] -- TBD
+- [[November 14, 2023|Project Meeting 2023.14.09]] -- Input Checker (RSG) and Component Documentation (CS) Updates
 - [[November 16, 2023|Project Meeting 2023.16.09]] -- TBD
+- [[November 21, 2023|Project Meeting 2023.16.21]] -- Data Type Optimization Testing Update
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[October 31, 2023|Project Meeting 2023.10.31]] -- Component Documentation
 - [[October 24, 2023|Project Meeting 2023.10.24]] -- Input Checker Update (RSG)
 - [[October 17, 2023|Project Meeting 2023.10.17]] -- Documentation Update (CS)
 - [[October 10, 2023|Project Meeting 2023.10.10]] -- Input Checker Update (RSG) and Data Type Update (WSP)
