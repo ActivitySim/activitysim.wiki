@@ -27,6 +27,7 @@
   * No further comments beyond redundancies and Joe C.’s initial comments/requests/suggestions.
 
 ## Input Checker Update (RSG -David Hensle)
+* Presentation Slides: [input_checker_pt6_final.pptx](https://github.com/ActivitySim/activitysim/files/13418311/input_checker_pt6_final.pptx)
 * Input Checker Features
 * Previous Implementation
   * Utilizing feedback from CS and WSP, moved away from confusing implementation towards Pandera.
