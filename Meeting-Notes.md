@@ -4,7 +4,7 @@
 - [[December 5, 2023|Project Meeting 2023.12.5]] -- TBD
 - [[December 7, 2023|Project Meeting 2023.12.7]] -- TBD
 - [[December 12, 2023|Project Meeting 2023.12.12]] -- Data Type Optimization Testing Update (WSP)
-- [[December 124, 2023|Project Meeting 2023.12.14]] -- TBD
+- [[December 14, 2023|Project Meeting 2023.12.14]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
