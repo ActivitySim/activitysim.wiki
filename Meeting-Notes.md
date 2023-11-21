@@ -1,5 +1,5 @@
 ### Upcoming Meetings
-- [[November 28, 2023|Project Meeting 2023.11.28]] -- TBD
+- [[November 28, 2023|Project Meeting 2023.11.28]] -- User's Guide Update (CS)
 - [[November 30, 2023|Project Meeting 2023.11.30]] -- TBD
 - [[December 5, 2023|Project Meeting 2023.12.5]] -- TBD
 - [[December 7, 2023|Project Meeting 2023.12.7]] -- TBD
