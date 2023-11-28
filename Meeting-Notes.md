@@ -1,8 +1,5 @@
 ### Upcoming Meetings
-- [[November 28, 2023|Project Meeting 2023.11.28]] -- User's Guide Update (CS)
-- [[November 30, 2023|Project Meeting 2023.11.30]] -- TBD
-- [[December 5, 2023|Project Meeting 2023.12.5]] -- TBD
-- [[December 7, 2023|Project Meeting 2023.12.7]] -- TBD
+- [[December 5, 2023|Project Meeting 2023.12.5]] -- Potential User's Guide Feedback Discussion
 - [[December 12, 2023|Project Meeting 2023.12.12]] -- Data Type Optimization Testing Update (WSP)
 - [[December 14, 2023|Project Meeting 2023.12.14]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
@@ -10,6 +7,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[November 28, 2023|Project Meeting 2023.11.28]] -- User's Guide Update (CS)
 - [[November 14, 2023|Project Meeting 2023.11.14]] -- Input Checker (RSG) and Component Documentation (CS) Updates
 - [[November 7, 2023|Project Meeting 2023.11.07]] -- Roadmap Documentation and Strategic Contribution Plan
 - [[October 31, 2023|Project Meeting 2023.10.31]] -- Component Documentation
