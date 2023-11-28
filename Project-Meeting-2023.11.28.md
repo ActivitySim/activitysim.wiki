@@ -24,7 +24,7 @@
   * Model Development
     * New
     * Input Data Preparation: Nothing found to recycle. Currently a placeholder to be filled in.
-    * Calibration: Whoever selected for task may add to User’s Guide in the future. In addition, are there any other future tasks that will need adding to the User’s Guide going forward? Roll into budget and technical task.
+    * Calibration: Whoever is selected for this task may add to User’s Guide in the future. In addition, are there any other future tasks that will need adding to the User’s Guide going forward? Roll into budget and technical task.
   * Visualization
     * Broken image links have been fixed.
   * Example Models/Other Example Models
