@@ -37,7 +37,6 @@
   * Model sections and structure make sense and flow sensibly.
   * Rest of budget could be used to improve Installation and Example sections? 
   * By all means, refine the Installation section. Based on feedback, allocate remaining resources accordingly.
-  * All recommendations 
 * How Best to Provide Feedback
   * Copy/paste URL with desired/recommended edits to be sent via email to Michelle Bina (mbina@camsys.com).
   * Set a deadline for comments and suggestions from the consortium.
