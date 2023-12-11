@@ -1,6 +1,10 @@
 ### Upcoming Meetings
 - [[December 12, 2023|Project Meeting 2023.12.12]] -- Data Type Optimization Testing Update (WSP)
 - [[December 14, 2023|Project Meeting 2023.12.14]] -- TBD
+- [[December 19, 2023|Project Meeting 2023.12.19]] -- TBD
+- [[December 21, 2023|Project Meeting 2023.12.21]] -- TBD
+- [[December 26, 2023|Project Meeting 2023.12.26]] -- TBD
+- [[December 28, 2023|Project Meeting 2023.12.28]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
