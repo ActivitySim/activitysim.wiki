@@ -6,7 +6,6 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
-- [[December 5, 2023|Project Meeting 2023.12.5]] -- User's Guide Update (CS)
 - [[November 28, 2023|Project Meeting 2023.11.28]] -- User's Guide Update (CS)
 - [[November 14, 2023|Project Meeting 2023.11.14]] -- Input Checker (RSG) and Component Documentation (CS) Updates
 - [[November 7, 2023|Project Meeting 2023.11.07]] -- Roadmap Documentation and Strategic Contribution Plan
