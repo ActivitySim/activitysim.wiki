@@ -1,15 +1,15 @@
 ### Upcoming Meetings
-- [[December 12, 2023|Project Meeting 2023.12.12]] -- Data Type Optimization Testing Update (WSP)
-- [[December 14, 2023|Project Meeting 2023.12.14]] -- TBD
-- [[December 19, 2023|Project Meeting 2023.12.19]] -- TBD
-- [[December 21, 2023|Project Meeting 2023.12.21]] -- TBD
-- [[December 26, 2023|Project Meeting 2023.12.26]] -- TBD
-- [[December 28, 2023|Project Meeting 2023.12.28]] -- TBD
+- December 14, 2023 -- cancelled, but partner-only meeting extended through the usual time for the group meeting
+- December 19, 2023 -- cancelled
+- [[December 21, 2023|Project Meeting 2023.12.21]] -- Wrap-up of Phase 8
+- December 26, 2023 -- cancelled
+- December 28, 2023 -- cancelled
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[December 12, 2023|Project Meeting 2023.12.12]] -- Data Type Optimization Testing Update (WSP)
 - [[November 28, 2023|Project Meeting 2023.11.28]] -- User's Guide Update (CS)
 - [[November 14, 2023|Project Meeting 2023.11.14]] -- Input Checker (RSG) and Component Documentation (CS) Updates
 - [[November 7, 2023|Project Meeting 2023.11.07]] -- Roadmap Documentation and Strategic Contribution Plan
