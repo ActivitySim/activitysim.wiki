@@ -4,6 +4,15 @@
 - [[December 21, 2023|Project Meeting 2023.12.21]] -- Wrap-up of Phase 8
 - December 26, 2023 -- cancelled
 - December 28, 2023 -- cancelled
+- [[January 2, 2024|Project Meeting 2024.01.02]] -- TBD
+- [[January 4, 2024|Project Meeting 2024.01.04]] -- TBD
+- [[January 9, 2024|Project Meeting 2024.01.09]] -- TBD
+- [[January 11, 2024|Project Meeting 2024.01.11]] -- TBD
+- [[January 16, 2024|Project Meeting 2024.01.16]] -- TBD
+- [[January 18, 2024|Project Meeting 2024.01.18]] -- TBD
+- [[January 23, 2024|Project Meeting 2024.01.23]] -- Vehicle Type and School Escorting Performance
+- [[January 25, 2024|Project Meeting 2024.01.25]] -- TBD
+
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
