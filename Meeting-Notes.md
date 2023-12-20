@@ -1,10 +1,10 @@
 ### Upcoming Meetings
 - December 14, 2023 -- cancelled, but partner-only meeting extended through the usual time for the group meeting
 - December 19, 2023 -- cancelled
-- [[December 21, 2023|Project Meeting 2023.12.21]] -- Wrap-up of Phase 8
+- [[December 21, 2023|Project Meeting 2023.12.21]] -- cancelled
 - December 26, 2023 -- cancelled
 - December 28, 2023 -- cancelled
-- [[January 2, 2024|Project Meeting 2024.01.02]] -- TBD
+- [[January 2, 2024|Project Meeting 2024.01.02]] -- Wrap-up of Phase 8
 - [[January 4, 2024|Project Meeting 2024.01.04]] -- TBD
 - [[January 9, 2024|Project Meeting 2024.01.09]] -- TBD
 - [[January 11, 2024|Project Meeting 2024.01.11]] -- TBD
