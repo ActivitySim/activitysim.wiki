@@ -1,7 +1,4 @@
 ### Upcoming Meetings
-- December 21, 2023 -- cancelled
-- December 26, 2023 -- cancelled
-- December 28, 2023 -- cancelled
 - [[January 2, 2024|Project Meeting 2024.01.02]] -- Wrap-up of Phase 8
 - [[January 4, 2024|Project Meeting 2024.01.04]] -- TBD
 - [[January 9, 2024|Project Meeting 2024.01.09]] -- TBD
