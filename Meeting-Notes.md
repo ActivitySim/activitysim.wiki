@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[January 2, 2024|Project Meeting 2024.01.02]] -- Wrap-up of Phase 8
 - [[January 4, 2024|Project Meeting 2024.01.04]] -- Wrap-up of Phase 8
 - [[January 9, 2024|Project Meeting 2024.01.09]] -- TBD
 - [[January 11, 2024|Project Meeting 2024.01.11]] -- TBD
