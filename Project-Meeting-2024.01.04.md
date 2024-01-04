@@ -1,6 +1,13 @@
 # Agenda
-## Admin Items
-## Close out Phase 8 tasks
+* Close out Phase 8 tasks
+* Admin Items
+
+# Action Items
+* 
+
+# Meeting Notes
+
+### Close out Phase 8 tasks
 * CS
   * Project Mgmt
   * Unit Testing: Replace Orca 
@@ -13,3 +20,5 @@
   * Data Type Update / Memory Profiling 
 * RSG
   * Input Checker
+
+### Admin Items
