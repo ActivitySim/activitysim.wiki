@@ -1,8 +1,7 @@
 ### Upcoming Meetings
-- [[January 4, 2024|Project Meeting 2024.01.04]] -- Wrap-up of Phase 8
-- [[January 9, 2024|Project Meeting 2024.01.09]] -- TBD
-- [[January 11, 2024|Project Meeting 2024.01.11]] -- TBD
-- [[January 16, 2024|Project Meeting 2024.01.16]] -- TBD
+- January 9, 2024 -- TBD
+- [[January 11, 2024|Project Meeting 2024.01.11]] -- Canceled
+- [[January 16, 2024|Project Meeting 2024.01.16]] -- Admin Items
 - [[January 18, 2024|Project Meeting 2024.01.18]] -- TBD
 - [[January 23, 2024|Project Meeting 2024.01.23]] -- Vehicle Type and School Escorting Performance
 - [[January 25, 2024|Project Meeting 2024.01.25]] -- TBD
@@ -12,6 +11,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[January 4, 2024|Project Meeting 2024.01.04]] -- Wrap-up of Phase 8
 - [[December 12, 2023|Project Meeting 2023.12.12]] -- Data Type Optimization Testing Update (WSP)
 - [[November 28, 2023|Project Meeting 2023.11.28]] -- User's Guide Update (CS)
 - [[November 14, 2023|Project Meeting 2023.11.14]] -- Input Checker (RSG) and Component Documentation (CS) Updates
