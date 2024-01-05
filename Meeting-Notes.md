@@ -1,7 +1,7 @@
 ### Upcoming Meetings
-- January 9, 2024 -- TBD
-- [[January 11, 2024|Project Meeting 2024.01.11]] -- Canceled
-- [[January 16, 2024|Project Meeting 2024.01.16]] -- Admin Items
+- January 9, 2024 -- Canceled
+- [[January 11, 2024|Project Meeting 2024.01.11]] -- Admin Items
+- [[January 16, 2024|Project Meeting 2024.01.16]] -- TBD
 - [[January 18, 2024|Project Meeting 2024.01.18]] -- TBD
 - [[January 23, 2024|Project Meeting 2024.01.23]] -- Vehicle Type and School Escorting Performance
 - [[January 25, 2024|Project Meeting 2024.01.25]] -- TBD
