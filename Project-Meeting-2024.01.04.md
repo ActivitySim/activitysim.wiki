@@ -3,7 +3,10 @@
 * Admin Items
 
 # Action Items
-* 
+* WSP to complete CS pull request for Component Documentation
+* Update on Data Type Optimization PR
+* CS to complete RSG's input checker pull request
+* Joe to draft scopes of work for Phase 9 general support and PM tasks
 
 # Meeting Notes
 
