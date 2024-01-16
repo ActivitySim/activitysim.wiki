@@ -9,7 +9,6 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
-- [[January 11, 2024|Project Meeting 2024.01.11]] -- Admin Items
 - [[January 4, 2024|Project Meeting 2024.01.04]] -- Wrap-up of Phase 8
 - [[December 12, 2023|Project Meeting 2023.12.12]] -- Data Type Optimization Testing Update (WSP)
 - [[November 28, 2023|Project Meeting 2023.11.28]] -- User's Guide Update (CS)
