@@ -4,3 +4,4 @@
   * CS PR for Component Documentation (check-in on WSP review)
   * WSP PR for Data Type Optimization
   * RSG PR for Input Checker
+* Issue prioritization / milestones
