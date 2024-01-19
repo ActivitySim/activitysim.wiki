@@ -1,4 +1,5 @@
 ### Upcoming Meetings
+- January 23, 2024 -- Cancelled
 - [[January 25, 2024|Project Meeting 2024.01.25]] -- Admin
 - [[January 30, 2024|Project Meeting 2024.01.30]] -- TBD
 
