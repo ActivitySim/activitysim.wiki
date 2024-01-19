@@ -1,6 +1,6 @@
 ### Upcoming Meetings
 - [[January 25, 2024|Project Meeting 2024.01.25]] -- Admin
-- [[January 30, 2024|Project Meeting 2024.01.30]] -- Vehicle Type and School Escorting Performance
+- [[January 30, 2024|Project Meeting 2024.01.30]] -- TBD
 
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
