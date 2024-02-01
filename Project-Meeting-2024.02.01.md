@@ -22,14 +22,14 @@
 * Next steps:
   * For the next few days – closing out Phase 8.
   * Then, in parallel:
-    * Benchmark the a one-zone canonical example (MTC).
+    * Benchmark the one-zone canonical example (MTC).
     * RSG is leading the BayDAG PRs and merging to create the two-zone canonical example.
   * Is there a scheme to review and evaluate things as results start to come through? How will that information exchange be done?
-    * Everything will be on Github. For example, an open issue is what is the performance of the MTC one-zone model, and the issue will grow with comments that can include results from the different contractors model runs.
+    * Everything will be on Github. For example, an open issue is: What is the performance of the MTC one-zone model. The issue will grow with comments that can include results from the different contractors' model runs.
     * Is there some way, for this effort, to access the interactive dashboards that Sijia has created in the past? 
-    * Sijia can provide the scripts to each bench contractor’s work flow. 
-    * Everyone can run the scripts, send their files to Sijia, and she can combine into a unified workbook.
-    * Sijia can make the Tableau dashboard public for those that may want to dig into the data.
+      * Sijia can provide the scripts to be incorporated into each bench contractor’s work flow. 
+      * Everyone can run the scripts, send their files to Sijia, and she can combine into a unified workbook.
+      * Sijia can make the Tableau dashboard public for those that may want to dig into the data.
 ### AMPO Conference
 * What can we present on? 
   * What is ActivitySim and who/how are people using it?
