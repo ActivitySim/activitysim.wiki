@@ -16,6 +16,7 @@
   * In Progress
     * Data Type Optimization ([Issue #782](https://github.com/ActivitySim/activitysim/pull/782)): this has been reviewed by Jeff recently and should be merged this afternoon.
     * Compatibility with Pydantic 2.x ([Issue #795](https://github.com/ActivitySim/activitysim/issues/795)): A recent test was failing because of the Pydantic version. Jeff updated the code to be compatible with Pydantic version 2. David Hensle to review PR.
+    * Added stricter joining of annotated fields ([Issue #672](https://github.com/ActivitySim/activitysim/pull/672/files/e8cb5f40933078bb612d3c96b13dd9d53ba5b790..70ab2ccea20c5f27247ecc10cc5e24137db8c073))
     * Once the two above PRs are merged, then a new release can be made, hopefully by the end of this week, allowing the bench contractors to start the benchmark profiling for the MTC Example next week.
 
   * To Do
