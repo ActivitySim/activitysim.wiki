@@ -1,6 +1,5 @@
 ### Upcoming Meetings
 
-- February 6, 2024 - Optimization Engineering Team - small group meeting
 - [[February 8, 2024|Project Meeting 2024.02.08]] -- TBD
 - February 13, 2024 - Optimization Engineering Team - small group meeting
 - [[February 15, 2024|Project Meeting 2024.02.15]] -- TBD
