@@ -1,2 +1,2 @@
 # Agenda
-* Phase 9a update
+* Phase 8 wrap-up / Phase 9a update
