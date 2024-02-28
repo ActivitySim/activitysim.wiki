@@ -1,7 +1,4 @@
 ### Upcoming Meetings
-- February 20, 2024 - Optimization Engineering Team - small group meeting
-- [[February 22, 2024|Project Meeting 2024.02.22]] -- TBD
-- February 27, 2024 - Optimization Engineering Team - small group meeting
 - [[February 29, 2024|Project Meeting 2024.02.29]] -- TBD
 - March 5, 2024 - Optimization Engineering Team - small group meeting
 - [[March 7, 2024|Project Meeting 2024.03.07]] -- TBD
@@ -15,6 +12,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[February 22, 2024|Project Meeting 2024.02.22]] -- TBD
 - [[February 15, 2024|Project Meeting 2024.02.15]] -- TBD
 - [[February 8, 2024|Project Meeting 2024.02.08]] -- Update on Phase 9a activities
 - [[February 1, 2024|Project Meeting 2024.02.01]] -- Admin, update on Phase 9a activities
