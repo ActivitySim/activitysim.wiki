@@ -2,8 +2,8 @@
 - [[February 29, 2024|Project Meeting 2024.02.29]] -- Admin, update on Phase 9a activities
 - March 5, 2024 - Optimization Engineering Team - small group meeting
 - [[March 7, 2024|Project Meeting 2024.03.07]] -- TBD
-- March 12, 2024 - Optimization Engineering Team - small group meeting
-- [[March 14, 2024|Project Meeting 2024.03.14]] -- TBD
+- March 12, 2024 - Optimization Engineering Team - small group meeting (Jeff out)
+- [[March 14, 2024|Project Meeting 2024.03.14]] -- TBD (Jeff out)
 - March 20, 2024 - Optimization Engineering Team - small group meeting
 - [[March 21, 2024|Project Meeting 2024.03.21]] -- TBD
 
