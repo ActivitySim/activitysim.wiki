@@ -3,8 +3,11 @@
 
 ## Use Case / Application Presentation Ideas
 * ARC to present an update on their ActivitySim implementation, provide lessons learned, particularly with versioning.
-* SANDAG's visualization efforts
+* Visualization
+  * SANDAG's visualization efforts
+  * Examples of SimWrapper use
 * Future year scenario inputs for vehicle type (SANDAG or SEMCOG are likely first to develop these and could be candidates for presentation on how they were developed, implemented/applied.)
+* Data storage
 
 ## Technical Working Group - potential discussion items
 * Decide whether or not to have different versions of components or a swtich the incorporates multiple options. See [June 9 meeting notes](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.06.09) for more context.
