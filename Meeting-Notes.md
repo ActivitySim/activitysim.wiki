@@ -1,6 +1,4 @@
 ### Upcoming Meetings
-- March 28, 2024 -- canceled
-- April 2, 2024 - Optimization Engineering Team - small group meeting
 - [[April 4, 2024|Project Meeting 2024.04.04]] -- Admin, update on Phase 9a activities
 - April 9, 2024 - Optimization Engineering Team - small group meeting
 - [[April 11, 2024|Project Meeting 2024.04.11]]- Admin, update on Phase 9a activities
