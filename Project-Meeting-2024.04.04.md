@@ -9,7 +9,7 @@
 
 # Meeting Notes
 
-**Note that Michelle was unable to access a recording of this meeting. For those that did attend - please add notes!**  $${\color{red}Red}$$
+$${\color{red}**Note that Michelle was unable to access a recording of this meeting. For those that did attend - please add notes!**}$$
 
 * Project Admin
   * New [New AMPO webpage](https://research.ampo.org/activitysim) available
