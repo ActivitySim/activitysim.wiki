@@ -11,9 +11,8 @@
 
 * Project Admin
   * New [New AMPO webpage](https://research.ampo.org/activitysim) available
-    1. How to bring to top of Google search
-    2. Review and update https://activitysim.github.io
-      * Jeff will get rid of activitysim.github.io and have it redirect to https://research.ampo.org/activitysim
+    1. How to bring to top of Google search - no one really knows how to do this, instead, Jeff will redirect existing pages to the new one
+    2. Review and update https://activitysim.github.io _Jeff will get rid of activitysim.github.io and have it redirect to https://research.ampo.org/activitysim_
     3. Review and update https://github.com/ActivitySim/activitysim/wiki
     4. Agency bios for webpage
     5. Press release / AMPO newsletter
