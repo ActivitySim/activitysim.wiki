@@ -7,7 +7,6 @@
 - May 14, 2024 - Optimization Engineering Team - small group meeting
 - [[May 16, 2024|Project Meeting 2024.05.16]] - Admin, update on Phase 9a activities
 
-
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
