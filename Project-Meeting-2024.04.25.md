@@ -5,8 +5,6 @@
   * May 9 Agenda
 * Phase 9a Updates
 
-# Action Items
-
 # Meeting Notes
 ###  Project Admin
 * Phase 9b Contracting: There are things to follow-up on from the most recent partners-only meeting, requiring more internal partner discussions. The budget info has been provided by all the consultants, so nothing else is needed.
