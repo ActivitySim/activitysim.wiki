@@ -2,7 +2,8 @@
 * Project Admin
 * Visualization
   * PSRC model validation notebooks
-  * Examples of SimWrapper use?
+  * SFCTA use of SimWrapper
+  * SimWrapper for matrices ("skimwrapper")
 * Technical updates
 
 # Meeting Notes
