@@ -5,6 +5,7 @@
 Consultant team to run the following tests:
 1. WSP: Running with the blosc skims (instead of zlive)
 2. WSP: Setting all the threads set to 1
+
         import os
         os.environ["MKL_NUM_THREADS"] = "1"
         os.environ["OMP_NUM_THREADS"] = "1"
