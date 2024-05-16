@@ -29,7 +29,7 @@
 * Simwrapper for matrices (“skimwrapper”)
   * Simwrapper is being used with DaySim for SFCTA, with ActivitySim, and now MatSim in europe
   * It now has the ability to load and view/visualization matrices
-  * Go to Simwrapper.github.io/staging
+  * Go to [Simwrapper.github.io/staging](Simwrapper.github.io/staging)
     * Scroll down and click on HDF5 matrix table 
     * You can drag and drop hdf or omx files and visualize it
     * You can use the map or data view
