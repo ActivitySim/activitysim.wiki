@@ -19,3 +19,11 @@ Consultant team to run the following tests:
 6. WSP: Running the notebook with threads set to 1
 
 # Meeting Notes
+* Running SANDAG ABM3 with sharrow on (WSP)
+  * Skims are still taking a [very long time to load](https://github.com/ActivitySim/sandag-abm3-example/issues/8). 
+    * Before it was taking 18 hours, now it's taking 12 hours - less time, but still very long. This result has been replicated, so it is not an anomaly.
+    * Loading skims independently in the notebook took a short time, but those times have not been replicated when running in the ActivitySim environment.
+  * There was a hypothesis that the long run times are due to the memory profiling process. That was turned off but did not help the problem.
+  * A number of tests were suggested. WSP and RSG will run individual tests and see if anything changes. CS will also run this same test on their machines.
+* Running SANDAG ABM3 with sharrow off (RSG)
+  * David was able to run the model with sharrow off and results are similar as before (24 hours to run, RAM peaked at 536GBs), so nothing was broken with recent changes. Details can be found in [the issue](https://github.com/ActivitySim/sandag-abm3-example/issues/7).
