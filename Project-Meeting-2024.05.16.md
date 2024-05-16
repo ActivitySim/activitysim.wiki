@@ -14,7 +14,7 @@ Consultant team to run the following tests:
         os.environ["VECLIB_MAXIMUM_THREADS"] = "1"
         os.environ["NUMEXPR_NUM_THREADS"] = "1"
 3. WSP: Turn off default memory reporting in ActivitySim.
-4. RSG: Run the loading step, with sharrow on, using SEMCOG’s skims, which are smaller than SANDAG’s but still large, about 65GBs 
+4. RSG: Run the loading step, with sharrow on, using SEMCOG’s skims (about 65GBs)
 5. RSG: Run SANDAG ABM3 with sharrow on (to replicate Sijia's same results)
 6. WSP: Running the notebook with threads set to 1
 
