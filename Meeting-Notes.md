@@ -1,6 +1,5 @@
 ### Upcoming Meetings
 
-- _June 11, 2024 - Optimization Engineering Team - canceled, but holding partners-only meeting instead_
 - [[June 13, 2024|Project Meeting 2024.06.13]] - Admin, update on Phase 9a activities
 - June 18, 2024 - Optimization Engineering Team
 - [[June 20, 2024|Project Meeting 2024.06.20]]
