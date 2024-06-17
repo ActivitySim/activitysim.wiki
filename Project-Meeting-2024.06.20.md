@@ -3,4 +3,3 @@
 * Admin
   * Contracting
   * Phase 9b Updates
-  * AMPO conference
