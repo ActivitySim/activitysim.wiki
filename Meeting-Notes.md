@@ -5,7 +5,6 @@
 - June 25, 2024 - Optimization Engineering Team
 - [[June 27, 2024|Project Meeting 2024.06.27]]
 
-
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
