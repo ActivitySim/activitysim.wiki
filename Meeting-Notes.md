@@ -16,7 +16,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
-- [[June 20, 2024|Project Meeting 2024.06.20]]
+- [[June 20, 2024|Project Meeting 2024.06.20]] - Admin, update on Phase 9a activities
 - [[June 13, 2024|Project Meeting 2024.06.13]] - Admin, update on Phase 9a activities
 - [[June 6, 2024|Project Meeting 2024.06.06]] - Admin, update on Phase 9a activities
 - [[May 30, 2024|Project Meeting 2024.05.30]] - Admin, update on Phase 9a activities
