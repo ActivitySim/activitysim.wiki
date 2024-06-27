@@ -34,7 +34,7 @@
     * Result: Hardware is not the root of the issue. 
     * Original Hypothesis: Issue with memory bandwidth. 
     * New Hypothesis: Supporting a different hardware limitation, which could be the issue - On-chip memory cache. If run only with 36 processes, each thread can grasp 5-6 megabytes of memory for its calculations. Computations can compute faster with fewer threads.
-* How to process in the multi-process configuration, which agencies will inevitably run? Will not necessary see improved performance with increased processes. 
+* How to process in the multi-process configuration, which agencies will inevitably run? Will not necessarily see improved performance with increased processes. 
   * RSG to re-run according to Jeff’s hypothesis.
   * New columns added to Spreadsheet: 
     * Numba Multi-Threading Limits
