@@ -19,7 +19,7 @@
     * Jeff N.
     * Reach out to SANDAG 
   * Hope for more MPOs than consultants.
-  * Potential for 3 speakers in the 50-minute Activity Sim time slot.
+  * Potential for 3 speakers in the 50-minute ActivitySim time slot.
 * Draft Task Orders
   * Joe shared last week and received feedback from RSG and WSP.
   * Phase 9b should be buttoned up within the next few days.
