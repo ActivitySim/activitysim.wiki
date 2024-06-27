@@ -1,7 +1,5 @@
 ### Upcoming Meetings
 
-- _June 25, 2024 - canceled_
-- [[June 27, 2024|Project Meeting 2024.06.27]]
 - July 2, 2024 - Small Engineering Team meeting
 - _July 4, 2024 - canceled_
 - July 9, 2024 - Small Engineering Team meeting
@@ -16,6 +14,7 @@
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[June 27, 2024|Project Meeting 2024.06.27]] - Admin, Run Performance Results
 - [[June 20, 2024|Project Meeting 2024.06.20]] - Admin, update on Phase 9a activities
 - [[June 13, 2024|Project Meeting 2024.06.13]] - Admin, update on Phase 9a activities
 - [[June 6, 2024|Project Meeting 2024.06.06]] - Admin, update on Phase 9a activities
