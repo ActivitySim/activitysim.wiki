@@ -1,7 +1,7 @@
 # Agenda
 * Admin
   * Agreement Confirmation
-  * End of Fiscal ?Year - June 30,2024
+  * End of Fiscal Year - June 30,2024
   * AMPO Conference
 * Latest Run Results (https://camsys.sharepoint.com/:x:/r/sites/ActivitySim/Shared%20Documents/General/Phase%209a/RunMatrix_PerformanceResults.xlsx?d=w03a959f8910a40e7aa95ca408cc525d4&csf=1&web=1&e=diOkwr)
 
@@ -14,9 +14,9 @@
   * Please submit invoices before end of fiscal year – June 30, 224.
 * AMPO Conference
   * Anticipated Participants:
-    * MWCOG (Mark Moran)
+    * MWCOG (Mark M.)
     * RSG (Joel and David H.)
-    * Jeff Newman
+    * Jeff N.
     * Reach out to SANDAG 
   * Hope for more MPOs than consultants.
   * Potential for 3 speakers in the 50-minute Activity Sim time slot.
