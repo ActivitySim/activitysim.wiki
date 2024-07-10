@@ -11,7 +11,7 @@
   * Traditionally, 3 months to receive checks from agencies.
   * Please check with respective admin/finance departments. Please alert the consortium if missing any information.
 * Budget - End of Fiscal Year
-  * Please submit invoices before end of fiscal year – June 30, 224.
+  * Please submit invoices before end of fiscal year (June 30, 2024) by the end of July.
 * AMPO Conference
   * Anticipated Participants:
     * MWCOG (Mark M.)
