@@ -1,8 +1,5 @@
 ### Upcoming Meetings
 
-- July 2, 2024 - Small Engineering Team meeting
-- _July 4, 2024 - canceled_
-- July 9, 2024 - Small Engineering Team meeting
 - [[July 11, 2024|Project Meeting 2024.07.11]]
 - July 16, 2024 - Small Engineering Team meeting
 - [[July 18, 2024|Project Meeting 2024.07.18]]
