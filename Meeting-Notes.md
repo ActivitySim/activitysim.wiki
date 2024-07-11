@@ -1,7 +1,7 @@
 ### Upcoming Meetings
 
 - _July 16, 2024 - canceled_
-- [[July 18, 2024|Project Meeting 2024.07.18]]
+- [[July 18, 2024|Project Meeting 2024.07.18]] - Phase 9a wrap-up status, Phase 9b kick-off
 - July 23, 2024 - Small Engineering Team meeting
 - [[July 25, 2024|Project Meeting 2024.07.25]]
 
