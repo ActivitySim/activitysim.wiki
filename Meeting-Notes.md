@@ -1,15 +1,20 @@
 ### Upcoming Meetings
 
-- _July 16, 2024 - canceled_
-- [[July 18, 2024|Project Meeting 2024.07.18]] - Phase 9a wrap-up status, Phase 9b kick-off
-- July 23, 2024 - Small Engineering Team meeting
-- [[July 25, 2024|Project Meeting 2024.07.25]]
+- _all Tuesday meetings are canceled until (and resuming on) September 10_
+- [[July 25, 2024|Project Meeting 2024.07.25]] - Admin, Phase 9a wrap-up status, Phase 9b kick-off
+- [[August 1, 2024|Project Meeting 2024.08.01]] 
+- [[August 8, 2024|Project Meeting 2024.08.08]] 
+- [[August 15, 2024|Project Meeting 2024.08.15]] 
+- [[August 22, 2024|Project Meeting 2024.08.22]] 
+- [[August 29, 2024|Project Meeting 2024.08.29]] 
+- [[September 5, 2024|Project Meeting 2024.09.05]] 
 
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 - [[Future Tasks|Future Tasks]] -- Running list of ideas for future tasks
 
 ### Meeting Notes
+- [[July 18, 2024|Project Meeting 2024.07.18]] - Admin, Phase 9a wrap-up status
 - [[July 11, 2024|Project Meeting 2024.07.11]] - Admin, update on Phase 9a activities
 - [[June 27, 2024|Project Meeting 2024.06.27]] - Admin, update on Phase 9a activities
 - [[June 20, 2024|Project Meeting 2024.06.20]] - Admin, update on Phase 9a activities
