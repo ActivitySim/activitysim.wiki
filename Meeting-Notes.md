@@ -1,9 +1,9 @@
 ### Upcoming Meetings
 
 - _all Tuesday meetings are canceled until (and resuming on) September 10_
-- [[August 1, 2024|Project Meeting 2024.08.01]] - Phase 9b Work from Home Representation
+- [[August 1, 2024|Project Meeting 2024.08.01]] - canceled
 - [[August 8, 2024|Project Meeting 2024.08.08]] - Phase 9b Estimation Mode
-- [[August 15, 2024|Project Meeting 2024.08.15]] 
+- [[August 15, 2024|Project Meeting 2024.08.15]] - Phase 9b Work from Home Representation
 - [[August 22, 2024|Project Meeting 2024.08.22]] 
 - [[August 29, 2024|Project Meeting 2024.08.29]] 
 - [[September 5, 2024|Project Meeting 2024.09.05]] 
