@@ -1,5 +1,6 @@
 # Agenda
 ### Admin
+* AMPO Updates
 ### Phase 9b
 * RSG/Driftless Labs presentation on proposed Estimation Mode enhancements
 
@@ -16,20 +17,18 @@
   * An initial set of steps that include processing of raw survey data, formatting and cleaning the data to align with ActivitySim, and an infer.py step that will merge the data with alternative numbers to merge the data with the ActivitySim levers. Then you run ActivitySim and are likely to get an error because of some quirk in the data that doesn’t completely align with ActivitySim. This iterates until you no longer encounter errors.
   * Once you have your estimation data bundles created, you can use the post-processing Larch estimation functionality (demos set up in Jupyter notebooks) to iteratively work with ActivitySim to have new variables and new terms to try in the specification for whichever model that you’re working on.
   * For example, work from home is very specific to the survey data and the model. There are many ways to ask questions about it and to account for it in models. There isn’t much to do to streamline the initial processing of the data, but improvements can be made during the iteration processes between ActivitySim estimation mode and Larch.
-  * In Estimation model, you feed it an initial specification that you want test, it writes out the model spec, runs the model like normal, and then overwrites modeled choice with survey choice. Out of this process is an estimation data bundle: including the model settings that you have in your configs folder, the coefficients and the specs, and the chooser data and evaluated expressions.
-  * Those data get loaded into Larch and the Larch outputs some summaries to review the output statistics and newly estimated coefficients to plug back into the model. 
-  * However, a lot of the time, we want to make changes to the specification – such as remove or add new terms. The process needs to be iterated again to make the new calculations with the new spec, to get the utilities in the estimation data bundle.
-  * The proposed improvements will make it easier to pick stuff and then try it out and not have to go back to ActivitySim constantly to recalculate values.
+  * In estimation mode, you feed it an initial specification that you want test, it writes out the model spec, runs the model like normal, and then overwrites modeled choice with survey choice. Out of this process is an estimation data bundle including the model settings that you have in your configs folder, the coefficients and the specs, and the chooser data and evaluated expressions. Those data get loaded into Larch and the Larch outputs some summaries to review the output statistics and newly estimated coefficients to plug back into the model. 
+  * However, a lot of the time, we want to make changes to the specification – such as remove or add new terms. The process needs to be iterated again to make the new calculations with the new spec, to get the utilities in the estimation data bundle. The proposed improvements will make it easier to pick stuff and then try it out and not have to go back to ActivitySim constantly to recalculate values.
 * Improvements
   * Run time improvements
-  * Estimation mode runs in single-process. If you have different processes trying to write to the same file, it can crash with permission errors. To get around this is, we're going to write each subset of the estimation data bundle to its own folder and output file, and then we'll coalesce them all together at the end so that they can be read in as one full complete file.
+    * Estimation mode currently runs in single-process. If you have different processes trying to write to the same file, it can crash with permission errors. To get around this is, we're going to write each subset of the estimation data bundle to its own folder and output file, and then we'll coalesce them all together at the end so that they can be read in as one full complete file.
   * Estimation data bundle writing is slow and plan to move to multiprocess. To increase the speed and decrease space, files can be written to non-CSV formats like parquet. We did this for ActivitySim pipeline files and will do the same thing for estimation data bundles. 
   * Estimation files are very large because, in destination choice models for example, there is data for every single alternative, especially with MAZs, for example. Very slow when writing to disk and slow with working in Larch.
   * Instead of writing them all out – destinations can be sampled in estimation data bundle. The BayDAG PR included some of this, but need to make sure it works universally and update documentation to show how it works with Larch.
-  * All improvements would be invisible to the users, everything handled under the hood
+  * All improvements would be invisible to the users, with everything handled under the hood.
   * Is there going to be benchmarking statements on this?
-  * Will do that for the SF dataset that they have available, but not for other surveys
-  * For SANDAG, it was about 8 hour run time (but not sure that was all the models) and 40GB estimation data bundle.
+    * Will do that for the SF dataset that they have available, but not for other surveys
+    * For SANDAG, it was about an 8-hour run time (but not sure that was all the models) and 40GB estimation data bundle.
 * Useability Improvements
   * Removing ActivitySim Loop
     * Want to remove the iterative loop of running ActivitySim and then modify the specs and updated coefficients to be seamless
