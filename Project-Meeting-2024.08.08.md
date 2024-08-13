@@ -24,18 +24,17 @@
 * Improvements
   * Run time improvements
     * Estimation mode currently runs in single-process. If you have different processes trying to write to the same file, it can crash with permission errors. To get around this is, we're going to write each subset of the estimation data bundle to its own folder and output file, and then we'll coalesce them all together at the end so that they can be read in as one full complete file.
-  * Estimation data bundle writing is slow and plan to move to multiprocess. To increase the speed and decrease space, files can be written to non-CSV formats like parquet. We did this for ActivitySim pipeline files and will do the same thing for estimation data bundles. 
-  * Estimation files are very large because, in destination choice models for example, there is data for every single alternative, especially with MAZs, for example. Very slow when writing to disk and slow with working in Larch.
-  * Instead of writing them all out – destinations can be sampled in estimation data bundle. The BayDAG PR included some of this, but need to make sure it works universally and update documentation to show how it works with Larch.
+  * Estimation data bundle writing is slow and an improvement would be to move to multiprocess. To increase the speed and decrease space, files can be written to non-CSV formats like parquet. We did this for ActivitySim pipeline files and will do the same thing for estimation data bundles. 
+  * Estimation files are very large because, in destination choice models for example and especially with MAZs, since there is data for every single alternative. Writing to disk is very slow and it's slow to work in Larch. Instead of writing them all out, destinations in estimation data bundle can be sampled in estimation data bundle. The BayDAG PR included some of this, but we need to make sure it works universally and update documentation to show how it works with Larch.
   * All improvements would be invisible to the users, with everything handled under the hood.
   * Is there going to be benchmarking statements on this?
-    * Will do that for the SF dataset that they have available, but not for other surveys
+    * Will do that for the SF dataset that they have available, but not for other surveys.
     * For SANDAG, it was about an 8-hour run time (but not sure that was all the models) and 40GB estimation data bundle.
-* Useability Improvements
+* Usability Improvements
   * Removing ActivitySim Loop
-    * Want to remove the iterative loop of running ActivitySim to seamlessly modify the specs and updated coefficients 
-    * Experience would be to keep the specs open, modify, and then hit run on estimation in Larch
-    * When adding a new variable, the expressions would be calculated directly so that (assuming the data already exists in the estimation data) it would calculate the utility on the fly
+    * Want to remove the iterative loop of running ActivitySim to seamlessly modify the specs and updated coefficients.
+    * Experience would be to keep the specs open, modify, and then hit run on estimation in Larch.
+    * When adding a new variable, the expressions would be calculated directly so that (assuming the data already exists in the estimation data) it would calculate the utility on the fly.
   * Larch Reporting
     * Estimation can fail for several reasons and Larch reports them, but we want to do some high level error reporting to help the user catch what’s going on. 
   * Add Predict Functionality
