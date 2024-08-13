@@ -13,9 +13,8 @@
 ## Phase 9a Update
 * The new release (1.3) is very close, expected within the next week. Members are invited to test out the new code and create issues if anything breaks.
 ## Phase 9b - Estimation Mode Improvements
-** See presentation: 
-[Phase9B_estimation_enhancements_pt1.pptx](https://github.com/user-attachments/files/16604570/Phase9B_estimation_enhancements_pt1.pptx)
-**
+**See presentation: 
+[Phase9B_estimation_enhancements_pt1.pptx](https://github.com/user-attachments/files/16604570/Phase9B_estimation_enhancements_pt1.pptx)**
 * Current process
   * An initial set of steps that include processing of raw survey data, formatting and cleaning the data to align with ActivitySim, and an infer.py step that will merge the data with alternative numbers to merge the data with the ActivitySim levers. Then you run ActivitySim and are likely to get an error because of some quirk in the data that doesn’t completely align with ActivitySim. This iterates until you no longer encounter errors.
   * Once you have your estimation data bundles created, you can use the post-processing Larch estimation functionality (demos set up in Jupyter notebooks) to iteratively work with ActivitySim to have new variables and new terms to try in the specification for whichever model that you’re working on.
