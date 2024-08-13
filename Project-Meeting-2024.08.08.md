@@ -33,16 +33,16 @@
     * For SANDAG, it was about an 8-hour run time (but not sure that was all the models) and 40GB estimation data bundle.
 * Useability Improvements
   * Removing ActivitySim Loop
-    * Want to remove the iterative loop of running ActivitySim and then modify the specs and updated coefficients to be seamless
+    * Want to remove the iterative loop of running ActivitySim to seamlessly modify the specs and updated coefficients 
     * Experience would be to keep the specs open, modify, and then hit run on estimation in Larch
-    * With a new variable – the expressions would be calculated directly so that (assuming the data is already exists in the estimation data) it would calculate the utility on the fly
+    * When adding a new variable, the expressions would be calculated directly so that (assuming the data already exists in the estimation data) it would calculate the utility on the fly
   * Larch Reporting
-    * Estimation can fail for several reasons and Larch reports them, but want to do some high level error reporting to help the user catch what’s going on. 
+    * Estimation can fail for several reasons and Larch reports them, but we want to do some high level error reporting to help the user catch what’s going on. 
   * Add Predict Functionality
-    * Comparing how well the predictions are being made to the survey data. Now, to get this, you have to go to ActivitySim. Want to add that to Larch.
+    * In order to get comparisons on how well the predictions are being made to the survey data, you currently have to go to ActivitySim. This effort will add that functionality to Larch.
 * Questions
-  * Is the performance testing going to be one and two-zone models, or just two?
-    * Performance enhancements are expected to have greater benefits for the two-zone models because they are much bigger.
-    * No difference in the code for one or two zone systems, doesn’t differentiate.
-    * One of the benefits of using only one set of survey data (the SF one), it’s not pure survey data (small, synthesized/fake survey data) and can be made publicly available.
-    * Want to make sure that the dataset used for testing has consensus, so partners to continue to think about this.
+  * Is the performance testing going to be one- and two-zone models, or just two?
+    * Performance enhancements are expected to have greater benefits for the two-zone models because the files sizes (and computations) are much bigger.
+    * No difference in the code for one or two zone systems, it won't differentiate.
+    * One of the benefits of using only one set of survey data (the SF one), is that it’s not pure survey data (it's small, synthesized/fake survey data) and can be made publicly available.
+    * Want to make sure there is consensus on the dataset used for testing, so partners to continue to think about this.
