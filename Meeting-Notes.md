@@ -1,17 +1,15 @@
 ### Upcoming Meetings
-
-
-- [[August 20, 2024|Project Meeting 2024.08.20]] - Admin
-- [[August 22, 2024|Project Meeting 2024.08.22]] - Work from Home
+_August 22, 2024 meeting canceled_
 - [[August 27, 2024|Project Meeting 2024.08.27]] - Admin
-- [[August 29, 2024|Project Meeting 2024.08.29]] 
+- [[August 29, 2024|Project Meeting 2024.08.29]] - Phase 9b Updates
+- [[September 3, 2024|Project Meeting 2024.09.05]] 
 - [[September 5, 2024|Project Meeting 2024.09.05]] 
 
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
-
+- [[August 20, 2024|Project Meeting 2024.08.20]] - Admin
 - [[August 8, 2024|Project Meeting 2024.08.08]] - Phase 9b Estimation Mode
 - [[July 25, 2024|Project Meeting 2024.07.25]] - Admin, Phase 9a wrap-up status, Phase 9b kick-off
 - [[July 18, 2024|Project Meeting 2024.07.18]] - Admin, Phase 9a wrap-up status
