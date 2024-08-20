@@ -1,4 +1,4 @@
 * **CS** to investigate and propose approaches for easier searching/archiving for meeting presentation and recordings. ([May 23 2023 Meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2023.05.23))
 * **Joe** to develop a proposed process for submitting papers or presentations to conferences by _date TBD_. ([May 18 2023 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2023.05.18))
 * **Jeff** o isolate the SEMCOG extension incorporation and create a separate pull request for review (from [November 3 meeting](https://github.com/ActivitySim/activitysim/wiki/Project-Meeting-2022.11.03).
-* **Jeff** to release v1.2.1 with PopulationSim.
+
