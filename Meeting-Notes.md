@@ -1,7 +1,7 @@
 ### Upcoming Meetings
 _August 22, 2024 meeting canceled_
-- [[August 27, 2024|Project Meeting 2024.08.27]] - Admin, Continued
-- [[August 29, 2024|Project Meeting 2024.08.29]] - Admin, Continued
+- [[August 27, 2024|Project Meeting 2024.08.27]] - Admin Transition
+- [[August 29, 2024|Project Meeting 2024.08.29]] - Admin Transition
 - [[September 3, 2024|Project Meeting 2024.09.05]]
 - [[September 5, 2024|Project Meeting 2024.09.05]]  - Phase 9b Updates
 
