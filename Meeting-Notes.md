@@ -1,6 +1,4 @@
 ### Upcoming Meetings
-_August 22, 2024 meeting canceled_
-- [[August 27, 2024|Project Meeting 2024.08.27]] - Admin Transition
 - [[August 29, 2024|Project Meeting 2024.08.29]] - Admin Transition
 - [[September 3, 2024|Project Meeting 2024.09.05]]
 - [[September 5, 2024|Project Meeting 2024.09.05]]  - Phase 9b Updates
@@ -9,6 +7,7 @@ _August 22, 2024 meeting canceled_
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[August 27, 2024|Project Meeting 2024.08.27]] - Admin Transition
 - [[August 20, 2024|Project Meeting 2024.08.20]] - Admin
 - [[August 8, 2024|Project Meeting 2024.08.08]] - Phase 9b Estimation Mode
 - [[July 25, 2024|Project Meeting 2024.07.25]] - Admin, Phase 9a wrap-up status, Phase 9b kick-off
