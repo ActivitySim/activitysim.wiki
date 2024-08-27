@@ -1,9 +1,9 @@
 ### Upcoming Meetings
 _August 22, 2024 meeting canceled_
-- [[August 27, 2024|Project Meeting 2024.08.27]] - Admin
-- [[August 29, 2024|Project Meeting 2024.08.29]] - Phase 9b Updates
-- [[September 3, 2024|Project Meeting 2024.09.05]] 
-- [[September 5, 2024|Project Meeting 2024.09.05]] 
+- [[August 27, 2024|Project Meeting 2024.08.27]] - Admin, Continued
+- [[August 29, 2024|Project Meeting 2024.08.29]] - Admin, Continued
+- [[September 3, 2024|Project Meeting 2024.09.05]]
+- [[September 5, 2024|Project Meeting 2024.09.05]]  - Phase 9b Updates
 
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
