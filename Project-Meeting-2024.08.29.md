@@ -33,27 +33,26 @@
 ### Administrative Transition
 * AMPO (Mark Moran)
   * Mark polled AMPO members, receiving feedback from 9 out of the 14 members: 8 wanted to go back to AMPO, but SANDAG preferred to find another administrative home. 
-  * MWCOG Executive Director is talking to other executive directors. SEMCOG is trying to arrange a meeting with Bill and has invited both the exec directors and the technical representatives. The meeting has not been scheduled yet but expect it to be somewhere in the September 10-12 timeframe.
-  * This is the path of least resistance but we want to continue exploring other options .
+  * Next steps: MWCOG Executive Director is talking to other executive directors. SEMCOG is trying to arrange a meeting with Bill and has invited both the exec directors and the technical representatives. The meeting has not been scheduled yet but expect it to be somewhere in the September 10-12 timeframe.
+  * This is the path of least resistance but we want to continue exploring other options.
 * Independent non-profit (Joe)
 * Transportation Pooled Fund and Volpe (Joe)
   * Joe has a call set up for next week.
 * University (Alex)
   * The pooled fund that Oregon currently uses with TTI is a federal pooled fund, through another state. It’s a big administrative effort for the state that takes it on. There is interest on the TTI side to form a strong connection with ActivitySim, regardless of where the administrative home of ActivitySim lands. TTI will have a contract mechanism to develop ABMs for MPOs, and ActivitySim has been on their radar as an option.
-  * It can’t be called a “pooled fund” if through TTI because that means something else; it would need to be called something else but would function as such.
-  * It’s still working with the university. It still has to be profitable, needs to make sense financially, not a charity case. 
+  * If the administrative home were to work under this structure, it can’t be called a “pooled fund”; it would need to be called something else but would function as such.
+  * This option would still involve working with a university. It still has to be profitable/make financial sense for the university. 
   * There’s interest in the TTI side to be involved in the code development to some degree. They want to be involved in the technical side, not just the administrative side.
-  * It felt like it would be a very different way to managing the project, very different from AMPO who was hands off and purely administrative support/capabilities. 
-  * Joe and Alex will complete the list of requirements and follow up with TTI to see if they could fulfill those requirements and continue the conversation.
+  * Next steps: Joe and Alex will complete the list of requirements and follow up with TTI to see if they could fulfill those requirements and continue the conversation.
 * AASHTO (Guy)
-  * Oversight board meeting on Monday. They are overwhelmed right now, since Penelope left, and can’t take on anything else. Maybe when they have a new person, they might be able to do something. For now, it is not an option.
-  * Deprioritize – maybe follow-up in January if there isn’t a clear path forward before then
-* NARC – no one wants to take this on
+  * There was oversight board meeting on Monday. They are overwhelmed right now, since Penelope left, and can’t take on anything else. Maybe when they hire a new person, they might be able to do something. For now, it is not an option.
+  * Next steps: Deprioritize and maybe follow-up in January if there isn’t a clear path forward before then.
+* NARC – no one wants to take this on.
 * Zephyr (Joe/Lisa)
-  * Ohio DOT gives Zephyr 0k already and could add another 0k to fund adding a contractor to do the admin stuff. 
+  * Ohio DOT gives Zephyr $10k already and could add another $10k to fund adding a contractor to do the admin stuff. 
   * Zephyr would be the entity collecting the money, but the PMC would be writing the contracts.
 * Alan Horowitz (Rebekah Straub)
-  * He said that he’s retired and has no interest in this. But he did think a small consulting firm could be a home. Basically adding in someone to be the program manager. 
+  * Alan said that he’s retired and has no interest in this, but he did think a small consulting firm could be a home, where they would be the program manager. 
 * Decentralization (Alex)
 * Program Manager (Sijia)
   * WSP provides this type of service.
