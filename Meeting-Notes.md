@@ -1,5 +1,5 @@
 ### Upcoming Meetings
-- [[September 3, 2024|Project Meeting 2024.09.05]] - Admin Transition
+- [[September 3, 2024|Project Meeting 2024.09.03]] - Admin Transition
 - [[September 5, 2024|Project Meeting 2024.09.05]] - Admin Transition
 
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
