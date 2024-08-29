@@ -21,7 +21,6 @@
   * Decentralized option (Alex B)
 
 # Meeting Notes
-
 ### General Admin
 * ActivitySim PM Transition - Rachel Copperman at CS will be taking over Michelle Bina's role on administrative coordination, meeting notes, etc. for ActivitySim. Please email Rachel (RCopperman@camsys.com) for any requests or other things that would have typically gone to Michelle .
 * Australia-compatible meeting once a month - Joe sent out an email about potential times for this meeting. Please respond to that email if you are interested in joining a call with the Australia colleagues.
