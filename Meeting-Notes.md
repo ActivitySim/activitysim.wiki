@@ -1,7 +1,7 @@
 ### Upcoming Meetings
 - [[August 29, 2024|Project Meeting 2024.08.29]] - Admin Transition
-- [[September 3, 2024|Project Meeting 2024.09.05]]
-- [[September 5, 2024|Project Meeting 2024.09.05]]  - Phase 9b Updates
+- [[September 3, 2024|Project Meeting 2024.09.05]] - Admin Transition
+- [[September 5, 2024|Project Meeting 2024.09.05]] - Admin Transition
 
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
