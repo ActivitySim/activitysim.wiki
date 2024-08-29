@@ -1,5 +1,11 @@
 # Roadmap for Implementation
 
+The latest drafts/discussions are here:
+  - https://docs.google.com/document/d/1wsP9oVwcbKr5xOC-3-zIUqR2tKUhAOU80cJBotPPwg8/edit#heading=h.oszcinqhpone
+  - https://drive.google.com/drive/folders/1vyK53-rEHZZswW42VUgAJdIg1e3YhpXW
+
+The content below is original (earlier) work:
+
 This page contains planned versions, or releases, of ActivitySim.  It is intended to be collaboratively created and edited by the partners in this project.  Below are the planned versions and planned features and/or improvements.  Existing releases of ActivitySim are [here](https://github.com/ActivitySim/activitysim/releases) and also on [PyPI](https://pypi.org/project/activitysim/).  Existing releases of PopulationSim are [here](https://github.com/ActivitySim/populationsim/releases) and also on [PyPI](https://pypi.org/project/populationsim/).  
 
   - ActivitySim v1.0 June 2021
