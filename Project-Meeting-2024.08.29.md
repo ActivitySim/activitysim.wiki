@@ -45,7 +45,7 @@
   * There’s interest in the TTI side to be involved in the code development to some degree. They want to be involved in the technical side, not just the administrative side.
   * Next steps: Joe and Alex will complete the list of requirements and follow up with TTI to see if they could fulfill those requirements and continue the conversation.
 * AASHTO (Guy)
-  * There was oversight board meeting on Monday. They are overwhelmed right now, since Penelope left, and can’t take on anything else. Maybe when they hire a new person, they might be able to do something. For now, it is not an option.
+  * There was an oversight board meeting on Monday. They are overwhelmed right now, since Penelope left, and can’t take on anything else. Maybe when they hire a new person, they might be able to do something. For now, it is not an option.
   * Next steps: Deprioritize and maybe follow-up in January if there isn’t a clear path forward before then.
 * NARC – no one wants to take this on.
 * Zephyr (Joe/Lisa)
@@ -54,15 +54,16 @@
 * Alan Horowitz (Rebekah Straub)
   * Alan said that he’s retired and has no interest in this, but he did think a small consulting firm could be a home, where they would be the program manager. 
 * Decentralization (Alex)
+  * No updates were discussed. 
 * Program Manager (Sijia)
-  * WSP provides this type of service.
+  * WSP provides this type of service. Sijia will find out more.
 * RAND (Flavia)
   * Flavia did reach out but no concrete information to share yet.
-* Joe is working on a draft matrix of issues/considerations for the different options. Right now, it’s conceptual and not exhaustive.
+* Joe is working on a draft matrix of issues/considerations for the different options as a way to summarize and review the options. Right now, it’s conceptual and not exhaustive. Example "rows" of issues/considerations include:
   * Confirmation of administrative responsibilities
-  * Duration – can the arrangement be held in perpetuity or is there a expiration date
+  * Duration: can the arrangement be held in perpetuity or is there a expiration date?
   * Cost / overhead %
-  * Governance/mgmt. – who calls the shots and priorities for development, for example
-  * International entities
+  * Governance/management: who calls the shots and priorities for development, for example?
+  * International entities: can they be contractually added?
   * Time required to set up
-* Joe to list out questions that can be used to explore different options.
+* Joe to list out questions that can be used to guide discussions with representatives of the different options.
