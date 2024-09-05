@@ -15,7 +15,7 @@ Building on the discussion under AMPO - Somewhat of the opposite set of pros and
 
 With FHWA specifically, conversations highlighted that any pooled fund facilitated through FHWA would need to be sunset every 3-5 years.  New pooled funds could be opened, but they would likely be re-evaluated on this constant 3-5 year cycle.
 
-**AASHTO** was also discussed, and is likely comparable to these large agency options.  AASHTO may not have the 3-5 year restriction placed on it, but it would likely be champion dependent.  Finding an internal partner within AASHTO that was invested in seeing ActivitySim succeed, and acting as an internal champion to keep AASHTO's involvement stable over the long-term. 
+**AASHTO** was also discussed, and is likely comparable to these large agency options.  AASHTO may not have the 3-5 year restriction placed on it, but it would likely be champion dependent.  Finding an internal partner within AASHTO that was invested in seeing ActivitySim succeed, and acting as an internal champion to keep AASHTO's involvement stable over the long-term.  Recent staff changes at AASHTO make it unlikely that this option could be implemented within the relatively short time period we have to identify and transition to new home
 
 #### Volpe / RAND
 Being investigated.  Key questions concerns; how would we keep them invested in the long term, how much would they need to charge to be invested?
