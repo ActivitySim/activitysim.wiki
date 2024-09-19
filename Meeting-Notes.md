@@ -6,6 +6,7 @@
 ### Meeting Notes
 - [[September 19, 2024|Project Meeting 2024.09.19]] - Admin, Estimation Mode
 - [[September 12, 2024|Project Meeting 2024.09.12]] - Estimation Mode
+- [[September 10, 2024|Project Meeting 2024.09.10]] -
 - [[September 5, 2024|Project Meeting 2024.09.05]] - Admin Transition
 - [[September 3, 2024|Project Meeting 2024.09.03]] - Admin Transition
 - [[August 29, 2024|Project Meeting 2024.08.29]] - Admin Transition
