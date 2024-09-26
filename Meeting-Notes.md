@@ -5,7 +5,7 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
-- [[September 26, 2024|Project Meeting 2024.09.26]] - Admin
+- [[September 26, 2024|Project Meeting 2024.09.26]] - Admin, Admin Transition, Phase 10 Scoping
 - [[September 19, 2024|Project Meeting 2024.09.19]] - Admin, Estimation Mode
 - [[September 12, 2024|Project Meeting 2024.09.12]] - Estimation Mode
 - [[September 10, 2024|Project Meeting 2024.09.10]] - Admin Transition
