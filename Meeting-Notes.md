@@ -1,6 +1,7 @@
 ### Upcoming Meetings
 
 - [[Agenda|Project Meeting 2024.10.03]] -- Discussion of ActivitySim known issues
+- [[Agenda|Project Meeting 2024.10.10]] -- Explicit Telecommuting
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
