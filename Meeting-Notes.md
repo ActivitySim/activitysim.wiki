@@ -1,7 +1,25 @@
 ### Upcoming Meetings
 
 - [[Agenda 2024.10.03|Project Meeting 2024.10.03]] -- General Admin, Admin support level of effort, ActivitySim known issues
+- [[Agenda 2024.10.08|Project Meeting 2024.10.08]] -- Estimation Enhancements - Multiprocessing and EDB file formatting implementation
 - [[Agenda 2024.10.10|Project Meeting 2024.10.10]] -- Explicit Telecommuting
+- [[Agenda 2024.10.15|Project Meeting 2024.10.15]] -- TBD
+- [[Agenda 2024.10.17|Project Meeting 2024.10.17]] -- TBD
+- [[Agenda 2024.10.22|Project Meeting 2024.10.22]] -- Estimation Enhancements - Testing and updates
+- [[Agenda 2024.10.24|Project Meeting 2024.10.24]] -- TBD
+- [[Agenda 2024.10.29|Project Meeting 2024.10.29]] -- TBD
+- [[Agenda 2024.10.31|Project Meeting 2024.10.31]] -- TBD
+- [[Agenda 2024.11.05|Project Meeting 2024.11.05]] -- Estimation Enhancements - Estimation useability
+- [[Agenda 2024.11.07|Project Meeting 2024.11.07]] -- TBD
+- [[Agenda 2024.11.12|Project Meeting 2024.11.12]] -- TBD
+- [[Agenda 2024.11.14|Project Meeting 2024.11.14]] -- TBD
+- [[Agenda 2024.11.19|Project Meeting 2024.11.19]] -- TBD
+- [[Agenda 2024.11.21|Project Meeting 2024.11.21]] -- TBD
+- [[Agenda 2024.11.26|Project Meeting 2024.11.26]] -- Estimation Enhancements - Improved Larch reporting and predict functionality
+- [[Agenda 2024.11.28|Project Meeting 2024.11.28]] -- TBD
+- [[Agenda 2024.12.03|Project Meeting 2024.12.03]] -- TBD
+- [[Agenda 2024.12.05|Project Meeting 2024.12.05]] -- TBD
+- [[Agenda 2024.12.10|Project Meeting 2024.12.10]] -- Estimation Enhancements - Review of final pull request and features
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
