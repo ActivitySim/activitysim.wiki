@@ -1,6 +1,5 @@
 ### Upcoming Meetings
 
-- [[Agenda 2024.10.03|Project Meeting 2024.10.03]] -- General Admin, Admin support level of effort, ActivitySim known issues
 - [[Agenda 2024.10.08|Project Meeting 2024.10.08]] -- Estimation Enhancements - Multiprocessing and EDB file formatting implementation
 - [[Agenda 2024.10.10|Project Meeting 2024.10.10]] -- Explicit Telecommuting
 - [[Agenda 2024.10.15|Project Meeting 2024.10.15]] -- TBD
