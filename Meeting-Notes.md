@@ -23,6 +23,7 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[October 8, 2024|Project Meeting 2024.10.08]] - General Admin, Admin transition, Estimation enhancements
 - [[October 3, 2024|Project Meeting 2024.10.03]] - General Admin, Admin support level of effort, ActivitySim known issues
 - [[September 26, 2024|Project Meeting 2024.09.26]] - Admin, Admin Transition, Phase 10 Scoping
 - [[September 19, 2024|Project Meeting 2024.09.19]] - Admin, Estimation Mode
