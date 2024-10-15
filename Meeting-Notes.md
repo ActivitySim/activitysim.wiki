@@ -1,7 +1,6 @@
 ### Upcoming Meetings
 
 - [[Agenda 2024.10.10|Project Meeting 2024.10.10]] -- Explicit Telecommuting
-- [[Agenda 2024.10.15|Project Meeting 2024.10.15]] -- TBD
 - [[Agenda 2024.10.17|Project Meeting 2024.10.17]] -- TBD
 - [[Agenda 2024.10.22|Project Meeting 2024.10.22]] -- Estimation Enhancements - Testing and updates
 - [[Agenda 2024.10.24|Project Meeting 2024.10.24]] -- TBD
