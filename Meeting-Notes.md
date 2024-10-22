@@ -1,9 +1,7 @@
 ### Upcoming Meetings
 
-- [[Agenda 2024.10.10|Project Meeting 2024.10.10]] -- Explicit Telecommuting
-- [[Agenda 2024.10.17|Project Meeting 2024.10.17]] -- TBD
-- [[Agenda 2024.10.22|Project Meeting 2024.10.22]] -- Estimation Enhancements - Testing and updates
-- [[Agenda 2024.10.24|Project Meeting 2024.10.24]] -- TBD
+- [[Agenda 2024.10.22|Project Meeting 2024.10.22]] -- Estimation Enhancements - Testing and updates, Phase 10A Scoping
+- [[Agenda 2024.10.24|Project Meeting 2024.10.24]] -- Administrative options, Phase 10a scoping
 - [[Agenda 2024.10.29|Project Meeting 2024.10.29]] -- TBD
 - [[Agenda 2024.10.31|Project Meeting 2024.10.31]] -- TBD
 - [[Agenda 2024.11.05|Project Meeting 2024.11.05]] -- Estimation Enhancements - Estimation useability
@@ -21,6 +19,7 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[October 10, 2024|Project Meeting 2024.10.10]] - General Admin, Estimation enhancements, Phase 10A Scoping
 - [[October 8, 2024|Project Meeting 2024.10.08]] - General Admin, Admin transition, Estimation enhancements
 - [[October 3, 2024|Project Meeting 2024.10.03]] - General Admin, Admin support level of effort, ActivitySim known issues
 - [[September 26, 2024|Project Meeting 2024.09.26]] - Admin, Admin Transition, Phase 10 Scoping
