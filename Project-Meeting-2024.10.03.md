@@ -26,7 +26,7 @@
 * ActivitySim Issues for Phase 10 
   * Joe said he reviewed the list of past issues dating back 4 to 5 years. 
   * RSG consultant team has been developing a list: 
-    * ActivitySim project on GitHub has a Phase 10A tab. David went through and cleaned out old issues that were no longer a concern. 
+    * ActivitySim project on GitHub has a [Phase 10A tab](https://github.com/orgs/ActivitySim/projects/5). David went through and cleaned out old issues that were no longer a concern. 
     * David developed a list of about 25 issues, including bugs, feature requests, and performance improvements that should be retained. 
     * Assigned LOEs:  low = day, medium = week, high = longer than a week 
     * David also assigned priorities. He suggested that people go through the list and review the LOE and priorities on their own. 
