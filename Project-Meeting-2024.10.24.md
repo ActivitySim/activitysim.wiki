@@ -28,8 +28,7 @@
       * Mat Hardy at ITE, said there may be an opportunity to partner with ITE and TTI on ActivitySim
     * Zephyr - less autonomy than stand-alone non-profit option; easier to ramp-up 
       * No one has criticized Zephyr as being an option
-      * 
- * Really important to get consensus on path forward
+    * Really important to get consensus on path forward
 * Phase 10 Scoping
  * Agencies should take look at Phase 10 Priority list and way in on priorities for Phase 10, see [Project List](https://github.com/orgs/ActivitySim/projects/5/views/1)
 # Next Meeting
