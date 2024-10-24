@@ -30,7 +30,7 @@
       * No one has criticized Zephyr as being an option
     * Really important to get consensus on path forward
 * Phase 10 Scoping
- * Agencies should take look at Phase 10 Priority list and way in on priorities for Phase 10, see [Project List](https://github.com/orgs/ActivitySim/projects/5/views/1)
+  * Agencies should take look at Phase 10 Priority list and way in on priorities for Phase 10, see [Project List](https://github.com/orgs/ActivitySim/projects/5/views/1)
 # Next Meeting
 * Tuesday - focus on Phase 10A Scoping
 * Thursday - continue discussion of Administrative home
