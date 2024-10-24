@@ -1,6 +1,5 @@
 ### Upcoming Meetings
 
-- [[Agenda 2024.10.24|Project Meeting 2024.10.24]] -- Administrative options, Phase 10a scoping
 - [[Agenda 2024.10.29|Project Meeting 2024.10.29]] -- Phase 10A Scoping
 - [[Agenda 2024.10.31|Project Meeting 2024.10.31]] -- Administrative Home options
 - [[Agenda 2024.11.05|Project Meeting 2024.11.05]] -- Estimation Enhancements - Estimation useability
