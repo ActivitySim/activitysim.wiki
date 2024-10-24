@@ -18,6 +18,7 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[October 24, 2024|Project Meeting 2024.10.24]] - Administrative options, Phase 10a scoping
 - [[October 22, 2024|Project Meeting 2024.10.22]] - Estimation Enhancements - Testing and updates, Phase 10A Scoping
 - [[October 10, 2024|Project Meeting 2024.10.10]] - General Admin, Estimation enhancements
 - [[October 8, 2024|Project Meeting 2024.10.08]] - General Admin, Admin transition, Estimation enhancements
