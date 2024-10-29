@@ -38,10 +38,10 @@
     * Jeff N does not know how to solve this problem
     * Will not pursue for Phase 10A
   * Validate all input files for components before running anything
-   * Can open .yaml files and have tools necessary to open and check that everything is in place before uploading any data
-   * Effort:  Low risk (builds upon previous work) and low effort; flagged as medium effort by agencies
-   * Not super critical for running models; but supports usability during model development; SANDAG says they do change up the config files relatively often
-   * Propose keeping it on list for Phase 10A
+    * Can open .yaml files and have tools necessary to open and check that everything is in place before uploading any data
+    * Effort:  Low risk (builds upon previous work) and low effort; flagged as medium effort by agencies
+    * Not super critical for running models; but supports usability during model development; SANDAG says they do change up the config files relatively often
+    * Propose keeping it on list for Phase 10A
   * Next steps
     * Like to take consensus approach to figuring out level of effort and assigning who will take on each task
     * Would be good to be able to set up funding such that consultants can knock off easy tasks if funds and time are available
