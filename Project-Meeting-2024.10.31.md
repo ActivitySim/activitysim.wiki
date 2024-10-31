@@ -6,7 +6,6 @@
   * Report on meeting w/AMPO
   * Discussion of next steps
 
-# Agenda
 # General Admin
 * Phase 10A tasks
   * Jeff added another item to the Phase 10A list to build a tool to automatically run through specification files to identify lines that are causing very long run times.
