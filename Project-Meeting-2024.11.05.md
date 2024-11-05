@@ -52,4 +52,4 @@
     * Phase 10A: Short-list
   * Got through list of everything David H ranked as medium
     * Those on David H's "Low" list can be addressed in the support task;  should be prioritized so they can be addressed in order of importance, ideally
-  * Need scope descriptions for items on short-list
+  * Need scope descriptions for items on short-list; Will reserve one meeting (Nov 12) for technical discussion on scope
