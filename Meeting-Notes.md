@@ -1,7 +1,5 @@
 ### Upcoming Meetings
 
-- [[Agenda 2024.11.05|Project Meeting 2024.11.05]] -- Estimation Enhancements, Phase 10A Scope
-- [[Agenda 2024.11.07|Project Meeting 2024.11.07]] -- Admin
 - [[Agenda 2024.11.12|Project Meeting 2024.11.12]] -- Tech meeting for Phase 10A Scoping (tech contributors)
 - [[Agenda 2024.11.14|Project Meeting 2024.11.14]] -- Admin
 - [[Agenda 2024.11.19|Project Meeting 2024.11.19]] -- Telecommuting update
@@ -15,6 +13,7 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[November 7, 2024|Project Meeting 2024.11.07]] - Administrative Home Update
 - [[November 5, 2024|Project Meeting 2024.11.05]] - Estimation Enhancements, Phase 10a scoping
 - [[October 31, 2024|Project Meeting 2024.10.31]] - Administrative Home options
 - [[October 29, 2024|Project Meeting 2024.10.29]] - Phase 10a scoping
