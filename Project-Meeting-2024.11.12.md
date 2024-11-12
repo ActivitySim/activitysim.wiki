@@ -40,4 +40,4 @@
       * Design question:  When you install ActivitySim, should PopulationSim be installed as well?  
       * Level of effort = 2 weeks
       * Pencil in RSG to lead task 
-   * Write up scope
+   * Next Steps: Write up scopes for assigned tasks and deliver to Joe;  Use template from previous scopes
