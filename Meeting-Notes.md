@@ -1,7 +1,5 @@
 ### Upcoming Meetings
 
-- [[Agenda 2024.11.12|Project Meeting 2024.11.12]] -- Tech meeting for Phase 10A Scoping (tech contributors)
-- 2024.11.14 -- Cancelled
 - [[Agenda 2024.11.19|Project Meeting 2024.11.19]] -- Telecommuting update
 - [[Agenda 2024.11.21|Project Meeting 2024.11.21]] -- Admin
 - [[Agenda 2024.11.26|Project Meeting 2024.11.26]] -- Estimation Enhancements - Improved Larch reporting and predict functionality
@@ -13,6 +11,7 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[November 19, 2024|Project Meeting 2024.11.12]] - Telecommuting update
 - [[November 12, 2024|Project Meeting 2024.11.12]] - Tech meeting for Phase 10A Scoping
 - [[November 7, 2024|Project Meeting 2024.11.07]] - Administrative Home Update
 - [[November 5, 2024|Project Meeting 2024.11.05]] - Estimation Enhancements, Phase 10a scoping
