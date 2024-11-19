@@ -36,5 +36,8 @@
        * Escort Status
           * Need to redo analysis w/ only school-aged kids
     * Dave will make dashboard available and findings will be documented in memo, which is an official deliverable
-  * Next steps:  Task 2 - sensitivity tests
-  * Task 3 - 
+  * Next steps:  Task 2 - sensitivity tests; Plan on Dec 3rd meeting for update
+  * Task 3 - software change identification - can complete by mid-December, Dec. 17th update
+    * Stefan - wants confirmation we aren't missing the hybrid population (going to work and telecommuting)
+    * Software changes are very modest
+    * Joel - consider breaking out 2 and 3 days, w/ same coefficients
