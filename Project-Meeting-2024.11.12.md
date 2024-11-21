@@ -1,7 +1,5 @@
 # Agenda
 * Administrative Home Discussion
-  * Quick recap on Admin home discussion and schedule
-  * 
 
 # Admin
 * Administrative Home Discussion
@@ -21,6 +19,5 @@
        * One option is to increase contribution by $5K to pay for additional admin expense needs; Can consider other funding options
          * Suggest tabling major change in funding or amount till after this decision is made so that two big decision/changes aren't happening at same time
        * Can consider flexible budget amount for Admin home partner
-  * 
 
   
