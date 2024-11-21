@@ -4,7 +4,7 @@
 - [[Agenda 2024.11.26|Project Meeting 2024.11.26]] -- Estimation Enhancements - Improved Larch reporting and predict functionality
 - 2024.11.28 -- Thanksgiving
 - [[Agenda 2024.12.03|Project Meeting 2024.12.03]] -- Telecommuting update - Sensitivity tests
-- [[Agenda 2024.12.05|Project Meeting 2024.12.05]] -- TBD
+- [[Agenda 2024.12.05|Project Meeting 2024.12.05]] -- Administrative Home Discussion
 - [[Agenda 2024.12.10|Project Meeting 2024.12.10]] -- Estimation Enhancements - Review of final pull request and features
 - [[Agenda 2024.12.17|Project Meeting 2024.12.07]] -- Telecommuting update - Software changes
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
