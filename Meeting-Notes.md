@@ -11,9 +11,9 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
-- [[November 26, 2024|Project Meeting 2024.11.12]] - Estimation Enhancements
-- [[November 21, 2024|Project Meeting 2024.11.12]] - Administrative Home Discussion
-- [[November 19, 2024|Project Meeting 2024.11.12]] - Telecommuting update
+- [[November 26, 2024|Project Meeting 2024.11.26]] - Estimation Enhancements
+- [[November 21, 2024|Project Meeting 2024.11.21]] - Administrative Home Discussion
+- [[November 19, 2024|Project Meeting 2024.11.19]] - Telecommuting update
 - [[November 12, 2024|Project Meeting 2024.11.12]] - Tech meeting for Phase 10A Scoping
 - [[November 7, 2024|Project Meeting 2024.11.07]] - Administrative Home Update
 - [[November 5, 2024|Project Meeting 2024.11.05]] - Estimation Enhancements, Phase 10a scoping
