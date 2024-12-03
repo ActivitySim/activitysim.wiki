@@ -1,6 +1,5 @@
 # Agenda
 * Telecommuting update - sensitivity tests
-* Admin Discussion
 
 # Technical
 * Telecommuting update
@@ -19,5 +18,4 @@
        * Survey suggests telecommuters are more likely to engage in non-mandatory tours outside of common work hours than those not working on the survey day
        * Model does not show differences in rate of escorting activities between rate of teleworking, while survey does show a difference
      * Not clear at this point what exactly needs to change to best enhance the model; Would be ideal to figure out what the simplest or most optimal fix is; 
-
-# Admin
+       * Would suggest pausing high teleworking test until this thought through a bit more
