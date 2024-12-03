@@ -1,7 +1,4 @@
 ### Upcoming Meetings
-- [[Agenda 2024.11.26|Project Meeting 2024.11.26]] -- Estimation Enhancements - Improved Larch reporting and predict functionality
-- 2024.11.28 -- Thanksgiving
-- [[Agenda 2024.12.03|Project Meeting 2024.12.03]] -- Telecommuting update - Sensitivity tests
 - [[Agenda 2024.12.05|Project Meeting 2024.12.05]] -- Administrative Home Discussion
 - [[Agenda 2024.12.10|Project Meeting 2024.12.10]] -- Telecommuting update - Software changes
 - [[Agenda 2024.12.12|Project Meeting 2024.12.12]] -- TBD
