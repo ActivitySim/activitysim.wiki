@@ -3,9 +3,9 @@
 - 2024.11.28 -- Thanksgiving
 - [[Agenda 2024.12.03|Project Meeting 2024.12.03]] -- Telecommuting update - Sensitivity tests
 - [[Agenda 2024.12.05|Project Meeting 2024.12.05]] -- Administrative Home Discussion
-- [[Agenda 2024.12.10|Project Meeting 2024.12.10]] -- Estimation Enhancements - Review of final pull request and features
+- [[Agenda 2024.12.10|Project Meeting 2024.12.10]] -- Telecommuting update - Software changes
 - [[Agenda 2024.12.12|Project Meeting 2024.12.12]] -- TBD
-- [[Agenda 2024.12.17|Project Meeting 2024.12.17]] -- Telecommuting update - Software changes
+- [[Agenda 2024.12.17|Project Meeting 2024.12.17]] -- Estimation Enhancements - Review of final pull request and features
 - [[Agenda 2024.12.19|Project Meeting 2024.12.19]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
