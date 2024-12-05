@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[Agenda 2024.12.05|Project Meeting 2024.12.05]] -- Administrative Home Discussion
 - [[Agenda 2024.12.10|Project Meeting 2024.12.10]] -- Telecommuting update - Software changes
 - [[Agenda 2024.12.12|Project Meeting 2024.12.12]] -- TBD
 - [[Agenda 2024.12.17|Project Meeting 2024.12.17]] -- Estimation Enhancements - Review of final pull request and features
@@ -8,6 +7,7 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[December 5, 2024|Project Meeting 2024.12.05]] - Administrative Home Discussions
 - [[December 3, 2024|Project Meeting 2024.12.03]] - Telecommuting update - Sensitivity tests
 - [[November 26, 2024|Project Meeting 2024.11.26]] - Estimation Enhancements
 - [[November 21, 2024|Project Meeting 2024.11.21]] - Administrative Home Discussion
