@@ -1,7 +1,6 @@
 # Agenda
 * Administrative Home Discussion
 * Phase 10A Scoping
-* 
 
 # Admin
 * Phase 10A Scoping
