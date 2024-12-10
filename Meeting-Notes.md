@@ -7,7 +7,7 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
-- [[December 5, 2024|Project Meeting 2024.12.10]] - Telecommuting update - Software changes
+- [[December 10, 2024|Project Meeting 2024.12.10]] - Telecommuting update - Software changes
 - [[December 5, 2024|Project Meeting 2024.12.05]] - Administrative Home Discussions
 - [[December 3, 2024|Project Meeting 2024.12.03]] - Telecommuting update - Sensitivity tests
 - [[November 26, 2024|Project Meeting 2024.11.26]] - Estimation Enhancements
