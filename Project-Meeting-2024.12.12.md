@@ -4,7 +4,7 @@
   * RSG
     * PopulationSim Dependency Update
     * Sub-Model Preprocessing and Annotating Consistency
-  *  CS / Jeff
+  * CS / Jeff
     * Specification performance analysis tool
     * Skim Variables Input Check
     * Validate all input files for all components before running anything
