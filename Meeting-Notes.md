@@ -7,7 +7,7 @@
 - [[Agenda 2025.01.02|Project Meeting 2024.01.02]] -- TBD
 - [[Agenda 2025.01.07|Project Meeting 2024.01.07]] -- NO MEETING
 - [[Agenda 2025.01.09|Project Meeting 2024.01.09]] -- TBD
-- [[Agenda 2025.01.14|Project Meeting 2024.01.09]] -- TBD
+- [[Agenda 2025.01.14|Project Meeting 2025.01.14]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
