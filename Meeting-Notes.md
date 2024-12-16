@@ -1,12 +1,13 @@
 ### Upcoming Meetings
 - [[Agenda 2024.12.17|Project Meeting 2024.12.17]] -- Estimation Enhancements - Review of final pull request and features
 - [[Agenda 2024.12.19|Project Meeting 2024.12.19]] -- Admin home discussion
-- [[Agenda 2024.01.24|Project Meeting 2024.01.24]] -- NO MEETING
-- [[Agenda 2024.01.26|Project Meeting 2024.01.26]] -- NO MEETING
-- [[Agenda 2024.01.31|Project Meeting 2024.01.31]] -- NO MEETING
-- [[Agenda 2024.01.02|Project Meeting 2024.01.02]] -- TBD
-- [[Agenda 2024.01.07|Project Meeting 2024.01.07]] -- NO MEETING
-- [[Agenda 2024.01.09|Project Meeting 2024.01.09]] -- TBD
+- [[Agenda 2024.12.24|Project Meeting 2024.01.24]] -- NO MEETING
+- [[Agenda 2024.12.26|Project Meeting 2024.01.26]] -- NO MEETING
+- [[Agenda 2024.12.31|Project Meeting 2024.01.31]] -- NO MEETING
+- [[Agenda 2025.01.02|Project Meeting 2024.01.02]] -- TBD
+- [[Agenda 2025.01.07|Project Meeting 2024.01.07]] -- NO MEETING
+- [[Agenda 2025.01.09|Project Meeting 2024.01.09]] -- TBD
+- [[Agenda 2025.01.14|Project Meeting 2024.01.09]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
