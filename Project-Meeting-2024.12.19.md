@@ -1,7 +1,6 @@
 # Agenda
 * Admin
    * Admin Home
-   * Phase 10A scoping
 * Technical
    * Explicit Telecommuting Discussion
 
@@ -43,4 +42,5 @@
          * Flexibilty may result in added system complexity that in practice makes it more cumbersome 
    * Do we need to do Task 4 to know whether or not it works; or can we think it through without spending all the money
      * Do not want to dive into tasks and later regret the investment if it can be 
+   * Will find alternative time to have regular technical discussions
   
