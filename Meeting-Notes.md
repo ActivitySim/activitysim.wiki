@@ -1,6 +1,4 @@
 ### Upcoming Meetings
-- [[Agenda 2024.12.17|Project Meeting 2024.12.17]] -- Estimation Enhancements - Review of final pull request and features
-- [[Agenda 2024.12.19|Project Meeting 2024.12.19]] -- Admin home discussion
 - [[Agenda 2024.12.24|Project Meeting 2024.12.24]] -- NO MEETING
 - [[Agenda 2024.12.26|Project Meeting 2024.12.26]] -- NO MEETING
 - [[Agenda 2024.12.31|Project Meeting 2024.12.31]] -- NO MEETING
@@ -12,7 +10,7 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
-- [[December 19, 2024|Project Meeting 2024.12.19]] - Admin Home, Phase 10A scope
+- [[December 19, 2024|Project Meeting 2024.12.19]] - Admin Home, Explicit telecommuting
 - [[December 17, 2024|Project Meeting 2024.12.17]] - Estimation Enhancements - Review of final pull request and features
 - [[December 12, 2024|Project Meeting 2024.12.12]] - Scope 10A discussion; Admin
 - [[December 10, 2024|Project Meeting 2024.12.10]] - Telecommuting update - Software changes
