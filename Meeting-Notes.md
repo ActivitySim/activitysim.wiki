@@ -2,7 +2,7 @@
 - [[Agenda 2024.12.24|Project Meeting 2024.12.24]] -- NO MEETING
 - [[Agenda 2024.12.26|Project Meeting 2024.12.26]] -- NO MEETING
 - [[Agenda 2024.12.31|Project Meeting 2024.12.31]] -- NO MEETING
-- [[Agenda 2025.01.02|Project Meeting 2025.01.02]] -- TBD
+- [[Agenda 2025.01.02|Project Meeting 2025.01.02]] -- Explicit Telecommuting, Econometric Consistent Simulation, Admin Home
 - [[Agenda 2025.01.07|Project Meeting 2025.01.07]] -- NO MEETING
 - [[Agenda 2025.01.09|Project Meeting 2025.01.09]] -- TBD
 - [[Agenda 2025.01.14|Project Meeting 2025.01.14]] -- TBD
