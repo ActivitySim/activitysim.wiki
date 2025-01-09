@@ -1,15 +1,12 @@
 ### Upcoming Meetings
-- [[Agenda 2024.12.24|Project Meeting 2024.12.24]] -- NO MEETING
-- [[Agenda 2024.12.26|Project Meeting 2024.12.26]] -- NO MEETING
-- [[Agenda 2024.12.31|Project Meeting 2024.12.31]] -- NO MEETING
-- [[Agenda 2025.01.02|Project Meeting 2025.01.02]] -- Explicit Telecommuting, Econometric Consistent Simulation, Admin Home
-- [[Agenda 2025.01.07|Project Meeting 2025.01.07]] -- NO MEETING
 - [[Agenda 2025.01.09|Project Meeting 2025.01.09]] -- TBD
 - [[Agenda 2025.01.14|Project Meeting 2025.01.14]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[January 9, 2024|Project Meeting 2025.01.09]] - 
+- [[January 2, 2024|Project Meeting 2025.01.02]] - Explicit Telecommuting, Econometric Consistent Simulation, Admin Home
 - [[December 19, 2024|Project Meeting 2024.12.19]] - Admin Home, Explicit telecommuting
 - [[December 17, 2024|Project Meeting 2024.12.17]] - Estimation Enhancements - Review of final pull request and features
 - [[December 12, 2024|Project Meeting 2024.12.12]] - Scope 10A discussion; Admin
