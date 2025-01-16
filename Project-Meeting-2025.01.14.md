@@ -21,4 +21,5 @@
   * Other miscellaneous updates
     * recalibration as updates made
     * Bug fixes
+  * [Presentation](https://docs.google.com/presentation/d/1Z78jIaR-KoFnwF1Nq_dtiWCiJwAOgj0B/edit#slide=id.p1)
 * Next meeting: Explicit telecommuting
