@@ -1,5 +1,5 @@
 ### Upcoming Meetings
-- [[Agenda 2025.01.14|Project Meeting 2025.01.14]] -- Phase 10A scoping: Econometric Consistent Simulation
+- [[Agenda 2025.01.14|Project Meeting 2025.01.14]] -- Phase 10A scoping; SANDAG ABM3 Config Update
 - [[Agenda 2025.01.16|Project Meeting 2025.01.16]] -- Explicit Telecommuting
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
