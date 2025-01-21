@@ -1,9 +1,10 @@
 ### Upcoming Meetings
-- [[Agenda 2025.01.21|Project Meeting 2025.01.21]] -- Phase 10 Scoping Recap
+- [[Agenda 2025.01.23|Project Meeting 2025.01.23]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[January 21, 2025|Project Meeting 2025.01.21]] - Admin and Phase 10A scoping
 - [[January 16, 2025|Project Meeting 2025.01.16]] - Explicit Telecommuting
 - [[January 14, 2025|Project Meeting 2025.01.14]] - Phase 10A scoping: Econometric Consistent Simulation
 - [[January 9, 2025|Project Meeting 2025.01.09]] - Phase 10A scoping: Econometric Consistent Simulation
