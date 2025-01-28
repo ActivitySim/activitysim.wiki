@@ -1,5 +1,5 @@
 ### Upcoming Meetings
-- [[Agenda 2025.01.23|Project Meeting 2025.01.23]] -- TBD
+- [[Agenda 2025.01.23|Project Meeting 2025.01.23]] -- Phase 10 Task Order Update
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
