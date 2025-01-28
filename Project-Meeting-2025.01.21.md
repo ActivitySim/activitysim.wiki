@@ -5,7 +5,7 @@
 
 # Administrative
 * Phase 9B Telecommute Status Pivot
-  * There is a huge level of support for proposed approach.
+  * There is a huge level of support for proposed approach. (JC note: there is no support for approach as originally proposed)
   * RSG can implement the PSRC version without too much effort, if desired
   * WSP is amenable to implement the Consortium member's preferred solution
   * RSG to present on PSRC work at future meeting
