@@ -6,4 +6,4 @@
     * Agency agreement updates
     * Vendor contract updates
 * Technical
-  * Install issues
+  * Example install issues
