@@ -1,7 +1,9 @@
 # Agenda
 * Admin
-  * Phase 10A Schedule
+  * Phase 10 Schedule
   * Administrative Transition Update
+    * Phase 10 Budget & AMPO close-out proposal
     * Agency agreement updates
     * Vendor contract updates
 * Technical
+  * Install issues
