@@ -1,6 +1,7 @@
 ### Upcoming Meetings
-- [[Agenda 2025.01.30|Project Meeting 2025.01.30]] -- CANCELLED
-- [[Agenda 2025.02.04|Project Meeting 2025.02.04]] -- Phase 10A Schedule and Admin Transition Update
+Admin update and Explicit Telecommuting discussion
+- [[Agenda 2025.02.06|Project Meeting 2025.02.06]] -- CANCELLED
+- [[Agenda 2025.02.11|Project Meeting 2025.02.11]] -- Admin update and Explicit Telecommuting discussion
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
