@@ -1,7 +1,7 @@
 ### Upcoming Meetings
 Admin update and Explicit Telecommuting discussion
 - [[Agenda 2025.02.06|Project Meeting 2025.02.06]] -- CANCELLED
-- [[Agenda 2025.02.11|Project Meeting 2025.02.11]] -- Admin update and Explicit Telecommuting discussion
+- [[Agenda 2025.02.11|Project Meeting 2025.02.11]] -- Explicit Telecommuting Next Steps & Admin Ipdates
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
