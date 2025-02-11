@@ -27,4 +27,9 @@
     * Decisions should be data driven
   * Bhargava suggests that SANDAG ABM3 and example model should remain similar to each other
     * But finding that balance may be difficult
- 
+    * Joe states that keeping the models consistent and taking advantage of SANDAG ABM3 updates is worthwhile
+* Propose canceling Thursday's meeting.
+* SANDAG plans to submit abstracts to MoMo related to ActivitySim - application focused
+* HGAC will submit on airport model that was implemented in ActivitySim
+* Could start session with overall overview of ActivitySim and then follow it with other presentations on ActivitySim that are being submitted
+  * Joe will write an abstract that proposes a session that starts with high level description of project and development status and then suggest that it include application focused presentations
