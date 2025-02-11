@@ -6,6 +6,7 @@ Admin update and Explicit Telecommuting discussion
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[February 11, 2025|Project Meeting 2025.02.11]] - Explicit Telecommuting Next Steps & Admin Updates
 - [[February 4, 2025|Project Meeting 2025.02.04]] - Phase 10A Schedule and Admin Transition Update
 - [[January 28, 2025|Project Meeting 2025.01.28]] - Phase 10 Task Order Update
 - [[January 21, 2025|Project Meeting 2025.01.21]] - Admin and Phase 10A scoping
