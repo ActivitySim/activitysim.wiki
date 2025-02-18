@@ -2,8 +2,7 @@
 * Admin
   * Agreement / Contract Update
 * Technical
-  * ActivitySim v1.3.2 Pip Install, 
-  * Package compatibility updates
+  * ActivitySim installation issues
 
 # Administrative
 * Agreement / Contract Update
