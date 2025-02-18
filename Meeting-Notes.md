@@ -1,12 +1,11 @@
 ### Upcoming Meetings
 Admin update and Explicit Telecommuting discussion
-- [[Agenda 2025.02.06|Project Meeting 2025.02.06]] -- CANCELLED
-- [[Agenda 2025.02.11|Project Meeting 2025.02.11]] -- Explicit Telecommuting Next Steps & Admin Updates
 - [[Agenda 2025.02.18|Project Meeting 2025.02.18]] -- Agreement / Contract Update; ActivitySim v1.3.2 Pip Install, Package compatibility updates
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[February 18, 2025|Project Meeting 2025.02.18]] - Agreement / Contract Update; ActivitySim v1.3.2 Pip Install, Package compatibility updates
 - [[February 11, 2025|Project Meeting 2025.02.11]] - Explicit Telecommuting Next Steps & Admin Updates
 - [[February 4, 2025|Project Meeting 2025.02.04]] - Phase 10A Schedule and Admin Transition Update
 - [[January 28, 2025|Project Meeting 2025.01.28]] - Phase 10 Task Order Update
