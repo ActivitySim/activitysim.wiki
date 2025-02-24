@@ -4,6 +4,13 @@ Admin update and Explicit Telecommuting discussion
 - [[Agenda 2025.02.27|Project Meeting 2025.02.27]] -- TBD
 - [[Agenda 2025.03.04|Project Meeting 2025.03.04]] -- TBD
 - [[Agenda 2025.03.06|Project Meeting 2025.03.06]] -- Pandas 2.0 update; PopulationSim scope; Sub-Model Preprocessing scope
+- [[Agenda 2025.03.11|Project Meeting 2025.03.11]] -- Explicit error terms methodology
+- [[Agenda 2025.03.13|Project Meeting 2025.03.13]] -- TBD
+- [[Agenda 2025.03.18|Project Meeting 2025.03.18]] -- TBD
+- [[Agenda 2025.03.20|Project Meeting 2025.03.20]] -- TBD
+- [[Agenda 2025.03.25|Project Meeting 2025.03.25]] -- TBD
+- [[Agenda 2025.03.27|Project Meeting 2025.03.27]] -- TBD
+- [[Agenda 2025.04.01|Project Meeting 2025.04.01]] -- Skim variable input check update; Explicit error terms - gather feedback
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
