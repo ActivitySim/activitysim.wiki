@@ -1,7 +1,9 @@
 ### Upcoming Meetings
 Admin update and Explicit Telecommuting discussion
-- [[Agenda 2025.02.20|Project Meeting 2025.02.20]] -- CANCELLED
 - [[Agenda 2025.02.25|Project Meeting 2025.02.25]] -- Admin update; ActivitySim Installation task discussion
+- [[Agenda 2025.02.27|Project Meeting 2025.02.27]] -- TBD
+- [[Agenda 2025.03.04|Project Meeting 2025.03.04]] -- TBD
+- [[Agenda 2025.03.06|Project Meeting 2025.03.06]] -- Pandas 2.0 update
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
