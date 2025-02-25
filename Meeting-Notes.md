@@ -17,6 +17,7 @@ Admin update and Explicit Telecommuting discussion
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[February 25, 2025|Project Meeting 2025.02.25]] - Admin; ActivitySim Installation task discussion
 - [[February 18, 2025|Project Meeting 2025.02.18]] - Agreement / Contract Update; ActivitySim v1.3.2 Pip Install, Package compatibility updates
 - [[February 11, 2025|Project Meeting 2025.02.11]] - Explicit Telecommuting Next Steps & Admin Updates
 - [[February 4, 2025|Project Meeting 2025.02.04]] - Phase 10A Schedule and Admin Transition Update
