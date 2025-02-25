@@ -6,12 +6,13 @@ Admin update and Explicit Telecommuting discussion
 - [[Agenda 2025.03.06|Project Meeting 2025.03.06]] -- Pandas 2.0 update; PopulationSim scope; Sub-Model Preprocessing scope
 - [[Agenda 2025.03.11|Project Meeting 2025.03.11]] -- Explicit error terms methodology
 - [[Agenda 2025.03.13|Project Meeting 2025.03.13]] -- TBD
-- [[Agenda 2025.03.18|Project Meeting 2025.03.18]] -- TBD
+- [[Agenda 2025.03.18|Project Meeting 2025.03.18]] -- Review of structure of the combined roadmap document (WSP)
 - [[Agenda 2025.03.20|Project Meeting 2025.03.20]] -- TBD
 - [[Agenda 2025.03.25|Project Meeting 2025.03.25]] -- TBD
 - [[Agenda 2025.03.27|Project Meeting 2025.03.27]] -- TBD
-- [[Agenda 2025.04.01|Project Meeting 2025.04.01]] -- Input validation check update; Explicit error terms - gather feedback
-- [[Upcoming Meetings|Future Agenda Items]] -- Dates of future agenda items
+- [[Agenda 2025.04.01|Project Meeting 2025.04.01]] -- Input validation check update (RSG); Explicit error terms - gather feedback (RSG)
+- [[Agenda 2025.04.03|Project Meeting 2025.04.03]] -- Roadmap interim progress report meeting (WSP)
+- [[Agenda 2025.06.03|Project Meeting 2025.06.03]] -- Roadmap final meeting (WSP)
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
