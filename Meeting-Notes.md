@@ -12,8 +12,11 @@ Admin update and Explicit Telecommuting discussion
 - [[Agenda 2025.04.03|Project Meeting 2025.04.03]] -- Roadmap interim progress report meeting (WSP)
 - [[Agenda 2025.04.15|Project Meeting 2025.04.15]] -- Explicit Error Terms – software solution (RSG)
 - [[Agenda 2025.04.22|Project Meeting 2025.04.22]] -- Skim Variables Input Check update (CS)
-- [[Agenda 2025.05.01|Project Meeting 2025.05.01]] -- Skim Variables Input Check update (CS)
+- [[Agenda 2025.05.01|Project Meeting 2025.05.01]] -- Specification Performance Analysis Tool update (CS); Input validation check update (CS)
+- [[Agenda 2025.05.20|Project Meeting 2025.05.20]] -- Explicit error term briefing (RSG)
 - [[Agenda 2025.06.03|Project Meeting 2025.06.03]] -- Roadmap final meeting (WSP)
+- [[Agenda 2025.06.17|Project Meeting 2025.06.17]] -- PopulationSim update (RSG); Sub-Model Preprocessing Update (RSG)
+- [[Agenda 2025.06.24|Project Meeting 2025.06.24]] -- Explicit Error Terms – Final (RSG)
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
