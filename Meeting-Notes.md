@@ -1,6 +1,6 @@
 ### Upcoming Meetings
 Admin update and Explicit Telecommuting discussion
-- [[Agenda 2025.03.04|Project Meeting 2025.03.04]] -- Agency Agreement Review, Telecommute/SANDAG Update; Install follow up?
+- [[Agenda 2025.03.04|Project Meeting 2025.03.04]] -- Agency Agreement Review, Telecommute/SANDAG Update; Dependency Lock scope; Install follow up?
 - [[Agenda 2025.03.06|Project Meeting 2025.03.06]] -- Pandas 2.0 update; PopulationSim scope; Sub-Model Preprocessing scope
 - [[Agenda 2025.03.11|Project Meeting 2025.03.11]] -- Explicit error terms methodology
 - [[Agenda 2025.03.13|Project Meeting 2025.03.13]] -- TBD
