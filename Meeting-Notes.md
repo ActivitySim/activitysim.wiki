@@ -8,7 +8,7 @@ Admin update and Explicit Telecommuting discussion
 - [[Agenda 2025.03.20|Project Meeting 2025.03.20]] -- TBD
 - [[Agenda 2025.03.25|Project Meeting 2025.03.25]] -- TBD
 - [[Agenda 2025.03.27|Project Meeting 2025.03.27]] -- TBD
-- [[Agenda 2025.04.01|Project Meeting 2025.04.01]] -- Input validation check update (RSG); Explicit error terms - gather feedback (RSG)
+- [[Agenda 2025.04.01|Project Meeting 2025.04.01]] -- Input validation check update (CS); Explicit error terms - gather feedback (RSG)
 - [[Agenda 2025.04.03|Project Meeting 2025.04.03]] -- Roadmap interim progress report meeting (WSP)
 - [[Agenda 2025.04.15|Project Meeting 2025.04.15]] -- Explicit Error Terms – software solution (RSG)
 - [[Agenda 2025.04.22|Project Meeting 2025.04.22]] -- Skim Variables Input Check update (CS)
