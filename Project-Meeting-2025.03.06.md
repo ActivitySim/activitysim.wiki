@@ -26,6 +26,7 @@
 * Sub-Model Preprocessing scope
   * Not all models in ActivitySim have a preprocessor or postprocessor
     * pre-processor is useful for calculations that are going to be repeated numerous times or are complex, clarity, and better efficiency in Sharrow
+    * Annotate post-processor is useful to derive and append attributes based on the model's output
     * Lack of consistency between models may cause confusion and impede implementing some features
   * Goal is to create a consistent framework that provides preprocessing and annotate postprocessing functionality to all sub-models in the ActivitySim code system
   * First step: List of all sub-models and note whether they have a preprocessor and annotate postprocessor
