@@ -1,8 +1,8 @@
 ### Upcoming Meetings
 Admin update and Explicit Telecommuting discussion
 - [[Agenda 2025.03.06|Project Meeting 2025.03.06]] -- Pandas 2.0 update; PopulationSim scope; Sub-Model Preprocessing scope
-- [[Agenda 2025.03.11|Project Meeting 2025.03.11]] -- Explicit error terms methodology
-- [[Agenda 2025.03.13|Project Meeting 2025.03.13]] -- TBD
+- [[Agenda 2025.03.11|Project Meeting 2025.03.11]] -- CANCELLED
+- [[Agenda 2025.03.13|Project Meeting 2025.03.13]] -- Explicit error terms methodology
 - [[Agenda 2025.03.18|Project Meeting 2025.03.18]] -- Review of structure of the combined roadmap document (WSP)
 - [[Agenda 2025.03.20|Project Meeting 2025.03.20]] -- TBD
 - [[Agenda 2025.03.25|Project Meeting 2025.03.25]] -- TBD
