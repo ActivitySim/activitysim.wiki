@@ -1,6 +1,5 @@
 ### Upcoming Meetings
 Admin update and Explicit Telecommuting discussion
-- [[Agenda 2025.03.04|Project Meeting 2025.03.04]] -- Agency Agreement Review, Telecommute/SANDAG Update; Dependency Lock scope; Install follow up?
 - [[Agenda 2025.03.06|Project Meeting 2025.03.06]] -- Pandas 2.0 update; PopulationSim scope; Sub-Model Preprocessing scope
 - [[Agenda 2025.03.11|Project Meeting 2025.03.11]] -- Explicit error terms methodology
 - [[Agenda 2025.03.13|Project Meeting 2025.03.13]] -- TBD
@@ -21,6 +20,7 @@ Admin update and Explicit Telecommuting discussion
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[March 6, 2025|Project Meeting 2025.03.06]] - Pandas 2.0 update; PopulationSim scope; Sub-Model Preprocessing scope
 - [[March 4, 2025|Project Meeting 2025.03.04]] - Agency Agreement Review, Telecommute/SANDAG Update; Dependency Lock scope; Install follow up?
 - [[February 25, 2025|Project Meeting 2025.02.25]] - Admin; ActivitySim Installation task discussion
 - [[February 18, 2025|Project Meeting 2025.02.18]] - Agreement / Contract Update; ActivitySim v1.3.2 Pip Install, Package compatibility updates
