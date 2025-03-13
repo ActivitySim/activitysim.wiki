@@ -13,4 +13,8 @@
 ## Expected Use Cases for Explicit Random Error Method
 * User Benefits Calculations – rule of half to calculate benefits for travelers who change modes. User Benefits calculations was the original motivation for this (Jan Zill, Australian context); Jan indicated that there are some theoretical benefits as well.
 * Understanding who is changing their choice in a build alt to provide more information for decision making – e.g. income groups who change auto ownership, or primary mode, or auto vs. tolled path.
-
+## Overview of the scope of work
+* Design phase
+* Initial meeting on methodology and random number seeds (today)
+* User features and gather feedback week of March 31
+* Rec software solutions and prototype April 14, Tech memo
