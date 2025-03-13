@@ -18,3 +18,18 @@
 * Initial meeting on methodology and random number seeds (today)
 * User features and gather feedback week of March 31
 * Rec software solutions and prototype April 14, Tech memo
+## Key issues to address in design: Computational
+* There are more calculations required for explicit error terms – random number draws for each alternative and two log calcs; more for nested models; need to exponentiate for logsums
+* May investigate more modern random number generators
+## Key issues to address in design: Computational
+* Circumstances when it is (or not) appropriate to compare outcomes across base versus build scenarios
+* Straightforward for choices that are always made, but more challenging when the upstream choices change between scenarios (e.g., different numbers or types of tours)
+* Are there software features that make the comparisons more meaningful for those cases? Flexibility in how random number drawn
+* Recommendations when comparisons are meaningful and not
+## Key issues other:
+* Logsums – expected value or inclusive error terms (taste heterogeneity)
+* User features – control over what method is applied by model component
+# Discussion
+* May not be able to address all the key issues under this scope. Recommendation is to run the prototype on a full model (time permitting).
+* April 3 has been proposed as the next time to update the group on this task.
+* Tuesday 3/18 is time for next Roadmap update. 
