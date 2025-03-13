@@ -1,0 +1,16 @@
+# Agenda
+* Explicit error terms methodology
+# Technical
+* Joel presented slides on the Phase 10 scope for representing explicit error terms
+
+## Monte Carlo simulation versus explicit error terms
+* Monte Carlo current method -- probability for each alternative, create cumulative probability distribution, draw realization from CDF. 
+* Pseudo random number generator (Mersenne Twister)
+* Showed example of simple 3-alternative mode choice model. No-build choice of auto changes to walk in the build alternative even though the positive change in utility was to transit. In fact, the probability of walk went down. The random number did not change, but the ordering of alternatives in the cumulative distribution made the difference. Cross tab of 1000 tours of  base vs build. 100 tours switch from auto to walk, which does not make sense, even though marginal shares change in the right direction. Does not make sense for individual decision makers.
+* Simulation with explicit error terms – deterministic component and unobserved error term. The error term is treated as a random component. Logit model uses the Gumbel distribution for the error term. Draw random error terms from inverse cumulative density function and add to the measurable utility. 
+* Showed same 3-mode example using the random draws for the error terms and the resultant total utility. Alternative with highest utility is the choice. Same example as above, but with explicit error term draws, no decision maker switches to an alternative with a utility that did not increase. Can be used to cross tab changes between baseline and build.
+* Examples are illustrative and simplistic. Nested logit model would be more complex and is commonly used. Total number of decision makers does not change, but could in some build scenarios. Upstream changes would not be held constant in real world.
+### Expected Use Cases
+* User Benefits Calculations – rule of half to calculate benefits for travelers who change modes. User Benefits calculations was the original motivation for this (Jan Zill, Australian context); Jan indicated that there are some theoretical benefits as well.
+* Understanding who is changing their choice in a build alt to provide more information for decision making – e.g. income groups who change auto ownership, or primary mode, or auto vs. tolled path.
+
