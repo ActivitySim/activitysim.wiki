@@ -4,6 +4,7 @@
 * Joel presented slides on the Phase 10 scope for representing explicit error terms
 
 ## Monte Carlo simulation versus explicit error terms
+* Presentation: https://docs.google.com/presentation/d/1F4HhiDQN_pfCvwbk1On3O4RcsVcsuNrL/edit
 * Monte Carlo current method -- probability for each alternative, create cumulative probability distribution, draw realization from CDF. 
 * Pseudo random number generator (Mersenne Twister)
 * Showed example of simple 3-alternative mode choice model. No-build choice of auto changes to walk in the build alternative even though the positive change in utility was to transit. In fact, the probability of walk went down. The random number did not change, but the ordering of alternatives in the cumulative distribution made the difference. Cross tab of 1000 tours of  base vs build. 100 tours switch from auto to walk, which does not make sense, even though marginal shares change in the right direction. Does not make sense for individual decision makers.
