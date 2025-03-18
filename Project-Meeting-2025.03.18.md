@@ -26,3 +26,9 @@
     * Mid-June: Final roadmap
   * WSP asks consortium whether their are sections that should be eliminated or added?
     * Should any sections be moved to the Appendix?
+  * WSP provided high-level overview of report sections
+* Upcoming Meetings
+  * Cancel this coming Thursday and Tuesday meetings
+  * Partners Only meeting on Thursday will also be cancelled
+  * Week from Thursday will be an Admin discussion
+  * Encourage people to attend the Australia ActivitySim meeting
