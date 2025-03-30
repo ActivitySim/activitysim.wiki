@@ -3,14 +3,30 @@ Admin update and Explicit Telecommuting discussion
 - [[Agenda 2025.03.27|Project Meeting 2025.03.27]] -- Administrative update
 - [[Agenda 2025.04.01|Project Meeting 2025.04.01]] -- Input validation check update (CS)
 - [[Agenda 2025.04.03|Project Meeting 2025.04.03]] -- Explicit error terms - gather feedback (RSG)
-- [[Agenda 2025.04.08|Project Meeting 2025.04.08]] -- Roadmap interim progress report meeting (WSP)
-- [[Agenda 2025.04.15|Project Meeting 2025.04.15]] -- Explicit Error Terms – software solution (RSG)
+- [[Agenda 2025.04.08|Project Meeting 2025.04.08]] -- Telecommute Design Options (WSP)
+- [[Agenda 2025.04.10|Project Meeting 2025.04.10]] -- TBD
+- [[Agenda 2025.04.15|Project Meeting 2025.04.15]] -- Explicit Error Terms – software solution (RSG), Roadmap Update Draft Distribution (WSP, non-discussion item)
+- [[Agenda 2025.04.17|Project Meeting 2025.04.17]] -- TBD
 - [[Agenda 2025.04.22|Project Meeting 2025.04.22]] -- Specification Performance Analysis Tool update (CS)
+- [[Agenda 2025.04.24|Project Meeting 2025.04.24]] -- Roadmap Update Draft (WSP); Telecommute Design Options, part II (WSP) - NOTE: We need to reschedule one of these items
+- [[Agenda 2025.04.29|Project Meeting 2025.04.29]] -- TBD
 - [[Agenda 2025.05.01|Project Meeting 2025.05.01]] -- Skim Variables Input Check update (CS); Input validation check update (CS)
-- [[Agenda 2025.05.20|Project Meeting 2025.05.20]] -- Explicit error term briefing (RSG)
-- [[Agenda 2025.06.03|Project Meeting 2025.06.03]] -- Roadmap final meeting (WSP)
+- [[Agenda 2025.05.06|Project Meeting 2025.05.06]] -- TBD
+- [[Agenda 2025.05.08|Project Meeting 2025.05.08]] -- TBD
+- [[Agenda 2025.05.13|Project Meeting 2025.05.13]] -- TBD
+- [[Agenda 2025.05.15|Project Meeting 2025.05.15]] -- TBD
+- [[Agenda 2025.05.20|Project Meeting 2025.05.20]] -- Explicit error term briefing (RSG); Roadmap Update Initial Comments Due (partners + others, non-discussion item)
+- [[Agenda 2025.05.22|Project Meeting 2025.05.22]] -- TBD
+- [[Agenda 2025.05.27|Project Meeting 2025.05.27]] -- Telecommute Design Final Discussion
+- [[Agenda 2025.05.29|Project Meeting 2025.05.29]] -- TBD
+- [[Agenda 2025.06.03|Project Meeting 2025.06.03]] -- TBD
+- [[Agenda 2025.06.05|Project Meeting 2025.06.05]] -- Roadmap Revised Distribution (WSP, non-discussion item)
+- [[Agenda 2025.06.10|Project Meeting 2025.06.10]] -- TBD
+- [[Agenda 2025.06.12|Project Meeting 2025.06.12]] -- Roadmap final meeting (WSP)
 - [[Agenda 2025.06.17|Project Meeting 2025.06.17]] -- PopulationSim update (RSG); Sub-Model Preprocessing Update (RSG)
+- [[Agenda 2025.06.19|Project Meeting 2025.06.19]] -- TBD
 - [[Agenda 2025.06.24|Project Meeting 2025.06.24]] -- Explicit Error Terms – Final (RSG)
+- [[Agenda 2025.06.26|Project Meeting 2025.06.26]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
