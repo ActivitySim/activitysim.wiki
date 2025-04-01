@@ -1,6 +1,6 @@
 ### Upcoming Meetings
 Admin update and Explicit Telecommuting discussion
-- [[Agenda 2025.04.01|Project Meeting 2025.04.01]] -- Input validation check update (CS), SANDAG example issue
+- [[Agenda 2025.04.01|Project Meeting 2025.04.01]] -- Input validation check update (CS), SANDAG example issue assignment
 - [[Agenda 2025.04.03|Project Meeting 2025.04.03]] -- Explicit error terms - gather feedback (RSG)
 - [[Agenda 2025.04.08|Project Meeting 2025.04.08]] -- Telecommute Design Options (WSP)
 - [[Agenda 2025.04.10|Project Meeting 2025.04.10]] -- TBD
