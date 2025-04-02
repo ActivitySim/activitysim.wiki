@@ -1,14 +1,12 @@
 ### Upcoming Meetings
-Admin update and Explicit Telecommuting discussion
-- [[Agenda 2025.04.01|Project Meeting 2025.04.01]] -- Input validation check update (CS), SANDAG example issue assignment
 - [[Agenda 2025.04.03|Project Meeting 2025.04.03]] -- Explicit error terms - gather feedback (RSG)
 - [[Agenda 2025.04.08|Project Meeting 2025.04.08]] -- Telecommute Design Options (WSP)
-- [[Agenda 2025.04.10|Project Meeting 2025.04.10]] -- TBD
+- [[Agenda 2025.04.10|Project Meeting 2025.04.10]] -- Telecommute proposed design (WSP)
 - [[Agenda 2025.04.15|Project Meeting 2025.04.15]] -- Explicit Error Terms – software solution (RSG), Roadmap Update Draft Distribution (WSP, non-discussion item)
 - [[Agenda 2025.04.17|Project Meeting 2025.04.17]] -- TBD
 - [[Agenda 2025.04.22|Project Meeting 2025.04.22]] -- Specification Performance Analysis Tool update (CS)
-- [[Agenda 2025.04.24|Project Meeting 2025.04.24]] -- Roadmap Update Draft (WSP); Telecommute Design Options, part II (WSP) - NOTE: We need to reschedule one of these items
-- [[Agenda 2025.04.29|Project Meeting 2025.04.29]] -- TBD
+- [[Agenda 2025.04.24|Project Meeting 2025.04.24]] -- Telecommute Design Options, part II (WSP) 
+- [[Agenda 2025.04.29|Project Meeting 2025.04.29]] -- Roadmap Discussion on Initial Draft (WSP); 
 - [[Agenda 2025.05.01|Project Meeting 2025.05.01]] -- Skim Variables Input Check update (CS); Input validation check update (CS)
 - [[Agenda 2025.05.06|Project Meeting 2025.05.06]] -- TBD
 - [[Agenda 2025.05.08|Project Meeting 2025.05.08]] -- TBD
