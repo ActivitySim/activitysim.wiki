@@ -28,6 +28,7 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[April 3, 2025 |Project Meeting 2025.04.03]] -- Explicit error terms - gather feedback (RSG)
 - [[April 1, 2025 |Project Meeting 2025.04.01]] -- Input validation check update (CS), SANDAG example issue assignment
 - [[March 27, 2025 |Project Meeting 2025.03.27]] -- Administrative update
 - [[March 18, 2025 |Project Meeting 2025.03.18]] -- Review of structure of the combined roadmap document (WSP)
