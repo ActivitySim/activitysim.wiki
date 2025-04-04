@@ -2,7 +2,7 @@
 * Input File Validation 
 
 ## Technical
-* Input File Validation (https://docs.google.com/presentation/d/1BvRn10-kpxO7W53117PcT-BBDdcNH2ym/edit?pli=1&slide=id.p1#slide=id.p1)
+* Input File Validation ([Presentation](https://docs.google.com/presentation/d/1BvRn10-kpxO7W53117PcT-BBDdcNH2ym/edit?pli=1&slide=id.p1#slide=id.p1))
   * Scope and Motivation
     * Check for errors in input files before running the model
     * Want to identify bug upfront rather than once model is running
