@@ -33,5 +33,6 @@
 Don't need to think about switching or a single realization. Aligning single realizations between base and build does not make sense and it is not correct (not how we use the models).
     * One of the motivations was economic appraisals. Is it worthwhile to think about how economic appraisals are actually done? Appraisal methods use some aggregation (rule of half) not going through a fully disaggregate level. If so, we don't want to waste time with this comparability exercises.
 Interested in stability across scenarios. Framing of how detailed we get should consider how information will be consumed in economic appraisal models, which may be out of scope but useful for thinking about this moving forward.
-    * Should look into how they are doing economic appraisals in Australia (also using ActivitySim). Talk to people at KPMG.
-    * 
+         * Should look into how they are doing economic appraisals in Australia (also using ActivitySim). Talk to people at KPMG.
+    * Will write up a testing plan; current implementation should be implemented in a current version of ActivitySim;
+need to think about what models to use--full or test; more detailed level of effort (cost to complete) -- needed for assigning tasks to team members.
