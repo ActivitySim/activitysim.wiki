@@ -28,3 +28,10 @@
         * Turn off EET for certain models; provide user the option to use either MC or EET
     * Next Steps
         * Implement and test 'initial code' to assess magnitude of the problem
+    * One of the goals are to get results that don't have weirdness; focus on results that are meaningful. Individual tours are not statistically meaningful. Sensitivity testing should help us understand the magnitude of changes and prevalence.
+    * Even the semantic of "switching" is difficult; what about insertions of new tours and how do we summarize those?
+Don't need to think about switching or a single realization. Aligning single realizations between base and build does not make sense and it is not correct (not how we use the models).
+    * One of the motivations was economic appraisals. Is it worthwhile to think about how economic appraisals are actually done? Appraisal methods use some aggregation (rule of half) not going through a fully disaggregate level. If so, we don't want to waste time with this comparability exercises.
+Interested in stability across scenarios. Framing of how detailed we get should consider how information will be consumed in economic appraisal models, which may be out of scope but useful for thinking about this moving forward.
+    * Should look into how they are doing economic appraisals in Australia (also using ActivitySim). Talk to people at KPMG.
+    * 
