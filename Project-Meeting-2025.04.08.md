@@ -1,11 +1,11 @@
 # Agenda
-  * Telecommuting design options
+* Telecommuting design options
 
 # Technical
-  * Telecommuting design options
-    * Comparisons of SANDAG production and SANDAG example model
-      * There are minor differences between 
-      * There is no significant differences that suggest taking telecommuting in a different direction
+* Comparisons of SANDAG production and SANDAG example model
+  * There are minor differences between 
+  * There is no significant differences that suggest taking telecommuting in a different direction
+* Telecommuting design options
   * Current ActivitySim models
     * Telecommute frequency model, which is then used as covariate in downstream models
   * Work completed to date
@@ -54,3 +54,4 @@
     * New Gallop Pole: Remote capable jobs and employees; Would be represented in the telecommute frequency model and the work from home model
       * SANDAG uses 2-digit NAICS code as variables in the model
     * None of the CDAP options are that ideal
+* Thursday's meeting is cancelled
