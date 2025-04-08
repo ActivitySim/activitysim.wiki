@@ -1,7 +1,6 @@
 ### Upcoming Meetings
-- [[Agenda 2025.04.03|Project Meeting 2025.04.03]] -- Explicit error terms - gather feedback (RSG)
 - [[Agenda 2025.04.08|Project Meeting 2025.04.08]] -- Telecommute Design Options (WSP)
-- [[Agenda 2025.04.10|Project Meeting 2025.04.10]] -- Telecommute proposed design (WSP)
+- [[Agenda 2025.04.10|Project Meeting 2025.04.10]] -- TBD
 - [[Agenda 2025.04.15|Project Meeting 2025.04.15]] -- Explicit Error Terms – software solution (RSG), Roadmap Update Draft Distribution (WSP, non-discussion item)
 - [[Agenda 2025.04.17|Project Meeting 2025.04.17]] -- TBD
 - [[Agenda 2025.04.22|Project Meeting 2025.04.22]] -- Specification Performance Analysis Tool update (CS)
@@ -28,6 +27,7 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[April 8, 2025 |Project Meeting 2025.04.08]] -- Telecommute Design Options (WSP)
 - [[April 3, 2025 |Project Meeting 2025.04.03]] -- Explicit error terms - gather feedback (RSG)
 - [[April 1, 2025 |Project Meeting 2025.04.01]] -- Input validation check update (CS), SANDAG example issue assignment
 - [[March 27, 2025 |Project Meeting 2025.03.27]] -- Administrative update
