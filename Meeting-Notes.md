@@ -1,6 +1,4 @@
 ### Upcoming Meetings
-- [[Agenda 2025.04.08|Project Meeting 2025.04.08]] -- Telecommute Design Options (WSP)
-- [[Agenda 2025.04.10|Project Meeting 2025.04.10]] -- CANCELLED
 - [[Agenda 2025.04.15|Project Meeting 2025.04.15]] -- Admin update, Roadmap Update Draft Distribution (WSP, non-discussion item)
 - [[Agenda 2025.04.17|Project Meeting 2025.04.17]] -- Explicit Error Terms – software solution (RSG)
 - [[Agenda 2025.04.22|Project Meeting 2025.04.22]] -- Specification Performance Analysis Tool update (CS)
