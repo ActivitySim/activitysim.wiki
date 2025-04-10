@@ -6,6 +6,7 @@
   * There are minor differences between 
   * There is no significant differences that suggest taking telecommuting in a different direction
 * Telecommuting design options
+  * Presentation can be found here:  https://drive.google.com/drive/folders/14v7yFqGrczmrFR7ltrsVWgRgEQiBUnCh
   * Current ActivitySim models
     * Telecommute frequency model, which is then used as covariate in downstream models
   * Work completed to date
