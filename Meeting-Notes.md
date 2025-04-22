@@ -1,6 +1,4 @@
 ### Upcoming Meetings
-- [[Agenda 2025.04.17|Project Meeting 2025.04.17]] -- Explicit Error Terms – software solution (RSG)
-- [[Agenda 2025.04.22|Project Meeting 2025.04.22]] -- Specification Performance Analysis Tool update (CS)
 - [[Agenda 2025.04.24|Project Meeting 2025.04.24]] -- Telecommute Design Options, part II (WSP) 
 - [[Agenda 2025.04.29|Project Meeting 2025.04.29]] -- Roadmap Discussion on Initial Draft (WSP); 
 - [[Agenda 2025.05.01|Project Meeting 2025.05.01]] -- Skim Variables Input Check update (CS); Input validation check update (CS)
