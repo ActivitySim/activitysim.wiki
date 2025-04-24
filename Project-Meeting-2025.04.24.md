@@ -9,13 +9,11 @@ Telecommute Model Proposal: Group Reactions
   * Telecommute Arrangement (NEW model): mix of in-home and out home episodes
   * In-home Work Activity Schedule (NEW): start time and end time or duration
   * Mandatory Tour Gen:  number of work and school tour combos
-
 * People have left comments in the Google doc
   * Guy – referenced Gallop study of remote capable jobs, 2-digit NAICS, could leverage or list in appendix; SANDAG has similar listing; Sijia may be region specific differences, reviewed SANDAG telecommute model UECs
   * Craig H – asked what post-COVID surveys show about telecommuting prevalence; Sijia said that there is a lot but there are a variety of combinations of in-home and out-of-home arrangements that make it complicated. 
   * Joe asked whether the language indicated that we were considering multiple out of home work locations. Bhargava had a similar observation. It was agreed to put this issue into the parking lot due to complexity.
   * Bhargava – would like to see numbers for the empirical analysis. Sijia indicated that she could add them. Bhargava also expressed preference for Option 1 – hybrid telecommute model that decides persons telecommute and hybrid status at the same time. Option 2 breaks this down into two steps—telecommute status first, then out of out of home location.
-
 * Joe offered additional comments. The document was logical and easy to understand. The in-home work activity scheduling lacks empirical data for start and end times, although we have duration.
 * Sijia clarified that duration information is used but does not block out windows. Option 3 is a middle ground in which the choices are qualitative labels related how much of the day is spent at home, working at home, working away, etc.
 * Joe expressed concern about the risk of re-specifying CDAP because of all of the downstream implications. Could get complicated. Dave Ory offered that the changes brought about by COVID made using CDAP to say people did not make a mandatory work tour viable for a while even though it did not cover the variety of ways that people telecommute. Option 3 may be realistic but likely the most risk.
