@@ -1,8 +1,8 @@
 ### Upcoming Meetings
-- [[Agenda 2025.05.01|Project Meeting 2025.05.01]] -- Skim Variables Input Check update (CS); Input validation check update (CS)
+- [[Agenda 2025.05.01|Project Meeting 2025.05.01]] -- Continued discussion on Roadmap
 - [[Agenda 2025.05.06|Project Meeting 2025.05.06]] -- TBD
 - [[Agenda 2025.05.08|Project Meeting 2025.05.08]] -- TBD
-- [[Agenda 2025.05.13|Project Meeting 2025.05.13]] -- TBD
+- [[Agenda 2025.05.13|Project Meeting 2025.05.13]] -- Skim Variables Input Check update (CS); Input validation check update (CS)
 - [[Agenda 2025.05.15|Project Meeting 2025.05.15]] -- TBD
 - [[Agenda 2025.05.20|Project Meeting 2025.05.20]] -- Explicit error term briefing (RSG); Roadmap Update Initial Comments Due (partners + others, non-discussion item)
 - [[Agenda 2025.05.22|Project Meeting 2025.05.22]] -- TBD
