@@ -1,6 +1,4 @@
 ### Upcoming Meetings
-- [[Agenda 2025.04.24|Project Meeting 2025.04.24]] -- Telecommute Design Options, part II (WSP) 
-- [[Agenda 2025.04.29|Project Meeting 2025.04.29]] -- Roadmap Discussion on Initial Draft (WSP); ActivitySim @MoMo
 - [[Agenda 2025.05.01|Project Meeting 2025.05.01]] -- Skim Variables Input Check update (CS); Input validation check update (CS)
 - [[Agenda 2025.05.06|Project Meeting 2025.05.06]] -- TBD
 - [[Agenda 2025.05.08|Project Meeting 2025.05.08]] -- TBD
@@ -22,6 +20,7 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[April 29, 2025 |Project Meeting 2025.04.29]] -- Roadmap Discussion on Initial Draft (WSP); ActivitySim @MoMo
 - [[April 24, 2025 |Project Meeting 2025.04.24]] -- Telecommute Design Options, Group Responses (WSP)
 - [[April 22, 2025 |Project Meeting 2025.04.22]] -- Specification Performance Analysis Tool update (CS)
 - [[April 17, 2025 |Project Meeting 2025.04.17]] -- Explicit Error Terms – software solution (RSG)
