@@ -1,5 +1,5 @@
 ### Upcoming Meetings
-- [[Agenda 2025.05.08|Project Meeting 2025.05.08]] -- Participation Updates
+- [[Agenda 2025.05.08|Project Meeting 2025.05.08]] -- Admin, Agreements, Agency Advocacy, Telecommute, Roadmap 
 - [[Agenda 2025.05.13|Project Meeting 2025.05.13]] -- Skim Variables Input Check update (CS); Input validation check update (CS)
 - [[Agenda 2025.05.15|Project Meeting 2025.05.15]] -- Roadmap check-in and continued discussion
 - [[Agenda 2025.05.20|Project Meeting 2025.05.20]] -- Explicit error term briefing (RSG); Roadmap Update Initial Comments Due (partners + others, non-discussion item)
