@@ -2,9 +2,9 @@
 - [[Agenda 2025.05.13|Project Meeting 2025.05.13]] -- Skim Variables Input Check update (CS); Input validation check update (CS)
 - [[Agenda 2025.05.15|Project Meeting 2025.05.15]] -- Roadmap check-in and continued discussion
 - [[Agenda 2025.05.20|Project Meeting 2025.05.20]] -- Explicit error term briefing (RSG); Roadmap Update Initial Comments Due (partners + others, non-discussion item)
-- [[Agenda 2025.05.22|Project Meeting 2025.05.22]] -- Dependency Lock Update
+- [[Agenda 2025.05.22|Project Meeting 2025.05.22]] -- Dependency Lock Update (WSP)
 - [[Agenda 2025.05.27|Project Meeting 2025.05.27]] -- Telecommute Design Final Discussion
-- [[Agenda 2025.05.29|Project Meeting 2025.05.29]] -- Input Validation Check Update
+- [[Agenda 2025.05.29|Project Meeting 2025.05.29]] -- Input Validation Check Update (CS)
 - [[Agenda 2025.06.03|Project Meeting 2025.06.03]] -- TBD
 - [[Agenda 2025.06.05|Project Meeting 2025.06.05]] -- Roadmap Revised Distribution (WSP, non-discussion item)
 - [[Agenda 2025.06.10|Project Meeting 2025.06.10]] -- TBD
