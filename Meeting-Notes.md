@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[Agenda 2025.05.15|Project Meeting 2025.05.15]] -- Roadmap check-in and continued discussion
 - [[Agenda 2025.05.20|Project Meeting 2025.05.20]] -- Explicit error term briefing (RSG); Roadmap Update Initial Comments Due (partners + others, non-discussion item)
 - [[Agenda 2025.05.22|Project Meeting 2025.05.22]] -- Dependency Lock Update (WSP)
 - [[Agenda 2025.05.27|Project Meeting 2025.05.27]] -- Telecommute Design Final Discussion
