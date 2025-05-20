@@ -1,5 +1,5 @@
 # Agenda
-* Explicit Error Term
+* Explicit Error Term Update
 
 # Technical
 * Utilized SANDAG model to test scenarios against current structure vs revised structure
@@ -19,5 +19,4 @@
     * Important to remember that scenario is meant to test approach; want to insert a shock that will only touch part of the model
 * Next steps
   * Figure out timeline and plan for completing task
-* 
 
