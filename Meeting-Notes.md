@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[Agenda 2025.05.20|Project Meeting 2025.05.20]] -- Explicit error term briefing (RSG); Roadmap Update Initial Comments Due (partners + others, non-discussion item)
 - [[Agenda 2025.05.22|Project Meeting 2025.05.22]] -- Dependency Lock Update (WSP)
 - [[Agenda 2025.05.27|Project Meeting 2025.05.27]] -- Telecommute Design Final Discussion
 - [[Agenda 2025.05.29|Project Meeting 2025.05.29]] -- Input Validation Check Update (CS)
@@ -15,6 +14,7 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[May 22, 2025 |Project Meeting 2025.05.22]] -- Dependency Lock Update (WSP)
 - [[May 20, 2025 |Project Meeting 2025.05.20]] -- Explicit error term briefing (RSG)
 - [[May 15, 2025 |Project Meeting 2025.05.15]] -- Roadmap check-in and continued discussion
 - [[May 13, 2025 |Project Meeting 2025.05.13]] -- Skim Variables Input Check update (CS); Input validation check update (CS)
