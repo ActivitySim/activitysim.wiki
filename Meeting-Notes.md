@@ -1,5 +1,4 @@
 ### Upcoming Meetings
-- [[Agenda 2025.05.22|Project Meeting 2025.05.22]] -- Dependency Lock Update (WSP)
 - [[Agenda 2025.05.27|Project Meeting 2025.05.27]] -- Telecommute Design Final Discussion
 - [[Agenda 2025.05.29|Project Meeting 2025.05.29]] -- Input Validation Check Update (CS)
 - [[Agenda 2025.06.03|Project Meeting 2025.06.03]] -- TBD
