@@ -13,6 +13,7 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
+- [[May 27, 2025 |Project Meeting 2025.05.27]] -- Telecommute Design Final Discussion
 - [[May 22, 2025 |Project Meeting 2025.05.22]] -- Dependency Lock Update (WSP)
 - [[May 20, 2025 |Project Meeting 2025.05.20]] -- Explicit error term briefing (RSG)
 - [[May 15, 2025 |Project Meeting 2025.05.15]] -- Roadmap check-in and continued discussion
