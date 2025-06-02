@@ -1,6 +1,5 @@
 ### Upcoming Meetings
 - [[Agenda 2025.05.27|Project Meeting 2025.05.27]] -- Telecommute Design Final Discussion
-- [[Agenda 2025.05.29|Project Meeting 2025.05.29]] -- TBD
 - [[Agenda 2025.06.03|Project Meeting 2025.06.03]] -- TBD
 - [[Agenda 2025.06.05|Project Meeting 2025.06.05]] -- Estimation Enhancement (RSG+CS); Roadmap Revised Distribution (WSP, non-discussion item)
 - [[Agenda 2025.06.10|Project Meeting 2025.06.10]] -- Input Validation Check Update (CS)
