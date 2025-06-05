@@ -15,7 +15,7 @@
 * Changed data frame to ID-CASE, ID-ALT format (preferred for LARCH)
 * EDB size drastically reduced
 * Tested on Prototype MTC model with synthetic data
-  *convert from CSV to Parquet format made huge improvements in read/write time, output size
+  * convert from CSV to Parquet format made huge improvements in read/write time, output size
 * Tested on SANDAG model with real data
   * took advantage of LARCH functionality, e.g., modify specs in LARCH without going into ActivitySim; LARCH "doctor" data cleaning utility
 * Jeff added LARCH enhancements for prediction and troubleshooting functionality
