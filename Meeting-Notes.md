@@ -1,10 +1,10 @@
 ### Upcoming Meetings
 - [[Agenda 2025.06.03|Project Meeting 2025.06.03]] -- CANCELLED
-- [[Agenda 2025.06.05|Project Meeting 2025.06.05]] -- Estimation Enhancement (RSG+CS); ActivitySim@MoMo; Admin Updates; Roadmap Revised Distribution (WSP, non-discussion item); dependency lock brief update (WSP)
+- [[Agenda 2025.06.05|Project Meeting 2025.06.05]] -- Estimation Enhancement (RSG+CS); ActivitySim@MoMo; Admin Updates; dependency lock brief update (WSP)
 - [[Agenda 2025.06.10|Project Meeting 2025.06.10]] -- Input Validation Check Update (CS); Telecommute Design (WSP)
-- [[Agenda 2025.06.12|Project Meeting 2025.06.12]] -- Roadmap final meeting (WSP)
+- [[Agenda 2025.06.12|Project Meeting 2025.06.12]] -- Roadmap Revised Distribution (WSP, non-discussion item); 
 - [[Agenda 2025.06.17|Project Meeting 2025.06.17]] -- PopulationSim update (RSG); Sub-Model Preprocessing Update (RSG)
-- [[Agenda 2025.06.19|Project Meeting 2025.06.19]] -- TBD
+- [[Agenda 2025.06.19|Project Meeting 2025.06.19]] -- Roadmap final meeting (WSP)
 - [[Agenda 2025.06.24|Project Meeting 2025.06.24]] -- Explicit Error Terms – Final (RSG)
 - [[Agenda 2025.06.26|Project Meeting 2025.06.26]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
