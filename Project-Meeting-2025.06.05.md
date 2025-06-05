@@ -3,7 +3,6 @@
 * Dependency lock update (Sijia)
 * Admin update (Joe)
 * ActivitySim at MoMo'25
-
 ## Technical
 ### Estimation enhancement
 * Estimation mode was slow and cumbersome, needed to rerun ActivitySim multiple times
@@ -21,7 +20,6 @@
 * Jeff added LARCH enhancements for prediction and troubleshooting functionality
 * ActivitySim Users Guide updated for Estimation Mode.
 * Call for either Sijia or CS to review
-
 ### Dependency lock update
 * Recommended 3 options:  Pip, PDM, UV
 * Conducting tests
@@ -29,5 +27,5 @@
 * PDM not as smooth and slower
 * PIP abandoned due to lack of native lock file support, slow
 * Team will finish testing and create a PR
-
-
+* Will include final wrap up doc/presentation
+### 
