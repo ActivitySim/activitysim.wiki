@@ -20,5 +20,14 @@
   * took advantage of LARCH functionality, e.g., modify specs in LARCH without going into ActivitySim; LARCH "doctor" data cleaning utility
 * Jeff added LARCH enhancements for prediction and troubleshooting functionality
 * ActivitySim Users Guide updated for Estimation Mode.
+* Call for either Sijia or CS to review
+
+### Dependency lock update
+* Recommended 3 options:  Pip, PDM, UV
+* Conducting tests
+* UV testing -- winner on user experience; problems with SANDAG example (indexing issues) being investigated
+* PDM not as smooth and slower
+* PIP abandoned due to lack of native lock file support, slow
+* Team will finish testing and create a PR
 
 
