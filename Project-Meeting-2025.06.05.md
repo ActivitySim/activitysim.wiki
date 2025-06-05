@@ -27,5 +27,12 @@
 * PDM not as smooth and slower
 * PIP abandoned due to lack of native lock file support, slow
 * Team will finish testing and create a PR
-* Will include final wrap up doc/presentation
-### 
+* Will prepare a final wrap up presentation 
+### MoMo'25
+* Several presentations using ActivitySim or related
+### Admin Update
+* AMPO to Zephyr transition underway
+* In reviewing invoices, there may be some remaining balances from Phase 9 that are not 100% drawn down.
+* Important because of transfer of funds from AMPO to Zephyr
+* RSG, WSP, CS should review before end of June and let Joe and Alex B know
+
