@@ -37,4 +37,5 @@
 * In reviewing invoices, there may be some remaining balances from Phase 9 that are not 100% drawn down.
 * Important because of transfer of funds from AMPO to Zephyr
 * RSG, WSP, CS should review before end of June and let Joe and Alex B know
+* Moving partners-only meeting to June 12; need to squeeze in Roadmap discussion before end of June!
 
