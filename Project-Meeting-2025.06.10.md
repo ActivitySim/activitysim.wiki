@@ -32,6 +32,7 @@
   * CDAP would not be re-estimated. If person has out of home activities chosen next. Would children being in school or not impact out of home activities of adults (workers)? Would need to re-estimate telecommute arrangement model or impose constraints.
   * Joe and Joel still comfortable with B. Suggest providing context in describing the limitations. 
   * Marty M chose Option C first. Felt that treatment was more consistent. B does not require redefining CDAP. C would require re-estimation of CDAP which would decide whether person would work that day before making the in-home out of home choice. In Option B, out-of-home mandatory is the elemental choice.
-  * Redefining CDAP choices (required in Option C) would require careful changes to downstream impacts wherever it appears (Work X Out of Home = Mandatory Out of Home)
+  * Redefining CDAP choices (required in Option C) would require careful changes to downstream impacts wherever it appears in a UEC (Work X Out of Home = Mandatory Out of Home). Would require adopting the re-estimated CDAP. 
+  * Option B would also require mods to downstream models
 * Feng X wondering whether HH surveys need to ask additional questions about in-home work activity durations. Joe, Joel thinks privacy and response rates would hamper this effort
 
