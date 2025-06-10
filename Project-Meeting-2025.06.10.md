@@ -1,6 +1,16 @@
 ## Agenda
-
+* Input File Validation Update
 
 ## Technical
-
-
+### Input File Validation Update (Andrew Kay)
+* Progress Update:
+  * Additional configurations to Settings Checker
+  * Update core Settings to toggle Settings Checker on and off 
+  * Ability to check multiple spec/coefficient files in checker (e.g. School Escort model)
+  * Introduce SettingsCheckError
+  * Allow attempting to load SPEC files from Annotators and Preprocessors defined at top level
+  * Set up evaluation for segmented coefficients using omnibus spec (PTYPE)
+  * Set up evaluation for templated coefficients
+  * Created pattern for including settings to check from Extensions modules in SANDAG example
+  * Improved logging
+  * Opened PR from Fork
