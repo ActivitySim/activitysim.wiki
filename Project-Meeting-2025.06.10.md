@@ -1,8 +1,8 @@
 ## Agenda
-* Input File Validation Update
+* Input File Validation Update (Andrew Kay)
 
 ## Technical
-### Input File Validation Update (Andrew Kay)
+### Input File Validation Update 
 * Progress Update:
   * Additional configurations to Settings Checker
   * Update core Settings to toggle Settings Checker on and off 
