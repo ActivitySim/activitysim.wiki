@@ -29,3 +29,4 @@
   * Difference is in the order. 
   * With Option B, there may be some conflicts with out-of-home and in-home work because they are not decided jointly and may be conflicts with CDAP escorting. (Option D represent these as joint choices)
   * May need to impose constraints on choices. Greater level of effort for Option B than previously indicated.
+  * CDAP would not be re-estimated. If person has out of home activities chosen next. Would children being in school or not impact out of home activities of adults (workers)? Would need to re-estimate telecommute arrangement model or impose constraints.
