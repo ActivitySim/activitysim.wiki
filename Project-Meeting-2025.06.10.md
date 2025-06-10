@@ -14,3 +14,6 @@
   * Created pattern for including settings to check from Extensions modules in SANDAG example
   * Improved logging
   * Opened PR from Fork
+* Things for the future...
+  * Trouble with some specific model components (need to revisit)
+  * Pydantic should be handling issues related to handling "missing" if NONE is returned (what fields are required); not for validation checker
