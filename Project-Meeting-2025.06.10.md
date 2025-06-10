@@ -24,7 +24,8 @@
 * Follow up to poll about choices of options
 * Option B was the first choice of all who voted with one exception for whom it was the second choice
 * Sijia will update the memo to indicate the final choice and discuss next steps that would be needed for software implementation and downstream model components
-* Sijia:  All options try to answer 3 questions:  does person work today, does person have out-of-home work, does person have in-home work activity?
+* Sijia additional analysis:
+  * All options try to answer 3 questions:  does person work today, does person have out-of-home work, does person have in-home work activity?
   * Difference is in the order. 
   * With Option B, there may be some conflicts with out-of-home and in-home work because they are not decided jointly and may be conflicts with CDAP escorting. (Option D represent these as joint choices)
   * May need to impose constraints on choices. Greater level of effort for Option B than previously indicated.
