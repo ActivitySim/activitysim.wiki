@@ -20,5 +20,11 @@
     * trip_scheduling: The required trip_scheduling_coefficients file is missing
   * Pydantic should be handling issues related to handling "missing" if NONE is returned (what fields are required), not for validation checker
 * David H will review the PR
-### Telecommute Design
-* 
+### Telecommute Design Update
+* Follow up to poll about choices of options
+* Option B was the first choice of all who voted with one exception for whom it was the second choice
+* Sijia will update the memo to indicate the final choice and discuss next steps that would be needed for software implementation and downstream model components
+* Sijia:  All options try to answer 3 questions:  does person work today, does person have out-of-home work, does person have in-home work activity?
+  * Difference is in the order. 
+  * With Option B, there may be some conflicts with out-of-home and in-home work because they are not decided jointly and may be conflicts with CDAP escorting. (Option D represent these as joint choices)
+  * May need to impose constraints on choices. Greater level of effort for Option B than previously indicated.
