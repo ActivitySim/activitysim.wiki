@@ -11,7 +11,7 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 ### Meeting Notes
-- [[June 5, 2025 |Project Meeting 2025.06.05]] -- 
+- [[June 5, 2025 |Project Meeting 2025.06.05]] -- Estimation Enhancement (RSG+CS); ActivitySim@MoMo; Admin Updates; dependency lock brief update (WSP)
 - [[May 27, 2025 |Project Meeting 2025.05.27]] -- Telecommute Design Final Discussion
 - [[May 22, 2025 |Project Meeting 2025.05.22]] -- Dependency Lock Update (WSP)
 - [[May 20, 2025 |Project Meeting 2025.05.20]] -- Explicit error term briefing (RSG)
