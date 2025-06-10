@@ -30,3 +30,5 @@
   * With Option B, there may be some conflicts with out-of-home and in-home work because they are not decided jointly and may be conflicts with CDAP escorting. (Option D represent these as joint choices)
   * May need to impose constraints on choices. Greater level of effort for Option B than previously indicated.
   * CDAP would not be re-estimated. If person has out of home activities chosen next. Would children being in school or not impact out of home activities of adults (workers)? Would need to re-estimate telecommute arrangement model or impose constraints.
+  * Joe and Joel still comfortable with B. Suggest providing context in describing the limitations. 
+  * Marty M chose Option C first. Felt that treatment was more consistent. B does not require redefining CDAP. C would require re-estimation of CDAP which would decide whether person would work that day before making the in-home out of home choice. In option B, out-of-home mandatory is the elemental choice.
