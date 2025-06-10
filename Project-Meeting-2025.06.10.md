@@ -15,5 +15,5 @@
   * Improved logging
   * Opened PR from Fork
 * Things for the future...
-  * Trouble with some specific model components (need to revisit)
+  * Trouble with some specific model components (need to revisit to integrate into the checker)
   * Pydantic should be handling issues related to handling "missing" if NONE is returned (what fields are required); not for validation checker
