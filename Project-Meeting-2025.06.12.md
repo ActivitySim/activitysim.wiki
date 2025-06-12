@@ -1,8 +1,8 @@
 ## Agenda
 * Phase 10 Proj Mgmt Closeout Strategy (CS, RSG, WSP)
-* ActivitySim@MoMo; 
-* Roadmap Revised Distribution (WSP, non-discussion item)
+* ActivitySim@MoMo
 * PopSim Update PR (RSG)
+* Roadmap Revised Distribution (WSP, non-discussion item)
 ## Technical
 ### Phase 10 Proj Mgmt Closeout Strategy
 * Wrap actual work by end of June
@@ -18,7 +18,11 @@
 * Possible ideas for the workshop program:
   * Implementation scan -- where are agencies in their processes, experiences
   * Dig into the Roadmap as an example of collaboration and "where we're going"
-### Roadmap Revised Distribution
-* 
 ### PopSim Update PR
-* 
+* Substantial Revisions need to be reviewed. Need to identify someone from WSP or CS team with time. Full update at the next meeting.
+### Roadmap Revised Distribution
+* Sijia updated and added substantially more content
+  * Elaborated more on ActivitySim project objectives based on member comments
+    * Short-term and Long-term Key Results
+  * Clarified Roadmap purpose and need
+  * 
