@@ -2,6 +2,7 @@
 * Phase 10 Proj Mgmt Closeout Strategy (CS, RSG, WSP)
 * ActivitySim@MoMo; 
 * Roadmap Revised Distribution (WSP, non-discussion item)
+* PopSim Update PR (RSG)
 ## Technical
 ### Phase 10 Proj Mgmt Closeout Strategy
 * Wrap actual work by end of June
@@ -18,4 +19,6 @@
   * Implementation scan -- where are agencies in their processes, experiences
   * Dig into the Roadmap as an example of collaboration and "where we're going"
 ### Roadmap Revised Distribution
+* 
+### PopSim Update PR
 * 
