@@ -33,4 +33,4 @@
     * Added org chart for current structure; added interim structure
     * Monthly Calendars for future meetings -- all hands, sub-group teams
     * Added/updated more topics -- issues, funding, decision making
-
+* People are urged to review and comment
