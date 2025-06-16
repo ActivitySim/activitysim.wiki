@@ -6,7 +6,7 @@
 - [[Agenda 2025.06.17|Project Meeting 2025.06.17]] -- PopulationSim update (RSG); Sub-Model Preprocessing Update (RSG)
 - [[Agenda 2025.06.19|Project Meeting 2025.06.19]] -- Cancelled, due to holiday
 - [[Agenda 2025.06.24|Project Meeting 2025.06.24]] -- Explicit Error Terms – Final (RSG)
-- [[Agenda 2025.06.26|Project Meeting 2025.06.26]] -- Roadmap final meeting (WSP)
+- [[Agenda 2025.06.26|Project Meeting 2025.06.26]] -- Roadmap final meeting (WSP), Dependency Lock (WSP)
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
