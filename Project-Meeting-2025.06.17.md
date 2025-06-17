@@ -21,4 +21,14 @@
 ### Pre-processors and Annotators (David H)
 * Calculate variables you need and add them to tables.
   * Pre-processors run before utility calcs to created needed variables
-  * Annotators run after a choice is made to be used in outputs and downstream models
+  * Annotators run after a choice is made, from the results, to be used in outputs and downstream models
+* You will find them throughout various model configs referenced in .yaml files
+* Not every model has had pre-processors, few have had annotators -- inconsistency in repo
+   * Location Choice model example -- several commonly used variables desirable
+      * re-indexing function can be used, but hacky implementation with Sharrow
+      * added pre-processor flexiblity
+* All logit models now have preprocessor settings -- different functions for preprocessor and annotator
+  * Alternative Preprocessors -- different for chooser vs. alternative
+* Table included in documentation which lists all of the models and indicates preprocessors and annotators
+* Now CI testing. Open pull request.
+  
