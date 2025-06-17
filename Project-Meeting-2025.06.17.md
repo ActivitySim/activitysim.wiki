@@ -31,4 +31,4 @@
   * Alternative Preprocessors -- different for chooser vs. alternative
 * Table included in documentation which lists all of the models and indicates preprocessors and annotators
 * Now CI testing. Open pull request.
-  
+* Jeff N has agreed to review the PR.
