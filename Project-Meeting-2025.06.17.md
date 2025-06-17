@@ -12,10 +12,13 @@
 * Open pull request
 * Interest (Suzanne C) in seeing tests on larger regions (larger than CALM example)
   * (Jeff N) Example should be "at scale," using more current Census data
-  * Configurations can be finnicky. 
+  * Need to identify example tests 
 * Issue 182 (Feng X) timeout limits have been addressed -- user specifies minutes tolerance
 * Jilan C (SEMCOG) had issues with Repop. Feature partially fixed.
 * Joe C: pull request may have to wait if CS, WSP do not have resources to complete by 6/30
   * Interest in rolling unaddressed issues into a future task order
 * Raises larger issue of having to review many changes at once--could use multiple reviewers
-### Pre-processing (David H)
+### Pre-processors and Annotators (David H)
+* Calculate variables you need and add them to tables.
+  * Pre-processors run before utility calcs to created needed variables
+  * Annotators run after a choice is made to be used in outputs and downstream models
