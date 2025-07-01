@@ -1,0 +1,71 @@
+For more recent notes, see the main [[Meeting Notes]] page.
+
+### Archived Meeting Notes (Phase 7)
+
+- [[January 26, 2023|Project Meeting 2023.01.26]] -- Phase 7 Release, Phase 8 Scoping
+- [[January 12, 2023|Project Meeting 2023.01.12]] -- Phase 7 Release Progress, Phase 8 scoping
+- [[January 3, 2023|Project Meeting 2023.01.03]] -- Admin, Status of Phase 7 closeout and Phase 8
+- [[December 15, 2022|Project Meeting 2022.12.15]] -- Admin, update on tasks
+- [[December 8, 2022|Project Meeting 2022.12.08]] -- Admin, update on tasks
+- [[December 1, 2022|Project Meeting 2022.12.01]] -- Admin, update on tasks
+- [[November 22, 2022|Project Meeting 2022.11.22]] -- Code acceptance and management
+- [[November 17, 2022|Project Meeting 2022.11.17]] -- Admin, Update on tasks (including memory profiling) and code review
+- [[November 10, 2022|Project Meeting 2022.11.10]] -- Status Update on Tasks and Code Review
+- [[November 3, 2022|Project Meeting 2022.11.03]] -- Admin
+- [[October 20, 2022|Project Meeting 2022.10.20]] -- Code Review Assignment / Shadow Pricing Updates
+- [[October 13, 2022|Project Meeting 2022.10.13]] -- Admin
+- [[October 6, 2022|Project Meeting 2022.10.06]] -- Disaggregate Accessibilities and Shadow Pricing Updates (RSG)
+- [[September 29, 2022|Project Meeting 2022.09.29]] -- Admin
+- [[September 22, 2022|Project Meeting 2022.09.22]] -- Code review changes for sharrow, Admin
+- [[September 15, 2022|Project Meeting 2022.09.15]] -- Shadow Pricing (RSG)
+- [[September 13, 2022|Project Meeting 2022.09.13]] -- Sharrow Time Windows (CS)
+- [[September 8, 2022|Project Meeting 2022.09.08]] -- Update on Phase 7 tasks
+- [[September 1, 2022|Project Meeting 2022.09.01]] -- Admin
+- [[August 30, 2022|Project Meeting 2022.08.30]] -- Shadow Pricing update, part 2 (RSG)
+- [[August 25, 2022|Project Meeting 2022.08.25]] -- Shadow Pricing update, part 1 (RSG)
+- [[August 23, 2022|Project Meeting 2022.08.23]] -- Sharrow 2 and 3 zone update (CS)
+- [[August 18, 2022|Project Meeting 2022.08.18]] -- Admin, WSP to present on memo about memory usage
+- [[August 16, 2022|Project Meeting 2022.08.16]] -- School pickup/dropoff review (RSG)
+- [[August 11, 2022|Project Meeting 2022.08.11]] -- Admin
+- [[August 9, 2022|Project Meeting 2022.08.09]] -- Flexible number of tours update (RSG)
+- [[August 4, 2022|Project Meeting 2022.08.04]] -- School pickup/dropoff update (RSG)
+- [[July 28, 2022|Project Meeting 2022.07.28]] -- Admin (AMPO website content, example naming, memory usage)
+- [[July 26, 2022|Project Meeting 2022.07.26]] -- Visitor and disaggregate accessibilities models (RSG)
+- [[July 21, 2022|Project Meeting 2022.07.21]] -- Status update of Phase 7 tasks
+- [[July 19, 2022|Project Meeting 2022.07.19]] -- 2-zone and 3-zone systems (Dave Ory)
+- [[July 14, 2022|Project Meeting 2022.07.14]] -- Admin
+- [[July 12, 2022|Project Meeting 2022.07.12]] -- Sparse Sharrow
+- [[June 30, 2022|Project Meeting 2022.06.30]] -- Admin
+- [[June 28, 2022|Project Meeting 2022.06.28]] -- Update on School Escorting
+- [[June 23, 2022|Project Meeting 2022.06.23]] -- Admin / Sharrow update
+- [[June 21, 2022|Project Meeting 2022.06.21]] -- Sharrow update
+- [[June 16, 2022|Project Meeting 2022.06.16]] -- Admin, Process for assessing model updates
+- [[June 9, 2022|Project Meeting 2022.06.09]] -- CDAP Mode Joint Tour Extension
+- [[June 2, 2022|Project Meeting 2022.06.02]] -- Admin
+- [[May 26, 2022|Project Meeting 2022.05.26]] -- Admin
+- [[May 19, 2022|Project Meeting 2022.05.19]] -- Admin
+- [[May 17, 2022|Project Meeting 2022.05.17]] -- Sharrow documentation
+- [[May 12, 2022|Project Meeting 2022.05.12]] -- Admin
+- [[May 10, 2022|Project Meeting 2022.05.10]] -- Planning for next iterations of ActivitySim
+- [[May 5, 2022|Project Meeting 2022.05.05]] -- Vehicle Type update
+- [[May 3, 2022|Project Meeting 2022.05.03]] -- Refactoring / CT-RAMP2
+- [[April 28, 2022|Project Meeting 2022.04.28]] -- Admin
+- [[April 21, 2022|Project Meeting 2022.04.21]] -- Admin
+- [[April 19, 2022|Project Meeting 2022.04.19]] -- Task Updates 
+- [[April 14, 2022|Project Meeting 2022.04.14]] -- Admin / Windows Installer proposal from PTV
+- [[April 12, 2022|Project Meeting 2022.04.12]] -- Sharrow (dictionary encoding)
+- [[April 7, 2022|Project Meeting 2022.04.07]] -- Vehicle type choice
+- [[April 5, 2022|Project Meeting 2022.04.05]] -- Sharrow (multi-dimension, integer encoding)
+- [[March 31, 2022|Project Meeting 2022.03.31]] -- Admin (AMPO conference, breakout rooms for meetings, bitwidth issue)
+- [[March 29, 2022|Project Meeting 2022.03.29]] -- Shadow pricing enhancements 
+- [[March 24, 2022|Project Meeting 2022.03.24]] -- Admin (AMPO conference, UTC collaboration? Task Management) 
+- [[March 22, 2022|Project Meeting 2022.03.22]] -- Disaggregate accessibilities
+- [[March 17, 2022|Project Meeting 2022.03.17]] -- Expansion of Testing
+- [[March 16, 2022|Project Meeting 2022.03.16]] -- vehicle types model side meeting
+- [[March 15, 2022|Project Meeting 2022.03.15]] -- sharrow
+- [[March 10, 2022|Project Meeting 2022.03.10]] -- Using Docker
+- [[March 8, 2022|Project Meeting 2022.03.08]] -- School pickup dropoff model design
+- [[March 3, 2022|Project Meeting 2022.03.03]] -- sharrow
+- [[March 1, 2022|Project Meeting 2022.03.01]] -- visualization, vehicle types model update
+- [[February 24, 2022|Project Meeting 2022.02.24]] -- intro to [sharrow](https://activitysim.github.io/sharrow) performance enhancement
+- [[February 22, 2022|Project Meeting 2022.02.22]] -- Intro of internal/external trips component
