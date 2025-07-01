@@ -1,10 +1,4 @@
-### Upcoming Meetings
-- [[Agenda 2025.07.01|Project Meeting 2025.07.01]] -- Roadmap discussion (WSP)
-- [[Agenda 2025.07.03|Project Meeting 2025.07.03]] -- TBD - maybe Roadmap discussion, continued
-- [[Agenda 2025.07.08|Project Meeting 2025.07.08]] -- TBD
-- [[Agenda 2025.07.10|Project Meeting 2025.07.10]] -- TBD
-- [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
-- [[Action Items|Track Action Items]] -- Running list of action items
+
 
 ### Meeting Notes
 - [[June 25, 2025|Project Meeting 2025.06.26]] -- Admin, Roadmap final meeting (WSP), Dependency Lock (WSP)
