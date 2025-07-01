@@ -1,0 +1,62 @@
+For more recent notes, see the main [[Meeting Notes]] page.
+
+### Archived Meeting Notes (Phase 9)
+- [[January 21, 2025|Project Meeting 2025.01.21]] -- Admin and Phase 10A scoping
+- [[January 16, 2025|Project Meeting 2025.01.16]] -- Explicit Telecommuting
+- [[January 14, 2025|Project Meeting 2025.01.14]] -- Phase 10A scoping: Econometric Consistent Simulation
+- [[January 9, 2025|Project Meeting 2025.01.09]] -- Phase 10A scoping: Econometric Consistent Simulation
+- [[January 2, 2025|Project Meeting 2025.01.02]] -- Explicit Telecommuting, Econometric Consistent Simulation, Admin Home
+- [[December 19, 2024|Project Meeting 2024.12.19]] -- Admin Home, Explicit telecommuting
+- [[December 17, 2024|Project Meeting 2024.12.17]] -- Estimation Enhancements - Review of final pull request and features
+- [[December 12, 2024|Project Meeting 2024.12.12]] -- Scope 10A discussion; Admin
+- [[December 10, 2024|Project Meeting 2024.12.10]] -- Telecommuting update - Software changes
+- [[December 5, 2024|Project Meeting 2024.12.05]] -- Administrative Home Discussions
+- [[December 3, 2024|Project Meeting 2024.12.03]] -- Telecommuting update - Sensitivity tests
+- [[November 26, 2024|Project Meeting 2024.11.26]] -- Estimation Enhancements
+- [[November 21, 2024|Project Meeting 2024.11.21]] -- Administrative Home Discussion
+- [[November 19, 2024|Project Meeting 2024.11.19]] -- Telecommuting update
+- [[November 12, 2024|Project Meeting 2024.11.12]] -- Tech meeting for Phase 10A Scoping
+- [[November 7, 2024|Project Meeting 2024.11.07]] -- Administrative Home Update
+- [[November 5, 2024|Project Meeting 2024.11.05]] -- Estimation Enhancements, Phase 10a scoping
+- [[October 31, 2024|Project Meeting 2024.10.31]] -- Administrative Home options
+- [[October 29, 2024|Project Meeting 2024.10.29]] -- Phase 10a scoping
+- [[October 24, 2024|Project Meeting 2024.10.24]] -- Administrative options, Phase 10a scoping
+- [[October 22, 2024|Project Meeting 2024.10.22]] -- Estimation Enhancements - Testing and updates, Phase 10A Scoping
+- [[October 10, 2024|Project Meeting 2024.10.10]] -- General Admin, Estimation enhancements
+- [[October 8, 2024|Project Meeting 2024.10.08]] -- General Admin, Admin transition, Estimation enhancements
+- [[October 3, 2024|Project Meeting 2024.10.03]] -- General Admin, Admin support level of effort, ActivitySim known issues
+- [[September 26, 2024|Project Meeting 2024.09.26]] -- Admin, Admin Transition, Phase 10 Scoping
+- [[September 19, 2024|Project Meeting 2024.09.19]] -- Admin, Estimation Mode
+- [[September 12, 2024|Project Meeting 2024.09.12]] -- Estimation Mode
+- [[September 10, 2024|Project Meeting 2024.09.10]] -- Admin Transition
+- [[September 5, 2024|Project Meeting 2024.09.05]] -- Admin Transition
+- [[September 3, 2024|Project Meeting 2024.09.03]] -- Admin Transition
+- [[August 29, 2024|Project Meeting 2024.08.29]] -- Admin Transition
+- [[August 27, 2024|Project Meeting 2024.08.27]] -- Admin Transition
+- [[August 20, 2024|Project Meeting 2024.08.20]] -- Admin
+- [[August 8, 2024|Project Meeting 2024.08.08]] -- Phase 9b Estimation Mode
+- [[July 25, 2024|Project Meeting 2024.07.25]] -- Admin, Phase 9a wrap-up status, Phase 9b kick-off
+- [[July 18, 2024|Project Meeting 2024.07.18]] -- Admin, Phase 9a wrap-up status
+- [[July 11, 2024|Project Meeting 2024.07.11]] -- Admin, update on Phase 9a activities
+- [[June 27, 2024|Project Meeting 2024.06.27]] -- Admin, update on Phase 9a activities
+- [[June 20, 2024|Project Meeting 2024.06.20]] -- Admin, update on Phase 9a activities
+- [[June 13, 2024|Project Meeting 2024.06.13]] -- Admin, update on Phase 9a activities
+- [[June 6, 2024|Project Meeting 2024.06.06]] -- Admin, update on Phase 9a activities
+- [[May 30, 2024|Project Meeting 2024.05.30]] -- Admin, update on Phase 9a activities
+- [[May 23, 2024|Project Meeting 2024.05.23]] -- Admin, update on Phase 9a activities
+- [[May 16, 2024|Project Meeting 2024.05.16]] -- Admin, update on Phase 9a activities
+- [[May 9, 2024|Project Meeting 2024.05.09]] -- Admin, visualization
+- [[May 2, 2024|Project Meeting 2024.05.02]] -- Admin, update on Phase 9a activities
+- [[April 25, 2024|Project Meeting 2024.04.25]] -- Admin, update on Phase 9a activities
+- [[April 18, 2024|Project Meeting 2024.04.18]] -- Admin, update on Phase 9a activities
+- [[April 11, 2024|Project Meeting 2024.04.11]]- Admin, update on Phase 9a activities
+- [[April 4, 2024|Project Meeting 2024.04.04]] -- Admin, update on Phase 9a activities
+- [[March 7, 2024|Project Meeting 2024.03.07]] -- Admin, update on Phase 9a activities
+- [[February 29, 2024|Project Meeting 2024.02.29]] -- Admin, update on Phase 9a activities
+- [[February 22, 2024|Project Meeting 2024.02.22]] -- Admin, update on Phase 9a activities
+- [[February 15, 2024|Project Meeting 2024.02.15]] -- Admin, update on Phase 9a activities
+- [[February 8, 2024|Project Meeting 2024.02.08]] -- Update on Phase 9a activities
+- [[February 1, 2024|Project Meeting 2024.02.01]] -- Admin, update on Phase 9a activities
+- [[January 25, 2024|Project Meeting 2024.01.25]] -- Admin
+- [[January 18, 2024|Project Meeting 2024.01.18]] -- Admin
+- [[January 16, 2024|Project Meeting 2024.01.16]] -- Admin
