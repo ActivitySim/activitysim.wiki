@@ -1,6 +1,6 @@
 ### Upcoming Meetings
 - [[Agenda 2025.07.01|Project Meeting 2025.07.01]] -- Roadmap discussion (WSP)
-- [[Agenda 2025.07.03|Project Meeting 2025.07.03]] -- TBD - maybe Roadmap discussion, continued
+- [[Agenda 2025.07.03|Project Meeting 2025.07.03]] -- Roadmap, Meeting Reorg, MoMo Conference
 - [[Agenda 2025.07.08|Project Meeting 2025.07.08]] -- TBD
 - [[Agenda 2025.07.10|Project Meeting 2025.07.10]] -- TBD
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
