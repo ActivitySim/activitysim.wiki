@@ -8,7 +8,7 @@
 
 ### Meeting Notes
 - [[July 3, 2025|Project Meeting 2025.07.03]] -- Roadmap, Meeting Reorg, MoMo Conference
-- [[July 1, 2025|Project Meeting 2025.07.03]] -- Roadmap final meeting (WSP)
+- [[July 1, 2025|Project Meeting 2025.07.01]] -- Roadmap final meeting (WSP)
 - [[June 25, 2025|Project Meeting 2025.06.26]] -- Admin, Roadmap final meeting (WSP), Dependency Lock (WSP)
 - [[June 24, 2025|Project Meeting 2025.06.24]] -- Explicit Error Terms – Final (RSG)
 - [[June 17, 2025|Project Meeting 2025.06.17]] -- PopulationSim update (RSG); Sub-Model Preprocessing Update (RSG)
