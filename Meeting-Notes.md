@@ -1,6 +1,10 @@
 ### Upcoming Meetings
-- [[Agenda 2025.07.08|Project Meeting 2025.07.08]] -- Admin, Misc
-- [[Agenda 2025.07.10|Project Meeting 2025.07.10]] -- TBD
+- [[Agenda 2025.07.10|Project Meeting 2025.07.10]] -- CANCELLED
+- [[Agenda 2025.07.15|Project Meeting 2025.07.15]] -- EXECUTIVE TEAM: Agenda TBD
+- [[Agenda 2025.07.17|Project Meeting 2025.07.17]] -- ENGINEERING: Exact Agenda TBD (pull requests, 10A task wrap-ups)
+- [[Agenda 2025.07.22|Project Meeting 2025.07.22]] -- PROD/COMMUNITY: Exact Agenda TBD (finalize roadmap, Phase 11 task discussion)
+- [[Agenda 2025.07.24|Project Meeting 2025.07.24]] -- ENGINEERING: Exact Agenda TBD (pull requests, 10A task wrap-ups)
+- [[Agenda 2025.07.29|Project Meeting 2025.07.29]] -- ALL HANDS: Exact Agenda TBD (Explicit Error Term Final Presentation)
 - [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
 - [[Action Items|Track Action Items]] -- Running list of action items
 
