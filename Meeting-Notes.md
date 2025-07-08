@@ -6,6 +6,7 @@
 
 
 ### Meeting Notes
+- [[July 8, 2025|Project Meeting 2025.07.08]] -- Admin, Meeting Reorg update, MoMo conference, Explicit error term update
 - [[July 3, 2025|Project Meeting 2025.07.03]] -- Roadmap, Meeting Reorg, MoMo Conference
 - [[July 1, 2025|Project Meeting 2025.07.01]] -- Roadmap final meeting (WSP)
 - [[June 25, 2025|Project Meeting 2025.06.26]] -- Admin, Roadmap final meeting (WSP), Dependency Lock (WSP)
