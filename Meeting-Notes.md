@@ -1,5 +1,5 @@
 ### Upcoming Meetings
-- [[Agenda 2025.07.15|Project Meeting 2025.07.15]] -- EXECUTIVE TEAM: Agenda TBD
+- [[Agenda 2025.07.15|Project Meeting 2025.07.15]] -- EXECUTIVE TEAM: Phase 10A completion; Communications Strategy; Meeting management
 - [[Agenda 2025.07.17|Project Meeting 2025.07.17]] -- ENGINEERING: Exact Agenda TBD (pull requests, 10A task wrap-ups)
 - [[Agenda 2025.07.22|Project Meeting 2025.07.22]] -- PROD/COMMUNITY: Exact Agenda TBD (finalize roadmap, Phase 11 task discussion)
 - [[Agenda 2025.07.24|Project Meeting 2025.07.24]] -- ENGINEERING: Exact Agenda TBD (pull requests, 10A task wrap-ups)
@@ -9,6 +9,7 @@
 
 
 ### Meeting Notes
+- [[July 15, 2025|Project Meeting 2025.07.08]] -- EXECUTIVE TEAM: Phase 10A completion; Communications Strategy; Meeting management
 - [[July 8, 2025|Project Meeting 2025.07.08]] -- Admin, Meeting Reorg update, MoMo conference, Explicit error term update
 - [[July 3, 2025|Project Meeting 2025.07.03]] -- Roadmap, Meeting Reorg, MoMo Conference
 - [[July 1, 2025|Project Meeting 2025.07.01]] -- Roadmap final meeting (WSP)
