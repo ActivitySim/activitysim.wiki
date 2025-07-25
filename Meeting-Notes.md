@@ -1,3 +1,5 @@
+
+
 ### Upcoming Meetings
 - [[Agenda 2025.07.15|Project Meeting 2025.07.15]] -- EXECUTIVE TEAM: Phase 10A completion; Communications Strategy; Meeting management
 - [[Agenda 2025.07.17|Project Meeting 2025.07.17]] -- ENGINEERING: Exact Agenda TBD (pull requests, 10A task wrap-ups)
@@ -8,7 +10,11 @@
 - [[Action Items|Track Action Items]] -- Running list of action items
 
 
+
 ### Meeting Notes
+
+Meeting notes are now stored in a [separate repository](https://github.com/ActivitySim/meeting-notes/issues?q=is%3Aissue).
+
 - [[July 15, 2025|Project Meeting 2025.07.15]] -- EXECUTIVE TEAM: Phase 10A completion; Communications Strategy; Meeting management
 - [[July 8, 2025|Project Meeting 2025.07.08]] -- Admin, Meeting Reorg update, MoMo conference, Explicit error term update
 - [[July 3, 2025|Project Meeting 2025.07.03]] -- Roadmap, Meeting Reorg, MoMo Conference
