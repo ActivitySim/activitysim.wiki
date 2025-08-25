@@ -1,19 +1,6 @@
+**From July 17, 2025 onwards, meeting notes are in a [separate repository](https://github.com/ActivitySim/meeting-notes/issues?q=is%3Aissue).**
 
-
-### Upcoming Meetings
-- [[Agenda 2025.07.15|Project Meeting 2025.07.15]] -- EXECUTIVE TEAM: Phase 10A completion; Communications Strategy; Meeting management
-- [[Agenda 2025.07.17|Project Meeting 2025.07.17]] -- ENGINEERING: Exact Agenda TBD (pull requests, 10A task wrap-ups)
-- [[Agenda 2025.07.22|Project Meeting 2025.07.22]] -- PROD/COMMUNITY: Exact Agenda TBD (finalize roadmap, Phase 11 task discussion)
-- [[Agenda 2025.07.24|Project Meeting 2025.07.24]] -- ENGINEERING: Exact Agenda TBD (pull requests, 10A task wrap-ups)
-- [[Agenda 2025.07.29|Project Meeting 2025.07.29]] -- ALL HANDS: Exact Agenda TBD (Explicit Error Term Final Presentation)
-- [[Parking Lot|Future Agenda Items]] -- Potential future agenda items
-- [[Action Items|Track Action Items]] -- Running list of action items
-
-
-
-### Meeting Notes
-
-Meeting notes are now stored in a [separate repository](https://github.com/ActivitySim/meeting-notes/issues?q=is%3Aissue).
+### Archive Meeting Notes
 
 - [[July 15, 2025|Project Meeting 2025.07.15]] -- EXECUTIVE TEAM: Phase 10A completion; Communications Strategy; Meeting management
 - [[July 8, 2025|Project Meeting 2025.07.08]] -- Admin, Meeting Reorg update, MoMo conference, Explicit error term update
