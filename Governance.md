@@ -30,7 +30,7 @@ A developer is any user who contributes to a project in the form of code or docu
 A committer is a developer that was given write access to the code repository and has a signed Contributor License Agreement (CLA) on file on the project GitHub site.  The purpose of this agreement is to clearly define the terms under which intellectual property has been contributed to ActivitySim and thereby allow us to defend the project should there be a legal dispute regarding the software at some future time. Not needing to depend on other people for the patches, Committers are actually making short-term decisions for the project. The Project Management Committee (PMC) can (even tacitly) agree and approve it into permanency, or they can reject it. 
 
 ### Funder
-A funder is an organization who contributes at least $35,000 in the past 12 months to the ActivitySim Development Fund managed by the AMPO Research Foundation.  The Fund is used to pay for software development, including project administration and documentation as needed, and can be performed by Developers and/or Committers.  
+A funder is an organization who contributes at least $35,000 in the past 12 months to the ActivitySim Development Fund managed by the Zephyr Foundation.  The Fund is used to pay for software development, including project administration and documentation as needed, and can be performed by Developers and/or Committers.  
 
 ### PMC member
 PMC membership is based on merit.  Until June 30, 2026, merit is determined by contributions of funds to the ActivitySim Development Fund, and thus the PMC members are the funders.  Ultimately, the PMC will evolve to include developers or committers that are elected due to merit based on the contributions of code to support the evolution of the project and demonstration of commitment to the project. PMC members have write access to the code repository, the right to vote for the community-related decisions and the right to propose an active user for committership. The PMC as a whole is the entity that controls the project, nobody else. In particular, the PMC must vote on any formal release of their project's software products.  The PMC makes the decisions, not the individual committers.
@@ -42,14 +42,14 @@ The PMC chair is a PMC member whose sole additional responsibility is to manage 
 > The PMC shall elect from among its members a Chair and a Vice Chair of the Committee. The Chair shall be responsible for conducting the meetings of the PMC and fulfilling such other responsibilities as the PMC may prescribe.  In addition to assuming Chair responsibilities in the event they are absent or incapable of fulfilling them, the Vice Chair will actively participate in the below duties alongside the Chair:
 
 > * Manage PMC voting. This includes announcing votes, setting timeframes for votes, identifying the type of approval required (if not readily apparent), ensuring that a quorum is established as required by the type of approval, and adjudicating disputes about the validity of vetoes.
-> * Work with AMPO staff to provide oversight of annual budget and work to oversee administrative tasks such as (contract and task order award, invoice, etc)
-> * Work with AMPO staff to ensure execution of MOAs and funding agreements. 
+> * Work with Zephyr staff to provide oversight of annual budget and work to oversee administrative tasks such as (contract and task order award, invoice, etc)
+> * Work with Zephyr staff to ensure execution of MOAs and funding agreements. 
 > * Ensure any other regular administrative activities are occurring
 
 
 
 ### PMC contractor
-The PMC contractor is the lead organization contracting with the AMPO Research Foundation to provide ActivitySim software development, project administration and documentation services.
+The PMC contractor is the lead organization contracting with the Zephyr Foundation to provide ActivitySim software development, project administration and documentation services.
 
 [top](#table-of-contents)  
 
